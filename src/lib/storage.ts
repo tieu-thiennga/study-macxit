@@ -1,0 +1,312 @@
+import { LocalAccount, StudyState } from '../types';
+import { supabase, isSupabaseConfigured } from './supabase';
+
+const ACCOUNTS_KEY = 'cnxhkh_lg_accounts_v1';
+const ACTIVE_USER_KEY = 'cnxhkh_lg_active_user_v1';
+const STATE_PREFIX = 'cnxhkh_lg_state_v1_';
+const THEME_KEY = 'cnxhkh_lg_theme_v1';
+
+export function todayISO(): string {
+  const d = new Date();
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${y}-${m}-${day}`;
+}
+
+export function createEmptyState(): StudyState {
+  return {
+    answers: {},
+    bookmarks: [],
+    lastVisited: {
+      questionId: 'c5-1',
+      chapter: 'all',
+      section: 'all',
+      difficulty: 'all',
+      mode: 'practice',
+    },
+    streak: { count: 0, lastStudyDate: null },
+    dailyAnswered: {},
+    examHistory: [],
+    seenWelcome: false,
+    updatedAt: new Date().toISOString(),
+  };
+}
+
+export function getSavedTheme(): 'dark' | 'light' {
+  try {
+    const t = localStorage.getItem(THEME_KEY);
+    if (t === 'light' || t === 'dark') return t;
+  } catch { /* ignore */ }
+  return 'dark';
+}
+
+export function saveTheme(theme: 'dark' | 'light'): void {
+  try {
+    localStorage.setItem(THEME_KEY, theme);
+  } catch { /* ignore */ }
+}
+
+// Simple deterministic hash for local demo accounts (not cryptographic, for localStorage mode only)
+export async function hashPassword(pw: string): Promise<string> {
+  if (typeof crypto !== 'undefined' && crypto.subtle) {
+    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('cnxhkh_' + pw));
+    return Array.from(new Uint8Array(buf))
+      .map((b) => b.toString(16).padStart(2, '0'))
+      .join('');
+  }
+  let h = 2166136261;
+  for (let i = 0; i < pw.length; i++) {
+    h ^= pw.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return (h >>> 0).toString(16);
+}
+
+export function getLocalAccounts(): LocalAccount[] {
+  try {
+    const raw = localStorage.getItem(ACCOUNTS_KEY);
+    return raw ? (JSON.parse(raw) as LocalAccount[]) : [];
+  } catch {
+    return [];
+  }
+}
+
+function saveLocalAccounts(accounts: LocalAccount[]): void {
+  try {
+    localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts));
+  } catch { /* ignore */ }
+}
+
+export function getActiveUser(): LocalAccount | null {
+  try {
+    const raw = localStorage.getItem(ACTIVE_USER_KEY);
+    return raw ? (JSON.parse(raw) as LocalAccount) : null;
+  } catch {
+    return null;
+  }
+}
+
+export function setActiveUser(user: LocalAccount | null): void {
+  try {
+    if (user) localStorage.setItem(ACTIVE_USER_KEY, JSON.stringify(user));
+    else localStorage.removeItem(ACTIVE_USER_KEY);
+  } catch { /* ignore */ }
+}
+
+function stateKeyFor(userId: string | null): string {
+  return `${STATE_PREFIX}${userId || 'guest'}`;
+}
+
+export function loadLocalState(userId: string | null): StudyState {
+  try {
+    const raw = localStorage.getItem(stateKeyFor(userId));
+    if (!raw) return createEmptyState();
+    const parsed = JSON.parse(raw) as Partial<StudyState>;
+    return {
+      ...createEmptyState(),
+      ...parsed,
+      lastVisited: {
+        ...createEmptyState().lastVisited,
+        ...(parsed.lastVisited || {}),
+      },
+      streak: {
+        ...createEmptyState().streak,
+        ...(parsed.streak || {}),
+      },
+      answers: parsed.answers || {},
+      bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : [],
+      dailyAnswered: parsed.dailyAnswered || {},
+      examHistory: Array.isArray(parsed.examHistory) ? parsed.examHistory : [],
+    };
+  } catch {
+    return createEmptyState();
+  }
+}
+
+export function saveLocalState(userId: string | null, state: StudyState): void {
+  try {
+    const payload = { ...state, updatedAt: new Date().toISOString() };
+    localStorage.setItem(stateKeyFor(userId), JSON.stringify(payload));
+  } catch { /* ignore */ }
+}
+
+export function updateStreak(prev: StudyState['streak']): StudyState['streak'] {
+  const today = todayISO();
+  if (prev.lastStudyDate === today) return prev;
+  if (prev.lastStudyDate) {
+    const last = new Date(prev.lastStudyDate + 'T00:00:00');
+    const cur = new Date(today + 'T00:00:00');
+    const diffDays = Math.round((cur.getTime() - last.getTime()) / (1000 * 60 * 60 * 24));
+    if (diffDays === 1) return { count: prev.count + 1, lastStudyDate: today };
+  }
+  return { count: 1, lastStudyDate: today };
+}
+
+// Merge two study states (keep newer updatedAt per answer, union bookmarks & exams)
+export function mergeStudyStates(a: StudyState, b: StudyState): StudyState {
+  const mergedAnswers = { ...a.answers };
+  for (const [qid, att] of Object.entries(b.answers)) {
+    const cur = mergedAnswers[qid];
+    if (!cur || att.lastAnsweredAt > cur.lastAnsweredAt) {
+      mergedAnswers[qid] = att;
+    }
+  }
+  const mergedBookmarks = Array.from(new Set([...a.bookmarks, ...b.bookmarks]));
+  const mergedDaily: Record<string, number> = { ...a.dailyAnswered };
+  for (const [date, cnt] of Object.entries(b.dailyAnswered)) {
+    mergedDaily[date] = Math.max(mergedDaily[date] || 0, cnt);
+  }
+  const examMap = new Map(a.examHistory.map((e) => [e.id, e]));
+  for (const e of b.examHistory) examMap.set(e.id, e);
+  const mergedExams = Array.from(examMap.values()).sort((x, y) => y.createdAt.localeCompare(x.createdAt)).slice(0, 50);
+
+  const newer = a.updatedAt >= b.updatedAt ? a : b;
+  return {
+    answers: mergedAnswers,
+    bookmarks: mergedBookmarks,
+    lastVisited: newer.lastVisited,
+    streak: a.streak.count >= b.streak.count ? a.streak : b.streak,
+    dailyAnswered: mergedDaily,
+    examHistory: mergedExams,
+    seenWelcome: a.seenWelcome || b.seenWelcome,
+    updatedAt: new Date().toISOString(),
+  };
+}
+
+// Auth API (Supabase Cloud when configured, local fallback otherwise)
+export async function registerAccount(
+  name: string,
+  email: string,
+  password: string,
+  guestState: StudyState
+): Promise<{ user?: LocalAccount; state?: StudyState; error?: string; notice?: string }> {
+  const cleanEmail = email.trim().toLowerCase();
+  const cleanName = name.trim() || 'Người học';
+  if (!cleanEmail.includes('@')) return { error: 'Email không hợp lệ.' };
+  if (password.length < 6) return { error: 'Mật khẩu tối thiểu 6 ký tự.' };
+
+  if (isSupabaseConfigured && supabase) {
+    const { data, error } = await supabase.auth.signUp({
+      email: cleanEmail,
+      password,
+      options: { data: { display_name: cleanName } },
+    });
+    if (error) return { error: error.message };
+    if (data.user) {
+      const cloudUser: LocalAccount = {
+        id: data.user.id,
+        name: cleanName,
+        email: cleanEmail,
+        passwordHash: '',
+        createdAt: new Date().toISOString(),
+        isCloud: true,
+      };
+      if (data.session) {
+        await pushCloudState(cloudUser.id, cleanName, guestState);
+        setActiveUser(cloudUser);
+        saveLocalState(cloudUser.id, guestState);
+        return { user: cloudUser, state: guestState };
+      }
+      return { notice: 'Đã tạo tài khoản! Vui lòng kiểm tra email để xác nhận trước khi đăng nhập.' };
+    }
+  }
+
+  // Local account fallback
+  const accounts = getLocalAccounts();
+  if (accounts.some((a) => a.email === cleanEmail)) {
+    return { error: 'Email này đã tồn tại trên trình duyệt.' };
+  }
+  const passwordHash = await hashPassword(password);
+  const newUser: LocalAccount = {
+    id: `local_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+    name: cleanName,
+    email: cleanEmail,
+    passwordHash,
+    createdAt: new Date().toISOString(),
+    isCloud: false,
+  };
+  accounts.push(newUser);
+  saveLocalAccounts(accounts);
+  const merged = mergeStudyStates(createEmptyState(), guestState);
+  saveLocalState(newUser.id, merged);
+  setActiveUser(newUser);
+  return { user: newUser, state: merged };
+}
+
+export async function loginAccount(
+  email: string,
+  password: string,
+  guestState: StudyState
+): Promise<{ user?: LocalAccount; state?: StudyState; error?: string }> {
+  const cleanEmail = email.trim().toLowerCase();
+
+  if (isSupabaseConfigured && supabase) {
+    const { data, error } = await supabase.auth.signInWithPassword({ email: cleanEmail, password });
+    if (error) return { error: 'Sai email hoặc mật khẩu (hoặc chưa xác nhận email).' };
+    if (data.user) {
+      const displayName = (data.user.user_metadata?.display_name as string) || cleanEmail.split('@')[0];
+      const cloudUser: LocalAccount = {
+        id: data.user.id,
+        name: displayName,
+        email: cleanEmail,
+        passwordHash: '',
+        createdAt: data.user.created_at || new Date().toISOString(),
+        isCloud: true,
+      };
+      const cloudState = await pullCloudState(cloudUser.id);
+      const localState = loadLocalState(cloudUser.id);
+      const base = cloudState ? mergeStudyStates(localState, cloudState) : mergeStudyStates(localState, guestState);
+      saveLocalState(cloudUser.id, base);
+      await pushCloudState(cloudUser.id, displayName, base);
+      setActiveUser(cloudUser);
+      return { user: cloudUser, state: base };
+    }
+  }
+
+  const accounts = getLocalAccounts();
+  const found = accounts.find((a) => a.email === cleanEmail);
+  if (!found) return { error: 'Không tìm thấy tài khoản với email này trên trình duyệt.' };
+  const h = await hashPassword(password);
+  if (h !== found.passwordHash) return { error: 'Mật khẩu chưa chính xác.' };
+  const st = loadLocalState(found.id);
+  setActiveUser(found);
+  return { user: found, state: st };
+}
+
+export async function logoutAccount(): Promise<void> {
+  if (isSupabaseConfigured && supabase) {
+    try { await supabase.auth.signOut(); } catch { /* ignore */ }
+  }
+  setActiveUser(null);
+}
+
+export async function pullCloudState(userId: string): Promise<StudyState | null> {
+  if (!isSupabaseConfigured || !supabase) return null;
+  try {
+    const { data, error } = await supabase
+      .from('user_study_state')
+      .select('state_json')
+      .eq('user_id', userId)
+      .maybeSingle();
+    if (error || !data?.state_json) return null;
+    return data.state_json as StudyState;
+  } catch {
+    return null;
+  }
+}
+
+export async function pushCloudState(userId: string, displayName: string, state: StudyState): Promise<boolean> {
+  if (!isSupabaseConfigured || !supabase) return false;
+  try {
+    const { error } = await supabase.from('user_study_state').upsert({
+      user_id: userId,
+      display_name: displayName,
+      state_json: { ...state, updatedAt: new Date().toISOString() },
+      updated_at: new Date().toISOString(),
+    });
+    return !error;
+  } catch {
+    return false;
+  }
+}
