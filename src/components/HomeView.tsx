@@ -45,8 +45,8 @@ export function HomeView({
   onGoTheory: () => void;
 }) {
   const total = questions.length;
-  const answered = Object.keys(state.answers).length;
-  const correct = Object.values(state.answers).filter((a) => a.isCorrect).length;
+  const answered = questions.filter((q) => state.answers[q.id]).length;
+  const correct = questions.filter((q) => state.answers[q.id]?.isCorrect).length;
   const wrongCount = answered - correct;
   const pct = total > 0 ? (answered / total) * 100 : 0;
   const acc = answered > 0 ? Math.round((correct / answered) * 100) : 0;
@@ -104,6 +104,9 @@ export function HomeView({
               >
                 <Trophy className="w-4 h-4 text-ch-5" />
                 Thi thử tính giờ
+                <span className="ml-0.5 text-[10px] font-bold px-2 py-0.5 rounded-full chip-warn border">
+                  +68 update
+                </span>
               </button>
             </div>
           </div>

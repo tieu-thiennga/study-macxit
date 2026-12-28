@@ -12,6 +12,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import questionsData from './data/questions.json';
+import updatedExamsData from './data/updatedExams.json';
 import {
   ActiveTab,
   ChapterNumber,
@@ -44,6 +45,10 @@ import { AuthModal } from './components/AuthModal';
 import { TheoryDrawer } from './components/TheoryDrawer';
 
 const ALL_QUESTIONS = questionsData as Question[];
+const UPDATED_EXAM_QUESTIONS = updatedExamsData as Question[];
+const QUESTION_LOOKUP = new Map<string, Question>(
+  [...ALL_QUESTIONS, ...UPDATED_EXAM_QUESTIONS].map((q) => [q.id, q])
+);
 
 const NAV_ITEMS: { id: ActiveTab; label: string; icon: React.ComponentType<{ className?: string }> }[] = [
   { id: 'home', label: 'Trang chủ', icon: Home },
@@ -168,7 +173,7 @@ export default function App() {
         const nextAnswers = { ...prev.answers };
         let newCount = 0;
         for (const [qid, sel] of Object.entries(detailAnswers)) {
-          const q = ALL_QUESTIONS.find((item) => item.id === qid);
+          const q = QUESTION_LOOKUP.get(qid);
           if (!q) continue;
           const prevAtt = nextAnswers[qid];
           if (!prevAtt) newCount += 1;
@@ -235,9 +240,12 @@ export default function App() {
     });
   };
 
-  const answeredCount = useMemo(() => Object.keys(state.answers).length, [state.answers]);
+  const answeredCount = useMemo(
+    () => ALL_QUESTIONS.filter((q) => state.answers[q.id]).length,
+    [state.answers]
+  );
   const correctCount = useMemo(
-    () => Object.values(state.answers).filter((a) => a.isCorrect).length,
+    () => ALL_QUESTIONS.filter((q) => state.answers[q.id]?.isCorrect).length,
     [state.answers]
   );
 
@@ -374,6 +382,7 @@ export default function App() {
           {activeTab === 'exam' && (
             <ExamView
               questions={ALL_QUESTIONS}
+              updatedQuestions={UPDATED_EXAM_QUESTIONS}
               autoStartCount={autoStartExam}
               onClearAutoStart={() => setAutoStartExam(null)}
               onFinishExam={handleFinishExam}

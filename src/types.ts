@@ -9,10 +9,11 @@ export interface Question {
   section: string;
   difficulty: Difficulty;
   question: string;
-  options: [string, string, string, string];
-  answerIndex: number; // 0..3
+  options: string[];
+  answerIndex: number; // 0..options.length-1
   explanation: string;
   textbookRef: string;
+  source?: 'pdf' | 'docx';
 }
 
 export interface QuestionAttempt {

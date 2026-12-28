@@ -18,8 +18,8 @@ export function StatsView({
   const [confirmAll, setConfirmAll] = useState(false);
 
   const total = questions.length;
-  const answered = Object.keys(state.answers).length;
-  const correct = Object.values(state.answers).filter((a) => a.isCorrect).length;
+  const answered = questions.filter((q) => state.answers[q.id]).length;
+  const correct = questions.filter((q) => state.answers[q.id]?.isCorrect).length;
   const accuracy = answered > 0 ? (correct / answered) * 100 : 0;
   const badges = computeAchievements(questions, state);
   const unlockedCount = badges.filter((b) => b.unlocked).length;
