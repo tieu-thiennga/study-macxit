@@ -78,6 +78,32 @@ export function ExamView({
 
   useEffect(() => {
     if (phase !== 'running') return;
+    const onKey = (e: KeyboardEvent) => {
+      const q = examQs[idx];
+      if (!q) return;
+      const k = e.key.toLowerCase();
+      if (k === 'arrowdown') {
+        e.preventDefault();
+        setPicks((prev) => ({ ...prev, [q.id]: prev[q.id] === undefined ? 0 : (prev[q.id] + 1) % 4 }));
+      } else if (k === 'arrowup') {
+        e.preventDefault();
+        setPicks((prev) => ({ ...prev, [q.id]: prev[q.id] === undefined ? 3 : (prev[q.id] + 3) % 4 }));
+      } else if (k === 'enter' || k === 'arrowright') {
+        e.preventDefault();
+        setIdx((i) => Math.min(examQs.length - 1, i + 1));
+      } else if (k === 'arrowleft') {
+        e.preventDefault();
+        setIdx((i) => Math.max(0, i - 1));
+      } else if (['1', '2', '3', '4'].includes(k)) {
+        setPicks((prev) => ({ ...prev, [q.id]: Number(k) - 1 }));
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [phase, idx, examQs]);
+
+  useEffect(() => {
+    if (phase !== 'running') return;
     const t = setInterval(() => {
       setTimeLeft((prev) => {
         if (prev <= 1) {
@@ -206,9 +232,7 @@ export function ExamView({
           <div className="flex items-center gap-3">
             <div
               className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full font-extrabold text-sm border ${
-                lowTime
-                  ? 'bg-rose-500/20 border-rose-400/50 text-rose-300 animate-pulse'
-                  : 'bg-sky-500/18 border-sky-400/40 text-sky-300'
+                lowTime ? 'chip-err animate-pulse' : 'chip-info'
               }`}
             >
               <Clock className="w-4 h-4" />
@@ -267,15 +291,15 @@ export function ExamView({
                     onClick={() => setPicks((prev) => ({ ...prev, [q.id]: oi }))}
                     className={`w-full text-left rounded-2xl p-3.5 sm:p-4 flex items-start gap-3 transition cursor-pointer ${
                       picked
-                        ? 'bg-sky-500/22 border border-sky-400/70 text-primary shadow-md'
-                        : 'glass-pill text-primary hover:border-sky-400/40'
+                        ? 'option-selected text-primary'
+                        : 'glass-pill text-primary hover:border-[#d9a399]/60'
                     }`}
                   >
                     <span
                       className={`w-7 h-7 rounded-xl border text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5 ${
                         picked
-                          ? 'bg-sky-500 text-white border-sky-300'
-                          : 'bg-white/12 text-primary border-white/25'
+                          ? 'option-selected-badge'
+                          : 'surface-pearl text-primary border-white/60'
                       }`}
                     >
                       {LETTERS[oi]}
@@ -310,9 +334,9 @@ export function ExamView({
               {examQs.map((eq, i) => {
                 const picked = picks[eq.id] !== undefined;
                 const fl = flags.includes(eq.id);
-                let cls = 'bg-white/6 border-white/12 text-secondary';
-                if (picked) cls = 'bg-sky-500/25 border-sky-400/50 text-sky-200';
-                if (i === idx) cls += ' ring-2 ring-white text-primary font-extrabold';
+                let cls = 'surface-pearl border divider-soft text-secondary';
+                if (picked) cls = 'chip-info border';
+                if (i === idx) cls += ' ring-2 ring-[#c87492] text-primary font-extrabold';
                 return (
                   <button
                     key={eq.id}

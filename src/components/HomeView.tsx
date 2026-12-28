@@ -44,97 +44,107 @@ export function HomeView({
   const acc = answered > 0 ? Math.round((correct / answered) * 100) : 0;
   const bestScore = state.examHistory.reduce((mx, e) => Math.max(mx, e.score10), 0);
 
+  const sphereCls: Record<ChapterNumber, string> = {
+    5: 'clay-sphere-peach',
+    6: 'clay-sphere-lilac',
+    7: 'clay-sphere-mint',
+  };
+
   return (
     <div className="space-y-6 pb-8">
-      {/* Hero Glass Banner */}
+      {/* Hero Soft Clay Banner */}
       <motion.section
         initial={{ opacity: 0, y: 14 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.45 }}
-        className="glass-card glass-specular p-6 md:p-8 overflow-hidden"
+        className="glass-card glass-specular p-6 md:p-8 overflow-hidden relative"
       >
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        {/* Subtle decorative pastel clay orbs */}
+        <div className="hidden md:block absolute -right-6 -top-8 w-28 h-28 clay-sphere-peach opacity-60 pointer-events-none" />
+        <div className="hidden md:block absolute right-24 -bottom-10 w-24 h-24 clay-sphere-lilac opacity-55 pointer-events-none" />
+
+        <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <div className="lg:col-span-8 space-y-4">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-pill text-xs font-semibold text-sky-400">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full chip-info border text-xs font-semibold">
               <Sparkles className="w-3.5 h-3.5" />
               <span>Nhập môn Chủ nghĩa Xã hội Khoa học • Chương 5 – 6 – 7</span>
             </div>
 
-            <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-primary leading-[1.15] tracking-tight">
-              {userName ? `Chào ${userName}, ` : ''}
-              chinh phục <span className="bg-gradient-to-r from-sky-400 via-indigo-400 to-emerald-400 bg-clip-text text-transparent">{total} câu trắc nghiệm</span> thật nhẹ nhàng
+            <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-primary leading-[1.16] tracking-tight">
+              {userName ? `Chào ${userName}, ôn tập ` : 'Ôn tập '}
+              <span className="bg-gradient-to-r from-[#d4765b] via-[#be6a8e] to-[#7f5fb8] bg-clip-text text-transparent">{total} câu trắc nghiệm</span> êm dịu mỗi ngày
             </h1>
 
             <p className="text-sm sm:text-base text-secondary max-w-2xl leading-relaxed">
-              Ôn tập trực quan theo từng chương, mục và 4 mức độ khó. Mỗi câu đều có giải thích chi tiết và trích dẫn số trang giáo trình đính kèm (tr. 46–81).
+              Chọn đáp án → bấm <strong>Submit</strong> (hoặc phím <strong>Enter</strong>) mới hiện đúng/sai & giải thích từ giáo trình (tr. 46–81). Hỗ trợ dùng phím <strong>↑ / ↓</strong> chọn nhanh đáp án.
             </p>
 
             <div className="flex flex-wrap gap-3 pt-1">
               <button
                 onClick={onResume}
-                className="glass-btn-primary rounded-2xl px-5 py-3 text-sm font-semibold flex items-center gap-2 cursor-pointer"
+                className="glass-btn-primary rounded-2xl px-6 py-3 text-sm font-bold flex items-center gap-2 cursor-pointer"
               >
                 <Play className="w-4 h-4 fill-current" />
                 {answered > 0 ? 'Tiếp tục làm bài' : 'Bắt đầu ôn tập ngay'}
               </button>
               <button
                 onClick={onGoExam}
-                className="glass-pill rounded-2xl px-5 py-3 text-sm font-semibold text-primary flex items-center gap-2 cursor-pointer"
+                className="glass-pill rounded-2xl px-5 py-3 text-sm font-bold text-primary flex items-center gap-2 cursor-pointer"
               >
-                <Trophy className="w-4 h-4 text-amber-400" />
+                <Trophy className="w-4 h-4 text-ch-5" />
                 Thi thử tính giờ
               </button>
             </div>
           </div>
 
-          <div className="lg:col-span-4 flex flex-col items-center justify-center glass-pill rounded-3xl p-5 gap-3">
+          <div className="lg:col-span-4 flex flex-col items-center justify-center surface-pearl rounded-3xl p-5 gap-3 border divider-soft shadow-sm">
             <ProgressRing
               percent={pct}
               size={118}
               stroke={10}
-              color="#38bdf8"
+              color="#c87492"
               label={`${answered}/${total}`}
               sublabel={`${Math.round(pct)}%`}
             />
             <div className="grid grid-cols-3 gap-2 w-full text-center pt-1">
               <div>
-                <div className="text-base font-extrabold text-emerald-400 flex items-center justify-center gap-1">
+                <div className="text-base font-extrabold text-ch-7 flex items-center justify-center gap-1">
                   <Target className="w-3.5 h-3.5" />
                   {acc}%
                 </div>
                 <div className="text-[10px] text-muted">Độ đúng</div>
               </div>
               <div>
-                <div className="text-base font-extrabold text-amber-400 flex items-center justify-center gap-1">
+                <div className="text-base font-extrabold text-ch-5 flex items-center justify-center gap-1">
                   <Flame className="w-3.5 h-3.5" />
                   {state.streak.count}
                 </div>
-                <div className="text-[10px] text-muted">Ngày liên tiếp</div>
+                <div className="text-[10px] text-muted">Chuỗi ngày</div>
               </div>
               <div>
-                <div className="text-base font-extrabold text-violet-400 flex items-center justify-center gap-1">
+                <div className="text-base font-extrabold text-ch-6 flex items-center justify-center gap-1">
                   <Trophy className="w-3.5 h-3.5" />
                   {bestScore > 0 ? bestScore.toFixed(1) : '--'}
                 </div>
-                <div className="text-[10px] text-muted">Điểm cao nhất</div>
+                <div className="text-[10px] text-muted">Cao nhất</div>
               </div>
             </div>
           </div>
         </div>
       </motion.section>
 
-      {/* Quick Action Pills */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+      {/* Quick Action Pastel Tiles */}
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3.5">
         <button
           onClick={onGoWrong}
           className="glass-card p-4 text-left hover:scale-[1.015] transition cursor-pointer flex items-center gap-3"
         >
-          <div className="w-10 h-10 rounded-2xl bg-rose-500/20 border border-rose-400/30 flex items-center justify-center shrink-0">
-            <RotateCcw className="w-5 h-5 text-rose-400" />
+          <div className="w-11 h-11 rounded-2xl chip-err border flex items-center justify-center shrink-0">
+            <RotateCcw className="w-5 h-5" />
           </div>
           <div className="min-w-0">
             <div className="text-sm font-bold text-primary truncate">Ôn câu sai</div>
-            <div className="text-xs text-muted">{wrongCount} câu cần xem lại</div>
+            <div className="text-xs text-muted">{wrongCount} câu cần xem</div>
           </div>
         </button>
 
@@ -142,8 +152,8 @@ export function HomeView({
           onClick={onGoBookmarks}
           className="glass-card p-4 text-left hover:scale-[1.015] transition cursor-pointer flex items-center gap-3"
         >
-          <div className="w-10 h-10 rounded-2xl bg-amber-500/20 border border-amber-400/30 flex items-center justify-center shrink-0">
-            <Bookmark className="w-5 h-5 text-amber-400" />
+          <div className="w-11 h-11 rounded-2xl chip-warn border flex items-center justify-center shrink-0">
+            <Bookmark className="w-5 h-5" />
           </div>
           <div className="min-w-0">
             <div className="text-sm font-bold text-primary truncate">Đã đánh dấu</div>
@@ -155,8 +165,8 @@ export function HomeView({
           onClick={onGoTheory}
           className="glass-card p-4 text-left hover:scale-[1.015] transition cursor-pointer flex items-center gap-3"
         >
-          <div className="w-10 h-10 rounded-2xl bg-sky-500/20 border border-sky-400/30 flex items-center justify-center shrink-0">
-            <BookOpen className="w-5 h-5 text-sky-400" />
+          <div className="w-11 h-11 rounded-2xl chip-info border flex items-center justify-center shrink-0">
+            <BookOpen className="w-5 h-5" />
           </div>
           <div className="min-w-0">
             <div className="text-sm font-bold text-primary truncate">Tóm tắt lý thuyết</div>
@@ -168,17 +178,17 @@ export function HomeView({
           onClick={onGoExam}
           className="glass-card p-4 text-left hover:scale-[1.015] transition cursor-pointer flex items-center gap-3"
         >
-          <div className="w-10 h-10 rounded-2xl bg-emerald-500/20 border border-emerald-400/30 flex items-center justify-center shrink-0">
-            <CheckCircle2 className="w-5 h-5 text-emerald-400" />
+          <div className="w-11 h-11 rounded-2xl chip-ok border flex items-center justify-center shrink-0">
+            <CheckCircle2 className="w-5 h-5" />
           </div>
           <div className="min-w-0">
-            <div className="text-sm font-bold text-primary truncate">Đề thi đã làm</div>
-            <div className="text-xs text-muted">{state.examHistory.length} lượt thi</div>
+            <div className="text-sm font-bold text-primary truncate">Lượt thi thử</div>
+            <div className="text-xs text-muted">{state.examHistory.length} đề đã làm</div>
           </div>
         </button>
       </div>
 
-      {/* 3 Chapter Cards */}
+      {/* 3 Pastel Clay Chapter Cards */}
       <div>
         <h2 className="text-lg font-extrabold text-primary mb-3 px-1">Chọn chương để bắt đầu ôn tập</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -196,13 +206,15 @@ export function HomeView({
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.08 * i, duration: 0.4 }}
                 onClick={() => onOpenChapter(chNum)}
-                className={`group glass-card glass-specular p-5 text-left flex flex-col justify-between bg-gradient-to-br ${info.gradient} hover:scale-[1.02] transition-all cursor-pointer`}
+                className={`group glass-card glass-specular p-5 text-left flex flex-col justify-between overflow-hidden ${info.gradient} hover:scale-[1.02] transition-all cursor-pointer`}
               >
-                <div>
+                <div className={`absolute -right-5 -bottom-6 w-20 h-20 opacity-45 pointer-events-none ${sphereCls[chNum]}`} />
+
+                <div className="relative z-10">
                   <div className="flex items-start justify-between gap-3 mb-3">
                     <div>
                       <span
-                        className={`text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full border border-white/25 bg-white/10 text-ch-${chNum}`}
+                        className={`text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full surface-pearl border divider-soft text-ch-${chNum}`}
                       >
                         {info.short} • {info.pages}
                       </span>
@@ -212,7 +224,7 @@ export function HomeView({
                     </div>
                     <ProgressRing
                       percent={chPct}
-                      size={60}
+                      size={58}
                       stroke={6}
                       color={info.accent}
                       label={`${Math.round(chPct)}%`}
@@ -228,7 +240,7 @@ export function HomeView({
                   </div>
                 </div>
 
-                <div className="mt-5 pt-3 border-t border-white/15 flex items-center justify-between text-xs">
+                <div className="relative z-10 mt-5 pt-3 border-t divider-soft flex items-center justify-between text-xs">
                   <span className="text-secondary font-medium">
                     Đã làm <strong className="text-primary">{chDone}/{chQs.length}</strong> • Đúng{' '}
                     <strong className={`text-ch-${chNum}`}>{chCorrect}</strong>

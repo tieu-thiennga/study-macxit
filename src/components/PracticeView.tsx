@@ -12,10 +12,11 @@ import {
   Grid,
   Filter,
   RotateCcw,
+  Send,
+  CornerDownLeft,
 } from 'lucide-react';
 import {
   CHAPTER_INFO,
-  ChapterNumber,
   DIFFICULTIES,
   Difficulty,
   LETTERS,
@@ -42,6 +43,11 @@ export function PracticeView({
   const { chapter, section, difficulty, mode, questionId } = state.lastVisited;
   const [search, setSearch] = useState('');
   const [showMobileGrid, setShowMobileGrid] = useState(false);
+
+  // Local pending selection (NOT revealed until Submit!)
+  const [pendingIndex, setPendingIndex] = useState<number | null>(null);
+  // Allow user to click "Làm lại câu này" on an already-answered question
+  const [retryMode, setRetryMode] = useState(false);
 
   const filtered = useMemo(() => {
     const kw = search.trim().toLowerCase();
@@ -70,7 +76,14 @@ export function PracticeView({
 
   const currentQ = currentIdx >= 0 ? filtered[currentIdx] : null;
   const attempt = currentQ ? state.answers[currentQ.id] : undefined;
+  const isRevealed = Boolean(attempt) && !retryMode;
   const isBookmarked = currentQ ? state.bookmarks.includes(currentQ.id) : false;
+
+  // Reset pending choice whenever navigating to a different question
+  useEffect(() => {
+    setPendingIndex(null);
+    setRetryMode(false);
+  }, [currentQ?.id]);
 
   const goTo = (idx: number) => {
     if (idx < 0 || idx >= filtered.length) return;
@@ -78,14 +91,58 @@ export function PracticeView({
     setShowMobileGrid(false);
   };
 
-  // Keyboard shortcuts for desktop power users
+  const handleSubmit = () => {
+    if (!currentQ || isRevealed || pendingIndex === null) return;
+    setRetryMode(false);
+    onSelectAnswer(currentQ, pendingIndex);
+  };
+
+  const handleRetry = () => {
+    setPendingIndex(null);
+    setRetryMode(true);
+  };
+
+  const handlePickOption = (oi: number) => {
+    if (isRevealed) return; // Require clicking "Làm lại" to change a submitted answer
+    setPendingIndex(oi);
+  };
+
+  // Full keyboard control:
+  // ↑ / ↓: cycle options A-D (before submit)
+  // Enter: submit selected option OR go to next question (after submit)
+  // ← / →: previous / next question
+  // 1-4: select option directly
+  // B: toggle bookmark
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (!currentQ) return;
       const tag = (e.target as HTMLElement)?.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
       const k = e.key.toLowerCase();
-      if (k === 'arrowright' || (k === 'enter' && attempt)) {
+
+      if (k === 'arrowdown') {
+        e.preventDefault();
+        if (!isRevealed) {
+          (document.activeElement as HTMLElement | null)?.blur();
+          setPendingIndex((prev) => (prev === null ? 0 : (prev + 1) % 4));
+        }
+      } else if (k === 'arrowup') {
+        e.preventDefault();
+        if (!isRevealed) {
+          (document.activeElement as HTMLElement | null)?.blur();
+          setPendingIndex((prev) => (prev === null ? 3 : (prev + 3) % 4));
+        }
+      } else if (k === 'enter') {
+        e.preventDefault();
+        if (!isRevealed) {
+          if (pendingIndex !== null) {
+            setRetryMode(false);
+            onSelectAnswer(currentQ, pendingIndex);
+          }
+        } else if (currentIdx < filtered.length - 1) {
+          goTo(currentIdx + 1);
+        }
+      } else if (k === 'arrowright') {
         e.preventDefault();
         goTo(currentIdx + 1);
       } else if (k === 'arrowleft') {
@@ -94,15 +151,14 @@ export function PracticeView({
       } else if (k === 'b') {
         e.preventDefault();
         onToggleBookmark(currentQ.id);
-      } else if (['1', '2', '3', '4'].includes(k)) {
-        onSelectAnswer(currentQ, Number(k) - 1);
-      } else if (['a', 'b', 'c', 'd'].includes(k) && k !== 'b') {
-        // Note: 'b' toggles bookmark above; 1-4 work for all 4 options
+      } else if (['1', '2', '3', '4'].includes(k) && !isRevealed) {
+        e.preventDefault();
+        setPendingIndex(Number(k) - 1);
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [currentQ, currentIdx, attempt, filtered.length]);
+  }, [currentQ, currentIdx, isRevealed, pendingIndex, filtered.length]);
 
   const availableSections = useMemo(() => {
     if (chapter === 'all') return [];
@@ -115,11 +171,10 @@ export function PracticeView({
       <div className="glass-card p-4 space-y-3">
         <div className="flex flex-wrap items-center gap-2">
           <span className="inline-flex items-center gap-1.5 text-xs font-bold text-secondary mr-1">
-            <Filter className="w-3.5 h-3.5 text-sky-400" />
+            <Filter className="w-3.5 h-3.5 text-ch-6" />
             Bộ lọc:
           </span>
 
-          {/* Chapter pills */}
           {(['all', 5, 6, 7] as const).map((ch) => (
             <button
               key={String(ch)}
@@ -134,7 +189,6 @@ export function PracticeView({
             </button>
           ))}
 
-          {/* Section dropdown when a chapter is selected */}
           {availableSections.length > 0 && (
             <select
               value={section}
@@ -150,7 +204,6 @@ export function PracticeView({
             </select>
           )}
 
-          {/* Difficulty filter */}
           <select
             value={difficulty}
             onChange={(e) => onUpdateFilter({ difficulty: e.target.value as Difficulty | 'all' })}
@@ -162,7 +215,6 @@ export function PracticeView({
             ))}
           </select>
 
-          {/* Mode pills */}
           <div className="flex flex-wrap gap-1.5 ml-auto">
             {([
               ['practice', 'Tất cả'],
@@ -184,7 +236,6 @@ export function PracticeView({
           </div>
         </div>
 
-        {/* Search + count */}
         <div className="flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center">
           <div className="relative flex-1">
             <Search className="w-4 h-4 text-muted absolute left-3.5 top-1/2 -translate-y-1/2" />
@@ -206,7 +257,7 @@ export function PracticeView({
                   setSearch('');
                   onUpdateFilter({ chapter: 'all', section: 'all', difficulty: 'all', mode: 'practice' });
                 }}
-                className="text-sky-400 hover:underline font-semibold flex items-center gap-1 cursor-pointer"
+                className="text-ch-6 hover:underline font-semibold flex items-center gap-1 cursor-pointer"
               >
                 <RotateCcw className="w-3 h-3" /> Đặt lại
               </button>
@@ -215,7 +266,7 @@ export function PracticeView({
               onClick={() => setShowMobileGrid(true)}
               className="lg:hidden glass-pill rounded-full px-3 py-1.5 font-semibold text-primary flex items-center gap-1.5 cursor-pointer"
             >
-              <Grid className="w-3.5 h-3.5 text-sky-400" />
+              <Grid className="w-3.5 h-3.5 text-ch-6" />
               Danh sách
             </button>
           </div>
@@ -250,7 +301,7 @@ export function PracticeView({
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
                   <div className="flex flex-wrap items-center gap-2">
                     <span
-                      className={`text-xs font-bold px-2.5 py-1 rounded-full border border-white/20 bg-white/10 text-ch-${currentQ.chapter}`}
+                      className={`text-xs font-bold px-3 py-1 rounded-full border chip-info text-ch-${currentQ.chapter}`}
                     >
                       Ch.{currentQ.chapter} • Câu {currentQ.number}
                     </span>
@@ -263,7 +314,7 @@ export function PracticeView({
                   <div className="flex items-center gap-2">
                     <button
                       onClick={() => onOpenTheory(currentQ.section)}
-                      className="glass-pill rounded-full px-3 py-1.5 text-xs font-semibold text-sky-400 flex items-center gap-1.5 cursor-pointer"
+                      className="glass-pill rounded-full px-3 py-1.5 text-xs font-semibold text-ch-6 flex items-center gap-1.5 cursor-pointer"
                       title="Xem lý thuyết giáo trình"
                     >
                       <BookOpen className="w-3.5 h-3.5" />
@@ -272,7 +323,7 @@ export function PracticeView({
                     <button
                       onClick={() => onToggleBookmark(currentQ.id)}
                       className={`glass-pill rounded-full p-2 cursor-pointer ${
-                        isBookmarked ? 'text-amber-400 border-amber-400/45 bg-amber-500/15' : 'text-secondary'
+                        isBookmarked ? 'chip-warn border' : 'text-secondary'
                       }`}
                       title="Đánh dấu câu hỏi (Phím B)"
                     >
@@ -289,29 +340,37 @@ export function PracticeView({
                 {/* Options */}
                 <div className="space-y-2.5">
                   {currentQ.options.map((opt, oi) => {
-                    const isSelected = attempt?.selectedIndex === oi;
                     const isCorrect = currentQ.answerIndex === oi;
-                    let cls =
-                      'glass-pill text-primary hover:border-sky-400/50';
-                    let badgeCls = 'bg-white/12 text-primary border-white/25';
+                    const isPending = !isRevealed && pendingIndex === oi;
+                    const isSubmittedPick = isRevealed && attempt?.selectedIndex === oi;
 
-                    if (attempt) {
+                    let cls = 'glass-pill text-primary border border-transparent hover:border-[#d9a399]/60';
+                    let badgeCls = 'surface-pearl text-primary border border-white/60';
+
+                    if (isRevealed) {
                       if (isCorrect) {
-                        cls = 'bg-emerald-500/18 border border-emerald-400/60 text-primary shadow-lg shadow-emerald-500/10';
-                        badgeCls = 'bg-emerald-500 text-white border-emerald-300';
-                      } else if (isSelected && !isCorrect) {
-                        cls = 'bg-rose-500/18 border border-rose-400/60 text-primary';
-                        badgeCls = 'bg-rose-500 text-white border-rose-300';
+                        cls = 'chip-ok border-2 shadow-sm';
+                        badgeCls = 'bg-[#2f947e] text-white border-transparent';
+                      } else if (isSubmittedPick && !isCorrect) {
+                        cls = 'chip-err border-2';
+                        badgeCls = 'bg-[#c94b6b] text-white border-transparent';
                       } else {
-                        cls = 'bg-white/5 border border-white/10 text-secondary opacity-75';
+                        cls = 'bg-white/30 border border-white/25 text-secondary opacity-70';
                       }
+                    } else if (isPending) {
+                      cls = 'option-selected text-primary';
+                      badgeCls = 'option-selected-badge';
                     }
 
                     return (
                       <button
                         key={oi}
-                        onClick={() => onSelectAnswer(currentQ, oi)}
-                        className={`w-full text-left rounded-2xl p-3.5 sm:p-4 flex items-start gap-3 transition-all cursor-pointer ${cls}`}
+                        type="button"
+                        onClick={() => handlePickOption(oi)}
+                        disabled={isRevealed}
+                        className={`w-full text-left rounded-2xl p-3.5 sm:p-4 flex items-start gap-3 transition-all ${
+                          isRevealed ? 'cursor-default' : 'cursor-pointer'
+                        } ${cls}`}
                       >
                         <span
                           className={`w-7 h-7 rounded-xl border text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5 ${badgeCls}`}
@@ -321,10 +380,15 @@ export function PracticeView({
                         <span className="text-sm sm:text-[15px] leading-relaxed flex-1 font-medium">
                           {opt}
                         </span>
-                        {attempt && isCorrect && (
+                        {!isRevealed && isPending && (
+                          <span className="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold chip-warn border shrink-0 mt-0.5">
+                            Đã chọn
+                          </span>
+                        )}
+                        {isRevealed && isCorrect && (
                           <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
                         )}
-                        {attempt && isSelected && !isCorrect && (
+                        {isRevealed && isSubmittedPick && !isCorrect && (
                           <XCircle className="w-5 h-5 text-rose-400 shrink-0 mt-0.5" />
                         )}
                       </button>
@@ -332,9 +396,58 @@ export function PracticeView({
                   })}
                 </div>
 
-                {/* Explanation */}
+                {/* Primary Action Row: Submit (before reveal) OR Retry + Next (after reveal) */}
+                <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+                  {!isRevealed ? (
+                    <div className="flex flex-wrap items-center gap-3 w-full">
+                      <button
+                        type="button"
+                        onClick={handleSubmit}
+                        disabled={pendingIndex === null}
+                        className="glass-btn-primary rounded-2xl px-6 py-3 text-sm font-bold flex items-center justify-center gap-2 cursor-pointer flex-1 sm:flex-none"
+                      >
+                        <Send className="w-4 h-4" />
+                        Xác nhận đáp án (Submit)
+                        <span className="hidden sm:inline-flex items-center gap-0.5 text-[11px] opacity-85 ml-1 px-1.5 py-0.5 rounded-md bg-white/20">
+                          <CornerDownLeft className="w-3 h-3" /> Enter
+                        </span>
+                      </button>
+                      <span className="text-xs text-muted">
+                        {pendingIndex === null
+                          ? 'Dùng ↑ / ↓ hoặc nhấp chuột để chọn 1 phương án'
+                          : `Đang chọn ${LETTERS[pendingIndex]} — nhấn Enter hoặc Submit để chấm`}
+                      </span>
+                    </div>
+                  ) : (
+                    <div className="flex flex-wrap items-center gap-2.5 w-full justify-between">
+                      <button
+                        type="button"
+                        onClick={handleRetry}
+                        className="glass-pill rounded-2xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-secondary hover:text-primary flex items-center gap-1.5 cursor-pointer"
+                      >
+                        <RotateCcw className="w-3.5 h-3.5" />
+                        Làm lại câu này
+                      </button>
+
+                      <button
+                        type="button"
+                        onClick={() => goTo(currentIdx + 1)}
+                        disabled={currentIdx >= filtered.length - 1}
+                        className="glass-btn-primary rounded-2xl px-6 py-3 text-sm font-bold flex items-center gap-2 cursor-pointer"
+                      >
+                        Câu tiếp theo
+                        <ChevronRight className="w-4 h-4" />
+                        <span className="hidden sm:inline-flex items-center gap-0.5 text-[11px] opacity-85 px-1.5 py-0.5 rounded-md bg-white/20">
+                          <CornerDownLeft className="w-3 h-3" /> Enter
+                        </span>
+                      </button>
+                    </div>
+                  )}
+                </div>
+
+                {/* Explanation (only shown AFTER Submit!) */}
                 <AnimatePresence>
-                  {attempt && (
+                  {isRevealed && attempt && (
                     <motion.div
                       initial={{ opacity: 0, height: 0 }}
                       animate={{ opacity: 1, height: 'auto' }}
@@ -343,31 +456,25 @@ export function PracticeView({
                     >
                       <div
                         className={`mt-5 rounded-2xl p-4 border ${
-                          attempt.isCorrect
-                            ? 'bg-emerald-500/12 border-emerald-400/35'
-                            : 'bg-rose-500/12 border-rose-400/35'
+                          attempt.isCorrect ? 'chip-ok' : 'chip-err'
                         }`}
                       >
                         <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
-                          <span
-                            className={`text-xs font-extrabold uppercase tracking-wider ${
-                              attempt.isCorrect ? 'text-emerald-400' : 'text-rose-400'
-                            }`}
-                          >
+                          <span className="text-xs font-extrabold uppercase tracking-wider">
                             {attempt.isCorrect
                               ? `Chính xác! Đáp án đúng: ${LETTERS[currentQ.answerIndex]}`
                               : `Chưa chính xác • Đáp án đúng là ${LETTERS[currentQ.answerIndex]}`}
                           </span>
-                          <span className="text-[11px] font-semibold text-sky-400">
+                          <span className="text-[11px] font-bold opacity-90">
                             {currentQ.textbookRef}
                           </span>
                         </div>
-                        <p className="text-sm text-primary/95 leading-relaxed">
+                        <p className="text-sm text-primary leading-relaxed">
                           {currentQ.explanation}
                         </p>
                         <button
                           onClick={() => onOpenTheory(currentQ.section)}
-                          className="mt-2.5 text-xs font-semibold text-sky-400 hover:text-sky-300 inline-flex items-center gap-1 cursor-pointer"
+                          className="mt-2.5 text-xs font-bold text-ch-6 hover:underline inline-flex items-center gap-1 cursor-pointer"
                         >
                           <BookOpen className="w-3.5 h-3.5" />
                           Mở thẻ lý thuyết Mục {currentQ.section}
@@ -378,24 +485,24 @@ export function PracticeView({
                 </AnimatePresence>
 
                 {/* Navigation row (desktop) */}
-                <div className="hidden sm:flex items-center justify-between gap-3 mt-6 pt-4 border-t border-white/12">
+                <div className="hidden sm:flex items-center justify-between gap-3 mt-6 pt-4 border-t divider-soft">
                   <button
                     onClick={() => goTo(currentIdx - 1)}
                     disabled={currentIdx <= 0}
-                    className="glass-pill rounded-2xl px-4 py-2.5 text-sm font-semibold text-primary flex items-center gap-1.5 disabled:opacity-40 cursor-pointer"
+                    className="glass-pill rounded-2xl px-4 py-2 text-xs font-semibold text-primary flex items-center gap-1 disabled:opacity-40 cursor-pointer"
                   >
                     <ChevronLeft className="w-4 h-4" /> Câu trước
                   </button>
-                  <div className="text-xs text-muted">
-                    Câu <strong className="text-primary">{currentIdx + 1}</strong> / {filtered.length} • Phím{' '}
-                    <kbd className="px-1.5 py-0.5 rounded bg-white/10 border border-white/15">1-4</kbd> chọn,{' '}
-                    <kbd className="px-1.5 py-0.5 rounded bg-white/10 border border-white/15">←/→</kbd> chuyển,{' '}
-                    <kbd className="px-1.5 py-0.5 rounded bg-white/10 border border-white/15">B</kbd> lưu
+                  <div className="text-[11px] text-muted text-center">
+                    <kbd className="px-1.5 py-0.5 rounded bg-white/40 border divider-soft font-semibold text-primary">↑/↓</kbd> chọn đáp án •{' '}
+                    <kbd className="px-1.5 py-0.5 rounded bg-white/40 border divider-soft font-semibold text-primary">Enter</kbd> xác nhận / tiếp •{' '}
+                    <kbd className="px-1.5 py-0.5 rounded bg-white/40 border divider-soft font-semibold text-primary">←/→</kbd> đổi câu •{' '}
+                    <kbd className="px-1.5 py-0.5 rounded bg-white/40 border divider-soft font-semibold text-primary">B</kbd> lưu
                   </div>
                   <button
                     onClick={() => goTo(currentIdx + 1)}
                     disabled={currentIdx >= filtered.length - 1}
-                    className="glass-btn-primary rounded-2xl px-4 py-2.5 text-sm font-semibold flex items-center gap-1.5 disabled:opacity-40 cursor-pointer"
+                    className="glass-pill rounded-2xl px-4 py-2 text-xs font-semibold text-primary flex items-center gap-1 disabled:opacity-40 cursor-pointer"
                   >
                     Câu tiếp <ChevronRight className="w-4 h-4" />
                   </button>
@@ -408,13 +515,13 @@ export function PracticeView({
           <aside className="hidden lg:block lg:col-span-4 glass-card p-4 sticky top-24 max-h-[calc(100vh-120px)] overflow-y-auto">
             <div className="flex items-center justify-between mb-3">
               <h4 className="text-sm font-bold text-primary flex items-center gap-1.5">
-                <Grid className="w-4 h-4 text-sky-400" />
+                <Grid className="w-4 h-4 text-ch-6" />
                 Bảng câu hỏi ({filtered.length})
               </h4>
               <div className="flex items-center gap-2 text-[10px] text-muted">
-                <span className="inline-flex items-center gap-1"><i className="w-2 h-2 rounded-full bg-emerald-400" />Đúng</span>
-                <span className="inline-flex items-center gap-1"><i className="w-2 h-2 rounded-full bg-rose-400" />Sai</span>
-                <span className="inline-flex items-center gap-1"><i className="w-2 h-2 rounded-full bg-amber-400" />Lưu</span>
+                <span className="inline-flex items-center gap-1"><i className="w-2 h-2 rounded-full bg-[#4ea390]" />Đúng</span>
+                <span className="inline-flex items-center gap-1"><i className="w-2 h-2 rounded-full bg-[#d86c88]" />Sai</span>
+                <span className="inline-flex items-center gap-1"><i className="w-2 h-2 rounded-full bg-[#e0936d]" />Lưu</span>
               </div>
             </div>
             <div className="grid grid-cols-6 gap-1.5">
@@ -422,19 +529,19 @@ export function PracticeView({
                 const att = state.answers[q.id];
                 const bm = state.bookmarks.includes(q.id);
                 const isCur = idx === currentIdx;
-                let cls = 'bg-white/6 border-white/12 text-secondary hover:bg-white/14';
-                if (att?.isCorrect) cls = 'chip-ok';
-                else if (att && !att.isCorrect) cls = 'chip-err';
-                if (isCur) cls += ' ring-2 ring-sky-500 text-primary font-extrabold';
+                let cls = 'surface-pearl border divider-soft text-secondary hover:opacity-90';
+                if (att?.isCorrect) cls = 'chip-ok border';
+                else if (att && !att.isCorrect) cls = 'chip-err border';
+                if (isCur) cls += ' ring-2 ring-[#c87492] text-primary font-extrabold';
                 return (
                   <button
                     key={q.id}
                     onClick={() => goTo(idx)}
-                    className={`relative h-9 rounded-xl border text-xs font-semibold transition cursor-pointer ${cls}`}
+                    className={`relative h-9 rounded-xl text-xs font-semibold transition cursor-pointer ${cls}`}
                     title={`Ch.${q.chapter} Câu ${q.number} (${q.difficulty})`}
                   >
                     {q.number}
-                    {bm && <span className="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-amber-400" />}
+                    {bm && <span className="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-[#e0936d]" />}
                   </button>
                 );
               })}
@@ -452,17 +559,26 @@ export function PracticeView({
             </button>
             <button
               onClick={() => setShowMobileGrid(true)}
-              className="text-xs font-bold text-primary px-3 py-1.5 rounded-xl bg-white/10"
+              className="text-xs font-bold text-primary px-3 py-1.5 rounded-xl surface-lilac"
             >
               {currentIdx + 1} / {filtered.length}
             </button>
-            <button
-              onClick={() => goTo(currentIdx + 1)}
-              disabled={currentIdx >= filtered.length - 1}
-              className="glass-btn-primary rounded-xl px-3.5 py-2 text-xs font-bold flex items-center gap-1 disabled:opacity-40"
-            >
-              Tiếp <ChevronRight className="w-4 h-4" />
-            </button>
+            {!isRevealed && pendingIndex !== null ? (
+              <button
+                onClick={handleSubmit}
+                className="glass-btn-primary rounded-xl px-3.5 py-2 text-xs font-bold flex items-center gap-1"
+              >
+                <Send className="w-3.5 h-3.5" /> Submit
+              </button>
+            ) : (
+              <button
+                onClick={() => goTo(currentIdx + 1)}
+                disabled={currentIdx >= filtered.length - 1}
+                className="glass-btn-primary rounded-xl px-3.5 py-2 text-xs font-bold flex items-center gap-1 disabled:opacity-40"
+              >
+                Tiếp <ChevronRight className="w-4 h-4" />
+              </button>
+            )}
           </div>
         </div>
       )}
@@ -476,7 +592,7 @@ export function PracticeView({
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
           >
-            <div className="absolute inset-0 bg-slate-950/60 backdrop-blur-sm" onClick={() => setShowMobileGrid(false)} />
+            <div className="absolute inset-0 bg-[#2d2440]/35 backdrop-blur-sm" onClick={() => setShowMobileGrid(false)} />
             <motion.div
               initial={{ y: '100%' }}
               animate={{ y: 0 }}
@@ -497,15 +613,15 @@ export function PracticeView({
                 {filtered.map((q, idx) => {
                   const att = state.answers[q.id];
                   const isCur = idx === currentIdx;
-                  let cls = 'bg-white/8 border-white/15 text-secondary';
-                  if (att?.isCorrect) cls = 'chip-ok';
-                  else if (att && !att.isCorrect) cls = 'chip-err';
-                  if (isCur) cls += ' ring-2 ring-sky-500 text-primary font-extrabold';
+                  let cls = 'surface-pearl border divider-soft text-secondary';
+                  if (att?.isCorrect) cls = 'chip-ok border';
+                  else if (att && !att.isCorrect) cls = 'chip-err border';
+                  if (isCur) cls += ' ring-2 ring-[#c87492] text-primary font-extrabold';
                   return (
                     <button
                       key={q.id}
                       onClick={() => goTo(idx)}
-                      className={`h-10 rounded-xl border text-xs font-bold ${cls}`}
+                      className={`h-10 rounded-xl text-xs font-bold ${cls}`}
                     >
                       {q.number}
                     </button>

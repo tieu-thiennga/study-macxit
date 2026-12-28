@@ -128,7 +128,7 @@ export function StatsView({
               const ok = dQs.filter((q) => state.answers[q.id]?.isCorrect).length;
               const pct = done > 0 ? Math.round((ok / done) * 100) : 0;
               const color =
-                d === 'Dễ' ? '#34d399' : d === 'Trung bình' ? '#38bdf8' : d === 'Khó' ? '#fb923c' : '#fb7185';
+                d === 'Dễ' ? '#4ea398' : d === 'Trung bình' ? '#8f6cc9' : d === 'Khó' ? '#dc8367' : '#d06c88';
               return (
                 <div key={d}>
                   <div className="flex items-center justify-between text-xs sm:text-sm mb-1">
@@ -160,8 +160,8 @@ export function StatsView({
               <div key={d.key} className="flex flex-col items-center gap-1.5 h-full justify-end">
                 <span className="text-[11px] font-bold text-sky-400">{d.count}</span>
                 <div
-                  className="w-full max-w-[38px] rounded-t-xl bg-gradient-to-t from-indigo-500/80 to-sky-400/90 border border-white/25 transition-all"
-                  style={{ height: `${h}%`, opacity: d.count > 0 ? 1 : 0.2 }}
+                  className="w-full max-w-[38px] rounded-t-2xl bg-gradient-to-t from-[#dc8367] via-[#c87492] to-[#9574ca] border border-white/40 transition-all shadow-sm"
+                  style={{ height: `${h}%`, opacity: d.count > 0 ? 1 : 0.22 }}
                 />
                 <span className="text-[10px] text-muted">{d.label}</span>
               </div>

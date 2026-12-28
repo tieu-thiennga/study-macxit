@@ -4,7 +4,7 @@ import { supabase, isSupabaseConfigured } from './supabase';
 const ACCOUNTS_KEY = 'cnxhkh_lg_accounts_v1';
 const ACTIVE_USER_KEY = 'cnxhkh_lg_active_user_v1';
 const STATE_PREFIX = 'cnxhkh_lg_state_v1_';
-const THEME_KEY = 'cnxhkh_lg_theme_v1';
+const THEME_KEY = 'cnxhkh_pastel_theme_v2';
 
 export function todayISO(): string {
   const d = new Date();
@@ -38,7 +38,7 @@ export function getSavedTheme(): 'dark' | 'light' {
     const t = localStorage.getItem(THEME_KEY);
     if (t === 'light' || t === 'dark') return t;
   } catch { /* ignore */ }
-  return 'dark';
+  return 'light';
 }
 
 export function saveTheme(theme: 'dark' | 'light'): void {

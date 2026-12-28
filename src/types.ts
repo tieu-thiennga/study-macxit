@@ -96,8 +96,8 @@ export const CHAPTER_INFO: Record<
     short: 'Chương 5',
     title: 'Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp',
     pages: 'tr. 46 – 56',
-    accent: '#38bdf8',
-    gradient: 'from-sky-400/30 via-blue-500/20 to-indigo-500/25',
+    accent: '#dc8367',
+    gradient: 'ch-card-5',
     sections: [
       { code: '5.1', label: '5.1. Cơ cấu xã hội - giai cấp trong TKQĐ' },
       { code: '5.2', label: '5.2. Liên minh giai cấp, tầng lớp' },
@@ -109,8 +109,8 @@ export const CHAPTER_INFO: Record<
     short: 'Chương 6',
     title: 'Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ',
     pages: 'tr. 57 – 69',
-    accent: '#a78bfa',
-    gradient: 'from-violet-400/30 via-purple-500/20 to-fuchsia-500/25',
+    accent: '#8f6cc9',
+    gradient: 'ch-card-6',
     sections: [
       { code: '6.1', label: '6.1. Vấn đề dân tộc' },
       { code: '6.2', label: '6.2. Vấn đề tôn giáo' },
@@ -122,8 +122,8 @@ export const CHAPTER_INFO: Record<
     short: 'Chương 7',
     title: 'Vấn đề gia đình trong thời kỳ quá độ lên CNXH',
     pages: 'tr. 70 – 81',
-    accent: '#34d399',
-    gradient: 'from-emerald-400/30 via-teal-500/20 to-cyan-500/25',
+    accent: '#4ea398',
+    gradient: 'ch-card-7',
     sections: [
       { code: '7.1', label: '7.1. Khái niệm, vị trí & chức năng' },
       { code: '7.2', label: '7.2. Cơ sở xây dựng gia đình mới' },

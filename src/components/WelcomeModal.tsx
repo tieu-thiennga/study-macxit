@@ -31,12 +31,12 @@ export function WelcomeModal({
   return (
     <ModalShell open={open} onClose={onClose} maxWidth="max-w-xl">
       <div className="flex flex-col items-center text-center">
-        <div className="w-16 h-16 rounded-3xl bg-gradient-to-br from-sky-400 via-indigo-500 to-purple-500 flex items-center justify-center shadow-lg shadow-indigo-500/35 border border-white/40 mb-4">
-          <Sparkles className="w-8 h-8 text-white" />
+        <div className="w-16 h-16 rounded-full clay-sphere-peach flex items-center justify-center mb-4">
+          <Sparkles className="w-7 h-7 text-[#9a4722]" />
         </div>
 
-        <span className="text-[11px] font-semibold tracking-widest uppercase text-sky-400 mb-1.5">
-          Chào mừng đến với không gian ôn tập Liquid Glass
+        <span className="text-[11px] font-bold tracking-widest uppercase text-ch-6 mb-1.5">
+          Chào mừng đến với không gian ôn tập Pastel
         </span>
 
         <h2 className="text-2xl md:text-3xl font-extrabold text-primary tracking-tight">

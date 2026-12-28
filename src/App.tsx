@@ -272,11 +272,11 @@ export default function App() {
               onClick={() => setActiveTab('home')}
               className="flex items-center gap-2.5 cursor-pointer shrink-0"
             >
-              <div className="w-9 h-9 rounded-full bg-gradient-to-br from-sky-400 via-indigo-500 to-purple-500 flex items-center justify-center border border-white/40 shadow-md">
-                <Sparkles className="w-4 h-4 text-white" />
+              <div className="w-9 h-9 rounded-full clay-sphere-peach flex items-center justify-center">
+                <Sparkles className="w-4 h-4 text-[#9a4722]" />
               </div>
               <div className="text-left leading-tight">
-                <div className="text-sm font-extrabold text-primary tracking-tight">CNXHKH Glass</div>
+                <div className="text-sm font-extrabold text-primary tracking-tight">CNXHKH Pastel</div>
                 <div className="text-[10px] text-muted hidden sm:block">521 câu • Chương 5–6–7</div>
               </div>
             </button>
@@ -313,7 +313,7 @@ export default function App() {
                 className="w-9 h-9 rounded-full glass-pill flex items-center justify-center text-secondary hover:text-primary cursor-pointer"
                 title={theme === 'dark' ? 'Chuyển sang nền Sáng' : 'Chuyển sang nền Tối'}
               >
-                {theme === 'dark' ? <Sun className="w-4 h-4 text-amber-300" /> : <Moon className="w-4 h-4 text-indigo-600" />}
+                {theme === 'dark' ? <Sun className="w-4 h-4 text-amber-300" /> : <Moon className="w-4 h-4 text-ch-6" />}
               </button>
 
               <button

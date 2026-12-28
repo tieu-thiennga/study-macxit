@@ -100,7 +100,7 @@ export function ModalShell({
           transition={{ duration: 0.2 }}
         >
           <div
-            className="absolute inset-0 bg-slate-950/60 backdrop-blur-md"
+            className="absolute inset-0 bg-[#2d2440]/28 backdrop-blur-md"
             onClick={onClose}
           />
           <motion.div
