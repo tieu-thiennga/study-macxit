@@ -4,6 +4,14 @@ import { ModalShell } from './GlassUI';
 import { LocalAccount } from '../types';
 import { isSupabaseConfigured } from '../lib/supabase';
 
+function getTimeGreeting(): string {
+  const h = new Date().getHours();
+  if (h >= 5 && h < 11) return 'Chào buổi sáng';
+  if (h >= 11 && h < 14) return 'Chào buổi trưa';
+  if (h >= 14 && h < 18) return 'Chào buổi chiều';
+  return 'Chào buổi tối';
+}
+
 export function WelcomeModal({
   open,
   onClose,
@@ -36,11 +44,11 @@ export function WelcomeModal({
         </div>
 
         <span className="text-[11px] font-bold tracking-widest uppercase text-ch-6 mb-1.5">
-          Chào mừng đến với không gian ôn tập Pastel
+          Version Update 1.1 • Chủ nghĩa xã hội
         </span>
 
-        <h2 className="text-2xl md:text-3xl font-extrabold text-primary tracking-tight">
-          {user ? `Chào mừng ${user.name} quay lại!` : isReturning ? 'Chào mừng bạn quay lại!' : 'Xin chào, sẵn sàng chinh phục CNXHKH?'}
+        <h2 className="text-2xl md:text-3xl font-extrabold text-primary tracking-tight leading-snug">
+          {getTimeGreeting()}, chào mừng đến với góc học tập của Tiểu Thiên Nga!
         </h2>
 
         <p className="text-sm text-secondary mt-2.5 max-w-md leading-relaxed">

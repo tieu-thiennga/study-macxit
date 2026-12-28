@@ -15,6 +15,14 @@ import {
 import { CHAPTER_INFO, ChapterNumber, Question, StudyState } from '../types';
 import { ProgressRing } from './GlassUI';
 
+function getTimeGreeting(): string {
+  const h = new Date().getHours();
+  if (h >= 5 && h < 11) return 'Chào buổi sáng';
+  if (h >= 11 && h < 14) return 'Chào buổi trưa';
+  if (h >= 14 && h < 18) return 'Chào buổi chiều';
+  return 'Chào buổi tối';
+}
+
 export function HomeView({
   questions,
   state,
@@ -65,18 +73,21 @@ export function HomeView({
 
         <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <div className="lg:col-span-8 space-y-4">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full chip-info border text-xs font-semibold">
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>Nhập môn Chủ nghĩa Xã hội Khoa học • Chương 5 – 6 – 7</span>
+            <div className="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full chip-info border text-xs font-semibold">
+              <Sparkles className="w-3.5 h-3.5 shrink-0" />
+              <span>Version Update 1.1 • Chủ nghĩa xã hội • Chương 5 – 6 – 7</span>
             </div>
 
-            <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-primary leading-[1.16] tracking-tight">
-              {userName ? `Chào ${userName}, ôn tập ` : 'Ôn tập '}
-              <span className="bg-gradient-to-r from-[#d4765b] via-[#be6a8e] to-[#7f5fb8] bg-clip-text text-transparent">{total} câu trắc nghiệm</span> êm dịu mỗi ngày
+            <h1 className="text-3xl sm:text-4xl lg:text-[40px] font-extrabold text-primary leading-[1.18] tracking-tight">
+              {getTimeGreeting()}, chào mừng đến với{' '}
+              <span className="bg-gradient-to-r from-[#d4765b] via-[#be6a8e] to-[#7f5fb8] bg-clip-text text-transparent">
+                góc học tập của Tiểu Thiên Nga
+              </span>
             </h1>
 
             <p className="text-sm sm:text-base text-secondary max-w-2xl leading-relaxed">
-              Chọn đáp án → bấm <strong>Submit</strong> (hoặc phím <strong>Enter</strong>) mới hiện đúng/sai & giải thích từ giáo trình (tr. 46–81). Hỗ trợ dùng phím <strong>↑ / ↓</strong> chọn nhanh đáp án.
+              {userName ? `Xin chào ${userName}! ` : ''}
+              Ôn tập <strong>{total} câu trắc nghiệm</strong> theo kiểu chọn đáp án → bấm <strong>Submit</strong> (hoặc phím <strong>Enter</strong>) mới hiện đúng/sai &amp; giải thích từ giáo trình (tr. 46–81). Dùng phím <strong>↑ / ↓</strong> chọn nhanh đáp án.
             </p>
 
             <div className="flex flex-wrap gap-3 pt-1">
