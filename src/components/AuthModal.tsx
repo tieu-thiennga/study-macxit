@@ -10,7 +10,6 @@ import {
   AlertCircle,
   Mail,
   Lock,
-  RefreshCw,
 } from 'lucide-react';
 import { ModalShell } from './GlassUI';
 import { LocalAccount, SUBJECTS, StudyState, SubjectId } from '../types';
@@ -25,7 +24,6 @@ export function AuthModal({
   state,
   onAuthChange,
   onImportState,
-  onManualSync,
 }: {
   open: boolean;
   onClose: () => void;
@@ -34,14 +32,12 @@ export function AuthModal({
   state: StudyState;
   onAuthChange: (user: LocalAccount | null, nextState?: StudyState) => void;
   onImportState: (imported: StudyState) => void;
-  onManualSync: () => Promise<boolean>;
 }) {
   const [mode, setMode] = useState<'login' | 'register'>('login');
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
-  const [syncing, setSyncing] = useState(false);
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
   const fileRef = useRef<HTMLInputElement>(null);
@@ -119,15 +115,6 @@ export function AuthModal({
     e.target.value = '';
   };
 
-  const handleCloudSyncClick = async () => {
-    resetMessages();
-    setSyncing(true);
-    const ok = await onManualSync();
-    setSyncing(false);
-    if (ok) setNotice('Đã đồng bộ tiến độ lên đám mây Supabase!');
-    else setError('Không thể đồng bộ lúc này. Hãy kiểm tra kết nối hoặc cấu hình Supabase.');
-  };
-
   return (
     <ModalShell open={open} onClose={onClose} maxWidth="max-w-md">
       <div className="mb-4">
@@ -183,17 +170,6 @@ export function AuthModal({
               </span>
             </div>
           </div>
-
-          {user.isCloud && isSupabaseConfigured && (
-            <button
-              onClick={handleCloudSyncClick}
-              disabled={syncing}
-              className="w-full glass-btn-primary rounded-2xl py-2.5 text-sm font-semibold flex items-center justify-center gap-2 cursor-pointer"
-            >
-              <RefreshCw className={`w-4 h-4 ${syncing ? 'animate-spin' : ''}`} />
-              {syncing ? 'Đang đồng bộ...' : 'Đồng bộ ngay lên đám mây'}
-            </button>
-          )}
 
           <button
             onClick={handleLogout}

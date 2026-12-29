@@ -178,9 +178,68 @@ export function mergeStudyStates(a: StudyState, b: StudyState): StudyState {
   };
 }
 
-// Cloud sync supports storing PLĐC state separately inside user's Supabase row or alongside CNXH
-function cloudRowKey(userId: string, subject: SubjectId): string {
-  return subject === 'cnxh' ? userId : `${userId}:pldc`;
+// Single row per user_id (uuid) in public.user_study_state — keeps RLS & existing SQL 100% intact!
+// CNXHKH stays at top level of state_json (backward compatible), PLĐC lives under state_json._pldc.
+type CloudStatePayload = StudyState & { _pldc?: StudyState };
+
+function extractSubjectState(raw: CloudStatePayload | null, subject: SubjectId): StudyState | null {
+  if (!raw) return null;
+  if (subject === 'pldc') return raw._pldc ?? null;
+  const { _pldc: _ignored, ...cnxhOnly } = raw;
+  void _ignored;
+  return cnxhOnly as StudyState;
+}
+
+export async function pullCloudState(userId: string, subject: SubjectId = 'cnxh'): Promise<StudyState | null> {
+  if (!isSupabaseConfigured || !supabase) return null;
+  try {
+    const { data, error } = await supabase
+      .from('user_study_state')
+      .select('state_json')
+      .eq('user_id', userId)
+      .maybeSingle();
+    if (error || !data?.state_json) return null;
+    return extractSubjectState(data.state_json as CloudStatePayload, subject);
+  } catch {
+    return null;
+  }
+}
+
+export async function pushCloudBundle(
+  userId: string,
+  displayName: string,
+  cnxhState: StudyState,
+  pldcState: StudyState
+): Promise<boolean> {
+  if (!isSupabaseConfigured || !supabase) return false;
+  try {
+    const now = new Date().toISOString();
+    const payload: CloudStatePayload = {
+      ...cnxhState,
+      updatedAt: now,
+      _pldc: { ...pldcState, updatedAt: now },
+    };
+    const { error } = await supabase.from('user_study_state').upsert({
+      user_id: userId,
+      display_name: displayName,
+      state_json: payload,
+      updated_at: now,
+    });
+    return !error;
+  } catch {
+    return false;
+  }
+}
+
+export async function pushCloudState(
+  userId: string,
+  displayName: string,
+  state: StudyState,
+  subject: SubjectId = 'cnxh'
+): Promise<boolean> {
+  const cnxhState = subject === 'cnxh' ? state : loadLocalState(userId, 'cnxh');
+  const pldcState = subject === 'pldc' ? state : loadLocalState(userId, 'pldc');
+  return pushCloudBundle(userId, displayName, cnxhState, pldcState);
 }
 
 export async function registerAccount(
@@ -288,39 +347,4 @@ export async function logoutAccount(): Promise<void> {
     try { await supabase.auth.signOut(); } catch { /* ignore */ }
   }
   setActiveUser(null);
-}
-
-export async function pullCloudState(userId: string, subject: SubjectId = 'cnxh'): Promise<StudyState | null> {
-  if (!isSupabaseConfigured || !supabase) return null;
-  try {
-    const { data, error } = await supabase
-      .from('user_study_state')
-      .select('state_json')
-      .eq('user_id', cloudRowKey(userId, subject))
-      .maybeSingle();
-    if (error || !data?.state_json) return null;
-    return data.state_json as StudyState;
-  } catch {
-    return null;
-  }
-}
-
-export async function pushCloudState(
-  userId: string,
-  displayName: string,
-  state: StudyState,
-  subject: SubjectId = 'cnxh'
-): Promise<boolean> {
-  if (!isSupabaseConfigured || !supabase) return false;
-  try {
-    const { error } = await supabase.from('user_study_state').upsert({
-      user_id: cloudRowKey(userId, subject),
-      display_name: displayName,
-      state_json: { ...state, updatedAt: new Date().toISOString() },
-      updated_at: new Date().toISOString(),
-    });
-    return !error;
-  } catch {
-    return false;
-  }
 }

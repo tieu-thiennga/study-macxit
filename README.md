@@ -1,6 +1,6 @@
-# WEB HỌC TẬP MÔN ĐẠI CƯƠNG ( CHỦ NGHĨA XÃ HỘI VÀ PHÁP LUẬT DC
+# CNXHKH Liquid Glass — Web ôn tập 521 câu Chương 5, 6, 7
 
-Ứng dụng web trắc nghiệm bám sát giáo trình đính kèm.
+Ứng dụng web trắc nghiệm phong cách **Apple Liquid Glass** cho môn **Nhập môn Chủ nghĩa Xã hội Khoa học** (Chương 5 – 6 – 7), tích hợp đầy đủ **521 câu hỏi** đồng bộ chính xác với file Word `Ngan_Hang_Cau_Hoi_CNXHKH_Chuong_5_6_7.docx` và **9 thẻ tóm tắt lý thuyết** bám sát giáo trình đính kèm (tr. 46–81).
 
 ## Tính năng nổi bật
 - **Giao diện Liquid Glass** hiện đại (kính mờ đa lớp, nền aurora mềm, nút pill, Dark/Light mode), responsive hoàn chỉnh cho cả máy tính và điện thoại.

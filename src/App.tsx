@@ -12,6 +12,8 @@ import {
   User,
   Sparkles,
   Scale,
+  ShieldAlert,
+  ArrowLeft,
 } from 'lucide-react';
 import questionsData from './data/questions.json';
 import updatedExamsData from './data/updatedExams.json';
@@ -50,6 +52,7 @@ import { StatsView } from './components/StatsView';
 import { WelcomeModal } from './components/WelcomeModal';
 import { AuthModal } from './components/AuthModal';
 import { TheoryDrawer } from './components/TheoryDrawer';
+import { ModalShell } from './components/GlassUI';
 
 const CNXH_QUESTIONS = questionsData as Question[];
 const UPDATED_EXAM_QUESTIONS = updatedExamsData as Question[];
@@ -85,8 +88,11 @@ export default function App() {
   const [authOpen, setAuthOpen] = useState(false);
   const [theorySection, setTheorySection] = useState<string | null>(null);
   const [autoStartExam, setAutoStartExam] = useState<number | null>(null);
+  const [leaveWarnOpen, setLeaveWarnOpen] = useState(false);
 
   const pushTimerRef = useRef<number | null>(null);
+  const allowLeaveRef = useRef(false);
+  const guardPushedRef = useRef(false);
 
   const currentQuestions = subject === 'pldc' ? PLDC_QUESTIONS : CNXH_QUESTIONS;
   const currentState = states[subject];
@@ -236,17 +242,34 @@ export default function App() {
     });
   };
 
+  // Guard accidental reload / tab close (beforeunload) & accidental back-swipe (popstate)
+  useEffect(() => {
+    const onBeforeUnload = (e: BeforeUnloadEvent) => {
+      if (allowLeaveRef.current) return;
+      e.preventDefault();
+      e.returnValue = '';
+    };
+    window.addEventListener('beforeunload', onBeforeUnload);
+    return () => window.removeEventListener('beforeunload', onBeforeUnload);
+  }, []);
+
+  useEffect(() => {
+    if (!guardPushedRef.current) {
+      window.history.pushState({ studyGuard: true }, '', window.location.href);
+      guardPushedRef.current = true;
+    }
+    const onPopState = () => {
+      if (allowLeaveRef.current) return;
+      // Keep user on current page and display Pastel warning card
+      window.history.pushState({ studyGuard: true }, '', window.location.href);
+      setLeaveWarnOpen(true);
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
+
   const handleImportState = (imported: StudyState) => {
     persistState(subject, (prev) => mergeStudyStates(prev, imported));
-  };
-
-  const handleManualSync = async () => {
-    if (!user?.isCloud || !isSupabaseConfigured) return false;
-    const [ok1, ok2] = await Promise.all([
-      pushCloudState(user.id, user.name, states.cnxh, 'cnxh'),
-      pushCloudState(user.id, user.name, states.pldc, 'pldc'),
-    ]);
-    return ok1 && ok2;
   };
 
   const handleResetAll = () => {
@@ -640,8 +663,61 @@ export default function App() {
           state={currentState}
           onAuthChange={handleAuthChange}
           onImportState={handleImportState}
-          onManualSync={handleManualSync}
         />
+
+        {/* Warning card when user accidentally swipes back or leaves */}
+        <ModalShell
+          open={leaveWarnOpen}
+          onClose={() => setLeaveWarnOpen(false)}
+          maxWidth="max-w-sm"
+        >
+          <div className="flex flex-col items-center text-center">
+            <div className="w-14 h-14 rounded-2xl chip-warn border flex items-center justify-center mb-3.5 shadow-sm">
+              <ShieldAlert className="w-7 h-7" />
+            </div>
+            <h3 className="text-lg font-extrabold text-primary leading-snug">
+              Bạn sắp rời khỏi trang học!
+            </h3>
+            <p className="text-xs sm:text-sm text-secondary mt-2 leading-relaxed">
+              Nếu vừa vuốt nhầm quay lại hoặc tải lại trang, hãy chọn <strong>Ở lại học tiếp</strong> để không bị gián đoạn. Các câu đã bấm Submit vẫn được lưu tự động.
+            </p>
+            <div className="grid grid-cols-1 gap-2.5 w-full mt-5">
+              <button
+                type="button"
+                onClick={() => setLeaveWarnOpen(false)}
+                className="glass-btn-primary rounded-2xl py-2.5 px-4 text-sm font-bold cursor-pointer"
+              >
+                Ở lại học tiếp
+              </button>
+              {activeTab !== 'hub' ? (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setLeaveWarnOpen(false);
+                    setActiveTab('hub');
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                  }}
+                  className="glass-pill rounded-2xl py-2.5 px-4 text-xs sm:text-sm font-semibold text-secondary hover:text-primary flex items-center justify-center gap-1.5 cursor-pointer"
+                >
+                  <ArrowLeft className="w-4 h-4" />
+                  Về trang chủ 2 môn
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => {
+                    allowLeaveRef.current = true;
+                    setLeaveWarnOpen(false);
+                    window.history.go(-2);
+                  }}
+                  className="glass-pill rounded-2xl py-2.5 px-4 text-xs sm:text-sm font-semibold text-rose-400 cursor-pointer"
+                >
+                  Vẫn rời trang
+                </button>
+              )}
+            </div>
+          </div>
+        </ModalShell>
 
         <TheoryDrawer
           sectionCode={theorySection}
