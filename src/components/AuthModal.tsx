@@ -13,7 +13,7 @@ import {
   RefreshCw,
 } from 'lucide-react';
 import { ModalShell } from './GlassUI';
-import { LocalAccount, StudyState } from '../types';
+import { LocalAccount, SUBJECTS, StudyState, SubjectId } from '../types';
 import { isSupabaseConfigured } from '../lib/supabase';
 import { loginAccount, registerAccount, logoutAccount } from '../lib/storage';
 
@@ -21,6 +21,7 @@ export function AuthModal({
   open,
   onClose,
   user,
+  subject,
   state,
   onAuthChange,
   onImportState,
@@ -29,6 +30,7 @@ export function AuthModal({
   open: boolean;
   onClose: () => void;
   user: LocalAccount | null;
+  subject: SubjectId;
   state: StudyState;
   onAuthChange: (user: LocalAccount | null, nextState?: StudyState) => void;
   onImportState: (imported: StudyState) => void;
@@ -55,7 +57,7 @@ export function AuthModal({
     setLoading(true);
     try {
       if (mode === 'register') {
-        const res = await registerAccount(name, email, password, state);
+        const res = await registerAccount(name, email, password, state, subject);
         if (res.error) setError(res.error);
         else if (res.notice) setNotice(res.notice);
         else if (res.user) {
@@ -64,7 +66,7 @@ export function AuthModal({
           setPassword('');
         }
       } else {
-        const res = await loginAccount(email, password, state);
+        const res = await loginAccount(email, password, state, subject);
         if (res.error) setError(res.error);
         else if (res.user) {
           onAuthChange(res.user, res.state);
@@ -89,10 +91,10 @@ export function AuthModal({
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `cnxhkh-tiendo-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `${subject}-tiendo-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(url);
-    setNotice('Đã xuất file JSON tiến độ!');
+    setNotice(`Đã xuất file JSON tiến độ môn ${SUBJECTS[subject].shortName}!`);
   };
 
   const handleImportFile = (e: React.ChangeEvent<HTMLInputElement>) => {

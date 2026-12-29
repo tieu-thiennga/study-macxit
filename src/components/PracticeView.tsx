@@ -16,16 +16,20 @@ import {
   CornerDownLeft,
 } from 'lucide-react';
 import {
-  CHAPTER_INFO,
   DIFFICULTIES,
   Difficulty,
+  LAW_DECK_LABELS,
   LETTERS,
+  LawDeck,
   Question,
+  SUBJECTS,
   StudyState,
+  SubjectId,
 } from '../types';
 import { DifficultyBadge } from './GlassUI';
 
 export function PracticeView({
+  subject,
   questions,
   state,
   onSelectAnswer,
@@ -33,6 +37,7 @@ export function PracticeView({
   onUpdateFilter,
   onOpenTheory,
 }: {
+  subject: SubjectId;
   questions: Question[];
   state: StudyState;
   onSelectAnswer: (q: Question, selectedIndex: number) => void;
@@ -40,7 +45,9 @@ export function PracticeView({
   onUpdateFilter: (patch: Partial<StudyState['lastVisited']>) => void;
   onOpenTheory: (sectionCode: string) => void;
 }) {
-  const { chapter, section, difficulty, mode, questionId } = state.lastVisited;
+  const meta = SUBJECTS[subject];
+  const isLaw = subject === 'pldc';
+  const { chapter, section, difficulty, mode, questionId, deck = 'all' } = state.lastVisited;
   const [search, setSearch] = useState('');
   const [showMobileGrid, setShowMobileGrid] = useState(false);
 
@@ -54,6 +61,7 @@ export function PracticeView({
     return questions.filter((q) => {
       if (chapter !== 'all' && q.chapter !== chapter) return false;
       if (section !== 'all' && q.section !== section) return false;
+      if (isLaw && deck !== 'all' && q.deck !== deck) return false;
       if (difficulty !== 'all' && q.difficulty !== difficulty) return false;
       if (mode === 'review_wrong') {
         const att = state.answers[q.id];
@@ -66,7 +74,7 @@ export function PracticeView({
       }
       return true;
     });
-  }, [questions, chapter, section, difficulty, mode, search, state.answers, state.bookmarks]);
+  }, [questions, chapter, section, isLaw, deck, difficulty, mode, search, state.answers, state.bookmarks]);
 
   const currentIdx = useMemo(() => {
     if (filtered.length === 0) return -1;
@@ -120,17 +128,18 @@ export function PracticeView({
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
       const k = e.key.toLowerCase();
 
+      const maxOpts = currentQ.options.length;
       if (k === 'arrowdown') {
         e.preventDefault();
         if (!isRevealed) {
           (document.activeElement as HTMLElement | null)?.blur();
-          setPendingIndex((prev) => (prev === null ? 0 : (prev + 1) % 4));
+          setPendingIndex((prev) => (prev === null ? 0 : (prev + 1) % maxOpts));
         }
       } else if (k === 'arrowup') {
         e.preventDefault();
         if (!isRevealed) {
           (document.activeElement as HTMLElement | null)?.blur();
-          setPendingIndex((prev) => (prev === null ? 3 : (prev + 3) % 4));
+          setPendingIndex((prev) => (prev === null ? maxOpts - 1 : (prev + maxOpts - 1) % maxOpts));
         }
       } else if (k === 'enter') {
         e.preventDefault();
@@ -151,9 +160,12 @@ export function PracticeView({
       } else if (k === 'b') {
         e.preventDefault();
         onToggleBookmark(currentQ.id);
-      } else if (['1', '2', '3', '4'].includes(k) && !isRevealed) {
-        e.preventDefault();
-        setPendingIndex(Number(k) - 1);
+      } else if (/^[1-4]$/.test(k) && !isRevealed) {
+        const num = Number(k) - 1;
+        if (num < maxOpts) {
+          e.preventDefault();
+          setPendingIndex(num);
+        }
       }
     };
     window.addEventListener('keydown', onKey);
@@ -161,9 +173,9 @@ export function PracticeView({
   }, [currentQ, currentIdx, isRevealed, pendingIndex, filtered.length]);
 
   const availableSections = useMemo(() => {
-    if (chapter === 'all') return [];
-    return CHAPTER_INFO[chapter].sections;
-  }, [chapter]);
+    if (chapter === 'all' || isLaw) return [];
+    return meta.chapterInfo[chapter]?.sections || [];
+  }, [chapter, isLaw, meta]);
 
   return (
     <div className="space-y-4 pb-36 lg:pb-8">
@@ -175,9 +187,19 @@ export function PracticeView({
             Bộ lọc:
           </span>
 
-          {(['all', 5, 6, 7] as const).map((ch) => (
+          <button
+            onClick={() => onUpdateFilter({ chapter: 'all', section: 'all' })}
+            className={`px-3 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer ${
+              chapter === 'all'
+                ? 'glass-btn-primary'
+                : 'glass-pill text-secondary hover:text-primary'
+            }`}
+          >
+            Tất cả chương
+          </button>
+          {meta.chapters.map((ch) => (
             <button
-              key={String(ch)}
+              key={ch}
               onClick={() => onUpdateFilter({ chapter: ch, section: 'all' })}
               className={`px-3 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer ${
                 chapter === ch
@@ -185,9 +207,24 @@ export function PracticeView({
                   : 'glass-pill text-secondary hover:text-primary'
               }`}
             >
-              {ch === 'all' ? 'Tất cả chương' : `Chương ${ch}`}
+              {isLaw ? `Ch.${ch}` : `Chương ${ch}`}
             </button>
           ))}
+
+          {isLaw && (
+            <select
+              value={deck}
+              onChange={(e) => onUpdateFilter({ deck: e.target.value as LawDeck | 'all' })}
+              className="glass-input rounded-full px-3 py-1.5 text-xs font-medium cursor-pointer"
+            >
+              <option value="all" className="text-slate-900">Tất cả bộ đề</option>
+              {(['dm1', 'dm2', 's40', 'bank'] as LawDeck[]).map((dk) => (
+                <option key={dk} value={dk} className="text-slate-900">
+                  {LAW_DECK_LABELS[dk].short}
+                </option>
+              ))}
+            </select>
+          )}
 
           {availableSections.length > 0 && (
             <select
@@ -243,7 +280,11 @@ export function PracticeView({
               type="text"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              placeholder="Tìm kiếm từ khóa (VD: bài đơn ca ai điếu, 54 dân tộc, 31,4%...)"
+              placeholder={
+                isLaw
+                  ? 'Tìm kiếm từ khóa (VD: pháp nhân, đại xá, thừa kế, Quốc hội, hành chính...)'
+                  : 'Tìm kiếm từ khóa (VD: bài đơn ca ai điếu, 54 dân tộc, 31,4%...)'
+              }
               className="glass-input w-full rounded-full pl-10 pr-4 py-2 text-xs sm:text-sm"
             />
           </div>
@@ -251,11 +292,11 @@ export function PracticeView({
             <span>
               Hiển thị <strong className="text-primary">{filtered.length}</strong> câu
             </span>
-            {(chapter !== 'all' || section !== 'all' || difficulty !== 'all' || mode !== 'practice' || search) && (
+            {(chapter !== 'all' || section !== 'all' || deck !== 'all' || difficulty !== 'all' || mode !== 'practice' || search) && (
               <button
                 onClick={() => {
                   setSearch('');
-                  onUpdateFilter({ chapter: 'all', section: 'all', difficulty: 'all', mode: 'practice' });
+                  onUpdateFilter({ chapter: 'all', section: 'all', deck: 'all', difficulty: 'all', mode: 'practice' });
                 }}
                 className="text-ch-6 hover:underline font-semibold flex items-center gap-1 cursor-pointer"
               >
@@ -306,7 +347,9 @@ export function PracticeView({
                       Ch.{currentQ.chapter} • Câu {currentQ.number}
                     </span>
                     <span className="text-xs font-medium px-2.5 py-1 rounded-full glass-pill text-secondary">
-                      Mục {currentQ.section}
+                      {isLaw && currentQ.deck
+                        ? LAW_DECK_LABELS[currentQ.deck].short
+                        : `Mục ${currentQ.section}`}
                     </span>
                     <DifficultyBadge difficulty={currentQ.difficulty} />
                   </div>
@@ -477,7 +520,7 @@ export function PracticeView({
                           className="mt-2.5 text-xs font-bold text-ch-6 hover:underline inline-flex items-center gap-1 cursor-pointer"
                         >
                           <BookOpen className="w-3.5 h-3.5" />
-                          Mở thẻ lý thuyết Mục {currentQ.section}
+                          Mở thẻ lý thuyết {isLaw ? `Chương ${currentQ.chapter}` : `Mục ${currentQ.section}`}
                         </button>
                       </div>
                     </motion.div>
@@ -532,15 +575,19 @@ export function PracticeView({
                 let cls = 'surface-pearl border divider-soft text-secondary hover:opacity-90';
                 if (att?.isCorrect) cls = 'chip-ok border';
                 else if (att && !att.isCorrect) cls = 'chip-err border';
-                if (isCur) cls += ' ring-2 ring-[#c87492] text-primary font-extrabold';
+                if (isCur) cls += ' ring-2 ring-active-q text-primary font-extrabold';
                 return (
                   <button
                     key={q.id}
                     onClick={() => goTo(idx)}
                     className={`relative h-9 rounded-xl text-xs font-semibold transition cursor-pointer ${cls}`}
-                    title={`Ch.${q.chapter} Câu ${q.number} (${q.difficulty})`}
+                    title={
+                      isLaw && q.deck
+                        ? `${LAW_DECK_LABELS[q.deck].short} • Câu ${q.number} (Ch.${q.chapter} • ${q.difficulty})`
+                        : `Ch.${q.chapter} Câu ${q.number} (${q.difficulty})`
+                    }
                   >
-                    {q.number}
+                    {isLaw && deck === 'all' ? idx + 1 : q.number}
                     {bm && <span className="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-[#e0936d]" />}
                   </button>
                 );
@@ -616,14 +663,14 @@ export function PracticeView({
                   let cls = 'surface-pearl border divider-soft text-secondary';
                   if (att?.isCorrect) cls = 'chip-ok border';
                   else if (att && !att.isCorrect) cls = 'chip-err border';
-                  if (isCur) cls += ' ring-2 ring-[#c87492] text-primary font-extrabold';
+                  if (isCur) cls += ' ring-2 ring-active-q text-primary font-extrabold';
                   return (
                     <button
                       key={q.id}
                       onClick={() => goTo(idx)}
                       className={`h-10 rounded-xl text-xs font-bold ${cls}`}
                     >
-                      {q.number}
+                      {isLaw && deck === 'all' ? idx + 1 : q.number}
                     </button>
                   );
                 })}

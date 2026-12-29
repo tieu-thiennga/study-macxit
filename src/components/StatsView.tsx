@@ -1,27 +1,30 @@
 import React, { useState } from 'react';
 import { Award, Flame, Target, Trash2, Clock, CheckCircle2 } from 'lucide-react';
-import { CHAPTER_INFO, ChapterNumber, DIFFICULTIES, Question, StudyState } from '../types';
+import { ChapterNumber, DIFFICULTIES, Question, SUBJECTS, StudyState, SubjectId } from '../types';
 import { computeAchievements } from '../lib/achievements';
 import { ProgressRing } from './GlassUI';
 
 export function StatsView({
+  subject,
   questions,
   state,
   onResetAll,
   onResetChapter,
 }: {
+  subject: SubjectId;
   questions: Question[];
   state: StudyState;
   onResetAll: () => void;
   onResetChapter: (ch: ChapterNumber) => void;
 }) {
   const [confirmAll, setConfirmAll] = useState(false);
+  const meta = SUBJECTS[subject];
 
   const total = questions.length;
   const answered = questions.filter((q) => state.answers[q.id]).length;
   const correct = questions.filter((q) => state.answers[q.id]?.isCorrect).length;
   const accuracy = answered > 0 ? (correct / answered) * 100 : 0;
-  const badges = computeAchievements(questions, state);
+  const badges = computeAchievements(questions, state, subject);
   const unlockedCount = badges.filter((b) => b.unlocked).length;
 
   // Last 7 days activity
@@ -85,12 +88,12 @@ export function StatsView({
         <div className="glass-card p-5">
           <h3 className="text-base font-extrabold text-primary mb-4">Tiến độ theo Chương</h3>
           <div className="space-y-4">
-            {([5, 6, 7] as ChapterNumber[]).map((ch) => {
-              const info = CHAPTER_INFO[ch];
+            {meta.chapters.map((ch) => {
+              const info = meta.chapterInfo[ch];
               const chQs = questions.filter((q) => q.chapter === ch);
               const done = chQs.filter((q) => state.answers[q.id]).length;
               const ok = chQs.filter((q) => state.answers[q.id]?.isCorrect).length;
-              const pct = (done / chQs.length) * 100;
+              const pct = chQs.length > 0 ? (done / chQs.length) * 100 : 0;
               return (
                 <div key={ch}>
                   <div className="flex items-center justify-between text-xs sm:text-sm mb-1.5">
@@ -156,11 +159,15 @@ export function StatsView({
         <div className="grid grid-cols-7 gap-2 items-end h-32 pt-4">
           {last7.map((d) => {
             const h = Math.max(8, Math.round((d.count / maxDay) * 100));
+            const barGrad =
+              subject === 'pldc'
+                ? 'from-[#4d67d6] via-[#5b63c8] to-[#2f8f83]'
+                : 'from-[#dc8367] via-[#c87492] to-[#9574ca]';
             return (
               <div key={d.key} className="flex flex-col items-center gap-1.5 h-full justify-end">
                 <span className="text-[11px] font-bold text-sky-400">{d.count}</span>
                 <div
-                  className="w-full max-w-[38px] rounded-t-2xl bg-gradient-to-t from-[#dc8367] via-[#c87492] to-[#9574ca] border border-white/40 transition-all shadow-sm"
+                  className={`w-full max-w-[38px] rounded-t-2xl bg-gradient-to-t ${barGrad} border border-white/40 transition-all shadow-sm`}
                   style={{ height: `${h}%`, opacity: d.count > 0 ? 1 : 0.22 }}
                 />
                 <span className="text-[10px] text-muted">{d.label}</span>

@@ -1,9 +1,10 @@
-import { LocalAccount, StudyState } from '../types';
+import { LocalAccount, SUBJECTS, StudyState, SubjectId } from '../types';
 import { supabase, isSupabaseConfigured } from './supabase';
 
 const ACCOUNTS_KEY = 'cnxhkh_lg_accounts_v1';
 const ACTIVE_USER_KEY = 'cnxhkh_lg_active_user_v1';
-const STATE_PREFIX = 'cnxhkh_lg_state_v1_';
+const CNXH_STATE_PREFIX = 'cnxhkh_lg_state_v1_'; // Preserve existing user progress!
+const PLDC_STATE_PREFIX = 'pldc_state_v1_';
 const THEME_KEY = 'cnxhkh_pastel_theme_v2';
 
 export function todayISO(): string {
@@ -14,16 +15,17 @@ export function todayISO(): string {
   return `${y}-${m}-${day}`;
 }
 
-export function createEmptyState(): StudyState {
+export function createEmptyState(subject: SubjectId = 'cnxh'): StudyState {
   return {
     answers: {},
     bookmarks: [],
     lastVisited: {
-      questionId: 'c5-1',
+      questionId: SUBJECTS[subject].defaultQuestionId,
       chapter: 'all',
       section: 'all',
       difficulty: 'all',
       mode: 'practice',
+      deck: 'all',
     },
     streak: { count: 0, lastStudyDate: null },
     dailyAnswered: {},
@@ -47,7 +49,6 @@ export function saveTheme(theme: 'dark' | 'light'): void {
   } catch { /* ignore */ }
 }
 
-// Simple deterministic hash for local demo accounts (not cryptographic, for localStorage mode only)
 export async function hashPassword(pw: string): Promise<string> {
   if (typeof crypto !== 'undefined' && crypto.subtle) {
     const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('cnxhkh_' + pw));
@@ -94,24 +95,26 @@ export function setActiveUser(user: LocalAccount | null): void {
   } catch { /* ignore */ }
 }
 
-function stateKeyFor(userId: string | null): string {
-  return `${STATE_PREFIX}${userId || 'guest'}`;
+function stateKeyFor(userId: string | null, subject: SubjectId = 'cnxh'): string {
+  const prefix = subject === 'pldc' ? PLDC_STATE_PREFIX : CNXH_STATE_PREFIX;
+  return `${prefix}${userId || 'guest'}`;
 }
 
-export function loadLocalState(userId: string | null): StudyState {
+export function loadLocalState(userId: string | null, subject: SubjectId = 'cnxh'): StudyState {
+  const fallback = createEmptyState(subject);
   try {
-    const raw = localStorage.getItem(stateKeyFor(userId));
-    if (!raw) return createEmptyState();
+    const raw = localStorage.getItem(stateKeyFor(userId, subject));
+    if (!raw) return fallback;
     const parsed = JSON.parse(raw) as Partial<StudyState>;
     return {
-      ...createEmptyState(),
+      ...fallback,
       ...parsed,
       lastVisited: {
-        ...createEmptyState().lastVisited,
+        ...fallback.lastVisited,
         ...(parsed.lastVisited || {}),
       },
       streak: {
-        ...createEmptyState().streak,
+        ...fallback.streak,
         ...(parsed.streak || {}),
       },
       answers: parsed.answers || {},
@@ -120,14 +123,14 @@ export function loadLocalState(userId: string | null): StudyState {
       examHistory: Array.isArray(parsed.examHistory) ? parsed.examHistory : [],
     };
   } catch {
-    return createEmptyState();
+    return fallback;
   }
 }
 
-export function saveLocalState(userId: string | null, state: StudyState): void {
+export function saveLocalState(userId: string | null, state: StudyState, subject: SubjectId = 'cnxh'): void {
   try {
     const payload = { ...state, updatedAt: new Date().toISOString() };
-    localStorage.setItem(stateKeyFor(userId), JSON.stringify(payload));
+    localStorage.setItem(stateKeyFor(userId, subject), JSON.stringify(payload));
   } catch { /* ignore */ }
 }
 
@@ -143,7 +146,6 @@ export function updateStreak(prev: StudyState['streak']): StudyState['streak'] {
   return { count: 1, lastStudyDate: today };
 }
 
-// Merge two study states (keep newer updatedAt per answer, union bookmarks & exams)
 export function mergeStudyStates(a: StudyState, b: StudyState): StudyState {
   const mergedAnswers = { ...a.answers };
   for (const [qid, att] of Object.entries(b.answers)) {
@@ -159,7 +161,9 @@ export function mergeStudyStates(a: StudyState, b: StudyState): StudyState {
   }
   const examMap = new Map(a.examHistory.map((e) => [e.id, e]));
   for (const e of b.examHistory) examMap.set(e.id, e);
-  const mergedExams = Array.from(examMap.values()).sort((x, y) => y.createdAt.localeCompare(x.createdAt)).slice(0, 50);
+  const mergedExams = Array.from(examMap.values())
+    .sort((x, y) => y.createdAt.localeCompare(x.createdAt))
+    .slice(0, 50);
 
   const newer = a.updatedAt >= b.updatedAt ? a : b;
   return {
@@ -174,12 +178,17 @@ export function mergeStudyStates(a: StudyState, b: StudyState): StudyState {
   };
 }
 
-// Auth API (Supabase Cloud when configured, local fallback otherwise)
+// Cloud sync supports storing PLĐC state separately inside user's Supabase row or alongside CNXH
+function cloudRowKey(userId: string, subject: SubjectId): string {
+  return subject === 'cnxh' ? userId : `${userId}:pldc`;
+}
+
 export async function registerAccount(
   name: string,
   email: string,
   password: string,
-  guestState: StudyState
+  guestState: StudyState,
+  subject: SubjectId = 'cnxh'
 ): Promise<{ user?: LocalAccount; state?: StudyState; error?: string; notice?: string }> {
   const cleanEmail = email.trim().toLowerCase();
   const cleanName = name.trim() || 'Người học';
@@ -203,16 +212,15 @@ export async function registerAccount(
         isCloud: true,
       };
       if (data.session) {
-        await pushCloudState(cloudUser.id, cleanName, guestState);
+        await pushCloudState(cloudUser.id, cleanName, guestState, subject);
         setActiveUser(cloudUser);
-        saveLocalState(cloudUser.id, guestState);
+        saveLocalState(cloudUser.id, guestState, subject);
         return { user: cloudUser, state: guestState };
       }
       return { notice: 'Đã tạo tài khoản! Vui lòng kiểm tra email để xác nhận trước khi đăng nhập.' };
     }
   }
 
-  // Local account fallback
   const accounts = getLocalAccounts();
   if (accounts.some((a) => a.email === cleanEmail)) {
     return { error: 'Email này đã tồn tại trên trình duyệt.' };
@@ -228,8 +236,8 @@ export async function registerAccount(
   };
   accounts.push(newUser);
   saveLocalAccounts(accounts);
-  const merged = mergeStudyStates(createEmptyState(), guestState);
-  saveLocalState(newUser.id, merged);
+  const merged = mergeStudyStates(createEmptyState(subject), guestState);
+  saveLocalState(newUser.id, merged, subject);
   setActiveUser(newUser);
   return { user: newUser, state: merged };
 }
@@ -237,7 +245,8 @@ export async function registerAccount(
 export async function loginAccount(
   email: string,
   password: string,
-  guestState: StudyState
+  guestState: StudyState,
+  subject: SubjectId = 'cnxh'
 ): Promise<{ user?: LocalAccount; state?: StudyState; error?: string }> {
   const cleanEmail = email.trim().toLowerCase();
 
@@ -254,11 +263,11 @@ export async function loginAccount(
         createdAt: data.user.created_at || new Date().toISOString(),
         isCloud: true,
       };
-      const cloudState = await pullCloudState(cloudUser.id);
-      const localState = loadLocalState(cloudUser.id);
+      const cloudState = await pullCloudState(cloudUser.id, subject);
+      const localState = loadLocalState(cloudUser.id, subject);
       const base = cloudState ? mergeStudyStates(localState, cloudState) : mergeStudyStates(localState, guestState);
-      saveLocalState(cloudUser.id, base);
-      await pushCloudState(cloudUser.id, displayName, base);
+      saveLocalState(cloudUser.id, base, subject);
+      await pushCloudState(cloudUser.id, displayName, base, subject);
       setActiveUser(cloudUser);
       return { user: cloudUser, state: base };
     }
@@ -269,7 +278,7 @@ export async function loginAccount(
   if (!found) return { error: 'Không tìm thấy tài khoản với email này trên trình duyệt.' };
   const h = await hashPassword(password);
   if (h !== found.passwordHash) return { error: 'Mật khẩu chưa chính xác.' };
-  const st = loadLocalState(found.id);
+  const st = loadLocalState(found.id, subject);
   setActiveUser(found);
   return { user: found, state: st };
 }
@@ -281,13 +290,13 @@ export async function logoutAccount(): Promise<void> {
   setActiveUser(null);
 }
 
-export async function pullCloudState(userId: string): Promise<StudyState | null> {
+export async function pullCloudState(userId: string, subject: SubjectId = 'cnxh'): Promise<StudyState | null> {
   if (!isSupabaseConfigured || !supabase) return null;
   try {
     const { data, error } = await supabase
       .from('user_study_state')
       .select('state_json')
-      .eq('user_id', userId)
+      .eq('user_id', cloudRowKey(userId, subject))
       .maybeSingle();
     if (error || !data?.state_json) return null;
     return data.state_json as StudyState;
@@ -296,11 +305,16 @@ export async function pullCloudState(userId: string): Promise<StudyState | null>
   }
 }
 
-export async function pushCloudState(userId: string, displayName: string, state: StudyState): Promise<boolean> {
+export async function pushCloudState(
+  userId: string,
+  displayName: string,
+  state: StudyState,
+  subject: SubjectId = 'cnxh'
+): Promise<boolean> {
   if (!isSupabaseConfigured || !supabase) return false;
   try {
     const { error } = await supabase.from('user_study_state').upsert({
-      user_id: userId,
+      user_id: cloudRowKey(userId, subject),
       display_name: displayName,
       state_json: { ...state, updatedAt: new Date().toISOString() },
       updated_at: new Date().toISOString(),

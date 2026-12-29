@@ -10,9 +10,11 @@ import {
   Target,
   CheckCircle2,
   ArrowRight,
+  ArrowLeft,
   Sparkles,
+  Scale,
 } from 'lucide-react';
-import { CHAPTER_INFO, ChapterNumber, Question, StudyState } from '../types';
+import { ChapterNumber, Question, SUBJECTS, StudyState, SubjectId } from '../types';
 import { ProgressRing } from './GlassUI';
 
 function getTimeGreeting(): string {
@@ -24,9 +26,11 @@ function getTimeGreeting(): string {
 }
 
 export function HomeView({
+  subject,
   questions,
   state,
   userName,
+  onBackHub,
   onOpenChapter,
   onResume,
   onGoExam,
@@ -34,9 +38,11 @@ export function HomeView({
   onGoBookmarks,
   onGoTheory,
 }: {
+  subject: SubjectId;
   questions: Question[];
   state: StudyState;
   userName: string | null;
+  onBackHub: () => void;
   onOpenChapter: (ch: ChapterNumber) => void;
   onResume: () => void;
   onGoExam: () => void;
@@ -44,6 +50,8 @@ export function HomeView({
   onGoBookmarks: () => void;
   onGoTheory: () => void;
 }) {
+  const meta = SUBJECTS[subject];
+  const isLaw = subject === 'pldc';
   const total = questions.length;
   const answered = questions.filter((q) => state.answers[q.id]).length;
   const correct = questions.filter((q) => state.answers[q.id]?.isCorrect).length;
@@ -52,42 +60,78 @@ export function HomeView({
   const acc = answered > 0 ? Math.round((correct / answered) * 100) : 0;
   const bestScore = state.examHistory.reduce((mx, e) => Math.max(mx, e.score10), 0);
 
-  const sphereCls: Record<ChapterNumber, string> = {
-    5: 'clay-sphere-peach',
-    6: 'clay-sphere-lilac',
-    7: 'clay-sphere-mint',
+  const theoryCount = meta.chapters.reduce((s, c) => s + meta.chapterInfo[c].sections.length, 0);
+
+  const sphereFor = (chNum: number) => {
+    if (isLaw) {
+      if (chNum % 3 === 1) return 'clay-sphere-indigo';
+      if (chNum % 3 === 2) return 'clay-sphere-lilac';
+      return 'clay-sphere-mint';
+    }
+    if (chNum === 5) return 'clay-sphere-peach';
+    if (chNum === 6) return 'clay-sphere-lilac';
+    return 'clay-sphere-mint';
   };
 
   return (
     <div className="space-y-6 pb-8">
-      {/* Hero Soft Clay Banner */}
+      {/* Back to Hub pill */}
+      <div className="flex flex-wrap items-center justify-between gap-2 px-1">
+        <button
+          onClick={onBackHub}
+          className="glass-pill rounded-full px-3.5 py-1.5 text-xs font-bold text-secondary hover:text-primary inline-flex items-center gap-1.5 cursor-pointer whitespace-nowrap shrink-0"
+        >
+          <ArrowLeft className="w-3.5 h-3.5" />
+          Về trang chủ 2 môn
+        </button>
+        <span className={`text-xs font-bold px-3 py-1 rounded-full border whitespace-nowrap ${isLaw ? 'chip-info' : 'chip-warn'}`}>
+          <span className="sm:hidden">{meta.shortName} • {meta.chapters.length} chương</span>
+          <span className="hidden sm:inline">{meta.shortName} • {meta.subtitle}</span>
+        </span>
+      </div>
+
+      {/* Hero Bento Banner */}
       <motion.section
         initial={{ opacity: 0, y: 14 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.45 }}
+        transition={{ duration: 0.42 }}
         className="glass-card glass-specular p-6 md:p-8 overflow-hidden relative"
       >
-        {/* Subtle decorative pastel clay orbs */}
-        <div className="hidden md:block absolute -right-6 -top-8 w-28 h-28 clay-sphere-peach opacity-60 pointer-events-none" />
-        <div className="hidden md:block absolute right-24 -bottom-10 w-24 h-24 clay-sphere-lilac opacity-55 pointer-events-none" />
+        <div
+          className={`hidden md:block absolute -right-6 -top-8 w-28 h-28 opacity-55 pointer-events-none ${
+            isLaw ? 'clay-sphere-indigo' : 'clay-sphere-peach'
+          }`}
+        />
+        <div
+          className={`hidden md:block absolute right-24 -bottom-10 w-24 h-24 opacity-50 pointer-events-none ${
+            isLaw ? 'clay-sphere-mint' : 'clay-sphere-lilac'
+          }`}
+        />
 
         <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <div className="lg:col-span-8 space-y-4">
-            <div className="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full chip-info border text-xs font-semibold">
-              <Sparkles className="w-3.5 h-3.5 shrink-0" />
-              <span>Version Update 1.1 • Chủ nghĩa xã hội • Chương 5 – 6 – 7</span>
+            <div className={`inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full border text-xs font-bold ${isLaw ? 'chip-info' : 'chip-warn'}`}>
+              {isLaw ? <Scale className="w-3.5 h-3.5 shrink-0" /> : <Sparkles className="w-3.5 h-3.5 shrink-0" />}
+              <span>{meta.name} • {meta.subtitle}</span>
             </div>
 
-            <h1 className="text-3xl sm:text-4xl lg:text-[40px] font-extrabold text-primary leading-[1.18] tracking-tight">
-              {getTimeGreeting()}, chào mừng đến với{' '}
-              <span className="bg-gradient-to-r from-[#d4765b] via-[#be6a8e] to-[#7f5fb8] bg-clip-text text-transparent">
-                góc học tập của Tiểu Thiên Nga
-              </span>
+            <h1 className="text-3xl sm:text-4xl font-extrabold text-primary leading-[1.18] tracking-tight">
+              {getTimeGreeting()}, sẵn sàng ôn{' '}
+              <span
+                className={`bg-clip-text text-transparent bg-gradient-to-r ${
+                  isLaw
+                    ? 'from-[#415ac2] via-[#5b63c8] to-[#23786d]'
+                    : 'from-[#d4765b] via-[#be6a8e] to-[#7f5fb8]'
+                }`}
+              >
+                {meta.shortName}
+              </span>{' '}
+              cùng Tiểu Thiên Nga
             </h1>
 
             <p className="text-sm sm:text-base text-secondary max-w-2xl leading-relaxed">
               {userName ? `Xin chào ${userName}! ` : ''}
-              Ôn tập <strong>{total} câu trắc nghiệm</strong> theo kiểu chọn đáp án → bấm <strong>Submit</strong> (hoặc phím <strong>Enter</strong>) mới hiện đúng/sai &amp; giải thích từ giáo trình (tr. 46–81). Dùng phím <strong>↑ / ↓</strong> chọn nhanh đáp án.
+              Ôn tập <strong>{total} câu trắc nghiệm</strong> theo kiểu chọn đáp án → bấm <strong>Submit</strong> (hoặc phím <strong>Enter</strong>) mới hiện đúng/sai &amp; giải thích chi tiết. Hỗ trợ phím <strong>↑ / ↓</strong> chọn nhanh đáp án.
             </p>
 
             <div className="flex flex-wrap gap-3 pt-1">
@@ -102,10 +146,10 @@ export function HomeView({
                 onClick={onGoExam}
                 className="glass-pill rounded-2xl px-5 py-3 text-sm font-bold text-primary flex items-center gap-2 cursor-pointer"
               >
-                <Trophy className="w-4 h-4 text-ch-5" />
-                Thi thử tính giờ
-                <span className="ml-0.5 text-[10px] font-bold px-2 py-0.5 rounded-full chip-warn border">
-                  +68 update
+                <Trophy className={`w-4 h-4 ${isLaw ? 'text-ch-1' : 'text-ch-5'}`} />
+                {isLaw ? 'Bộ đề thi mẫu' : 'Thi thử tính giờ'}
+                <span className={`ml-0.5 text-[10px] font-bold px-2 py-0.5 rounded-full border ${isLaw ? 'chip-ok' : 'chip-warn'}`}>
+                  {meta.extraTag}
                 </span>
               </button>
             </div>
@@ -116,27 +160,27 @@ export function HomeView({
               percent={pct}
               size={118}
               stroke={10}
-              color="#c87492"
+              color={isLaw ? '#4d67d6' : '#c86d91'}
               label={`${answered}/${total}`}
               sublabel={`${Math.round(pct)}%`}
             />
             <div className="grid grid-cols-3 gap-2 w-full text-center pt-1">
               <div>
-                <div className="text-base font-extrabold text-ch-7 flex items-center justify-center gap-1">
+                <div className={`text-base font-extrabold flex items-center justify-center gap-1 ${isLaw ? 'text-ch-3' : 'text-ch-7'}`}>
                   <Target className="w-3.5 h-3.5" />
                   {acc}%
                 </div>
                 <div className="text-[10px] text-muted">Độ đúng</div>
               </div>
               <div>
-                <div className="text-base font-extrabold text-ch-5 flex items-center justify-center gap-1">
+                <div className={`text-base font-extrabold flex items-center justify-center gap-1 ${isLaw ? 'text-ch-1' : 'text-ch-5'}`}>
                   <Flame className="w-3.5 h-3.5" />
                   {state.streak.count}
                 </div>
                 <div className="text-[10px] text-muted">Chuỗi ngày</div>
               </div>
               <div>
-                <div className="text-base font-extrabold text-ch-6 flex items-center justify-center gap-1">
+                <div className={`text-base font-extrabold flex items-center justify-center gap-1 ${isLaw ? 'text-ch-2' : 'text-ch-6'}`}>
                   <Trophy className="w-3.5 h-3.5" />
                   {bestScore > 0 ? bestScore.toFixed(1) : '--'}
                 </div>
@@ -184,7 +228,7 @@ export function HomeView({
           </div>
           <div className="min-w-0">
             <div className="text-sm font-bold text-primary truncate">Tóm tắt lý thuyết</div>
-            <div className="text-xs text-muted">9 mục trọng tâm</div>
+            <div className="text-xs text-muted">{theoryCount} mục trọng tâm</div>
           </div>
         </button>
 
@@ -202,12 +246,18 @@ export function HomeView({
         </button>
       </div>
 
-      {/* 3 Pastel Clay Chapter Cards */}
+      {/* Chapter Bento Cards */}
       <div>
-        <h2 className="text-lg font-extrabold text-primary mb-3 px-1">Chọn chương để bắt đầu ôn tập</h2>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {([5, 6, 7] as ChapterNumber[]).map((chNum, i) => {
-            const info = CHAPTER_INFO[chNum];
+        <h2 className="text-lg font-extrabold text-primary mb-3 px-1">
+          Chọn chương để bắt đầu ôn tập ({meta.chapters.length} chương)
+        </h2>
+        <div
+          className={`grid grid-cols-1 gap-4 ${
+            isLaw ? 'md:grid-cols-2 lg:grid-cols-4' : 'md:grid-cols-3'
+          }`}
+        >
+          {meta.chapters.map((chNum, i) => {
+            const info = meta.chapterInfo[chNum];
             const chQs = questions.filter((q) => q.chapter === chNum);
             const chDone = chQs.filter((q) => state.answers[q.id]).length;
             const chCorrect = chQs.filter((q) => state.answers[q.id]?.isCorrect).length;
@@ -216,53 +266,59 @@ export function HomeView({
             return (
               <motion.button
                 key={chNum}
-                initial={{ opacity: 0, y: 16 }}
+                initial={{ opacity: 0, y: 14 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.08 * i, duration: 0.4 }}
+                transition={{ delay: 0.04 * i, duration: 0.36 }}
                 onClick={() => onOpenChapter(chNum)}
                 className={`group glass-card glass-specular p-5 text-left flex flex-col justify-between overflow-hidden ${info.gradient} hover:scale-[1.02] transition-all cursor-pointer`}
               >
-                <div className={`absolute -right-5 -bottom-6 w-20 h-20 opacity-45 pointer-events-none ${sphereCls[chNum]}`} />
+                <div className={`absolute -right-5 -bottom-6 w-18 h-18 opacity-40 pointer-events-none ${sphereFor(chNum)}`} />
 
                 <div className="relative z-10">
-                  <div className="flex items-start justify-between gap-3 mb-3">
-                    <div>
+                  <div className="flex items-start justify-between gap-2.5 mb-2.5">
+                    <div className="min-w-0">
                       <span
-                        className={`text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full surface-pearl border divider-soft text-ch-${chNum}`}
+                        className={`inline-block text-[10.5px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full surface-pearl border divider-soft text-ch-${chNum}`}
                       >
-                        {info.short} • {info.pages}
+                        {info.short}
                       </span>
-                      <h3 className="text-base font-extrabold text-primary mt-2.5 leading-snug">
+                      <h3 className="text-sm sm:text-[15px] font-extrabold text-primary mt-2 leading-snug">
                         {info.title}
                       </h3>
                     </div>
                     <ProgressRing
                       percent={chPct}
-                      size={58}
-                      stroke={6}
+                      size={50}
+                      stroke={5}
                       color={info.accent}
                       label={`${Math.round(chPct)}%`}
                     />
                   </div>
 
-                  <div className="space-y-1 mt-2">
-                    {info.sections.map((s) => (
-                      <div key={s.code} className="text-xs text-secondary truncate">
-                        • {s.label}
-                      </div>
-                    ))}
-                  </div>
+                  {!isLaw ? (
+                    <div className="space-y-1 mt-2">
+                      {info.sections.map((s) => (
+                        <div key={s.code} className="text-xs text-secondary truncate">
+                          • {s.label}
+                        </div>
+                      ))}
+                    </div>
+                  ) : (
+                    <p className="text-[11.5px] text-secondary mt-1 line-clamp-2 leading-relaxed">
+                      {info.sections[0]?.label || info.pages}
+                    </p>
+                  )}
                 </div>
 
-                <div className="relative z-10 mt-5 pt-3 border-t divider-soft flex items-center justify-between text-xs">
-                  <span className="text-secondary font-medium">
-                    Đã làm <strong className="text-primary">{chDone}/{chQs.length}</strong> • Đúng{' '}
+                <div className="relative z-10 mt-4 pt-3 border-t divider-soft flex items-center justify-between text-xs gap-2">
+                  <span className="text-secondary font-medium truncate">
+                    <strong className="text-primary">{chDone}/{chQs.length}</strong> • Đúng{' '}
                     <strong className={`text-ch-${chNum}`}>{chCorrect}</strong>
                   </span>
                   <span
-                    className={`inline-flex items-center gap-1 font-bold group-hover:translate-x-0.5 transition-transform text-ch-${chNum}`}
+                    className={`inline-flex items-center gap-0.5 font-bold group-hover:translate-x-0.5 transition-transform shrink-0 text-ch-${chNum}`}
                   >
-                    Vào học <ArrowRight className="w-3.5 h-3.5" />
+                    Học <ArrowRight className="w-3.5 h-3.5" />
                   </span>
                 </div>
               </motion.button>

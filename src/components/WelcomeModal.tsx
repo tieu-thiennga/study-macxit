@@ -1,7 +1,7 @@
 import React from 'react';
-import { Sparkles, Play, Trophy, UserPlus, BookOpenCheck, Cloud } from 'lucide-react';
+import { Sparkles, Scale, UserPlus, BookOpenCheck, Cloud } from 'lucide-react';
 import { ModalShell } from './GlassUI';
-import { LocalAccount } from '../types';
+import { LocalAccount, SubjectId } from '../types';
 import { isSupabaseConfigured } from '../lib/supabase';
 
 function getTimeGreeting(): string {
@@ -16,55 +16,58 @@ export function WelcomeModal({
   open,
   onClose,
   user,
-  answeredCount,
-  correctCount,
-  totalCount,
-  onStartPractice,
-  onStartExam,
+  cnxhTotal,
+  pldcTotal,
+  totalAnswered,
+  totalCorrect,
+  onEnterSubject,
   onOpenAuth,
 }: {
   open: boolean;
   onClose: () => void;
   user: LocalAccount | null;
-  answeredCount: number;
-  correctCount: number;
-  totalCount: number;
-  onStartPractice: () => void;
-  onStartExam: () => void;
+  cnxhTotal: number;
+  pldcTotal: number;
+  totalAnswered: number;
+  totalCorrect: number;
+  onEnterSubject: (subject: SubjectId) => void;
   onOpenAuth: () => void;
 }) {
-  const isReturning = answeredCount > 0;
-  const accuracy = answeredCount > 0 ? Math.round((correctCount / answeredCount) * 100) : 0;
+  const combinedTotal = cnxhTotal + pldcTotal;
+  const accuracy = totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) : 0;
 
   return (
     <ModalShell open={open} onClose={onClose} maxWidth="max-w-xl">
       <div className="flex flex-col items-center text-center">
-        <div className="w-16 h-16 rounded-full clay-sphere-peach flex items-center justify-center mb-4">
-          <Sparkles className="w-7 h-7 text-[#9a4722]" />
+        <div className="flex items-center -space-x-3 mb-4">
+          <div className="w-14 h-14 rounded-full clay-sphere-peach flex items-center justify-center ring-2 ring-white/80">
+            <Sparkles className="w-6 h-6 text-[#9a4722]" />
+          </div>
+          <div className="w-14 h-14 rounded-full clay-sphere-indigo flex items-center justify-center ring-2 ring-white/80">
+            <Scale className="w-6 h-6 text-[#2f45a8]" />
+          </div>
         </div>
 
         <span className="text-[11px] font-bold tracking-widest uppercase text-ch-6 mb-1.5">
-          Version Update 1.1 • Chủ nghĩa xã hội
+          Version 2.0 • Bento Studio • 2 Môn học
         </span>
 
-        <h2 className="text-2xl md:text-3xl font-extrabold text-primary tracking-tight leading-snug">
+        <h2 className="text-2xl md:text-[28px] font-extrabold text-primary tracking-tight leading-snug">
           {getTimeGreeting()}, chào mừng đến với góc học tập của Tiểu Thiên Nga!
         </h2>
 
         <p className="text-sm text-secondary mt-2.5 max-w-md leading-relaxed">
-          {isReturning
-            ? `Bạn đã hoàn thành ${answeredCount}/${totalCount} câu hỏi (tỷ lệ đúng ${accuracy}%). Toàn bộ tiến độ đang được lưu tự động để bạn tiếp tục ngay!`
-            : `Trọn bộ ${totalCount} câu hỏi trắc nghiệm Chương 5 – 6 – 7 bám sát giáo trình (tr. 46–81), kèm giải thích chi tiết và thẻ lý thuyết nhanh.`}
+          Nay đã có <strong>2 môn học</strong> trong cùng một studio: <strong>Chủ nghĩa Xã hội Khoa học</strong> ({cnxhTotal} câu) và <strong>Pháp luật Đại cương</strong> ({pldcTotal} câu), kèm bộ đề thi mẫu &amp; lý thuyết tóm tắt.
         </p>
 
         {/* Stats strip */}
         <div className="grid grid-cols-3 gap-2.5 w-full mt-5">
           <div className="glass-pill rounded-2xl py-3 px-2">
-            <div className="text-lg font-extrabold text-primary">{totalCount}</div>
-            <div className="text-[11px] text-muted">Câu hỏi chuẩn</div>
+            <div className="text-lg font-extrabold text-primary">{combinedTotal}</div>
+            <div className="text-[11px] text-muted">Tổng câu hỏi</div>
           </div>
           <div className="glass-pill rounded-2xl py-3 px-2">
-            <div className="text-lg font-extrabold text-sky-400">{answeredCount}</div>
+            <div className="text-lg font-extrabold text-sky-400">{totalAnswered}</div>
             <div className="text-[11px] text-muted">Đã hoàn thành</div>
           </div>
           <div className="glass-pill rounded-2xl py-3 px-2">
@@ -78,33 +81,39 @@ export function WelcomeModal({
           <Cloud className="w-3.5 h-3.5 text-sky-400 shrink-0" />
           <span>
             {isSupabaseConfigured
-              ? 'Đã bật đồng bộ đám mây Supabase — đăng nhập để đồng bộ tiến độ trên mọi thiết bị.'
-              : 'Đang lưu tiến độ tự động trên trình duyệt (kèm Xuất/Nhập JSON để chuyển thiết bị).'}
+              ? 'Đã bật đồng bộ đám mây Supabase — đăng nhập để đồng bộ cả 2 môn trên mọi thiết bị.'
+              : 'Đang lưu tiến độ tự động tách riêng từng môn trên trình duyệt (kèm Xuất/Nhập JSON).'}
           </span>
         </div>
 
-        {/* CTA buttons */}
+        {/* Direct Subject CTA buttons */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 w-full mt-5">
           <button
             onClick={() => {
               onClose();
-              onStartPractice();
+              onEnterSubject('cnxh');
             }}
-            className="glass-btn-primary rounded-2xl py-3 px-4 font-semibold text-sm flex items-center justify-center gap-2 cursor-pointer"
+            className="rounded-2xl py-3 px-4 font-bold text-sm text-white flex items-center justify-center gap-2 cursor-pointer shadow-md transition hover:-translate-y-0.5"
+            style={{
+              background: 'linear-gradient(135deg, #dc7d62 0%, #c86d91 54%, #8d6ec9 100%)',
+            }}
           >
-            <Play className="w-4 h-4 fill-current" />
-            {isReturning ? 'Tiếp tục làm bài ngay' : 'Bắt đầu ôn tập'}
+            <Sparkles className="w-4 h-4" />
+            Vào môn CNXHKH
           </button>
 
           <button
             onClick={() => {
               onClose();
-              onStartExam();
+              onEnterSubject('pldc');
             }}
-            className="glass-pill rounded-2xl py-3 px-4 font-semibold text-sm text-primary flex items-center justify-center gap-2 cursor-pointer"
+            className="rounded-2xl py-3 px-4 font-bold text-sm text-white flex items-center justify-center gap-2 cursor-pointer shadow-md transition hover:-translate-y-0.5"
+            style={{
+              background: 'linear-gradient(135deg, #4d67d6 0%, #5b63c8 52%, #2f8f83 100%)',
+            }}
           >
-            <Trophy className="w-4 h-4 text-amber-400" />
-            Thi thử nhanh 50 câu
+            <Scale className="w-4 h-4" />
+            Vào môn Pháp luật ĐC
           </button>
         </div>
 
@@ -121,13 +130,13 @@ export function WelcomeModal({
               Đăng nhập / Tạo tài khoản
             </button>
           )}
-          <span className="text-muted">•</span>
+          {!user && <span className="text-muted">•</span>}
           <button
             onClick={onClose}
             className="text-secondary hover:text-primary font-medium flex items-center gap-1 cursor-pointer"
           >
             <BookOpenCheck className="w-3.5 h-3.5" />
-            Xem trang tổng quan
+            Xem trang chủ 2 môn
           </button>
         </div>
       </div>

@@ -19,7 +19,7 @@ import {
   CornerDownLeft,
   Sparkles,
 } from 'lucide-react';
-import { CHAPTER_INFO, ChapterNumber, ExamRecord, LETTERS, Question } from '../types';
+import { ChapterNumber, ExamRecord, LAW_DECK_LABELS, LETTERS, LawDeck, Question, SOURCE_META, SUBJECTS, SubjectId } from '../types';
 import { DifficultyBadge, ProgressRing } from './GlassUI';
 
 function shuffle<T>(arr: T[]): T[] {
@@ -38,6 +38,7 @@ function formatTime(sec: number): string {
 }
 
 export function ExamView({
+  subject,
   questions,
   updatedQuestions = [],
   autoStartCount,
@@ -45,6 +46,7 @@ export function ExamView({
   onFinishExam,
   onOpenTheory,
 }: {
+  subject: SubjectId;
   questions: Question[];
   updatedQuestions?: Question[];
   autoStartCount?: number | null;
@@ -52,6 +54,8 @@ export function ExamView({
   onFinishExam: (rec: ExamRecord, detailAnswers: Record<string, number>) => void;
   onOpenTheory: (sectionCode: string) => void;
 }) {
+  const meta = SUBJECTS[subject];
+  const isLaw = subject === 'pldc';
   const [phase, setPhase] = useState<'setup' | 'running' | 'practice_update' | 'result'>('setup');
   const [scope, setScope] = useState<'all' | ChapterNumber>('all');
   const [count, setCount] = useState<number>(50);
@@ -68,13 +72,25 @@ export function ExamView({
   const [startedAt, setStartedAt] = useState(0);
   const [lastRecord, setLastRecord] = useState<ExamRecord | null>(null);
 
+  // Reset to setup whenever switching subject
+  useEffect(() => {
+    setPhase('setup');
+    setScope('all');
+    setFolderOpen(true);
+  }, [subject]);
+
   const pdfQs = updatedQuestions.filter((q) => q.source === 'pdf');
   const docxQs = updatedQuestions.filter((q) => q.source === 'docx');
+  const coreUpdateQs = [...pdfQs, ...docxQs];
+  const olympicQs = updatedQuestions.filter((q) => q.source === 'olympic');
+  const tonghopQs = updatedQuestions.filter((q) => q.source === 'tonghop50');
+  const ch5BkQs = updatedQuestions.filter((q) => q.source === 'ch5_bk');
 
   const startExam = (useScope = scope, useCount = count, useMinutes = minutes) => {
     const pool = useScope === 'all' ? questions : questions.filter((q) => q.chapter === useScope);
     const chosen = shuffle(pool).slice(0, Math.min(useCount, pool.length));
-    const label = `${useScope === 'all' ? 'Tổng hợp 5–6–7' : `Chương ${useScope}`} (${chosen.length} câu)`;
+    const scopeLabel = useScope === 'all' ? `Tổng hợp ${meta.shortName}` : `Chương ${useScope}`;
+    const label = `${scopeLabel} (${chosen.length} câu)`;
     setExamTitle(label);
     setExamQs(chosen);
     setPicks({});
@@ -198,46 +214,93 @@ export function ExamView({
     onFinishExam(rec, picks);
   };
 
-  const canOpenTheory = (sec: string) => /^\d+\.\d+$/.test(sec);
+  const canOpenTheory = (sec: string) => /^\d+\.\d+$/.test(sec) || /^L[1-8]$/.test(sec);
 
   if (phase === 'setup') {
-    const updateDecks = [
-      {
-        id: 'upd-all',
-        title: 'Tất cả Đề thi update',
-        subtitle: `${pdfQs.length} câu PDF + ${docxQs.length} câu Văn kiện Đại hội XIV`,
-        badge: 'Tổng hợp mới',
-        qs: updatedQuestions,
-        cardCls: 'ch-card-6',
-        accentCls: 'text-ch-6',
-        icon: Layers,
-      },
-      {
-        id: 'upd-pdf',
-        title: 'Đề thi PDF',
-        subtitle: `Ch.5: ${pdfQs.filter((q) => q.chapter === 5).length} • Ch.6: ${pdfQs.filter((q) => q.chapter === 6).length} • Ch.7: ${pdfQs.filter((q) => q.chapter === 7).length} (có câu Đúng/Sai)`,
-        badge: 'Nguồn: PDF',
-        qs: pdfQs,
-        cardCls: 'ch-card-5',
-        accentCls: 'text-ch-5',
-        icon: FileText,
-      },
-      {
-        id: 'upd-docx',
-        title: 'Từ Văn kiện Đại hội XIV',
-        subtitle: `Ch.5: ${docxQs.filter((q) => q.chapter === 5).length} • Ch.6: ${docxQs.filter((q) => q.chapter === 6).length} • Ch.7: ${docxQs.filter((q) => q.chapter === 7).length}`,
-        badge: 'Nguồn: Văn kiện',
-        qs: docxQs,
-        cardCls: 'ch-card-7',
-        accentCls: 'text-ch-7',
-        icon: Landmark,
-      },
-    ];
+    const updateDecks = isLaw
+      ? (['dm1', 'dm2', 's40'] as LawDeck[]).map((dk, i) => {
+          const dkQs = questions.filter((q) => q.deck === dk);
+          const lbl = LAW_DECK_LABELS[dk];
+          return {
+            id: `law-${dk}`,
+            title: lbl.title,
+            subtitle: lbl.desc,
+            badge: lbl.badge,
+            qs: dkQs,
+            cardCls: i === 0 ? 'ch-card-1' : i === 1 ? 'ch-card-2' : 'ch-card-3',
+            accentCls: i === 0 ? 'text-ch-1' : i === 1 ? 'text-ch-2' : 'text-ch-3',
+            icon: i === 2 ? Layers : FileText,
+          };
+        })
+      : [
+          {
+            id: 'upd-all',
+            title: 'PDF & Văn kiện XIV',
+            subtitle: `${pdfQs.length} câu Đề thi PDF + ${docxQs.length} câu Văn kiện Đại hội XIV`,
+            badge: 'Tổng hợp cũ',
+            qs: coreUpdateQs,
+            cardCls: 'ch-card-6',
+            accentCls: 'text-ch-6',
+            icon: Layers,
+          },
+          {
+            id: 'upd-pdf',
+            title: 'Đề thi PDF',
+            subtitle: `Ch.5: ${pdfQs.filter((q) => q.chapter === 5).length} • Ch.6: ${pdfQs.filter((q) => q.chapter === 6).length} • Ch.7: ${pdfQs.filter((q) => q.chapter === 7).length} (có câu Đúng/Sai)`,
+            badge: 'Nguồn: PDF',
+            qs: pdfQs,
+            cardCls: 'ch-card-5',
+            accentCls: 'text-ch-5',
+            icon: FileText,
+          },
+          {
+            id: 'upd-docx',
+            title: 'Từ Văn kiện Đại hội XIV',
+            subtitle: `Ch.5: ${docxQs.filter((q) => q.chapter === 5).length} • Ch.6: ${docxQs.filter((q) => q.chapter === 6).length} • Ch.7: ${docxQs.filter((q) => q.chapter === 7).length}`,
+            badge: 'Nguồn: Văn kiện',
+            qs: docxQs,
+            cardCls: 'ch-card-7',
+            accentCls: 'text-ch-7',
+            icon: Landmark,
+          },
+          {
+            id: 'upd-olympic',
+            title: 'Olympic Bộ GD&ĐT',
+            subtitle: '215 câu ngân hàng Olympic CNXHKH, khớp 100% bảng đáp án gốc (Ch.1–7).',
+            badge: 'Mới thêm • Olympic',
+            qs: olympicQs,
+            cardCls: 'ch-card-1',
+            accentCls: 'text-ch-1',
+            icon: Trophy,
+          },
+          {
+            id: 'upd-tonghop',
+            title: 'Đề tổng hợp CNXHKH',
+            subtitle: '50 câu trắc nghiệm tổng hợp trọng tâm ôn thi cuối kỳ (đầy đủ 7 chương).',
+            badge: 'Mới thêm • 50 câu',
+            qs: tonghopQs,
+            cardCls: 'ch-card-2',
+            accentCls: 'text-ch-2',
+            icon: FileText,
+          },
+          {
+            id: 'upd-ch5bk',
+            title: 'Chương 5 — ĐHBK TP.HCM',
+            subtitle: '52 câu chuyên sâu Cơ cấu XH-GC & Liên minh giai cấp, tầng lớp (HK223).',
+            badge: 'Mới thêm • Ch.5',
+            qs: ch5BkQs,
+            cardCls: 'ch-card-3',
+            accentCls: 'text-ch-3',
+            icon: Layers,
+          },
+        ];
+
+    const hasFolder = isLaw || updatedQuestions.length > 0;
 
     return (
       <div className="max-w-4xl mx-auto space-y-6 pb-10">
-        {/* DEDICATED FOLDER: Đề thi update (PDF + Văn kiện) */}
-        {updatedQuestions.length > 0 && (
+        {/* DEDICATED FOLDER: CNXHKH Đề thi update OR PLĐC Bộ đề thi mẫu */}
+        {hasFolder && (
           <motion.section
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
@@ -249,18 +312,29 @@ export function ExamView({
               className="w-full flex items-center justify-between gap-3 text-left cursor-pointer"
             >
               <div className="flex items-center gap-3.5">
-                <div className="w-12 h-12 rounded-2xl surface-peach border divider-soft flex items-center justify-center shrink-0 shadow-sm">
-                  <FolderOpen className="w-6 h-6 text-ch-5" />
+                <div className={`w-12 h-12 rounded-2xl border divider-soft flex items-center justify-center shrink-0 shadow-sm ${isLaw ? 'surface-indigo' : 'surface-peach'}`}>
+                  <FolderOpen className={`w-6 h-6 ${isLaw ? 'text-ch-1' : 'text-ch-5'}`} />
                 </div>
                 <div>
                   <div className="flex flex-wrap items-center gap-2">
-                    <h2 className="text-xl font-extrabold text-primary">Đề thi update</h2>
-                    <span className="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-0.5 rounded-full chip-warn border">
-                      <Sparkles className="w-3 h-3" /> {updatedQuestions.length} câu mới
+                    <h2 className="text-xl font-extrabold text-primary">
+                      {isLaw ? 'Bộ đề thi mẫu PLĐC' : 'Đề thi update'}
+                    </h2>
+                    <span className={`inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-0.5 rounded-full border ${isLaw ? 'chip-info' : 'chip-warn'}`}>
+                      <Sparkles className="w-3 h-3" />{' '}
+                      {isLaw ? '3 bộ đề gốc' : `${updatedQuestions.length} câu mới`}
                     </span>
                   </div>
                   <p className="text-xs sm:text-sm text-secondary mt-0.5">
-                    Lọc riêng từ <strong>data.js</strong>: chỉ gồm câu có nhãn <strong>Đề thi PDF</strong> ({pdfQs.length}) &amp; <strong>Từ văn kiện</strong> ({docxQs.length})
+                    {isLaw ? (
+                      <>
+                        Tổng hợp nguyên bản từ tài liệu VnDoc &amp; SinhVienThamDinh: <strong>Đề mẫu 1</strong> (50), <strong>Đề mẫu 2</strong> (50) &amp; <strong>Bộ 40 câu</strong>
+                      </>
+                    ) : (
+                      <>
+                        Gồm <strong>PDF &amp; Văn kiện XIV</strong> ({coreUpdateQs.length}) + <strong>Olympic Bộ GD&amp;ĐT</strong> ({olympicQs.length}) + <strong>Đề tổng hợp</strong> ({tonghopQs.length}) + <strong>Ch.5 ĐHBK</strong> ({ch5BkQs.length})
+                      </>
+                    )}
                   </p>
                 </div>
               </div>
@@ -339,28 +413,42 @@ export function ExamView({
           className="glass-card glass-specular p-6 sm:p-8"
         >
           <div className="flex items-center gap-3 mb-5">
-            <div className="w-12 h-12 rounded-2xl clay-sphere-peach flex items-center justify-center">
-              <Trophy className="w-6 h-6 text-[#9a4722]" />
+            <div className={`w-12 h-12 rounded-2xl flex items-center justify-center ${isLaw ? 'clay-sphere-indigo' : 'clay-sphere-peach'}`}>
+              <Trophy className={`w-6 h-6 ${isLaw ? 'text-[#2f45a8]' : 'text-[#9a4722]'}`} />
             </div>
             <div>
-              <h2 className="text-2xl font-extrabold text-primary">Phòng thi thử tính giờ (521 câu)</h2>
-              <p className="text-sm text-secondary">Trộn đề ngẫu nhiên từ giáo trình Chương 5 – 6 – 7, chấm điểm thang 10</p>
+              <h2 className="text-2xl font-extrabold text-primary">
+                Phòng thi thử tính giờ ({questions.length} câu)
+              </h2>
+              <p className="text-sm text-secondary">
+                {isLaw
+                  ? 'Trộn đề ngẫu nhiên từ toàn bộ 8 chương PLĐC, chấm điểm thang 10'
+                  : 'Trộn đề ngẫu nhiên từ giáo trình Chương 5 – 6 – 7, chấm điểm thang 10'}
+              </p>
             </div>
           </div>
 
           <div className="space-y-5">
             <div>
               <label className="text-xs font-bold uppercase tracking-wider text-muted block mb-2">1. Phạm vi đề thi</label>
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                {(['all', 5, 6, 7] as const).map((s) => (
+              <div className={`grid gap-2 ${isLaw ? 'grid-cols-3 sm:grid-cols-5' : 'grid-cols-2 sm:grid-cols-4'}`}>
+                <button
+                  onClick={() => setScope('all')}
+                  className={`rounded-2xl py-2.5 px-3 text-xs sm:text-sm font-semibold cursor-pointer transition ${
+                    scope === 'all' ? 'glass-btn-primary' : 'glass-pill text-secondary hover:text-primary'
+                  }`}
+                >
+                  {isLaw ? 'Tất cả 8 ch.' : 'Tổng hợp 5-6-7'}
+                </button>
+                {meta.chapters.map((s) => (
                   <button
-                    key={String(s)}
+                    key={s}
                     onClick={() => setScope(s)}
                     className={`rounded-2xl py-2.5 px-3 text-xs sm:text-sm font-semibold cursor-pointer transition ${
                       scope === s ? 'glass-btn-primary' : 'glass-pill text-secondary hover:text-primary'
                     }`}
                   >
-                    {s === 'all' ? 'Tổng hợp 5-6-7' : `Chương ${s}`}
+                    Chương {s}
                   </button>
                 ))}
               </div>
@@ -429,7 +517,7 @@ export function ExamView({
               onClick={() => setPhase('setup')}
               className="glass-pill rounded-full px-3 py-1.5 text-xs font-bold text-primary flex items-center gap-1 cursor-pointer"
             >
-              <ChevronLeft className="w-3.5 h-3.5" /> Thư mục Đề thi update
+              <ChevronLeft className="w-3.5 h-3.5" /> {isLaw ? 'Bộ đề thi mẫu' : 'Thư mục Đề thi update'}
             </button>
             <span className="text-xs sm:text-sm font-bold text-primary">{examTitle}</span>
           </div>
@@ -452,13 +540,15 @@ export function ExamView({
               <span className={`text-xs font-bold px-3 py-1 rounded-full border chip-info text-ch-${q.chapter}`}>
                 Câu {idx + 1} / {examQs.length} • Ch.{q.chapter}
               </span>
-              <span
-                className={`text-xs font-bold px-2.5 py-1 rounded-full border ${
-                  q.source === 'pdf' ? 'chip-warn' : 'chip-ok'
-                }`}
-              >
-                {q.source === 'pdf' ? 'Đề thi PDF' : 'Văn kiện Đại hội XIV'}
-              </span>
+              {q.deck ? (
+                <span className="text-xs font-bold px-2.5 py-1 rounded-full border chip-ok">
+                  {LAW_DECK_LABELS[q.deck].short}
+                </span>
+              ) : q.source ? (
+                <span className={`text-xs font-bold px-2.5 py-1 rounded-full border ${SOURCE_META[q.source].chipCls}`}>
+                  {SOURCE_META[q.source].label}
+                </span>
+              ) : null}
               <DifficultyBadge difficulty={q.difficulty} />
             </div>
 
@@ -626,13 +716,13 @@ export function ExamView({
                 if (sub && ok) cls = 'chip-ok border';
                 else if (sub && !ok) cls = 'chip-err border';
                 else if (picks[eq.id] !== undefined) cls = 'chip-warn border';
-                if (i === idx) cls += ' ring-2 ring-[#c87492] text-primary font-extrabold';
+                if (i === idx) cls += ' ring-2 ring-active-q text-primary font-extrabold';
                 return (
                   <button
                     key={eq.id}
                     onClick={() => setIdx(i)}
                     className={`h-9 rounded-xl text-xs font-bold cursor-pointer ${cls}`}
-                    title={`${eq.source === 'pdf' ? 'Đề thi PDF' : 'Văn kiện'} • Ch.${eq.chapter}`}
+                    title={`Ch.${eq.chapter}`}
                   >
                     {i + 1}
                   </button>
@@ -685,8 +775,8 @@ export function ExamView({
                   Câu {idx + 1} / {examQs.length}
                 </span>
                 {q.source && (
-                  <span className={`text-[11px] font-bold px-2.5 py-0.5 rounded-full border ${q.source === 'pdf' ? 'chip-warn' : 'chip-ok'}`}>
-                    {q.source === 'pdf' ? 'Đề thi PDF' : 'Văn kiện'}
+                  <span className={`text-[11px] font-bold px-2.5 py-0.5 rounded-full border ${SOURCE_META[q.source].chipCls}`}>
+                    {SOURCE_META[q.source].short}
                   </span>
                 )}
                 <DifficultyBadge difficulty={q.difficulty} />

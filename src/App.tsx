@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { MotionConfig } from 'framer-motion';
 import {
   Home,
+  LayoutGrid,
   BookCheck,
   Trophy,
   BookOpen,
@@ -10,16 +11,21 @@ import {
   Moon,
   User,
   Sparkles,
+  Scale,
 } from 'lucide-react';
 import questionsData from './data/questions.json';
 import updatedExamsData from './data/updatedExams.json';
+import cnxhExtraDecksData from './data/cnxhExtraDecks.json';
+import lawQuestionsData from './data/lawQuestions.json';
 import {
   ActiveTab,
   ChapterNumber,
   ExamRecord,
   LocalAccount,
   Question,
+  SUBJECTS,
   StudyState,
+  SubjectId,
 } from './types';
 import {
   createEmptyState,
@@ -35,6 +41,7 @@ import {
   updateStreak,
 } from './lib/storage';
 import { isSupabaseConfigured } from './lib/supabase';
+import { SubjectHubView } from './components/SubjectHubView';
 import { HomeView } from './components/HomeView';
 import { PracticeView } from './components/PracticeView';
 import { ExamView } from './components/ExamView';
@@ -44,14 +51,18 @@ import { WelcomeModal } from './components/WelcomeModal';
 import { AuthModal } from './components/AuthModal';
 import { TheoryDrawer } from './components/TheoryDrawer';
 
-const ALL_QUESTIONS = questionsData as Question[];
+const CNXH_QUESTIONS = questionsData as Question[];
 const UPDATED_EXAM_QUESTIONS = updatedExamsData as Question[];
+const CNXH_EXTRA_QUESTIONS = cnxhExtraDecksData as Question[];
+const ALL_CNXH_UPDATE_DECKS = [...UPDATED_EXAM_QUESTIONS, ...CNXH_EXTRA_QUESTIONS];
+const PLDC_QUESTIONS = lawQuestionsData as Question[];
+
 const QUESTION_LOOKUP = new Map<string, Question>(
-  [...ALL_QUESTIONS, ...UPDATED_EXAM_QUESTIONS].map((q) => [q.id, q])
+  [...CNXH_QUESTIONS, ...ALL_CNXH_UPDATE_DECKS, ...PLDC_QUESTIONS].map((q) => [q.id, q])
 );
 
-const NAV_ITEMS: { id: ActiveTab; label: string; icon: React.ComponentType<{ className?: string }> }[] = [
-  { id: 'home', label: 'Trang chủ', icon: Home },
+const SUBJECT_NAV_ITEMS: { id: Exclude<ActiveTab, 'hub'>; label: string; icon: React.ComponentType<{ className?: string }> }[] = [
+  { id: 'home', label: 'Tổng quan', icon: Home },
   { id: 'practice', label: 'Luyện tập', icon: BookCheck },
   { id: 'exam', label: 'Thi thử', icon: Trophy },
   { id: 'theory', label: 'Lý thuyết', icon: BookOpen },
@@ -61,8 +72,15 @@ const NAV_ITEMS: { id: ActiveTab; label: string; icon: React.ComponentType<{ cla
 export default function App() {
   const [theme, setTheme] = useState<'dark' | 'light'>(() => getSavedTheme());
   const [user, setUser] = useState<LocalAccount | null>(() => getActiveUser());
-  const [state, setState] = useState<StudyState>(() => loadLocalState(getActiveUser()?.id ?? null));
-  const [activeTab, setActiveTab] = useState<ActiveTab>('home');
+  const [subject, setSubject] = useState<SubjectId>('cnxh');
+  const [states, setStates] = useState<Record<SubjectId, StudyState>>(() => {
+    const uid = getActiveUser()?.id ?? null;
+    return {
+      cnxh: loadLocalState(uid, 'cnxh'),
+      pldc: loadLocalState(uid, 'pldc'),
+    };
+  });
+  const [activeTab, setActiveTab] = useState<ActiveTab>('hub');
   const [welcomeOpen, setWelcomeOpen] = useState(true);
   const [authOpen, setAuthOpen] = useState(false);
   const [theorySection, setTheorySection] = useState<string | null>(null);
@@ -70,42 +88,52 @@ export default function App() {
 
   const pushTimerRef = useRef<number | null>(null);
 
-  // Sync theme attribute on <html>
+  const currentQuestions = subject === 'pldc' ? PLDC_QUESTIONS : CNXH_QUESTIONS;
+  const currentState = states[subject];
+
+  // Sync theme & subject palette on <html>
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
     saveTheme(theme);
   }, [theme]);
 
-  // Pull newer cloud state on initial load if signed in with Supabase
+  useEffect(() => {
+    document.documentElement.setAttribute('data-subject', activeTab === 'hub' ? 'hub' : subject);
+  }, [activeTab, subject]);
+
+  // Pull cloud states for both subjects if signed in with Supabase
   useEffect(() => {
     if (!user?.isCloud || !isSupabaseConfigured) return;
     let cancelled = false;
-    pullCloudState(user.id).then((cloud) => {
-      if (cancelled || !cloud) return;
-      setState((prev) => {
-        const merged = mergeStudyStates(prev, cloud);
-        saveLocalState(user.id, merged);
-        return merged;
-      });
-    });
+    Promise.all([pullCloudState(user.id, 'cnxh'), pullCloudState(user.id, 'pldc')]).then(
+      ([cnxhCloud, pldcCloud]) => {
+        if (cancelled) return;
+        setStates((prev) => {
+          const nextCnxh = cnxhCloud ? mergeStudyStates(prev.cnxh, cnxhCloud) : prev.cnxh;
+          const nextPldc = pldcCloud ? mergeStudyStates(prev.pldc, pldcCloud) : prev.pldc;
+          if (cnxhCloud) saveLocalState(user.id, nextCnxh, 'cnxh');
+          if (pldcCloud) saveLocalState(user.id, nextPldc, 'pldc');
+          return { cnxh: nextCnxh, pldc: nextPldc };
+        });
+      }
+    );
     return () => {
       cancelled = true;
     };
   }, [user?.id, user?.isCloud]);
 
-  // Persist every state change locally & debounce cloud sync
   const persistState = useCallback(
-    (updater: (prev: StudyState) => StudyState) => {
-      setState((prev) => {
-        const next = { ...updater(prev), updatedAt: new Date().toISOString() };
-        saveLocalState(user?.id ?? null, next);
+    (targetSubject: SubjectId, updater: (prev: StudyState) => StudyState) => {
+      setStates((prevAll) => {
+        const next = { ...updater(prevAll[targetSubject]), updatedAt: new Date().toISOString() };
+        saveLocalState(user?.id ?? null, next, targetSubject);
         if (user?.isCloud && isSupabaseConfigured) {
           if (pushTimerRef.current) window.clearTimeout(pushTimerRef.current);
           pushTimerRef.current = window.setTimeout(() => {
-            pushCloudState(user.id, user.name, next);
+            pushCloudState(user.id, user.name, next, targetSubject);
           }, 1200);
         }
-        return next;
+        return { ...prevAll, [targetSubject]: next };
       });
     },
     [user]
@@ -115,7 +143,7 @@ export default function App() {
     (q: Question, selectedIndex: number) => {
       const isCorrect = selectedIndex === q.answerIndex;
       const today = todayISO();
-      persistState((prev) => {
+      persistState(subject, (prev) => {
         const prevAtt = prev.answers[q.id];
         return {
           ...prev,
@@ -140,12 +168,12 @@ export default function App() {
         };
       });
     },
-    [persistState]
+    [persistState, subject]
   );
 
   const handleToggleBookmark = useCallback(
     (qid: string) => {
-      persistState((prev) => {
+      persistState(subject, (prev) => {
         const has = prev.bookmarks.includes(qid);
         return {
           ...prev,
@@ -153,23 +181,23 @@ export default function App() {
         };
       });
     },
-    [persistState]
+    [persistState, subject]
   );
 
   const handleUpdateFilter = useCallback(
     (patch: Partial<StudyState['lastVisited']>) => {
-      persistState((prev) => ({
+      persistState(subject, (prev) => ({
         ...prev,
         lastVisited: { ...prev.lastVisited, ...patch },
       }));
     },
-    [persistState]
+    [persistState, subject]
   );
 
   const handleFinishExam = useCallback(
     (rec: ExamRecord, detailAnswers: Record<string, number>) => {
       const today = todayISO();
-      persistState((prev) => {
+      persistState(subject, (prev) => {
         const nextAnswers = { ...prev.answers };
         let newCount = 0;
         for (const [qid, sel] of Object.entries(detailAnswers)) {
@@ -196,40 +224,44 @@ export default function App() {
         };
       });
     },
-    [persistState]
+    [persistState, subject]
   );
 
   const handleAuthChange = (nextUser: LocalAccount | null, nextState?: StudyState) => {
     setUser(nextUser);
-    if (nextState) {
-      setState(nextState);
-    } else {
-      setState(loadLocalState(nextUser?.id ?? null));
-    }
+    const uid = nextUser?.id ?? null;
+    setStates({
+      cnxh: subject === 'cnxh' && nextState ? nextState : loadLocalState(uid, 'cnxh'),
+      pldc: subject === 'pldc' && nextState ? nextState : loadLocalState(uid, 'pldc'),
+    });
   };
 
   const handleImportState = (imported: StudyState) => {
-    persistState((prev) => mergeStudyStates(prev, imported));
+    persistState(subject, (prev) => mergeStudyStates(prev, imported));
   };
 
   const handleManualSync = async () => {
     if (!user?.isCloud || !isSupabaseConfigured) return false;
-    return pushCloudState(user.id, user.name, state);
+    const [ok1, ok2] = await Promise.all([
+      pushCloudState(user.id, user.name, states.cnxh, 'cnxh'),
+      pushCloudState(user.id, user.name, states.pldc, 'pldc'),
+    ]);
+    return ok1 && ok2;
   };
 
   const handleResetAll = () => {
-    const empty = createEmptyState();
+    const empty = createEmptyState(subject);
     empty.seenWelcome = true;
-    saveLocalState(user?.id ?? null, empty);
-    setState(empty);
+    saveLocalState(user?.id ?? null, empty, subject);
+    setStates((prev) => ({ ...prev, [subject]: empty }));
     if (user?.isCloud && isSupabaseConfigured) {
-      pushCloudState(user.id, user.name, empty);
+      pushCloudState(user.id, user.name, empty, subject);
     }
   };
 
   const handleResetChapter = (ch: ChapterNumber) => {
-    const chIds = new Set(ALL_QUESTIONS.filter((q) => q.chapter === ch).map((q) => q.id));
-    persistState((prev) => {
+    const chIds = new Set(currentQuestions.filter((q) => q.chapter === ch).map((q) => q.id));
+    persistState(subject, (prev) => {
       const nextAns = { ...prev.answers };
       for (const id of chIds) delete nextAns[id];
       return {
@@ -240,81 +272,167 @@ export default function App() {
     });
   };
 
-  const answeredCount = useMemo(
-    () => ALL_QUESTIONS.filter((q) => state.answers[q.id]).length,
-    [state.answers]
+  const totalAnsweredAll = useMemo(
+    () =>
+      CNXH_QUESTIONS.filter((q) => states.cnxh.answers[q.id]).length +
+      PLDC_QUESTIONS.filter((q) => states.pldc.answers[q.id]).length,
+    [states]
   );
-  const correctCount = useMemo(
-    () => ALL_QUESTIONS.filter((q) => state.answers[q.id]?.isCorrect).length,
-    [state.answers]
+  const totalCorrectAll = useMemo(
+    () =>
+      CNXH_QUESTIONS.filter((q) => states.cnxh.answers[q.id]?.isCorrect).length +
+      PLDC_QUESTIONS.filter((q) => states.pldc.answers[q.id]?.isCorrect).length,
+    [states]
   );
 
+  const openSubject = (nextSubject: SubjectId, tab: ActiveTab = 'home') => {
+    setSubject(nextSubject);
+    setActiveTab(tab);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   const openChapter = (ch: ChapterNumber) => {
-    const firstUnanswered = ALL_QUESTIONS.find((q) => q.chapter === ch && !state.answers[q.id]);
+    const firstUnanswered = currentQuestions.find((q) => q.chapter === ch && !currentState.answers[q.id]);
     handleUpdateFilter({
       chapter: ch,
       section: 'all',
+      deck: 'all',
       difficulty: 'all',
       mode: 'practice',
-      questionId: firstUnanswered?.id || ALL_QUESTIONS.find((q) => q.chapter === ch)?.id || 'c5-1',
+      questionId:
+        firstUnanswered?.id ||
+        currentQuestions.find((q) => q.chapter === ch)?.id ||
+        SUBJECTS[subject].defaultQuestionId,
     });
     setActiveTab('practice');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const isHub = activeTab === 'hub';
+
   return (
     <MotionConfig reducedMotion="user">
-      {/* Animated Liquid Glass Aurora Backdrop */}
+      {/* Studio Bento Aurora Backdrop */}
       <div className="liquid-backdrop" aria-hidden="true">
         <div className="orb orb-1" />
         <div className="orb orb-2" />
         <div className="orb orb-3" />
+        <div className="studio-grid-overlay" />
       </div>
 
       <div className="relative z-10 min-h-screen flex flex-col">
-        {/* Top Floating Glass Navbar */}
+        {/* Top Floating Bento Navbar */}
         <header className="sticky top-0 z-40 px-3 sm:px-6 pt-3">
-          <div className="max-w-7xl mx-auto glass-nav rounded-full px-3 sm:px-5 py-2 flex items-center justify-between gap-2">
-            {/* Brand */}
+          <div className="max-w-7xl mx-auto glass-nav rounded-full px-3 sm:px-4 py-2 flex items-center justify-between gap-2">
+            {/* Brand + Back to Hub */}
             <button
-              onClick={() => setActiveTab('home')}
+              onClick={() => {
+                setActiveTab('hub');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
               className="flex items-center gap-2.5 cursor-pointer shrink-0"
+              title="Về trang chủ 2 môn học"
             >
-              <div className="w-9 h-9 rounded-full clay-sphere-peach flex items-center justify-center">
-                <Sparkles className="w-4 h-4 text-[#9a4722]" />
+              <div
+                className={`w-9 h-9 rounded-full flex items-center justify-center transition ${
+                  isHub
+                    ? 'clay-sphere-lilac'
+                    : subject === 'pldc'
+                    ? 'clay-sphere-indigo'
+                    : 'clay-sphere-peach'
+                }`}
+              >
+                {!isHub && subject === 'pldc' ? (
+                  <Scale className="w-4 h-4 text-[#2f45a8]" />
+                ) : (
+                  <Sparkles className="w-4 h-4 text-[#7c3d59]" />
+                )}
               </div>
               <div className="text-left leading-tight">
-                <div className="text-sm font-extrabold text-primary tracking-tight">CNXHKH Pastel</div>
-                <div className="text-[10px] text-muted hidden sm:block">521 câu • Chương 5–6–7</div>
+                <div className="text-sm font-extrabold text-primary tracking-tight">
+                  {isHub ? 'Study Studio 2.0' : SUBJECTS[subject].shortName}
+                </div>
+                <div className="text-[10px] text-muted hidden sm:block">
+                  {isHub ? 'CNXHKH • PLĐC' : 'Tiểu Thiên Nga'}
+                </div>
               </div>
             </button>
 
-            {/* Desktop Center Nav Pills (lg+ so tablets never wrap/clip) */}
-            <nav className="hidden lg:flex items-center gap-1 p-1 rounded-full bg-white/6 border border-white/10">
-              {NAV_ITEMS.map(({ id, label, icon: Icon }) => {
-                const active = activeTab === id;
-                return (
+            {/* Center Nav: On Hub -> compact Subject Switcher; Inside Subject -> 5 Tab Nav */}
+            {isHub ? (
+              <div className="hidden md:flex items-center gap-1 p-1 rounded-full bg-white/6 border border-white/10">
+                <button
+                  onClick={() => openSubject('cnxh', 'home')}
+                  className="px-3.5 py-1.5 rounded-full text-xs font-bold text-ch-5 hover:bg-white/60 transition cursor-pointer whitespace-nowrap inline-flex items-center gap-1.5"
+                >
+                  <Sparkles className="w-3.5 h-3.5" /> CNXHKH ({CNXH_QUESTIONS.length})
+                </button>
+                <button
+                  onClick={() => openSubject('pldc', 'home')}
+                  className="px-3.5 py-1.5 rounded-full text-xs font-bold text-ch-1 hover:bg-white/60 transition cursor-pointer whitespace-nowrap inline-flex items-center gap-1.5"
+                >
+                  <Scale className="w-3.5 h-3.5" /> Pháp luật ĐC ({PLDC_QUESTIONS.length})
+                </button>
+              </div>
+            ) : (
+              <nav className="hidden lg:flex items-center gap-1 p-1 rounded-full bg-white/6 border border-white/10">
+                <button
+                  onClick={() => {
+                    setActiveTab('hub');
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                  }}
+                  className="px-3 py-1.5 rounded-full text-xs font-semibold text-secondary hover:text-primary hover:bg-white/10 transition cursor-pointer whitespace-nowrap inline-flex items-center gap-1"
+                  title="Chọn môn học khác"
+                >
+                  <LayoutGrid className="w-3.5 h-3.5" /> Môn học
+                </button>
+                <span className="w-px h-4 bg-white/20 mx-0.5" aria-hidden="true" />
+                {SUBJECT_NAV_ITEMS.map(({ id, label, icon: Icon }) => {
+                  const active = activeTab === id;
+                  return (
+                    <button
+                      key={id}
+                      onClick={() => {
+                        setActiveTab(id);
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                      }}
+                      className={`px-3.5 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer whitespace-nowrap ${
+                        active
+                          ? 'glass-btn-primary'
+                          : 'text-secondary hover:text-primary hover:bg-white/10'
+                      }`}
+                    >
+                      <Icon className="w-3.5 h-3.5 shrink-0" />
+                      {label}
+                    </button>
+                  );
+                })}
+              </nav>
+            )}
+
+            {/* Right Controls: Quick subject switch pill (when inside subject) + Theme + Auth */}
+            <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+              {!isHub && (
+                <div className="hidden sm:flex items-center p-0.5 rounded-full glass-pill text-[11px] font-bold">
                   <button
-                    key={id}
-                    onClick={() => {
-                      setActiveTab(id);
-                      window.scrollTo({ top: 0, behavior: 'smooth' });
-                    }}
-                    className={`px-3.5 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer whitespace-nowrap ${
-                      active
-                        ? 'glass-btn-primary'
-                        : 'text-secondary hover:text-primary hover:bg-white/10'
+                    onClick={() => openSubject('cnxh', activeTab)}
+                    className={`px-2.5 py-1 rounded-full cursor-pointer transition whitespace-nowrap ${
+                      subject === 'cnxh' ? 'chip-warn border' : 'text-muted hover:text-primary border border-transparent'
                     }`}
                   >
-                    <Icon className="w-3.5 h-3.5 shrink-0" />
-                    {label}
+                    CNXH
                   </button>
-                );
-              })}
-            </nav>
+                  <button
+                    onClick={() => openSubject('pldc', activeTab)}
+                    className={`px-2.5 py-1 rounded-full cursor-pointer transition whitespace-nowrap ${
+                      subject === 'pldc' ? 'chip-info border' : 'text-muted hover:text-primary border border-transparent'
+                    }`}
+                  >
+                    PLĐC
+                  </button>
+                </div>
+              )}
 
-            {/* Right Controls */}
-            <div className="flex items-center gap-2 shrink-0">
               <button
                 onClick={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
                 aria-label="Đổi giao diện Sáng/Tối"
@@ -329,7 +447,7 @@ export default function App() {
                 className="glass-pill rounded-full px-3 py-1.5 flex items-center gap-2 text-xs font-semibold text-primary cursor-pointer"
               >
                 <User className="w-3.5 h-3.5 text-sky-400" />
-                <span className="max-w-[90px] truncate">{user ? user.name : 'Đăng nhập'}</span>
+                <span className="max-w-[88px] truncate">{user ? user.name : 'Đăng nhập'}</span>
               </button>
             </div>
           </div>
@@ -337,11 +455,28 @@ export default function App() {
 
         {/* Main Content */}
         <main className="flex-1 w-full max-w-7xl mx-auto px-3 sm:px-6 pt-5 pb-24 lg:pb-8">
+          {activeTab === 'hub' && (
+            <SubjectHubView
+              cnxhQuestions={CNXH_QUESTIONS}
+              cnxhUpdatedCount={ALL_CNXH_UPDATE_DECKS.length}
+              pldcQuestions={PLDC_QUESTIONS}
+              states={states}
+              userName={user?.name ?? null}
+              onSelectSubject={(sub, tab) => openSubject(sub, tab || 'home')}
+              onQuickExam={(sub) => openSubject(sub, 'exam')}
+            />
+          )}
+
           {activeTab === 'home' && (
             <HomeView
-              questions={ALL_QUESTIONS}
-              state={state}
+              subject={subject}
+              questions={currentQuestions}
+              state={currentState}
               userName={user?.name ?? null}
+              onBackHub={() => {
+                setActiveTab('hub');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
               onOpenChapter={openChapter}
               onResume={() => {
                 setActiveTab('practice');
@@ -352,12 +487,12 @@ export default function App() {
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
               onGoWrong={() => {
-                handleUpdateFilter({ mode: 'review_wrong', chapter: 'all', section: 'all', difficulty: 'all' });
+                handleUpdateFilter({ mode: 'review_wrong', chapter: 'all', section: 'all', deck: 'all', difficulty: 'all' });
                 setActiveTab('practice');
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
               onGoBookmarks={() => {
-                handleUpdateFilter({ mode: 'bookmarks', chapter: 'all', section: 'all', difficulty: 'all' });
+                handleUpdateFilter({ mode: 'bookmarks', chapter: 'all', section: 'all', deck: 'all', difficulty: 'all' });
                 setActiveTab('practice');
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
@@ -370,8 +505,9 @@ export default function App() {
 
           {activeTab === 'practice' && (
             <PracticeView
-              questions={ALL_QUESTIONS}
-              state={state}
+              subject={subject}
+              questions={currentQuestions}
+              state={currentState}
               onSelectAnswer={handleSelectAnswer}
               onToggleBookmark={handleToggleBookmark}
               onUpdateFilter={handleUpdateFilter}
@@ -381,8 +517,9 @@ export default function App() {
 
           {activeTab === 'exam' && (
             <ExamView
-              questions={ALL_QUESTIONS}
-              updatedQuestions={UPDATED_EXAM_QUESTIONS}
+              subject={subject}
+              questions={currentQuestions}
+              updatedQuestions={subject === 'cnxh' ? ALL_CNXH_UPDATE_DECKS : []}
               autoStartCount={autoStartExam}
               onClearAutoStart={() => setAutoStartExam(null)}
               onFinishExam={handleFinishExam}
@@ -392,11 +529,15 @@ export default function App() {
 
           {activeTab === 'theory' && (
             <TheoryView
+              subject={subject}
               onPracticeSection={(ch, sec) => {
-                const first = ALL_QUESTIONS.find((q) => q.chapter === ch && q.section === sec);
+                const first = currentQuestions.find(
+                  (q) => q.chapter === ch && (subject === 'pldc' ? true : q.section === sec)
+                );
                 handleUpdateFilter({
                   chapter: ch,
-                  section: sec,
+                  section: subject === 'pldc' ? 'all' : sec,
+                  deck: 'all',
                   difficulty: 'all',
                   mode: 'practice',
                   questionId: first?.id ?? null,
@@ -409,8 +550,9 @@ export default function App() {
 
           {activeTab === 'stats' && (
             <StatsView
-              questions={ALL_QUESTIONS}
-              state={state}
+              subject={subject}
+              questions={currentQuestions}
+              state={currentState}
               onResetAll={handleResetAll}
               onResetChapter={handleResetChapter}
             />
@@ -419,30 +561,59 @@ export default function App() {
 
         {/* Footer */}
         <footer className="hidden lg:block text-center text-xs text-muted pb-6 px-4">
-          Dữ liệu bám sát giáo trình “Nhập môn Chủ nghĩa Xã hội Khoa học” (Chương 5 – 6 – 7, tr. 46–81) • Tổng cộng 521 câu hỏi trắc nghiệm
+          {isHub
+            ? `Góc học tập của Tiểu Thiên Nga (Version 2.0) • CNXHKH: ${CNXH_QUESTIONS.length} + ${ALL_CNXH_UPDATE_DECKS.length} đề bổ sung • Pháp luật Đại cương: ${PLDC_QUESTIONS.length} câu`
+            : `${SUBJECTS[subject].sourceLabel} • Tổng cộng ${currentQuestions.length} câu hỏi`}
         </footer>
 
         {/* Mobile / Tablet Floating Bottom Tab Bar */}
         <nav className="lg:hidden fixed bottom-2.5 left-2.5 right-2.5 z-40 glass-nav-mobile rounded-full px-1.5 py-1.5 flex items-center justify-around">
-          {NAV_ITEMS.map(({ id, label, icon: Icon }) => {
-            const active = activeTab === id;
-            const shortLabel = id === 'home' ? 'Trang chủ' : id === 'practice' ? 'Luyện tập' : id === 'exam' ? 'Thi thử' : id === 'theory' ? 'Lý thuyết' : 'Thành tích';
-            return (
+          {isHub ? (
+            <>
               <button
-                key={id}
-                onClick={() => {
-                  setActiveTab(id);
-                  window.scrollTo({ top: 0, behavior: 'smooth' });
-                }}
-                className={`flex-1 min-w-0 flex flex-col items-center justify-center gap-0.5 px-1 py-1.5 rounded-full transition cursor-pointer whitespace-nowrap ${
-                  active ? 'chip-info border' : 'text-secondary border border-transparent'
-                }`}
+                onClick={() => setActiveTab('hub')}
+                className="flex-1 flex flex-col items-center justify-center gap-0.5 px-1 py-1.5 rounded-full chip-info border cursor-pointer"
               >
-                <Icon className="w-4 h-4 shrink-0" />
-                <span className="text-[9.5px] sm:text-[10.5px] font-bold leading-none whitespace-nowrap">{shortLabel}</span>
+                <LayoutGrid className="w-4 h-4 shrink-0" />
+                <span className="text-[10px] font-bold leading-none whitespace-nowrap">Môn học</span>
               </button>
-            );
-          })}
+              <button
+                onClick={() => openSubject('cnxh', 'home')}
+                className="flex-1 flex flex-col items-center justify-center gap-0.5 px-1 py-1.5 rounded-full text-secondary border border-transparent cursor-pointer"
+              >
+                <Sparkles className="w-4 h-4 shrink-0 text-ch-5" />
+                <span className="text-[10px] font-bold leading-none whitespace-nowrap">CNXHKH</span>
+              </button>
+              <button
+                onClick={() => openSubject('pldc', 'home')}
+                className="flex-1 flex flex-col items-center justify-center gap-0.5 px-1 py-1.5 rounded-full text-secondary border border-transparent cursor-pointer"
+              >
+                <Scale className="w-4 h-4 shrink-0 text-ch-1" />
+                <span className="text-[10px] font-bold leading-none whitespace-nowrap">Pháp luật ĐC</span>
+              </button>
+            </>
+          ) : (
+            SUBJECT_NAV_ITEMS.map(({ id, label, icon: Icon }) => {
+              const active = activeTab === id;
+              return (
+                <button
+                  key={id}
+                  onClick={() => {
+                    setActiveTab(id);
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                  }}
+                  className={`flex-1 min-w-0 flex flex-col items-center justify-center gap-0.5 px-1 py-1.5 rounded-full transition cursor-pointer whitespace-nowrap ${
+                    active ? 'chip-info border' : 'text-secondary border border-transparent'
+                  }`}
+                >
+                  <Icon className="w-4 h-4 shrink-0" />
+                  <span className="text-[9.5px] sm:text-[10.5px] font-bold leading-none whitespace-nowrap">
+                    {label}
+                  </span>
+                </button>
+              );
+            })
+          )}
         </nav>
 
         {/* Modals & Drawer */}
@@ -450,17 +621,14 @@ export default function App() {
           open={welcomeOpen}
           onClose={() => {
             setWelcomeOpen(false);
-            if (!state.seenWelcome) persistState((prev) => ({ ...prev, seenWelcome: true }));
+            if (!states.cnxh.seenWelcome) persistState('cnxh', (prev) => ({ ...prev, seenWelcome: true }));
           }}
           user={user}
-          answeredCount={answeredCount}
-          correctCount={correctCount}
-          totalCount={ALL_QUESTIONS.length}
-          onStartPractice={() => setActiveTab('practice')}
-          onStartExam={() => {
-            setAutoStartExam(50);
-            setActiveTab('exam');
-          }}
+          cnxhTotal={CNXH_QUESTIONS.length + ALL_CNXH_UPDATE_DECKS.length}
+          pldcTotal={PLDC_QUESTIONS.length}
+          totalAnswered={totalAnsweredAll}
+          totalCorrect={totalCorrectAll}
+          onEnterSubject={(sub) => openSubject(sub, 'home')}
           onOpenAuth={() => setAuthOpen(true)}
         />
 
@@ -468,13 +636,18 @@ export default function App() {
           open={authOpen}
           onClose={() => setAuthOpen(false)}
           user={user}
-          state={state}
+          subject={subject}
+          state={currentState}
           onAuthChange={handleAuthChange}
           onImportState={handleImportState}
           onManualSync={handleManualSync}
         />
 
-        <TheoryDrawer sectionCode={theorySection} onClose={() => setTheorySection(null)} />
+        <TheoryDrawer
+          sectionCode={theorySection}
+          subject={subject}
+          onClose={() => setTheorySection(null)}
+        />
       </div>
     </MotionConfig>
   );
