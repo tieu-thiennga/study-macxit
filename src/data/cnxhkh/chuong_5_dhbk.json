@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "bk5-1",
+    "chapter": 5,
+    "number": 1,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Những cộng đồng người cùng toàn bộ những mối quan hệ xã hội do sự tác động lẫn nhau của các cộng đồng ấy tạo nên là nội dung của khái niệm nào dưới đây?",
+    "options": [
+      "Cơ cấu xã hội.",
+      "Dân tộc.",
+      "Dân cư.",
+      "Cộng đồng."
+    ],
+    "answerIndex": 0,
+    "explanation": "Định nghĩa cơ cấu xã hội theo giáo trình CNXHKH.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 1",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-2",
+    "chapter": 5,
+    "number": 2,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Tập hợp những cộng đồng người hình thành, phát triển theo các nghề nghiệp khác nhau là kết quả của sự phát triển sản xuất, phân công lao động là nội dung thể hiện khái niệm nào dưới đây?",
+    "options": [
+      "Cơ cấu xã hội – kinh tế.",
+      "Cơ cấu xã hội - nghề nghiệp.",
+      "Cơ cấu xã hội – nhân khẩu.",
+      "Cơ cấu xã hội - dân cư."
+    ],
+    "answerIndex": 1,
+    "explanation": "Phân công lao động xã hội dẫn tới sự hình thành cơ cấu xã hội - nghề nghiệp.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 2",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-3",
+    "chapter": 5,
+    "number": 3,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Tập hợp những cộng đồng người có cùng đức tin tôn giáo dựa trên nền tảng giáo lí, giáo luật và thực hành các nghi lễ tôn giáo là:",
+    "options": [
+      "cơ cấu xã hội – kinh tế.",
+      "cơ cấu xã hội – tôn giáo.",
+      "cơ cấu xã hội – nhân khẩu.",
+      "cơ cấu xã hội - dân cư."
+    ],
+    "answerIndex": 1,
+    "explanation": "Đặc trưng của cơ cấu xã hội - tôn giáo là cùng đức tin, giáo lý, giáo luật và nghi lễ.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 3",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-4",
+    "chapter": 5,
+    "number": 4,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Tập hợp những cộng đồng người được hình thành lâu dài trong lịch sử và tương đối ổn định, gắn kết chặt chẽ với nhau về kinh tế, lãnh thổ, văn hoá, ngôn ngữ là nội dung thể hiện khái niệm nào dưới đây?",
+    "options": [
+      "Cơ cấu xã hội – kinh tế.",
+      "Cơ cấu xã hội - nghề nghiệp.",
+      "Cơ cấu xã hội – nhân khẩu.",
+      "Cơ cấu xã hội - dân tộc."
+    ],
+    "answerIndex": 3,
+    "explanation": "Bốn yếu tố gắn kết đặc trưng của cơ cấu xã hội - dân tộc: kinh tế, lãnh thổ, văn hóa, ngôn ngữ.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 4",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-5",
+    "chapter": 5,
+    "number": 5,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Bộ phận cơ bản và quan trọng nhất trong cơ cấu xã hội, liên quan trực tiếp đến các đảng phái chính trị, nhà nước, sở hữu tư liệu sản xuất cũng như địa vị xã hội của con người trong hệ thống sản xuất, tổ chức lao động và phân phối lợi ích xã hội là:",
+    "options": [
+      "cơ cấu xã hội – giai cấp.",
+      "cơ cấu xã hội - nghề nghiệp.",
+      "cơ cấu xã hội – nhân khẩu.",
+      "cơ cấu xã hội - dân tộc."
+    ],
+    "answerIndex": 0,
+    "explanation": "Cơ cấu xã hội - giai cấp giữ vị trí trung tâm, quan trọng nhất trong hệ thống cơ cấu xã hội.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 5",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-6",
+    "chapter": 5,
+    "number": 6,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Để dự báo xu hướng vận động và phát triển của dân số ở những giai đoạn lịch sử nhất định và tác động của nó đến sự phát triển mọi mặt của một quốc gia, cần nghiên cứu cơ cấu xã hội nào dưới đây?",
+    "options": [
+      "Cơ cấu xã hội - nghề nghiệp.",
+      "Cơ cấu xã hội – dân số.",
+      "Cơ cấu xã hội – tôn giáo.",
+      "Cơ cấu xã hội - dân tộc."
+    ],
+    "answerIndex": 1,
+    "explanation": "Cơ cấu xã hội - dân số phục vụ dự báo biến động nhân khẩu và tác động tới phát triển quốc gia.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 6",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-7",
+    "chapter": 5,
+    "number": 7,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Trong xã hội có giai cấp, cơ cấu nào dưới đây có vị trí quyết định nhất, chi phối các loại hình cơ cấu xã hội khác?",
+    "options": [
+      "Cơ cấu xã hội - nghề nghiệp.",
+      "Cơ cấu xã hội – dân số.",
+      "Cơ cấu xã hội - giai cấp.",
+      "Cơ cấu xã hội - dân tộc."
+    ],
+    "answerIndex": 2,
+    "explanation": "Cơ cấu xã hội - giai cấp quyết định và chi phối các loại hình cơ cấu xã hội còn lại.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 7",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-8",
+    "chapter": 5,
+    "number": 8,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Tổng thể các giai cấp, tầng lớp xã hội tồn tại khách quan trong một chế độ xã hội nhất định, thông qua những mối quan hệ về sở hữu tư liệu sản xuất, về tổ chức quản lí quá trình sản xuất, về địa vị chính trị - xã hội,... giữa các giai cấp và tầng lớp, đó là nội dung thể hiện khái niệm nào dưới đây?",
+    "options": [
+      "Cơ cấu xã hội – kinh tế.",
+      "Cơ cấu xã hội - nghề nghiệp.",
+      "Cơ cấu xã hội – nhân khẩu.",
+      "Cơ cấu xã hội - giai cấp."
+    ],
+    "answerIndex": 3,
+    "explanation": "Khái niệm đầy đủ của cơ cấu xã hội - giai cấp.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 8",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-9",
+    "chapter": 5,
+    "number": 9,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Cơ cấu xã hội nào dưới đây đề cập tới mối quan hệ về sở hữu tư liệu sản xuất, về tổ chức quản lí, về địa vị chính trị - xã hội?",
+    "options": [
+      "Cơ cấu xã hội - nghề nghiệp.",
+      "Cơ cấu xã hội - dân cư.",
+      "Cơ cấu xã hội – tôn giáo.",
+      "Cơ cấu xã hội – giai cấp."
+    ],
+    "answerIndex": 3,
+    "explanation": "Ba mối quan hệ kinh tế - chính trị cốt lõi định hình cơ cấu xã hội - giai cấp.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 9",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-10",
+    "chapter": 5,
+    "number": 10,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Để xây dựng chính sách phát triển kinh tế, văn hoá, xã hội phù hợp cho từng giai cấp, tầng lớp trong từng giai đoạn lịch sử cụ thể cần căn cứ vào:",
+    "options": [
+      "cơ cấu xã hội - nghề nghiệp.",
+      "cơ cấu xã hội - dân cư.",
+      "cơ cấu xã hội – tôn giáo.",
+      "cơ cấu xã hội – giai cấp."
+    ],
+    "answerIndex": 3,
+    "explanation": "Nghiên cứu cơ cấu xã hội - giai cấp là căn cứ hoạch định chính sách phát triển kinh tế - xã hội.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 10",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-11",
+    "chapter": 5,
+    "number": 11,
+    "section": "5.1",
+    "difficulty": "Trung bình",
+    "question": "Nội dung nào dưới đây không phải là sự biến đổi có tính quy luật của cơ cấu xã hội - giai cấp trong thời kì quá độ lên chủ nghĩa xã hội?",
+    "options": [
+      "Cơ cấu xã hội - giai cấp biến đổi gắn liền và bị quy định bởi cơ cấu kinh tế.",
+      "Cơ cấu xã hội - giai cấp biến đổi phức tạp, đa dạng, làm xuất hiện các tầng lớp xã hội mới.",
+      "Cơ cấu xã hội – giai cấp biến đổi trong mối quan hệ vừa đấu tranh, vừa liên minh, dẫn đến sự xích lại gần nhau giữa các giai tầng trong xã hội.",
+      "Cơ cấu xã hội - giai cấp biến đổi và chịu sự tác động của sự biến đổi dân số, tôn giáo."
+    ],
+    "answerIndex": 3,
+    "explanation": "Có 3 quy luật biến đổi chính (A, B, C); D không phải quy luật biến đổi cơ bản theo giáo trình.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 11",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-12",
+    "chapter": 5,
+    "number": 12,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Thời kì quá độ lên chủ nghĩa xã hội có cơ cấu xã hội – giai cấp với nhiều giai cấp, tầng lớp khác nhau vì:",
+    "options": [
+      "Tồn tại nhiều hình thức sở hữu và nhiều thành phần kinh tế.",
+      "Tồn tại nhiều nghề nghiệp và phân công lao động khác nhau.",
+      "Tồn tại nhiều đức tin tôn giáo.",
+      "Tồn tại nhiều dân tộc khác nhau."
+    ],
+    "answerIndex": 0,
+    "explanation": "Kinh tế nhiều thành phần và nhiều hình thức sở hữu quy định cơ cấu giai cấp đa dạng.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 12",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-13",
+    "chapter": 5,
+    "number": 13,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, giai cấp, tầng lớp nào dưới đây giữ vai trò chủ đạo trong cơ cấu xã hội - giai cấp?",
+    "options": [
+      "Công nhân.",
+      "Nông dân.",
+      "Trí thức.",
+      "Doanh nhân."
+    ],
+    "answerIndex": 0,
+    "explanation": "Giai cấp công nhân là lực lượng đi đầu, giữ vai trò lãnh đạo, chủ đạo.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 13",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-14",
+    "chapter": 5,
+    "number": 14,
+    "section": "5.2",
+    "difficulty": "Dễ",
+    "question": "Sự liên kết, hợp tác, hỗ trợ nhau giữa các giai cấp, tầng lớp chủ yếu có lợi ích cơ bản thống nhất và cũng có thể có lợi ích cơ bản đối kháng là nội dung thể hiện khái niệm nào dưới đây?",
+    "options": [
+      "Đấu tranh giai cấp.",
+      "Liên minh giai cấp, tầng lớp.",
+      "Liên hiệp giai cấp, tầng lớp.",
+      "Đoàn kết giai cấp, tầng lớp."
+    ],
+    "answerIndex": 1,
+    "explanation": "Khái niệm liên minh giai cấp, tầng lớp trong lý luận CNXHKH.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 14",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-15",
+    "chapter": 5,
+    "number": 15,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Sự biến đổi của cơ cấu xã hội - giai cấp gắn liền và được quy định bởi sự biến đổi của cơ cấu nào dưới đây?",
+    "options": [
+      "Cơ cấu dân số.",
+      "Cơ cấu kinh tế.",
+      "Cơ cấu dân tộc.",
+      "Cơ cấu dân cư."
+    ],
+    "answerIndex": 1,
+    "explanation": "Cơ cấu kinh tế quyết định sự biến đổi của cơ cấu xã hội - giai cấp.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 15",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-16",
+    "chapter": 5,
+    "number": 16,
+    "section": "5.2",
+    "difficulty": "Trung bình",
+    "question": "“Trong thời đại chuyên chính vô sản, các giai cấp vẫn tồn tại, những bộ mặt của mỗi một giai cấp đều có thay đổi, quan hệ qua lại giữa các giai cấp cũng biến đổi. Cuộc đấu tranh giai cấp chưa chấm dứt dưới thời chuyên chính vô sản, nó chỉ diễn biến ra dưới những hình thức khác mà thôi” là câu nói của:",
+    "options": [
+      "C. Mác.",
+      "Ph. Ăngghen.",
+      "V.I. Lênin.",
+      "Hồ Chí Minh."
+    ],
+    "answerIndex": 2,
+    "explanation": "Trích tác phẩm của V.I. Lênin về đấu tranh giai cấp trong thời kỳ quá độ.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 16",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-17",
+    "chapter": 5,
+    "number": 17,
+    "section": "5.2",
+    "difficulty": "Trung bình",
+    "question": "Khi khẳng định “một hình thức đặc biệt của liên minh giai cấp giữa giai cấp vô sản, đội tiên phong của người lao động, với đông đảo những tầng lớp lao động không phải vô sản”, V.I. Lênin muốn nói đến khái niệm nào dưới đây?",
+    "options": [
+      "Chuyên chính vô sản.",
+      "Nhà nước.",
+      "Hiệp hội.",
+      "Công đoàn."
+    ],
+    "answerIndex": 0,
+    "explanation": "V.I. Lênin chỉ rõ bản chất của chuyên chính vô sản là một hình thức đặc biệt của liên minh giai cấp.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 17",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-18",
+    "chapter": 5,
+    "number": 18,
+    "section": "5.2",
+    "difficulty": "Trung bình",
+    "question": "“Nếu không liên minh với nông dân thì không thể có được chính quyền của giai cấp vô sản, không thể nghĩ được đến việc duy trì chính quyền đó...” là câu nói của ai?",
+    "options": [
+      "C. Mác.",
+      "Ph. Ăngghen.",
+      "V.I. Lênin.",
+      "Hồ Chí Minh."
+    ],
+    "answerIndex": 2,
+    "explanation": "V.I. Lênin nhấn mạnh tầm quan trọng sống còn của liên minh công - nông.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 18",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-19",
+    "chapter": 5,
+    "number": 19,
+    "section": "5.2",
+    "difficulty": "Dễ",
+    "question": "Giai cấp, tầng lớp nào dưới đây được coi là “người bạn đồng minh tự nhiên” của giai cấp công nhân?",
+    "options": [
+      "Tư sản.",
+      "Nông dân.",
+      "Trí thức.",
+      "Doanh nhân."
+    ],
+    "answerIndex": 1,
+    "explanation": "C.Mác và Ph.Ăngghen coi giai cấp nông dân là người bạn đồng minh tự nhiên của GCCN.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 19",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-20",
+    "chapter": 5,
+    "number": 20,
+    "section": "5.2",
+    "difficulty": "Trung bình",
+    "question": "Trong luận điểm: “Trước sự liên minh của các đại biểu khoa học, giai cấp vô sản và giới kĩ thuật, không một thế lực đen tối nào đứng vững được”, V.I. Lênin đã nhấn mạnh tới vai trò của giai cấp, tầng lớp nào dưới đây trong khối liên minh giai cấp?",
+    "options": [
+      "Trí thức.",
+      "Doanh nhân.",
+      "Tư sản.",
+      "Nông dân."
+    ],
+    "answerIndex": 0,
+    "explanation": "Các đại biểu khoa học và giới kỹ thuật đại diện cho tầng lớp trí thức.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 20",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-21",
+    "chapter": 5,
+    "number": 21,
+    "section": "5.2",
+    "difficulty": "Dễ",
+    "question": "Theo V.I. Lênin, để giai cấp vô sản giữ được vai trò lãnh đạo và chính quyền nhà nước, nguyên tắc cao nhất của chuyên chính là duy trì khối liên minh giữa:",
+    "options": [
+      "giai cấp vô sản và tầng lớp doanh nhân.",
+      "giai cấp vô sản và nông dân.",
+      "giai cấp nông dân và giai cấp tư sản.",
+      "tầng lớp doanh nhân và đội ngũ trí thức."
+    ],
+    "answerIndex": 1,
+    "explanation": "Nguyên tắc cao nhất của chuyên chính vô sản là duy trì liên minh giữa giai cấp vô sản và nông dân.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 21",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-22",
+    "chapter": 5,
+    "number": 22,
+    "section": "5.2",
+    "difficulty": "Dễ",
+    "question": "Trong quá trình xây dựng chủ nghĩa xã hội, liên minh giữa giai cấp công nhân, giai cấp nông dân và tầng lớp trí thức trong lĩnh vực nào dưới đây giữ vai trò quyết định?",
+    "options": [
+      "Chính trị.",
+      "Kinh tế.",
+      "Văn hoá.",
+      "Tư tưởng."
+    ],
+    "answerIndex": 1,
+    "explanation": "Liên minh kinh tế là nội dung cơ bản, quyết định nhất trong thời kỳ quá độ.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 22",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-23",
+    "chapter": 5,
+    "number": 23,
+    "section": "5.2",
+    "difficulty": "Dễ",
+    "question": "Yếu tố nào dưới đây quyết định sự liên minh giữa giai cấp công nhân, giai cấp nông dân và tầng lớp trí thức?",
+    "options": [
+      "Mong muốn của giai cấp công nhân.",
+      "Cùng một kẻ thù là giai cấp tư sản.",
+      "Có những lợi ích cơ bản thống nhất với nhau.",
+      "Mục tiêu về chính trị của giai cấp công nhân."
+    ],
+    "answerIndex": 2,
+    "explanation": "Cơ sở khách quan gắn kết các giai tầng là sự thống nhất về những lợi ích cơ bản.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 23",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-24",
+    "chapter": 5,
+    "number": 24,
+    "section": "5.2",
+    "difficulty": "Dễ",
+    "question": "Câu nói “Vô sản tất cả các nước và các dân tộc bị áp bức, đoàn kết lại” là của:",
+    "options": [
+      "C. Mác.",
+      "Ph. Ăngghen.",
+      "V.I. Lênin.",
+      "Hồ Chí Minh."
+    ],
+    "answerIndex": 2,
+    "explanation": "V.I. Lênin đã mở rộng khẩu hiệu từ Tuyên ngôn Đảng Cộng sản trong thời đại đế quốc chủ nghĩa.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 24",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-25",
+    "chapter": 5,
+    "number": 25,
+    "section": "5.2",
+    "difficulty": "Dễ",
+    "question": "Trong thời kì quá độ lên chủ nghĩa xã hội, các giai cấp, tầng lớp liên minh với nhau trên những lĩnh vực nào dưới đây?",
+    "options": [
+      "Kinh tế, chính trị, xã hội.",
+      "Kinh tế, chính trị, tôn giáo.",
+      "Kinh tế, chính trị, văn hoá - xã hội.",
+      "Kinh tế, văn hoá, xã hội."
+    ],
+    "answerIndex": 2,
+    "explanation": "Ba lĩnh vực liên minh: kinh tế, chính trị, và văn hóa - xã hội.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 25",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-26",
+    "chapter": 5,
+    "number": 26,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Lực lượng nào dưới đây được Đảng ta coi là lực lượng chủ trương xây dựng thành lực lượng vững mạnh?",
+    "options": [
+      "Trí thức.",
+      "Doanh nhân.",
+      "Thanh niên.",
+      "Công nhân."
+    ],
+    "answerIndex": 1,
+    "explanation": "Đảng chủ trương xây dựng đội ngũ doanh nhân lớn mạnh, đóng góp tích cực vào kinh tế - xã hội.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 26",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-27",
+    "chapter": 5,
+    "number": 27,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, giai cấp, tầng lớp nào dưới đây có xu hướng giảm dần về số lượng và tỉ lệ trong cơ cấu xã hội - giai cấp?",
+    "options": [
+      "Nông dân.",
+      "Trí thức.",
+      "Công nhân.",
+      "Doanh nhân."
+    ],
+    "answerIndex": 0,
+    "explanation": "Quá trình công nghiệp hóa làm tỷ trọng giai cấp nông dân giảm dần, một bộ phận chuyển sang công nghiệp, dịch vụ.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 27",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-28",
+    "chapter": 5,
+    "number": 28,
+    "section": "5.3",
+    "difficulty": "Trung bình",
+    "question": "Đảng ta xác định xây dựng vững mạnh giai cấp, tầng lớp nào dưới đây là trực tiếp nâng tầm trí tuệ của dân tộc, sức mạnh của đất nước, nâng cao năng lực lãnh đạo của Đảng và chất lượng hoạt động hệ thống chính trị?",
+    "options": [
+      "Trí thức.",
+      "Công nhân.",
+      "Doanh nhân.",
+      "Thanh niên."
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo Nghị quyết TW về đội ngũ trí thức trong thời kỳ đẩy mạnh CNH, HĐH.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 28",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-29",
+    "chapter": 5,
+    "number": 29,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Giai cấp, tầng lớp nào dưới đây được coi là rường cột của nước nhà, chủ nhân tương lai của đất nước?",
+    "options": [
+      "Thanh niên.",
+      "Phụ nữ.",
+      "Trí thức.",
+      "Doanh nhân."
+    ],
+    "answerIndex": 0,
+    "explanation": "Đoàn viên, thanh niên được xác định là rường cột của nước nhà, chủ nhân tương lai của đất nước.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 29",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-30",
+    "chapter": 5,
+    "number": 30,
+    "section": "5.2",
+    "difficulty": "Trung bình",
+    "question": "Xét dưới góc độ kinh tế, nội dung nào dưới đây không phải là nguyên nhân của liên minh giai cấp trong thời kì quá độ lên chủ nghĩa xã hội?",
+    "options": [
+      "Yêu cầu khách quan của quá trình công nghiệp hoá, hiện đại hoá.",
+      "Sự chuyển dịch cơ cấu kinh tế.",
+      "Nhu cầu lợi ích kinh tế của các giai cấp, tầng lớp.",
+      "Yêu cầu khách quan của đấu tranh giành chính quyền."
+    ],
+    "answerIndex": 3,
+    "explanation": "Đấu tranh giành chính quyền thuộc góc độ chính trị, không phải góc độ kinh tế.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 30",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-31",
+    "chapter": 5,
+    "number": 31,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Sự biến đổi đa dạng, phức tạp của cơ cấu xã hội - giai cấp ở Việt Nam trong thời kì quá độ lên chủ nghĩa xã hội là do:",
+    "options": [
+      "duy trì cơ chế kế hoạch hoá tập trung quan liêu bao cấp.",
+      "sự đa dạng của văn hoá, tôn giáo, tín ngưỡng.",
+      "sự đa dạng về tộc người.",
+      "chuyển đổi cơ chế kinh tế kế hoạch hoá tập trung sang kinh tế thị trường."
+    ],
+    "answerIndex": 3,
+    "explanation": "Quá trình chuyển đổi sang nền kinh tế thị trường định hướng XHCN tạo nên sự biến đổi đa dạng, phức tạp.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 31",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-32",
+    "chapter": 5,
+    "number": 32,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Giai cấp, tầng lớp nào hiện nay không còn trong cơ cấu xã hội - giai cấp ở Việt Nam?",
+    "options": [
+      "Nông dân.",
+      "Trí thức.",
+      "Địa chủ.",
+      "Công nhân."
+    ],
+    "answerIndex": 2,
+    "explanation": "Giai cấp địa chủ phong kiến đã bị xóa bỏ sau cách mạng dân tộc dân chủ và cải cách ruộng đất.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 32",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-33",
+    "chapter": 5,
+    "number": 33,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Nội dung nào dưới đây không phải là vai trò của giai cấp công nhân trong thời kì quá độ lên chủ nghĩa xã hội ở Việt Nam?",
+    "options": [
+      "Là giai cấp lãnh đạo.",
+      "Là giai cấp đại diện cho phương thức sản xuất mới.",
+      "Là lực lượng lao động sáng tạo đặc biệt.",
+      "Là lực lượng nòng cốt trong khối liên minh giai cấp."
+    ],
+    "answerIndex": 2,
+    "explanation": "“Lực lượng lao động sáng tạo đặc biệt” là đặc trưng vai trò của đội ngũ trí thức.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 33",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-34",
+    "chapter": 5,
+    "number": 34,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Trong thời kì quá độ lên chủ nghĩa xã hội ở Việt Nam, giai cấp, tầng lớp nào dưới đây được coi là lực lượng lao động sáng tạo đặc biệt quan trọng?",
+    "options": [
+      "Nông dân.",
+      "Doanh nhân.",
+      "Trí thức.",
+      "Công nhân."
+    ],
+    "answerIndex": 2,
+    "explanation": "Đội ngũ trí thức là lực lượng lao động sáng tạo đặc biệt quan trọng trong tiến trình đẩy mạnh CNH, HĐH.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 34",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-35",
+    "chapter": 5,
+    "number": 35,
+    "section": "5.3",
+    "difficulty": "Khó",
+    "question": "Vấn đề liên minh giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức được Đảng ta khẳng định lần đầu tiên tại:",
+    "options": [
+      "Đại hội đại biểu toàn quốc lần thứ II (1951).",
+      "Đại hội đại biểu toàn quốc lần thứ III (1960).",
+      "Đại hội đại biểu toàn quốc lần thứ IV (1976).",
+      "Đại hội đại biểu toàn quốc lần thứ V (1982)."
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo đáp án đề gốc ĐHBK: Đại hội II (1951) lần đầu xác định liên minh công - nông - trí thức.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 35",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-36",
+    "chapter": 5,
+    "number": 36,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Hiện nay ở nước ta, giai cấp, tầng lớp nào dưới đây giữ vai trò lãnh đạo khối liên minh?",
+    "options": [
+      "Công nhân.",
+      "Doanh nhân.",
+      "Trí thức.",
+      "Nông dân."
+    ],
+    "answerIndex": 0,
+    "explanation": "Giai cấp công nhân thông qua Đảng Cộng sản giữ vai trò lãnh đạo khối liên minh.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 36",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-37",
+    "chapter": 5,
+    "number": 37,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Liên minh giữa các giai cấp, tầng lớp trong thời kì quá độ lên chủ nghĩa xã hội phải dựa trên lập trường tư tưởng - chính trị của giai cấp, tầng lớp nào dưới đây?",
+    "options": [
+      "Công nhân.",
+      "Doanh nhân.",
+      "Trí thức.",
+      "Nông dân."
+    ],
+    "answerIndex": 0,
+    "explanation": "Lập trường chính trị - tư tưởng của giai cấp công nhân định hướng mục tiêu CNXH cho khối liên minh.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 37",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-38",
+    "chapter": 5,
+    "number": 38,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Nội dung nào dưới đây không phải là nội dung chính trị của liên minh giai cấp, tầng lớp trong thời kì quá độ lên chủ nghĩa xã hội ở Việt Nam?",
+    "options": [
+      "Giữ vững vai trò lãnh đạo của Đảng Cộng sản Việt Nam.",
+      "Bảo vệ vững chắc chế độ chính trị.",
+      "Tăng cường các hình thức giao lưu hợp tác liên kết giữa công nghiệp - nông nghiệp – khoa học công nghệ.",
+      "Xây dựng hoàn thiện nền dân chủ xã hội chủ nghĩa."
+    ],
+    "answerIndex": 2,
+    "explanation": "Liên kết công nghiệp - nông nghiệp - KHCN thuộc nội dung kinh tế.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 38",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-39",
+    "chapter": 5,
+    "number": 39,
+    "section": "5.3",
+    "difficulty": "Trung bình",
+    "question": "Nội dung kinh tế xuyên suốt của thời kì quá độ lên chủ nghĩa xã hội ở Việt Nam là:",
+    "options": [
+      "đẩy mạnh công nghiệp hoá, hiện đại hoá đất nước gắn với phát triển kinh tế tri thức theo định hướng xã hội chủ nghĩa.",
+      "xác định đúng tiềm lực kinh tế và nhu cầu kinh tế của các tầng lớp và toàn xã hội.",
+      "chuyển giao và ứng dụng khoa học kĩ thuật và công nghệ hiện đại vào sản xuất.",
+      "xác định đúng cơ cấu kinh tế, phát triển kinh tế thị trường."
+    ],
+    "answerIndex": 0,
+    "explanation": "Đẩy mạnh CNH, HĐH gắn với kinh tế tri thức theo định hướng XHCN là nội dung kinh tế xuyên suốt.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 39",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-40",
+    "chapter": 5,
+    "number": 40,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Nội dung nào dưới đây không phải là nội dung kinh tế của liên minh giai cấp, tầng lớp trong thời kì quá độ lên chủ nghĩa xã hội ở Việt Nam?",
+    "options": [
+      "Xác định đúng tiềm lực kinh tế và nhu cầu kinh tế của các giai cấp, tầng lớp.",
+      "Xác định đúng cơ cấu kinh tế.",
+      "Xây dựng nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân.",
+      "Chuyển giao và ứng dụng khoa học kĩ thuật và công nghệ hiện đại vào sản xuất kinh doanh."
+    ],
+    "answerIndex": 2,
+    "explanation": "Xây dựng Nhà nước pháp quyền XHCN thuộc nội dung chính trị.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 40",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-41",
+    "chapter": 5,
+    "number": 41,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Cần phải giữ vững vai trò lãnh đạo của tổ chức nào dưới đây đối với khối liên minh và toàn xã hội trên lĩnh vực chính trị trong thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta?",
+    "options": [
+      "Nhà nước cộng hoà xã hội chủ nghĩa Việt Nam.",
+      "Đảng Cộng sản Việt Nam.",
+      "Mặt trận Tổ quốc Việt Nam.",
+      "Quốc hội."
+    ],
+    "answerIndex": 1,
+    "explanation": "Đảng Cộng sản Việt Nam là lực lượng lãnh đạo duy nhất đối với Nhà nước và toàn xã hội.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 41",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-42",
+    "chapter": 5,
+    "number": 42,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Nội dung nào dưới đây không phải là nội dung văn hoá - xã hội của liên minh giai cấp, tầng lớp trong thời kì quá độ lên chủ nghĩa xã hội ở Việt Nam?",
+    "options": [
+      "Thực hiện xoá đói giảm nghèo.",
+      "Nâng cao dân trí, thực hiện tốt an sinh xã hội.",
+      "Chống âm mưu diễn biến hoà bình của các thế lực thù địch và phản động.",
+      "Chống các biểu hiện tiêu cực và tệ nạn xã hội."
+    ],
+    "answerIndex": 2,
+    "explanation": "Chống 'diễn biến hòa bình' thuộc nội dung chính trị của liên minh.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 42",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-43",
+    "chapter": 5,
+    "number": 43,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin, nội dung nào dưới đây có vai trò quyết định đối với sự biến đổi cơ cấu xã hội?",
+    "options": [
+      "Sản xuất kinh tế.",
+      "Sự đa dạng tộc người.",
+      "Đời sống văn hoá, tinh thần.",
+      "Tôn giáo, tín ngưỡng."
+    ],
+    "answerIndex": 0,
+    "explanation": "Cơ sở kinh tế / sản xuất kinh tế quyết định sự biến đổi cơ cấu xã hội.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 43",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-44",
+    "chapter": 5,
+    "number": 44,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Nội dung nào dưới đây không phải là mục đích của việc nghiên cứu cơ cấu xã hội - giai cấp?",
+    "options": [
+      "Làm rõ vị trí, vai trò của các giai cấp, tầng lớp trong xã hội.",
+      "Nhận diện xu hướng biến đổi, phát triển của các giai cấp, tầng lớp.",
+      "Chỉ ra xu hướng biến đổi trong quan hệ các dân tộc trên tất cả các lĩnh vực.",
+      "Để xây dựng hệ thống chính sách xã hội phù hợp với từng giai cấp, tầng lớp."
+    ],
+    "answerIndex": 2,
+    "explanation": "C thuộc phạm vi nghiên cứu cơ cấu xã hội - dân tộc (Chương 6).",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 44",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-45",
+    "chapter": 5,
+    "number": 45,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Nội dung nào dưới đây là nội dung chính trị của liên minh giai cấp, tầng lớp trong thời kì quá độ lên chủ nghĩa xã hội ở Việt Nam?",
+    "options": [
+      "Chuyển giao và ứng dụng khoa học công nghệ hiện đại vào quá trình sản xuất.",
+      "Phát triển giáo dục và đào tạo, nâng cao dân trí.",
+      "Đảm bảo các quyền dân chủ, quyền con người của công dân.",
+      "Nâng cao chất lượng sống cho nhân dân, thực hiện tốt an sinh xã hội."
+    ],
+    "answerIndex": 2,
+    "explanation": "Đảm bảo quyền dân chủ, quyền con người và phát huy vai trò MTTQ thuộc nội dung chính trị.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 45",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-46",
+    "chapter": 5,
+    "number": 46,
+    "section": "5.3",
+    "difficulty": "Trung bình",
+    "question": "Nội dung nào dưới đây không phải là phương hướng cơ bản để xây dựng cơ cấu xã hội – giai cấp và tăng cường liên minh giai cấp, tầng lớp trong thời kì quá độ lên chủ nghĩa xã hội ở Việt Nam hiện nay?",
+    "options": [
+      "Đẩy mạnh công nghiệp hoá, hiện đại hoá.",
+      "Xây dựng và thực hiện hệ thống chính sách xã hội.",
+      "Chủ động, tích cực hội nhập kinh tế quốc tế.",
+      "Hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa."
+    ],
+    "answerIndex": 2,
+    "explanation": "Hội nhập kinh tế quốc tế là phương hướng phát triển chung, không phải phương hướng trực tiếp trong nhóm 5 phương hướng xây dựng cơ cấu xã hội - giai cấp của giáo trình.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 46",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-47",
+    "chapter": 5,
+    "number": 47,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Ở Việt Nam, vai trò của lực lượng nào dưới đây ngày càng trở nên quan trọng trong bối cảnh đẩy mạnh công nghiệp hoá, hiện đại hoá gắn với phát triển kinh tế tri thức?",
+    "options": [
+      "Công nhân.",
+      "Nông dân.",
+      "Doanh nhân.",
+      "Trí thức."
+    ],
+    "answerIndex": 3,
+    "explanation": "Nền kinh tế tri thức dựa vào tri thức, sáng tạo và công nghệ của đội ngũ trí thức.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 47",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-48",
+    "chapter": 5,
+    "number": 48,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Nước ta hiện nay có sự phát triển nhanh chóng cả về số lượng và quy mô với vai trò không ngừng tăng lên gắn với nền kinh tế thị trường định hướng xã hội chủ nghĩa của lực lượng:",
+    "options": [
+      "công nhân.",
+      "nông dân.",
+      "doanh nhân.",
+      "trí thức."
+    ],
+    "answerIndex": 2,
+    "explanation": "Đội ngũ doanh nhân phát triển mạnh gắn liền với nền kinh tế thị trường định hướng XHCN.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 48",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-49",
+    "chapter": 5,
+    "number": 49,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Lực lượng nào ở nước ta hiện nay có sự đóng góp tích cực vào việc thực hiện chiến lược phát triển kinh tế – xã hội, giải quyết việc làm cho người lao động và tham gia giải quyết các vấn đề an sinh xã hội, xoá đói, giảm nghèo?",
+    "options": [
+      "Công nhân.",
+      "Nông dân.",
+      "Doanh nhân.",
+      "Trí thức."
+    ],
+    "answerIndex": 2,
+    "explanation": "Đây là vai trò được giáo trình nêu rõ của đội ngũ doanh nhân Việt Nam.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 49",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-50",
+    "chapter": 5,
+    "number": 50,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Giữ vững lập trường chính trị – tư tưởng của giai cấp công nhân, vai trò lãnh đạo của Đảng Cộng sản Việt Nam, kiên định mục tiêu con đường độc lập dân tộc và chủ nghĩa xã hội là nội dung của liên minh giai cấp trên lĩnh vực:",
+    "options": [
+      "chính trị.",
+      "kinh tế.",
+      "văn hoá.",
+      "xã hội."
+    ],
+    "answerIndex": 0,
+    "explanation": "Nội dung chính trị của khối liên minh giai cấp, tầng lớp.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 50",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-51",
+    "chapter": 5,
+    "number": 51,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Thực hiện đẩy mạnh công nghiệp hoá, hiện đại hoá đất nước gắn với phát triển kinh tế tri thức theo định hướng xã hội chủ nghĩa là nội dung của liên minh giai cấp ở Việt Nam trên lĩnh vực:",
+    "options": [
+      "chính trị.",
+      "kinh tế.",
+      "văn hoá.",
+      "xã hội."
+    ],
+    "answerIndex": 1,
+    "explanation": "Nội dung kinh tế của khối liên minh.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 51",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  },
+  {
+    "id": "bk5-52",
+    "chapter": 5,
+    "number": 52,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Thực hiện xoá đói giảm nghèo; thực hiện tốt các chính sách xã hội đối với công nhân, nông dân, trí thức và các tầng lớp nhân dân; chăm sóc sức khoẻ và nâng cao chất lượng sống cho nhân dân; nâng cao dân trí, thực hiện tốt an sinh xã hội là nội dung của liên minh giai cấp ở Việt Nam trên lĩnh vực:",
+    "options": [
+      "chính trị.",
+      "kinh tế.",
+      "văn hoá.",
+      "xã hội."
+    ],
+    "answerIndex": 3,
+    "explanation": "Lưu ý: Trong đáp án đề gốc ĐHBK là D (xã hội) — gắn liền với các chính sách an sinh xã hội và chất lượng sống.",
+    "textbookRef": "Đề Ch.5 ĐHBK • Câu 52",
+    "deckId": "chuong_5_dhbk",
+    "deckLabel": "Chương 5 ĐHBK TP.HCM",
+    "source": "ch5_bk"
+  }
+]

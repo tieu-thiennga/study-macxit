@@ -1,26 +1,22 @@
-import React, { useEffect, useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { AnimatePresence, motion } from 'framer-motion';
 import {
-  Clock,
-  Trophy,
-  Play,
-  Flag,
-  CheckCircle2,
-  XCircle,
+  Check,
   ChevronLeft,
   ChevronRight,
+  Clock,
+  Flag,
+  List,
+  Play,
   RotateCcw,
   Send,
-  BookOpen,
-  FolderOpen,
-  FileText,
-  Landmark,
-  Layers,
-  CornerDownLeft,
-  Sparkles,
+  X,
 } from 'lucide-react';
-import { ChapterNumber, ExamRecord, LAW_DECK_LABELS, LETTERS, LawDeck, Question, SOURCE_META, SUBJECTS, SubjectId } from '../types';
-import { DifficultyBadge, ProgressRing } from './GlassUI';
+import { ChapterNumber, ExamRecord, LETTERS, Question } from '../types';
+import { LoadedSubjectData } from '../lib/questionLoader';
+import { ModalShell } from './GlassUI';
+import { RollingNumber } from './RollingNumber';
+import { SwanMascot } from './SwanMascot';
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -38,147 +34,106 @@ function formatTime(sec: number): string {
 }
 
 export function ExamView({
-  subject,
-  questions,
-  updatedQuestions = [],
+  subjectData,
+  reduceMotion = false,
   autoStartCount,
   onClearAutoStart,
   onFinishExam,
   onOpenTheory,
+  onActiveChange,
 }: {
-  subject: SubjectId;
-  questions: Question[];
-  updatedQuestions?: Question[];
+  subjectData: LoadedSubjectData;
+  reduceMotion?: boolean;
   autoStartCount?: number | null;
   onClearAutoStart?: () => void;
   onFinishExam: (rec: ExamRecord, detailAnswers: Record<string, number>) => void;
   onOpenTheory: (sectionCode: string) => void;
+  onActiveChange?: (isTakingExam: boolean) => void;
 }) {
-  const meta = SUBJECTS[subject];
-  const isLaw = subject === 'pldc';
-  const [phase, setPhase] = useState<'setup' | 'running' | 'practice_update' | 'result'>('setup');
-  const [scope, setScope] = useState<'all' | ChapterNumber>('all');
-  const [count, setCount] = useState<number>(50);
-  const [minutes, setMinutes] = useState<number>(30);
+  const { questions, decks, chapters, chapterTitles, shortName } = subjectData;
 
-  const [folderOpen, setFolderOpen] = useState(true);
+  const [phase, setPhase] = useState<'setup' | 'running' | 'result'>('setup');
+  const [scope, setScope] = useState<'all' | ChapterNumber>('all');
+  const [count, setCount] = useState<number>(Math.min(40, questions.length));
+  const [minutes, setMinutes] = useState<number>(25);
+
   const [examTitle, setExamTitle] = useState('');
   const [examQs, setExamQs] = useState<Question[]>([]);
   const [picks, setPicks] = useState<Record<string, number>>({});
-  const [submittedIds, setSubmittedIds] = useState<Record<string, boolean>>({});
   const [flags, setFlags] = useState<string[]>([]);
   const [idx, setIdx] = useState(0);
   const [timeLeft, setTimeLeft] = useState(0);
   const [startedAt, setStartedAt] = useState(0);
   const [lastRecord, setLastRecord] = useState<ExamRecord | null>(null);
 
-  // Reset to setup whenever switching subject
+  const [showSheet, setShowSheet] = useState(false);
+  const [confirmOpen, setConfirmOpen] = useState(false);
+
+  const touchStartRef = useRef<{ x: number; y: number } | null>(null);
+
+  // Notify parent so mobile bottom nav hides during an active exam
+  useEffect(() => {
+    onActiveChange?.(phase === 'running');
+  }, [phase, onActiveChange]);
+
   useEffect(() => {
     setPhase('setup');
     setScope('all');
-    setFolderOpen(true);
-  }, [subject]);
+    setShowSheet(false);
+    setConfirmOpen(false);
+  }, [subjectData.id]);
 
-  const pdfQs = updatedQuestions.filter((q) => q.source === 'pdf');
-  const docxQs = updatedQuestions.filter((q) => q.source === 'docx');
-  const coreUpdateQs = [...pdfQs, ...docxQs];
-  const olympicQs = updatedQuestions.filter((q) => q.source === 'olympic');
-  const tonghopQs = updatedQuestions.filter((q) => q.source === 'tonghop50');
-  const ch5BkQs = updatedQuestions.filter((q) => q.source === 'ch5_bk');
-
-  const startExam = (useScope = scope, useCount = count, useMinutes = minutes) => {
-    const pool = useScope === 'all' ? questions : questions.filter((q) => q.chapter === useScope);
-    const chosen = shuffle(pool).slice(0, Math.min(useCount, pool.length));
-    const scopeLabel = useScope === 'all' ? `Tổng hợp ${meta.shortName}` : `Chương ${useScope}`;
-    const label = `${scopeLabel} (${chosen.length} câu)`;
-    setExamTitle(label);
-    setExamQs(chosen);
-    setPicks({});
-    setSubmittedIds({});
-    setFlags([]);
-    setIdx(0);
-    setTimeLeft(useMinutes * 60);
-    setStartedAt(Date.now());
-    setPhase('running');
-  };
-
-  const startUpdateDeck = (deckQs: Question[], title: string, mode: 'timed' | 'submit') => {
-    if (deckQs.length === 0) return;
-    const chosen = mode === 'timed' ? shuffle(deckQs) : [...deckQs];
+  const startWithQuestions = (chosen: Question[], title: string, mins: number) => {
+    if (chosen.length === 0) return;
     setExamTitle(title);
     setExamQs(chosen);
     setPicks({});
-    setSubmittedIds({});
     setFlags([]);
     setIdx(0);
-    setTimeLeft(Math.max(10, Math.ceil(chosen.length * 0.6)) * 60);
+    setTimeLeft(mins * 60);
     setStartedAt(Date.now());
-    setPhase(mode === 'timed' ? 'running' : 'practice_update');
+    setShowSheet(false);
+    setConfirmOpen(false);
+    setPhase('running');
+    window.scrollTo({ top: 0 });
+  };
+
+  const startCustomExam = (useScope = scope, useCount = count, useMinutes = minutes) => {
+    const pool = useScope === 'all' ? questions : questions.filter((q) => q.chapter === useScope);
+    const chosen = shuffle(pool).slice(0, Math.min(useCount, pool.length));
+    const label = `${useScope === 'all' ? `Tổng hợp ${shortName}` : `Chương ${useScope}`} (${chosen.length} câu)`;
+    startWithQuestions(chosen, label, useMinutes);
   };
 
   useEffect(() => {
     if (autoStartCount && phase === 'setup') {
-      startExam('all', autoStartCount, Math.round(autoStartCount * 0.6));
+      startCustomExam('all', autoStartCount, Math.max(10, Math.round(autoStartCount * 0.6)));
       onClearAutoStart?.();
     }
   }, [autoStartCount]);
 
-  // Keyboard control: ↑ / ↓ pick option, Enter submit/next, ← / → navigate, 1..N direct pick
-  useEffect(() => {
-    if (phase !== 'running' && phase !== 'practice_update') return;
-    const onKey = (e: KeyboardEvent) => {
-      const q = examQs[idx];
-      if (!q) return;
-      const tag = (e.target as HTMLElement)?.tagName;
-      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
-      const k = e.key.toLowerCase();
-      const maxOpts = q.options.length;
-      const isSubmitted = phase === 'practice_update' && Boolean(submittedIds[q.id]);
-
-      if (k === 'arrowdown') {
-        e.preventDefault();
-        if (!isSubmitted) {
-          (document.activeElement as HTMLElement | null)?.blur();
-          setPicks((prev) => ({ ...prev, [q.id]: prev[q.id] === undefined ? 0 : (prev[q.id] + 1) % maxOpts }));
-        }
-      } else if (k === 'arrowup') {
-        e.preventDefault();
-        if (!isSubmitted) {
-          (document.activeElement as HTMLElement | null)?.blur();
-          setPicks((prev) => ({
-            ...prev,
-            [q.id]: prev[q.id] === undefined ? maxOpts - 1 : (prev[q.id] + maxOpts - 1) % maxOpts,
-          }));
-        }
-      } else if (k === 'enter') {
-        e.preventDefault();
-        if (phase === 'practice_update') {
-          if (!isSubmitted) {
-            if (picks[q.id] !== undefined) {
-              setSubmittedIds((prev) => ({ ...prev, [q.id]: true }));
-            }
-          } else if (idx < examQs.length - 1) {
-            setIdx((i) => i + 1);
-          }
-        } else {
-          setIdx((i) => Math.min(examQs.length - 1, i + 1));
-        }
-      } else if (k === 'arrowright') {
-        e.preventDefault();
-        setIdx((i) => Math.min(examQs.length - 1, i + 1));
-      } else if (k === 'arrowleft') {
-        e.preventDefault();
-        setIdx((i) => Math.max(0, i - 1));
-      } else if (/^[1-4]$/.test(k) && !isSubmitted) {
-        const num = Number(k) - 1;
-        if (num < maxOpts) {
-          setPicks((prev) => ({ ...prev, [q.id]: num }));
-        }
-      }
+  // Countdown timer
+  const finishExamNow = () => {
+    if (examQs.length === 0) return;
+    const correct = examQs.filter((q) => picks[q.id] === q.answerIndex).length;
+    const score10 = Number(((correct / examQs.length) * 10).toFixed(2));
+    const durationSec = Math.max(1, Math.round((Date.now() - startedAt) / 1000));
+    const rec: ExamRecord = {
+      id: `exam_${Date.now()}`,
+      createdAt: new Date().toISOString(),
+      scope: examTitle || `${shortName} (${examQs.length} câu)`,
+      total: examQs.length,
+      correct,
+      score10,
+      durationSec,
     };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [phase, idx, examQs, picks, submittedIds]);
+    setConfirmOpen(false);
+    setShowSheet(false);
+    setLastRecord(rec);
+    setPhase('result');
+    onFinishExam(rec, picks);
+    window.scrollTo({ top: 0 });
+  };
 
   useEffect(() => {
     if (phase !== 'running') return;
@@ -186,7 +141,7 @@ export function ExamView({
       setTimeLeft((prev) => {
         if (prev <= 1) {
           clearInterval(t);
-          handleSubmit();
+          finishExamNow();
           return 0;
         }
         return prev - 1;
@@ -195,772 +150,661 @@ export function ExamView({
     return () => clearInterval(t);
   }, [phase, examQs, picks]);
 
-  const handleSubmit = () => {
-    if (examQs.length === 0) return;
-    const correct = examQs.filter((q) => picks[q.id] === q.answerIndex).length;
-    const score10 = Number(((correct / examQs.length) * 10).toFixed(2));
-    const durationSec = Math.max(1, Math.round((Date.now() - startedAt) / 1000));
-    const rec: ExamRecord = {
-      id: `exam_${Date.now()}`,
-      createdAt: new Date().toISOString(),
-      scope: examTitle || `Tổng hợp (${examQs.length} câu)`,
-      total: examQs.length,
-      correct,
-      score10,
-      durationSec,
+  // Keyboard nav during exam (optional on desktop)
+  useEffect(() => {
+    if (phase !== 'running' || confirmOpen || showSheet) return;
+    const onKey = (e: KeyboardEvent) => {
+      const q = examQs[idx];
+      if (!q) return;
+      const tag = (e.target as HTMLElement)?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      const k = e.key.toLowerCase();
+      const maxOpts = q.options.length;
+      if (k === 'arrowdown') {
+        e.preventDefault();
+        setPicks((p) => ({ ...p, [q.id]: p[q.id] === undefined ? 0 : (p[q.id] + 1) % maxOpts }));
+      } else if (k === 'arrowup') {
+        e.preventDefault();
+        setPicks((p) => ({
+          ...p,
+          [q.id]: p[q.id] === undefined ? maxOpts - 1 : (p[q.id] + maxOpts - 1) % maxOpts,
+        }));
+      } else if (k === 'arrowright') {
+        e.preventDefault();
+        setIdx((i) => Math.min(examQs.length - 1, i + 1));
+      } else if (k === 'arrowleft') {
+        e.preventDefault();
+        setIdx((i) => Math.max(0, i - 1));
+      } else if (/^[1-4]$/.test(k)) {
+        const num = Number(k) - 1;
+        if (num < maxOpts) setPicks((p) => ({ ...p, [q.id]: num }));
+      }
     };
-    setLastRecord(rec);
-    setPhase('result');
-    onFinishExam(rec, picks);
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [phase, idx, examQs, confirmOpen, showSheet]);
+
+  const handleTouchStart = (e: React.TouchEvent) => {
+    if (e.touches.length !== 1) return;
+    touchStartRef.current = { x: e.touches[0].clientX, y: e.touches[0].clientY };
   };
 
-  const canOpenTheory = (sec: string) => /^\d+\.\d+$/.test(sec) || /^L[1-8]$/.test(sec);
+  const handleTouchEnd = (e: React.TouchEvent) => {
+    if (!touchStartRef.current || e.changedTouches.length !== 1) return;
+    const dx = e.changedTouches[0].clientX - touchStartRef.current.x;
+    const dy = e.changedTouches[0].clientY - touchStartRef.current.y;
+    touchStartRef.current = null;
+    if (Math.abs(dx) >= 60 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+      if (dx < 0 && idx < examQs.length - 1) setIdx((i) => i + 1);
+      else if (dx > 0 && idx > 0) setIdx((i) => i - 1);
+    }
+  };
 
+  // Weak-chapter breakdown for result screen
+  const chapterBreakdown = useMemo(() => {
+    if (phase !== 'result') return [];
+    const map = new Map<number, { ch: number; total: number; correct: number }>();
+    for (const q of examQs) {
+      const cur = map.get(q.chapter) || { ch: q.chapter, total: 0, correct: 0 };
+      cur.total += 1;
+      if (picks[q.id] === q.answerIndex) cur.correct += 1;
+      map.set(q.chapter, cur);
+    }
+    return Array.from(map.values())
+      .map((item) => ({ ...item, pct: Math.round((item.correct / item.total) * 100) }))
+      .sort((a, b) => a.pct - b.pct);
+  }, [phase, examQs, picks]);
+
+  const wrongExamQs = useMemo(
+    () => (phase === 'result' ? examQs.filter((q) => picks[q.id] !== q.answerIndex) : []),
+    [phase, examQs, picks]
+  );
+
+  // ================= SETUP SCREEN =================
   if (phase === 'setup') {
-    const updateDecks = isLaw
-      ? (['dm1', 'dm2', 's40'] as LawDeck[]).map((dk, i) => {
-          const dkQs = questions.filter((q) => q.deck === dk);
-          const lbl = LAW_DECK_LABELS[dk];
-          return {
-            id: `law-${dk}`,
-            title: lbl.title,
-            subtitle: lbl.desc,
-            badge: lbl.badge,
-            qs: dkQs,
-            cardCls: i === 0 ? 'ch-card-1' : i === 1 ? 'ch-card-2' : 'ch-card-3',
-            accentCls: i === 0 ? 'text-ch-1' : i === 1 ? 'text-ch-2' : 'text-ch-3',
-            icon: i === 2 ? Layers : FileText,
-          };
-        })
-      : [
-          {
-            id: 'upd-all',
-            title: 'PDF & Văn kiện XIV',
-            subtitle: `${pdfQs.length} câu Đề thi PDF + ${docxQs.length} câu Văn kiện Đại hội XIV`,
-            badge: 'Tổng hợp cũ',
-            qs: coreUpdateQs,
-            cardCls: 'ch-card-6',
-            accentCls: 'text-ch-6',
-            icon: Layers,
-          },
-          {
-            id: 'upd-pdf',
-            title: 'Đề thi PDF',
-            subtitle: `Ch.5: ${pdfQs.filter((q) => q.chapter === 5).length} • Ch.6: ${pdfQs.filter((q) => q.chapter === 6).length} • Ch.7: ${pdfQs.filter((q) => q.chapter === 7).length} (có câu Đúng/Sai)`,
-            badge: 'Nguồn: PDF',
-            qs: pdfQs,
-            cardCls: 'ch-card-5',
-            accentCls: 'text-ch-5',
-            icon: FileText,
-          },
-          {
-            id: 'upd-docx',
-            title: 'Từ Văn kiện Đại hội XIV',
-            subtitle: `Ch.5: ${docxQs.filter((q) => q.chapter === 5).length} • Ch.6: ${docxQs.filter((q) => q.chapter === 6).length} • Ch.7: ${docxQs.filter((q) => q.chapter === 7).length}`,
-            badge: 'Nguồn: Văn kiện',
-            qs: docxQs,
-            cardCls: 'ch-card-7',
-            accentCls: 'text-ch-7',
-            icon: Landmark,
-          },
-          {
-            id: 'upd-olympic',
-            title: 'Olympic Bộ GD&ĐT',
-            subtitle: '215 câu ngân hàng Olympic CNXHKH, khớp 100% bảng đáp án gốc (Ch.1–7).',
-            badge: 'Mới thêm • Olympic',
-            qs: olympicQs,
-            cardCls: 'ch-card-1',
-            accentCls: 'text-ch-1',
-            icon: Trophy,
-          },
-          {
-            id: 'upd-tonghop',
-            title: 'Đề tổng hợp CNXHKH',
-            subtitle: '50 câu trắc nghiệm tổng hợp trọng tâm ôn thi cuối kỳ (đầy đủ 7 chương).',
-            badge: 'Mới thêm • 50 câu',
-            qs: tonghopQs,
-            cardCls: 'ch-card-2',
-            accentCls: 'text-ch-2',
-            icon: FileText,
-          },
-          {
-            id: 'upd-ch5bk',
-            title: 'Chương 5 — ĐHBK TP.HCM',
-            subtitle: '52 câu chuyên sâu Cơ cấu XH-GC & Liên minh giai cấp, tầng lớp (HK223).',
-            badge: 'Mới thêm • Ch.5',
-            qs: ch5BkQs,
-            cardCls: 'ch-card-3',
-            accentCls: 'text-ch-3',
-            icon: Layers,
-          },
-        ];
-
-    const hasFolder = isLaw || updatedQuestions.length > 0;
+    const scopeCount =
+      scope === 'all' ? questions.length : questions.filter((q) => q.chapter === scope).length;
 
     return (
-      <div className="max-w-4xl mx-auto space-y-6 pb-10">
-        {/* DEDICATED FOLDER: CNXHKH Đề thi update OR PLĐC Bộ đề thi mẫu */}
-        {hasFolder && (
-          <motion.section
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="glass-card glass-specular p-5 sm:p-7"
-          >
-            <button
-              type="button"
-              onClick={() => setFolderOpen((v) => !v)}
-              className="w-full flex items-center justify-between gap-3 text-left cursor-pointer"
-            >
-              <div className="flex items-center gap-3.5">
-                <div className={`w-12 h-12 rounded-2xl border divider-soft flex items-center justify-center shrink-0 shadow-sm ${isLaw ? 'surface-indigo' : 'surface-peach'}`}>
-                  <FolderOpen className={`w-6 h-6 ${isLaw ? 'text-ch-1' : 'text-ch-5'}`} />
-                </div>
+      <div className="space-y-5 pb-16">
+        <div className="studio-card p-5 sm:p-6">
+          <h1 className="font-display text-[26px] sm:text-[30px] font-semibold text-primary">
+            Thi thử {shortName}
+          </h1>
+          <p className="text-[15px] text-secondary mt-1">
+            Chọn một bộ đề có sẵn hoặc tự trộn đề theo chương. Trong lúc thi không hiện đáp án.
+          </p>
+
+          {/* Auto-discovered decks */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-5">
+            {decks.map((dk) => (
+              <div
+                key={dk.id}
+                className="rounded-[16px] bg-[var(--bg-subtle)] border border-[var(--rule)] p-4 flex flex-col justify-between gap-3"
+              >
                 <div>
-                  <div className="flex flex-wrap items-center gap-2">
-                    <h2 className="text-xl font-extrabold text-primary">
-                      {isLaw ? 'Bộ đề thi mẫu PLĐC' : 'Đề thi update'}
+                  <div className="flex items-start justify-between gap-2">
+                    <h2 className="text-[16px] font-semibold text-primary leading-snug">
+                      {dk.label}
                     </h2>
-                    <span className={`inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-0.5 rounded-full border ${isLaw ? 'chip-info' : 'chip-warn'}`}>
-                      <Sparkles className="w-3 h-3" />{' '}
-                      {isLaw ? '3 bộ đề gốc' : `${updatedQuestions.length} câu mới`}
+                    <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-[var(--accent-soft)] text-[var(--accent)] shrink-0 tabular-nums">
+                      {dk.count} câu
                     </span>
                   </div>
-                  <p className="text-xs sm:text-sm text-secondary mt-0.5">
-                    {isLaw ? (
-                      <>
-                        Tổng hợp nguyên bản từ tài liệu VnDoc &amp; SinhVienThamDinh: <strong>Đề mẫu 1</strong> (50), <strong>Đề mẫu 2</strong> (50) &amp; <strong>Bộ 40 câu</strong>
-                      </>
-                    ) : (
-                      <>
-                        Gồm <strong>PDF &amp; Văn kiện XIV</strong> ({coreUpdateQs.length}) + <strong>Olympic Bộ GD&amp;ĐT</strong> ({olympicQs.length}) + <strong>Đề tổng hợp</strong> ({tonghopQs.length}) + <strong>Ch.5 ĐHBK</strong> ({ch5BkQs.length})
-                      </>
-                    )}
+                  <p className="text-xs text-muted mt-1">
+                    {dk.chapters.length === 1
+                      ? `Chương ${dk.chapters[0]}`
+                      : `Chương ${dk.chapters.join(', ')}`}
                   </p>
                 </div>
-              </div>
-              <span className="glass-pill rounded-full px-3 py-1.5 text-xs font-bold text-secondary shrink-0">
-                {folderOpen ? 'Thu gọn' : 'Mở thư mục'}
-              </span>
-            </button>
-
-            <AnimatePresence initial={false}>
-              {folderOpen && (
-                <motion.div
-                  initial={{ opacity: 0, height: 0 }}
-                  animate={{ opacity: 1, height: 'auto' }}
-                  exit={{ opacity: 0, height: 0 }}
-                  className="overflow-hidden"
+                <button
+                  type="button"
+                  onClick={() =>
+                    startWithQuestions(
+                      shuffle(dk.questions),
+                      dk.label,
+                      Math.max(10, Math.ceil(dk.count * 0.6))
+                    )
+                  }
+                  className="btn-terracotta px-4 text-[15px] inline-flex items-center justify-center gap-1.5 cursor-pointer"
                 >
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-5 pt-4 border-t divider-soft">
-                    {updateDecks.map((deck) => {
-                      const Icon = deck.icon;
-                      return (
-                        <div
-                          key={deck.id}
-                          className={`rounded-3xl p-4 sm:p-5 border border-white/70 shadow-sm flex flex-col justify-between ${deck.cardCls}`}
-                        >
-                          <div>
-                            <div className="flex items-center justify-between gap-2 mb-3">
-                              <span className={`inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-0.5 rounded-full surface-pearl border divider-soft ${deck.accentCls}`}>
-                                <Icon className="w-3 h-3" />
-                                {deck.badge}
-                              </span>
-                              <span className={`text-sm font-extrabold ${deck.accentCls}`}>
-                                {deck.qs.length} câu
-                              </span>
-                            </div>
-                            <h3 className="text-base font-extrabold text-primary leading-snug">
-                              {deck.title}
-                            </h3>
-                            <p className="text-xs text-secondary mt-1.5 leading-relaxed">
-                              {deck.subtitle}
-                            </p>
-                          </div>
+                  <Play className="w-4 h-4 fill-current" />
+                  Bắt đầu thi
+                </button>
+              </div>
+            ))}
+          </div>
+        </div>
 
-                          <div className="grid grid-cols-1 gap-2 mt-4">
-                            <button
-                              type="button"
-                              onClick={() => startUpdateDeck(deck.qs, `${deck.title} (${deck.qs.length} câu)`, 'submit')}
-                              className="glass-btn-primary rounded-2xl py-2.5 px-3 text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"
-                            >
-                              <Send className="w-3.5 h-3.5" />
-                              Luyện có Submit &amp; giải thích
-                            </button>
-                            <button
-                              type="button"
-                              onClick={() => startUpdateDeck(deck.qs, `Thi ${deck.title} (${deck.qs.length} câu)`, 'timed')}
-                              className="glass-pill rounded-2xl py-2 px-3 text-xs font-bold text-primary flex items-center justify-center gap-1.5 cursor-pointer"
-                            >
-                              <Clock className="w-3.5 h-3.5 text-ch-6" />
-                              Thi tính giờ ({Math.max(10, Math.ceil(deck.qs.length * 0.6))} phút)
-                            </button>
-                          </div>
-                        </div>
-                      );
-                    })}
-                  </div>
-                </motion.div>
-              )}
-            </AnimatePresence>
-          </motion.section>
-        )}
+        {/* Custom Exam Builder */}
+        <div className="studio-card p-5 sm:p-6 space-y-5">
+          <h2 className="font-display text-[22px] font-semibold text-primary">
+            Tự chọn đề trộn ngẫu nhiên
+          </h2>
 
-        {/* Original Timed Mock Exam Generator (521 textbook questions) */}
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.05 }}
-          className="glass-card glass-specular p-6 sm:p-8"
-        >
-          <div className="flex items-center gap-3 mb-5">
-            <div className={`w-12 h-12 rounded-2xl flex items-center justify-center ${isLaw ? 'clay-sphere-indigo' : 'clay-sphere-peach'}`}>
-              <Trophy className={`w-6 h-6 ${isLaw ? 'text-[#2f45a8]' : 'text-[#9a4722]'}`} />
-            </div>
-            <div>
-              <h2 className="text-2xl font-extrabold text-primary">
-                Phòng thi thử tính giờ ({questions.length} câu)
-              </h2>
-              <p className="text-sm text-secondary">
-                {isLaw
-                  ? 'Trộn đề ngẫu nhiên từ toàn bộ 8 chương PLĐC, chấm điểm thang 10'
-                  : 'Trộn đề ngẫu nhiên từ giáo trình Chương 5 – 6 – 7, chấm điểm thang 10'}
-              </p>
+          <div>
+            <label className="text-[15px] font-medium text-secondary block mb-2">Phạm vi</label>
+            <div className="flex flex-wrap gap-2">
+              <button
+                type="button"
+                onClick={() => setScope('all')}
+                className={`min-h-[48px] px-4 rounded-full border text-[15px] font-medium cursor-pointer transition ${
+                  scope === 'all'
+                    ? 'bg-[var(--accent)] border-[var(--accent)] text-white'
+                    : 'bg-[var(--bg-paper-solid)] border-[var(--rule-strong)] text-secondary'
+                }`}
+              >
+                Tất cả ({questions.length})
+              </button>
+              {chapters.map((c) => (
+                <button
+                  key={c}
+                  type="button"
+                  onClick={() => setScope(c)}
+                  className={`min-h-[48px] px-4 rounded-full border text-[15px] font-medium cursor-pointer transition ${
+                    scope === c
+                      ? 'bg-[var(--accent)] border-[var(--accent)] text-white'
+                      : 'bg-[var(--bg-paper-solid)] border-[var(--rule-strong)] text-secondary'
+                  }`}
+                >
+                  Ch.{c}
+                </button>
+              ))}
             </div>
           </div>
 
-          <div className="space-y-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="text-xs font-bold uppercase tracking-wider text-muted block mb-2">1. Phạm vi đề thi</label>
-              <div className={`grid gap-2 ${isLaw ? 'grid-cols-3 sm:grid-cols-5' : 'grid-cols-2 sm:grid-cols-4'}`}>
-                <button
-                  onClick={() => setScope('all')}
-                  className={`rounded-2xl py-2.5 px-3 text-xs sm:text-sm font-semibold cursor-pointer transition ${
-                    scope === 'all' ? 'glass-btn-primary' : 'glass-pill text-secondary hover:text-primary'
-                  }`}
-                >
-                  {isLaw ? 'Tất cả 8 ch.' : 'Tổng hợp 5-6-7'}
-                </button>
-                {meta.chapters.map((s) => (
-                  <button
-                    key={s}
-                    onClick={() => setScope(s)}
-                    className={`rounded-2xl py-2.5 px-3 text-xs sm:text-sm font-semibold cursor-pointer transition ${
-                      scope === s ? 'glass-btn-primary' : 'glass-pill text-secondary hover:text-primary'
-                    }`}
-                  >
-                    Chương {s}
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            <div>
-              <label className="text-xs font-bold uppercase tracking-wider text-muted block mb-2">2. Số lượng câu hỏi</label>
+              <label className="text-[15px] font-medium text-secondary block mb-2">Số câu</label>
               <div className="grid grid-cols-4 gap-2">
                 {[20, 40, 50, 60].map((c) => (
                   <button
                     key={c}
+                    type="button"
                     onClick={() => setCount(c)}
-                    className={`rounded-2xl py-2.5 text-sm font-bold cursor-pointer transition ${
-                      count === c ? 'glass-btn-primary' : 'glass-pill text-secondary hover:text-primary'
+                    className={`min-h-[48px] rounded-[12px] border text-[16px] font-semibold cursor-pointer tabular-nums ${
+                      count === c
+                        ? 'bg-[var(--accent)] border-[var(--accent)] text-white'
+                        : 'bg-[var(--bg-paper-solid)] border-[var(--rule-strong)] text-primary'
                     }`}
                   >
-                    {c} câu
+                    {c}
                   </button>
                 ))}
               </div>
             </div>
 
             <div>
-              <label className="text-xs font-bold uppercase tracking-wider text-muted block mb-2">3. Thời gian làm bài</label>
+              <label className="text-[15px] font-medium text-secondary block mb-2">Thời gian</label>
               <div className="grid grid-cols-3 gap-2">
-                {[15, 30, 45].map((m) => (
+                {[15, 25, 45].map((m) => (
                   <button
                     key={m}
+                    type="button"
                     onClick={() => setMinutes(m)}
-                    className={`rounded-2xl py-2.5 text-sm font-bold cursor-pointer transition ${
-                      minutes === m ? 'glass-btn-primary' : 'glass-pill text-secondary hover:text-primary'
+                    className={`min-h-[48px] rounded-[12px] border text-[16px] font-semibold cursor-pointer tabular-nums ${
+                      minutes === m
+                        ? 'bg-[var(--accent)] border-[var(--accent)] text-white'
+                        : 'bg-[var(--bg-paper-solid)] border-[var(--rule-strong)] text-primary'
                     }`}
                   >
-                    {m} phút
+                    {m}p
                   </button>
                 ))}
               </div>
             </div>
-
-            <button
-              onClick={() => startExam()}
-              className="w-full glass-btn-primary rounded-2xl py-3.5 text-sm font-bold flex items-center justify-center gap-2 cursor-pointer mt-2"
-            >
-              <Play className="w-4 h-4 fill-current" />
-              Bắt đầu làm bài thi ngay
-            </button>
-          </div>
-        </motion.div>
-      </div>
-    );
-  }
-
-  // PRACTICE UPDATE MODE (Submit-before-reveal + ↑/↓ + Enter)
-  if (phase === 'practice_update') {
-    const q = examQs[idx];
-    const picked = picks[q.id];
-    const isSubmitted = Boolean(submittedIds[q.id]);
-    const isCorrect = isSubmitted && picked === q.answerIndex;
-    const submittedCount = Object.keys(submittedIds).length;
-
-    return (
-      <div className="space-y-4 pb-32 lg:pb-8">
-        <div className="glass-card p-3.5 sm:p-4 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex flex-wrap items-center gap-2.5">
-            <button
-              onClick={() => setPhase('setup')}
-              className="glass-pill rounded-full px-3 py-1.5 text-xs font-bold text-primary flex items-center gap-1 cursor-pointer"
-            >
-              <ChevronLeft className="w-3.5 h-3.5" /> {isLaw ? 'Bộ đề thi mẫu' : 'Thư mục Đề thi update'}
-            </button>
-            <span className="text-xs sm:text-sm font-bold text-primary">{examTitle}</span>
-          </div>
-          <div className="flex items-center gap-2">
-            <span className="text-xs text-secondary">
-              Đã chấm: <strong className="text-primary">{submittedCount}/{examQs.length}</strong>
-            </span>
-            <button
-              onClick={handleSubmit}
-              className="glass-btn-primary rounded-full px-4 py-1.5 text-xs font-bold cursor-pointer"
-            >
-              Tổng kết điểm
-            </button>
-          </div>
-        </div>
-
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
-          <div className="lg:col-span-8 glass-card glass-specular p-5 sm:p-7">
-            <div className="flex flex-wrap items-center gap-2 mb-4">
-              <span className={`text-xs font-bold px-3 py-1 rounded-full border chip-info text-ch-${q.chapter}`}>
-                Câu {idx + 1} / {examQs.length} • Ch.{q.chapter}
-              </span>
-              {q.deck ? (
-                <span className="text-xs font-bold px-2.5 py-1 rounded-full border chip-ok">
-                  {LAW_DECK_LABELS[q.deck].short}
-                </span>
-              ) : q.source ? (
-                <span className={`text-xs font-bold px-2.5 py-1 rounded-full border ${SOURCE_META[q.source].chipCls}`}>
-                  {SOURCE_META[q.source].label}
-                </span>
-              ) : null}
-              <DifficultyBadge difficulty={q.difficulty} />
-            </div>
-
-            <h3 className="text-base sm:text-lg font-bold text-primary leading-relaxed mb-5">
-              {q.question}
-            </h3>
-
-            <div className="space-y-2.5">
-              {q.options.map((opt, oi) => {
-                const isRight = q.answerIndex === oi;
-                const isSel = picked === oi;
-                let cls = 'glass-pill text-primary border border-transparent hover:border-[#d9a399]/60';
-                let badgeCls = 'surface-pearl text-primary border border-white/60';
-
-                if (isSubmitted) {
-                  if (isRight) {
-                    cls = 'chip-ok border-2 shadow-sm';
-                    badgeCls = 'bg-[#2f947e] text-white border-transparent';
-                  } else if (isSel && !isRight) {
-                    cls = 'chip-err border-2';
-                    badgeCls = 'bg-[#c94b6b] text-white border-transparent';
-                  } else {
-                    cls = 'bg-white/30 border border-white/25 text-secondary opacity-70';
-                  }
-                } else if (isSel) {
-                  cls = 'option-selected text-primary';
-                  badgeCls = 'option-selected-badge';
-                }
-
-                return (
-                  <button
-                    key={oi}
-                    type="button"
-                    disabled={isSubmitted}
-                    onClick={() => setPicks((prev) => ({ ...prev, [q.id]: oi }))}
-                    className={`w-full text-left rounded-2xl p-3.5 sm:p-4 flex items-start gap-3 transition-all ${
-                      isSubmitted ? 'cursor-default' : 'cursor-pointer'
-                    } ${cls}`}
-                  >
-                    <span className={`w-7 h-7 rounded-xl border text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5 ${badgeCls}`}>
-                      {LETTERS[oi]}
-                    </span>
-                    <span className="text-sm sm:text-[15px] leading-relaxed flex-1 font-medium">{opt}</span>
-                    {!isSubmitted && isSel && (
-                      <span className="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold chip-warn border shrink-0 mt-0.5">
-                        Đã chọn
-                      </span>
-                    )}
-                    {isSubmitted && isRight && <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />}
-                    {isSubmitted && isSel && !isRight && <XCircle className="w-5 h-5 text-rose-400 shrink-0 mt-0.5" />}
-                  </button>
-                );
-              })}
-            </div>
-
-            <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
-              {!isSubmitted ? (
-                <div className="flex flex-wrap items-center gap-3 w-full">
-                  <button
-                    type="button"
-                    disabled={picked === undefined}
-                    onClick={() => setSubmittedIds((prev) => ({ ...prev, [q.id]: true }))}
-                    className="glass-btn-primary rounded-2xl px-6 py-3 text-sm font-bold flex items-center justify-center gap-2 cursor-pointer flex-1 sm:flex-none"
-                  >
-                    <Send className="w-4 h-4" />
-                    Xác nhận đáp án (Submit)
-                    <span className="hidden sm:inline-flex items-center gap-0.5 text-[11px] opacity-85 ml-1 px-1.5 py-0.5 rounded-md bg-white/20">
-                      <CornerDownLeft className="w-3 h-3" /> Enter
-                    </span>
-                  </button>
-                  <span className="text-xs text-muted">
-                    {picked === undefined
-                      ? 'Dùng ↑ / ↓ hoặc nhấp chuột để chọn đáp án'
-                      : `Đang chọn ${LETTERS[picked]} — nhấn Enter hoặc Submit để chấm`}
-                  </span>
-                </div>
-              ) : (
-                <div className="flex flex-wrap items-center justify-between gap-2.5 w-full">
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setSubmittedIds((prev) => {
-                        const n = { ...prev };
-                        delete n[q.id];
-                        return n;
-                      });
-                      setPicks((prev) => {
-                        const n = { ...prev };
-                        delete n[q.id];
-                        return n;
-                      });
-                    }}
-                    className="glass-pill rounded-2xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-secondary hover:text-primary flex items-center gap-1.5 cursor-pointer"
-                  >
-                    <RotateCcw className="w-3.5 h-3.5" /> Làm lại câu này
-                  </button>
-                  <button
-                    type="button"
-                    disabled={idx >= examQs.length - 1}
-                    onClick={() => setIdx((i) => Math.min(examQs.length - 1, i + 1))}
-                    className="glass-btn-primary rounded-2xl px-6 py-3 text-sm font-bold flex items-center gap-2 cursor-pointer"
-                  >
-                    Câu tiếp theo <ChevronRight className="w-4 h-4" />
-                    <span className="hidden sm:inline-flex items-center gap-0.5 text-[11px] opacity-85 px-1.5 py-0.5 rounded-md bg-white/20">
-                      <CornerDownLeft className="w-3 h-3" /> Enter
-                    </span>
-                  </button>
-                </div>
-              )}
-            </div>
-
-            <AnimatePresence>
-              {isSubmitted && (
-                <motion.div
-                  initial={{ opacity: 0, height: 0 }}
-                  animate={{ opacity: 1, height: 'auto' }}
-                  exit={{ opacity: 0, height: 0 }}
-                  className="overflow-hidden"
-                >
-                  <div className={`mt-5 rounded-2xl p-4 border ${isCorrect ? 'chip-ok' : 'chip-err'}`}>
-                    <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
-                      <span className="text-xs font-extrabold uppercase tracking-wider">
-                        {isCorrect
-                          ? `Chính xác! Đáp án đúng: ${LETTERS[q.answerIndex]}`
-                          : `Chưa chính xác • Đáp án đúng là ${LETTERS[q.answerIndex]}`}
-                      </span>
-                      <span className="text-[11px] font-bold">{q.textbookRef}</span>
-                    </div>
-                    <p className="text-sm text-primary leading-relaxed">{q.explanation}</p>
-                  </div>
-                </motion.div>
-              )}
-            </AnimatePresence>
-
-            <div className="hidden sm:flex items-center justify-between mt-6 pt-4 border-t divider-soft">
-              <button
-                onClick={() => setIdx((i) => Math.max(0, i - 1))}
-                disabled={idx === 0}
-                className="glass-pill rounded-2xl px-4 py-2 text-xs font-semibold text-primary flex items-center gap-1 disabled:opacity-40 cursor-pointer"
-              >
-                <ChevronLeft className="w-4 h-4" /> Trước
-              </button>
-              <span className="text-[11px] text-muted">
-                <kbd className="px-1.5 py-0.5 rounded bg-white/40 border divider-soft font-semibold text-primary">↑/↓</kbd> chọn •{' '}
-                <kbd className="px-1.5 py-0.5 rounded bg-white/40 border divider-soft font-semibold text-primary">Enter</kbd> xác nhận / tiếp •{' '}
-                <kbd className="px-1.5 py-0.5 rounded bg-white/40 border divider-soft font-semibold text-primary">←/→</kbd> đổi câu
-              </span>
-              <button
-                onClick={() => setIdx((i) => Math.min(examQs.length - 1, i + 1))}
-                disabled={idx === examQs.length - 1}
-                className="glass-pill rounded-2xl px-4 py-2 text-xs font-semibold text-primary flex items-center gap-1 disabled:opacity-40 cursor-pointer"
-              >
-                Tiếp <ChevronRight className="w-4 h-4" />
-              </button>
-            </div>
           </div>
 
-          <aside className="lg:col-span-4 glass-card p-4">
-            <h4 className="text-sm font-bold text-primary mb-3">Danh sách câu ({submittedCount}/{examQs.length})</h4>
-            <div className="grid grid-cols-6 gap-1.5">
-              {examQs.map((eq, i) => {
-                const sub = Boolean(submittedIds[eq.id]);
-                const ok = sub && picks[eq.id] === eq.answerIndex;
-                let cls = 'surface-pearl border divider-soft text-secondary';
-                if (sub && ok) cls = 'chip-ok border';
-                else if (sub && !ok) cls = 'chip-err border';
-                else if (picks[eq.id] !== undefined) cls = 'chip-warn border';
-                if (i === idx) cls += ' ring-2 ring-active-q text-primary font-extrabold';
-                return (
-                  <button
-                    key={eq.id}
-                    onClick={() => setIdx(i)}
-                    className={`h-9 rounded-xl text-xs font-bold cursor-pointer ${cls}`}
-                    title={`Ch.${eq.chapter}`}
-                  >
-                    {i + 1}
-                  </button>
-                );
-              })}
-            </div>
-          </aside>
+          <button
+            type="button"
+            onClick={() => startCustomExam()}
+            className="btn-charcoal w-full sm:w-auto px-7 text-[16px] inline-flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <Play className="w-4 h-4 fill-current" />
+            Bắt đầu ({Math.min(count, scopeCount)} câu · {minutes} phút)
+          </button>
         </div>
       </div>
     );
   }
 
+  // ================= RUNNING EXAM SCREEN =================
   if (phase === 'running') {
     const q = examQs[idx];
     const answeredCount = Object.keys(picks).length;
+    const unansweredCount = examQs.length - answeredCount;
     const isFlagged = flags.includes(q.id);
     const lowTime = timeLeft <= 120;
 
     return (
-      <div className="space-y-4 pb-32 lg:pb-8">
-        <div className="glass-card p-3.5 sm:p-4 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex flex-wrap items-center gap-3">
-            <div
-              className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full font-extrabold text-sm border ${
-                lowTime ? 'chip-err animate-pulse' : 'chip-info'
-              }`}
-            >
-              <Clock className="w-4 h-4" />
-              {formatTime(timeLeft)}
-            </div>
-            <span className="text-xs sm:text-sm text-secondary">
-              Đã chọn: <strong className="text-primary">{answeredCount}/{examQs.length}</strong>
-            </span>
+      <div className="max-w-[720px] mx-auto pt-1 pb-[136px] md:pb-12">
+        {/* Compact Timer + Sheet Trigger Header */}
+        <div className="studio-card px-4 py-3 flex items-center justify-between gap-2 mb-4">
+          <div
+            className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[16px] font-bold tabular-nums border ${
+              lowTime
+                ? 'bg-[var(--err-bg)] border-[var(--err)] text-[var(--err-text)]'
+                : 'bg-[var(--accent-soft)] border-transparent text-[var(--accent)]'
+            }`}
+          >
+            <Clock className="w-4 h-4" />
+            {formatTime(timeLeft)}
           </div>
 
+          <span className="text-[15px] text-secondary tabular-nums">
+            <strong className="text-primary">{answeredCount}</strong>/{examQs.length}
+          </span>
+
           <button
-            onClick={handleSubmit}
-            className="glass-btn-primary rounded-full px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-1.5 cursor-pointer"
+            type="button"
+            onClick={() => setShowSheet(true)}
+            aria-label="Mở bảng số câu"
+            className="min-h-[48px] px-3 rounded-[12px] bg-[var(--bg-subtle)] border border-[var(--rule-strong)] text-[15px] font-medium text-primary inline-flex items-center gap-1.5 cursor-pointer"
           >
-            <Send className="w-3.5 h-3.5" />
-            Nộp bài &amp; chấm điểm
+            <List className="w-5 h-5" />
+            <span className="hidden sm:inline">Bảng câu</span>
           </button>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
-          <div className="lg:col-span-8 glass-card glass-specular p-5 sm:p-7">
-            <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
-              <div className="flex flex-wrap items-center gap-2">
-                <span className={`text-xs font-bold px-2.5 py-1 rounded-full border border-white/20 bg-white/10 text-ch-${q.chapter}`}>
-                  Câu {idx + 1} / {examQs.length}
-                </span>
-                {q.source && (
-                  <span className={`text-[11px] font-bold px-2.5 py-0.5 rounded-full border ${SOURCE_META[q.source].chipCls}`}>
-                    {SOURCE_META[q.source].short}
-                  </span>
-                )}
-                <DifficultyBadge difficulty={q.difficulty} />
-              </div>
-              <button
-                onClick={() =>
-                  setFlags((prev) =>
-                    prev.includes(q.id) ? prev.filter((x) => x !== q.id) : [...prev, q.id]
-                  )
-                }
-                className={`glass-pill rounded-full px-3 py-1.5 text-xs font-semibold flex items-center gap-1.5 cursor-pointer ${
-                  isFlagged ? 'chip-warn border' : 'text-secondary'
-                }`}
-              >
-                <Flag className="w-3.5 h-3.5" />
-                {isFlagged ? 'Đã gắn cờ' : 'Xem lại sau'}
-              </button>
-            </div>
+        {/* Question Card (NO answers revealed during exam!) */}
+        <motion.article
+          key={q.id}
+          initial={reduceMotion ? false : { opacity: 0.4, x: 10 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: reduceMotion ? 0 : 0.18 }}
+          onTouchStart={handleTouchStart}
+          onTouchEnd={handleTouchEnd}
+          className="studio-card p-5 sm:p-7"
+        >
+          <div className="flex items-center justify-between gap-2 pb-4 border-b border-[var(--rule)]">
+            <span className="text-[15px] font-semibold text-primary tabular-nums">
+              Câu {idx + 1} / {examQs.length} · Ch.{q.chapter}
+            </span>
+            <button
+              type="button"
+              onClick={() =>
+                setFlags((prev) =>
+                  prev.includes(q.id) ? prev.filter((x) => x !== q.id) : [...prev, q.id]
+                )
+              }
+              className={`min-h-[44px] px-3 rounded-[10px] border text-[15px] inline-flex items-center gap-1.5 cursor-pointer ${
+                isFlagged
+                  ? 'bg-[var(--beak-soft)] border-[var(--beak)] text-[var(--beak-text)] font-semibold'
+                  : 'bg-transparent border-[var(--rule-strong)] text-secondary'
+              }`}
+            >
+              <Flag
+                className="w-4 h-4"
+                fill={isFlagged ? 'var(--beak)' : 'none'}
+                color={isFlagged ? 'var(--beak)' : 'currentColor'}
+              />
+              {isFlagged ? 'Đã đánh dấu' : 'Đánh dấu'}
+            </button>
+          </div>
 
-            <h3 className="text-base sm:text-lg font-bold text-primary leading-relaxed mb-5">
-              {q.question}
-            </h3>
+          <h2 className="text-[18px] sm:text-[19px] font-medium text-primary leading-[1.65] mt-5 mb-5">
+            {q.question}
+          </h2>
 
-            <div className="space-y-2.5">
-              {q.options.map((opt, oi) => {
-                const picked = picks[q.id] === oi;
-                return (
-                  <button
-                    key={oi}
-                    onClick={() => setPicks((prev) => ({ ...prev, [q.id]: oi }))}
-                    className={`w-full text-left rounded-2xl p-3.5 sm:p-4 flex items-start gap-3 transition cursor-pointer ${
-                      picked
-                        ? 'option-selected text-primary'
-                        : 'glass-pill text-primary hover:border-[#d9a399]/60'
+          <div className="space-y-3" role="radiogroup">
+            {q.options.map((opt, oi) => {
+              const picked = picks[q.id] === oi;
+              return (
+                <button
+                  key={oi}
+                  type="button"
+                  role="radio"
+                  aria-checked={picked}
+                  onClick={() => setPicks((prev) => ({ ...prev, [q.id]: oi }))}
+                  className={`w-full px-4 py-3.5 text-left flex items-start gap-3.5 cursor-pointer ${
+                    picked ? 'option-tile-selected' : 'option-tile'
+                  }`}
+                >
+                  <span
+                    className={`w-8 h-8 rounded-[9px] border text-[15px] font-semibold flex items-center justify-center shrink-0 mt-0.5 ${
+                      picked ? 'option-key-selected' : 'option-key'
                     }`}
                   >
-                    <span
-                      className={`w-7 h-7 rounded-xl border text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5 ${
-                        picked
-                          ? 'option-selected-badge'
-                          : 'surface-pearl text-primary border-white/60'
-                      }`}
-                    >
-                      {LETTERS[oi]}
-                    </span>
-                    <span className="text-sm sm:text-[15px] leading-relaxed font-medium">{opt}</span>
-                  </button>
-                );
-              })}
-            </div>
+                    {LETTERS[oi]}
+                  </span>
+                  <span className="text-[16px] leading-[1.58] flex-1">{opt}</span>
+                </button>
+              );
+            })}
+          </div>
 
-            <div className="flex items-center justify-between mt-6 pt-4 border-t divider-soft">
+          {/* Desktop action row */}
+          <div className="hidden md:flex items-center justify-between gap-3 mt-6 pt-5 border-t border-[var(--rule)]">
+            <button
+              type="button"
+              onClick={() => setConfirmOpen(true)}
+              className="btn-terracotta px-6 text-[16px] inline-flex items-center gap-2 cursor-pointer"
+            >
+              <Send className="w-4 h-4" />
+              Nộp bài
+            </button>
+            <div className="flex items-center gap-2">
               <button
+                type="button"
                 onClick={() => setIdx((i) => Math.max(0, i - 1))}
                 disabled={idx === 0}
-                className="glass-pill rounded-2xl px-4 py-2 text-sm font-semibold text-primary flex items-center gap-1 disabled:opacity-40 cursor-pointer"
+                className="btn-cream px-4 text-[16px] inline-flex items-center gap-1 cursor-pointer"
               >
                 <ChevronLeft className="w-4 h-4" /> Trước
               </button>
               <button
+                type="button"
                 onClick={() => setIdx((i) => Math.min(examQs.length - 1, i + 1))}
                 disabled={idx === examQs.length - 1}
-                className="glass-btn-primary rounded-2xl px-4 py-2 text-sm font-semibold flex items-center gap-1 disabled:opacity-40 cursor-pointer"
+                className="btn-charcoal px-5 text-[16px] inline-flex items-center gap-1 cursor-pointer"
               >
                 Tiếp <ChevronRight className="w-4 h-4" />
               </button>
             </div>
           </div>
+        </motion.article>
 
-          <aside className="lg:col-span-4 glass-card p-4">
-            <h4 className="text-sm font-bold text-primary mb-3">Phiếu trả lời ({answeredCount}/{examQs.length})</h4>
-            <div className="grid grid-cols-6 gap-1.5">
-              {examQs.map((eq, i) => {
-                const picked = picks[eq.id] !== undefined;
-                const fl = flags.includes(eq.id);
-                let cls = 'surface-pearl border divider-soft text-secondary';
-                if (picked) cls = 'chip-info border';
-                if (i === idx) cls += ' ring-2 ring-[#c87492] text-primary font-extrabold';
-                return (
-                  <button
-                    key={eq.id}
-                    onClick={() => setIdx(i)}
-                    className={`relative h-9 rounded-xl border text-xs font-bold cursor-pointer ${cls}`}
-                  >
-                    {i + 1}
-                    {fl && <span className="absolute -top-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-[#e0936d]" />}
-                  </button>
-                );
-              })}
-            </div>
-          </aside>
+        {/* Mobile Fixed Bottom Thumb Action Bar */}
+        <div
+          className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-[var(--bg-paper-solid)] border-t border-[var(--rule-strong)] px-3 pt-2.5 pb-safe"
+          style={{ boxShadow: '0 -6px 20px rgba(84, 58, 44, 0.08)' }}
+        >
+          <div className="flex items-center gap-2 max-w-[720px] mx-auto">
+            <button
+              type="button"
+              onClick={() => setIdx((i) => Math.max(0, i - 1))}
+              disabled={idx === 0}
+              aria-label="Câu trước"
+              className="btn-cream min-w-[48px] px-3 inline-flex items-center justify-center shrink-0 cursor-pointer"
+            >
+              <ChevronLeft className="w-5 h-5" />
+            </button>
+            <button
+              type="button"
+              onClick={() => setConfirmOpen(true)}
+              className="btn-terracotta flex-1 text-[16px] inline-flex items-center justify-center gap-1.5 cursor-pointer"
+            >
+              <Send className="w-4 h-4" />
+              Nộp bài
+            </button>
+            <button
+              type="button"
+              onClick={() => setIdx((i) => Math.min(examQs.length - 1, i + 1))}
+              disabled={idx === examQs.length - 1}
+              aria-label="Câu tiếp"
+              className="btn-charcoal min-w-[48px] px-3 inline-flex items-center justify-center shrink-0 cursor-pointer"
+            >
+              <ChevronRight className="w-5 h-5" />
+            </button>
+          </div>
         </div>
+
+        {/* Bottom Sheet Question Number Grid */}
+        <AnimatePresence>
+          {showSheet && (
+            <motion.div
+              className="fixed inset-0 z-50 flex items-end justify-center"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+            >
+              <div className="absolute inset-0 bg-[#1F1916]/45" onClick={() => setShowSheet(false)} />
+              <motion.div
+                initial={{ y: '100%' }}
+                animate={{ y: 0 }}
+                exit={{ y: '100%' }}
+                transition={{ type: 'spring', damping: 28, stiffness: 300 }}
+                className="relative z-10 w-full max-w-[720px] max-h-[76vh] bg-[var(--bg-paper-solid)] rounded-t-[24px] border-t border-[var(--rule)] p-5 pb-safe flex flex-col"
+              >
+                <div className="w-10 h-1 rounded-full bg-[var(--rule-strong)] mx-auto mb-3 shrink-0" />
+                <div className="flex items-center justify-between mb-3 shrink-0">
+                  <h3 className="font-display text-xl font-semibold text-primary">
+                    Phiếu trả lời ({answeredCount}/{examQs.length})
+                  </h3>
+                  <button
+                    type="button"
+                    onClick={() => setShowSheet(false)}
+                    aria-label="Đóng bảng câu"
+                    className="min-w-[48px] min-h-[48px] flex items-center justify-center text-secondary cursor-pointer"
+                  >
+                    <X className="w-5 h-5" />
+                  </button>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-4 text-xs text-muted mb-3 shrink-0">
+                  <span className="inline-flex items-center gap-1.5">
+                    <i className="w-2.5 h-2.5 rounded-full bg-[var(--accent)]" /> Đã làm ({answeredCount})
+                  </span>
+                  <span className="inline-flex items-center gap-1.5">
+                    <i className="w-2.5 h-2.5 rounded-full bg-[var(--rule-strong)]" /> Chưa làm ({unansweredCount})
+                  </span>
+                  <span className="inline-flex items-center gap-1.5">
+                    <i className="w-2.5 h-2.5 rounded-full bg-[var(--beak)]" /> Đánh dấu ({flags.length})
+                  </span>
+                </div>
+
+                <div className="grid grid-cols-5 sm:grid-cols-8 gap-2 overflow-y-auto pr-1 pb-3">
+                  {examQs.map((eq, i) => {
+                    const done = picks[eq.id] !== undefined;
+                    const fl = flags.includes(eq.id);
+                    return (
+                      <button
+                        key={eq.id}
+                        type="button"
+                        onClick={() => {
+                          setIdx(i);
+                          setShowSheet(false);
+                        }}
+                        className={`relative min-h-[48px] rounded-[10px] border text-[16px] font-semibold tabular-nums cursor-pointer ${
+                          done
+                            ? 'bg-[var(--accent-soft)] border-[var(--accent)] text-[var(--accent)]'
+                            : 'bg-[var(--bg-subtle)] border-[var(--rule)] text-primary'
+                        } ${i === idx ? 'ring-2 ring-[var(--charcoal)]' : ''}`}
+                      >
+                        {i + 1}
+                        {fl && (
+                          <span
+                            className="absolute top-1 right-1 w-2 h-2 rounded-full"
+                            style={{ backgroundColor: 'var(--beak)' }}
+                          />
+                        )}
+                      </button>
+                    );
+                  })}
+                </div>
+              </motion.div>
+            </motion.div>
+          )}
+        </AnimatePresence>
+
+        {/* Confirm Submit Modal */}
+        <ModalShell open={confirmOpen} onClose={() => setConfirmOpen(false)} maxWidth="max-w-sm">
+          <div className="flex flex-col items-center text-center">
+            <SwanMascot mood="idle" size={64} />
+            <h3 className="font-display text-2xl font-semibold text-primary mt-2">
+              Xác nhận nộp bài?
+            </h3>
+            <p className="text-[16px] text-secondary mt-2 leading-relaxed">
+              {unansweredCount > 0 ? (
+                <>
+                  Bạn còn <strong className="text-[var(--accent)]">{unansweredCount} câu</strong> chưa chọn đáp án. Bạn vẫn muốn nộp ngay?
+                </>
+              ) : (
+                'Bạn đã hoàn thành toàn bộ câu hỏi trong đề. Sẵn sàng xem kết quả nhé!'
+              )}
+            </p>
+            <div className="grid grid-cols-1 gap-2.5 w-full mt-5">
+              <button
+                type="button"
+                onClick={finishExamNow}
+                className="btn-terracotta w-full text-[16px] cursor-pointer"
+              >
+                Nộp bài ngay
+              </button>
+              <button
+                type="button"
+                onClick={() => setConfirmOpen(false)}
+                className="btn-cream w-full text-[16px] cursor-pointer"
+              >
+                Quay lại kiểm tra
+              </button>
+            </div>
+          </div>
+        </ModalShell>
       </div>
     );
   }
 
-  // Result view
+  // ================= RESULT SCREEN =================
   const rec = lastRecord!;
-  const pct = (rec.correct / rec.total) * 100;
   return (
-    <div className="space-y-5 pb-10">
-      <div className="glass-card glass-specular p-6 sm:p-8 flex flex-col md:flex-row items-center gap-6 justify-between">
-        <div className="flex flex-col sm:flex-row items-center gap-5 text-center sm:text-left">
-          <ProgressRing
-            percent={pct}
-            size={112}
-            stroke={10}
-            color={rec.score10 >= 8 ? '#4ea398' : rec.score10 >= 5 ? '#c87492' : '#d06c88'}
-            label={`${rec.score10.toFixed(1)}`}
-            sublabel="điểm / 10"
-          />
+    <div className="max-w-[760px] mx-auto space-y-5 pb-16">
+      <div className="studio-hero-terracotta p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div className="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+          <div className="w-20 h-20 rounded-full bg-white/95 flex items-center justify-center shrink-0">
+            <SwanMascot mood={rec.score10 >= 5 ? 'happy' : 'encourage'} size={62} />
+          </div>
           <div>
-            <span className="text-xs font-bold uppercase tracking-wider text-ch-6">Kết quả bài thi</span>
-            <h2 className="text-2xl font-extrabold text-primary mt-0.5">
-              {rec.score10 >= 9
-                ? 'Xuất sắc! Phong độ thủ khoa 🏆'
-                : rec.score10 >= 7.5
-                ? 'Rất tốt! Cố thêm chút nữa lên 9+'
-                : rec.score10 >= 5
-                ? 'Đạt yêu cầu! Ôn lại các câu sai bên dưới'
-                : 'Cần củng cố thêm kiến thức nhé!'}
-            </h2>
-            <p className="text-sm text-secondary mt-1">
-              {rec.scope} • Đúng <strong className="text-emerald-400">{rec.correct}/{rec.total}</strong> câu • Thời gian:{' '}
-              <strong className="text-primary">{formatTime(rec.durationSec)}</strong>
+            <h1 className="font-display text-[28px] sm:text-[32px] font-semibold text-white leading-tight">
+              {rec.score10 >= 8.5
+                ? 'Làm bài rất tốt!'
+                : rec.score10 >= 6.5
+                ? 'Kết quả khá ổn rồi'
+                : 'Cố thêm chút nữa nhé'}
+            </h1>
+            <p className="text-[15px] text-white/90 mt-1 tabular-nums">
+              {rec.scope} · Đúng {rec.correct}/{rec.total} câu · {formatTime(rec.durationSec)}
             </p>
           </div>
         </div>
+        <div className="text-center shrink-0">
+          <div className="text-[44px] font-bold leading-none text-white">
+            <RollingNumber value={Math.round(rec.score10 * 10) / 10} reduceMotion={reduceMotion} />
+          </div>
+          <div className="text-xs text-white/80 mt-1">điểm / 10</div>
+        </div>
+      </div>
+
+      {/* Action buttons */}
+      <div className="flex flex-wrap gap-2.5">
+        {wrongExamQs.length > 0 && (
+          <button
+            type="button"
+            onClick={() =>
+              startWithQuestions(
+                shuffle(wrongExamQs),
+                `Làm lại câu sai (${wrongExamQs.length} câu)`,
+                Math.max(5, Math.ceil(wrongExamQs.length * 0.6))
+              )
+            }
+            className="btn-terracotta px-6 text-[16px] inline-flex items-center justify-center gap-2 cursor-pointer flex-1 sm:flex-none"
+          >
+            <RotateCcw className="w-4 h-4" />
+            Làm lại câu sai ({wrongExamQs.length})
+          </button>
+        )}
         <button
+          type="button"
           onClick={() => setPhase('setup')}
-          className="glass-btn-primary rounded-2xl px-5 py-3 text-sm font-bold flex items-center gap-2 cursor-pointer shrink-0"
+          className="btn-cream px-6 text-[16px] cursor-pointer flex-1 sm:flex-none"
         >
-          <RotateCcw className="w-4 h-4" />
-          Quay lại phòng thi
+          Chọn đề khác
         </button>
       </div>
 
-      <div className="space-y-3">
-        <h3 className="text-base font-extrabold text-primary px-1">Xem lại chi tiết bài làm</h3>
+      {/* Weak chapters breakdown */}
+      <section className="studio-card p-5 sm:p-6">
+        <h2 className="font-display text-[22px] font-semibold text-primary mb-4">
+          Phân tích theo chương (ưu tiên ôn từ trên xuống)
+        </h2>
+        <div className="space-y-3.5">
+          {chapterBreakdown.map((item) => (
+            <div key={item.ch}>
+              <div className="flex items-baseline justify-between gap-2 text-[15px] mb-1.5">
+                <span className="font-medium text-primary truncate">
+                  Chương {item.ch}
+                  {chapterTitles[item.ch] ? ` — ${chapterTitles[item.ch]}` : ''}
+                </span>
+                <span
+                  className="font-semibold shrink-0 tabular-nums"
+                  style={{
+                    color: item.pct >= 80 ? 'var(--ok)' : item.pct >= 50 ? 'var(--beak-text)' : 'var(--err)',
+                  }}
+                >
+                  {item.correct}/{item.total} ({item.pct}%)
+                </span>
+              </div>
+              <div className="h-2.5 rounded-full bg-[var(--bg-subtle)] overflow-hidden">
+                <div
+                  className="h-full rounded-full transition-all duration-500"
+                  style={{
+                    width: `${item.pct}%`,
+                    backgroundColor:
+                      item.pct >= 80 ? 'var(--ok)' : item.pct >= 50 ? 'var(--beak)' : 'var(--err)',
+                  }}
+                />
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Detailed answer review */}
+      <section className="space-y-3">
+        <h2 className="font-display text-[22px] font-semibold text-primary px-1">
+          Xem lại chi tiết
+        </h2>
         {examQs.map((q, i) => {
           const picked = picks[q.id];
-          const isCorrect = picked === q.answerIndex;
+          const isOk = picked === q.answerIndex;
           return (
-            <div key={q.id} className="glass-card p-4 sm:p-5">
+            <article key={q.id} className="studio-card p-5">
               <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
-                <div className="flex flex-wrap items-center gap-2">
-                  {isCorrect ? (
-                    <CheckCircle2 className="w-4 h-4 text-emerald-400" />
+                <div className="flex items-center gap-2 text-[15px] font-semibold">
+                  {isOk ? (
+                    <span className="text-[var(--ok)] inline-flex items-center gap-1">
+                      <Check className="w-4 h-4 stroke-[2.5]" /> Đúng
+                    </span>
                   ) : (
-                    <XCircle className="w-4 h-4 text-rose-400" />
+                    <span className="text-[var(--err)] inline-flex items-center gap-1">
+                      <X className="w-4 h-4 stroke-[2.5]" /> Sai
+                    </span>
                   )}
-                  <span className="text-xs font-bold text-primary">
-                    Câu {i + 1} (Ch.{q.chapter} • {q.section})
-                  </span>
-                  <DifficultyBadge difficulty={q.difficulty} />
+                  <span className="text-muted">· Câu {i + 1} (Ch.{q.chapter})</span>
                 </div>
-                {canOpenTheory(q.section) && (
+                {(/^\d+\.\d+$/.test(q.section) || /^L[1-8]$/.test(q.section)) && (
                   <button
+                    type="button"
                     onClick={() => onOpenTheory(q.section)}
-                    className="text-xs font-semibold text-ch-6 flex items-center gap-1 cursor-pointer"
+                    className="text-sm text-[var(--accent)] font-medium hover:underline cursor-pointer"
                   >
-                    <BookOpen className="w-3.5 h-3.5" /> Lý thuyết
+                    Xem lý thuyết
                   </button>
                 )}
               </div>
-              <p className="text-sm font-bold text-primary leading-relaxed mb-2">{q.question}</p>
-              <div className="text-xs sm:text-sm space-y-1">
-                {picked !== undefined && !isCorrect && (
-                  <p className="text-rose-400">
+              <p className="text-[16px] font-medium text-primary leading-relaxed mb-2">
+                {q.question}
+              </p>
+              <div className="text-[15px] space-y-1">
+                {picked !== undefined && !isOk && (
+                  <p className="text-[var(--err-text)]">
                     Bạn chọn: <strong>{LETTERS[picked]}.</strong> {q.options[picked]}
                   </p>
                 )}
-                {picked === undefined && <p className="text-amber-400">Bạn chưa chọn đáp án câu này.</p>}
-                <p className="text-emerald-400">
+                {picked === undefined && (
+                  <p className="text-[var(--beak-text)]">Bạn chưa chọn đáp án câu này.</p>
+                )}
+                <p className="text-[var(--ok-text)]">
                   Đáp án đúng: <strong>{LETTERS[q.answerIndex]}.</strong> {q.options[q.answerIndex]}
                 </p>
-                <p className="text-xs text-secondary italic pt-1">
-                  → {q.explanation} ({q.textbookRef})
-                </p>
+                {q.explanation && (
+                  <p className="text-[15px] text-secondary pt-1 leading-relaxed">{q.explanation}</p>
+                )}
               </div>
-            </div>
+            </article>
           );
         })}
-      </div>
+      </section>
     </div>
   );
 }

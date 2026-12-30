@@ -21,6 +21,8 @@ export interface Question {
   textbookRef: string;
   source?: QuestionSource;
   deck?: LawDeck;
+  deckId?: string;
+  deckLabel?: string;
 }
 
 export const SOURCE_META: Record<QuestionSource, { label: string; short: string; chipCls: string }> = {

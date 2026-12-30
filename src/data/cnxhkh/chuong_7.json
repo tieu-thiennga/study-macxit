@@ -1,0 +1,3346 @@
+[
+  {
+    "id": "c7-1",
+    "chapter": 7,
+    "number": 1,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Theo C. Mác và Ph. Ăngghen (tr. 70), \"quan hệ thứ ba tham dự ngay từ đầu vào quá trình lịch sử\" chính là:",
+    "options": [
+      "Quan hệ thương mại giữa các quốc gia",
+      "Quan hệ gia đình (chồng và vợ, cha mẹ và con cái)",
+      "Quan hệ giữa các đảng phái chính trị",
+      "Quan hệ giữa nhà nước và công dân"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 70 trích dẫn C. Mác và Ph. Ăngghen: hằng ngày tái tạo ra đời sống bản thân, tạo ra người khác, sinh sôi nảy nở - đó là quan hệ gia đình.",
+    "textbookRef": "Giáo trình tr. 70",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-2",
+    "chapter": 7,
+    "number": 2,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Gia đình là một hình thức cộng đồng xã hội đặc biệt, được hình thành, duy trì và củng cố chủ yếu dựa trên ba cơ sở nào?",
+    "options": [
+      "Quan hệ đồng hương, quan hệ nghề nghiệp và quan hệ tín ngưỡng",
+      "Quan hệ kinh tế, quan hệ hành chính và quan hệ pháp luật",
+      "Quan hệ hôn nhân, quan hệ huyết thống và quan hệ nuôi dưỡng",
+      "Quan hệ bạn bè, quan hệ hàng xóm và quan hệ đồng nghiệp"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 70 định nghĩa rõ gia đình dựa trên quan hệ hôn nhân, huyết thống và nuôi dưỡng, cùng quy định về quyền và nghĩa vụ.",
+    "textbookRef": "Giáo trình tr. 70",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-3",
+    "chapter": 7,
+    "number": 3,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Mối quan hệ nào được coi là cơ sở, nền tảng hình thành các mối quan hệ khác trong gia đình và là cơ sở pháp lý cho sự tồn tại của mỗi gia đình?",
+    "options": [
+      "Quan hệ hôn nhân",
+      "Quan hệ hàng xóm",
+      "Quan hệ nuôi dưỡng",
+      "Quan hệ nghề nghiệp"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 70: Quan hệ hôn nhân là cơ sở, nền tảng hình thành các mối quan hệ khác trong gia đình, là cơ sở pháp lý cho sự tồn tại của mỗi gia đình.",
+    "textbookRef": "Giáo trình tr. 70",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-4",
+    "chapter": 7,
+    "number": 4,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Mối quan hệ nào là quan hệ tự nhiên, là yếu tố mạnh mẽ nhất gắn kết các thành viên trong gia đình với nhau?",
+    "options": [
+      "Quan hệ bạn bè",
+      "Quan hệ kinh tế",
+      "Quan hệ chính trị",
+      "Quan hệ huyết thống"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 70: Quan hệ huyết thống là mối quan hệ tự nhiên, là yếu tố mạnh mẽ nhất gắn kết các thành viên trong gia đình với nhau.",
+    "textbookRef": "Giáo trình tr. 70",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-5",
+    "chapter": 7,
+    "number": 5,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Hoạt động vừa là trách nhiệm, nghĩa vụ, vừa là quyền lợi thiêng liêng giữa các thành viên trong gia đình mà dù xã hội hiện đại đến đâu cũng không thể thay thế hoàn toàn là:",
+    "options": [
+      "Quan hệ cạnh tranh nghề nghiệp",
+      "Quan hệ vay mượn tài chính",
+      "Quan hệ hành chính công",
+      "Quan hệ nuôi dưỡng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 70 trình bày rõ về quan hệ nuôi dưỡng giữa các thành viên và thế hệ trong gia đình.",
+    "textbookRef": "Giáo trình tr. 70",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-6",
+    "chapter": 7,
+    "number": 6,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Đại hội đại biểu toàn quốc lần thứ XII của Đảng nhấn mạnh việc thực hiện chiến lược phát triển gia đình Việt Nam hướng tới xây dựng gia đình như thế nào?",
+    "options": [
+      "No ấm, tiến bộ, hạnh phúc, văn minh",
+      "Độc lập hoàn toàn với xã hội",
+      "Giàu có, khép kín, bảo thủ",
+      "Truyền thống nhiều thế hệ bất biến"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 70 trích Đại hội XII: \"Phát huy giá trị truyền thống tốt đẹp, xây dựng gia đình no ấm, tiến bộ, hạnh phúc, văn minh\".",
+    "textbookRef": "Giáo trình tr. 70",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-7",
+    "chapter": 7,
+    "number": 7,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Giáo trình xác định 3 vị trí cơ bản của gia đình trong xã hội là:",
+    "options": [
+      "Đơn vị hành chính cơ sở; tổ chức kinh tế độc lập; cơ quan tư pháp",
+      "Tế bào của xã hội; tổ ấm mang lại hạnh phúc, hài hòa đời sống cá nhân; cầu nối giữa cá nhân và xã hội",
+      "Lực lượng sản xuất duy nhất; đơn vị quân sự; cơ quan truyền thông",
+      "Trung tâm chính trị; cơ sở giáo dục bắt buộc; tổ chức tín ngưỡng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 71-72 trình bày 3 tiểu mục: 7.1.2.1 Tế bào của xã hội; 7.1.2.2 Tổ ấm; 7.1.2.3 Cầu nối giữa cá nhân và xã hội.",
+    "textbookRef": "Giáo trình tr. 71-72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-8",
+    "chapter": 7,
+    "number": 8,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Điền vào chỗ trống câu nói nổi tiếng của Chủ tịch Hồ Chí Minh (tr. 71): \"... nhiều gia đình cộng lại mới thành xã hội, xã hội tốt thì gia đình tốt, gia đình tốt thì xã hội mới tốt. Hạt nhân của xã hội chính là ...\"",
+    "options": [
+      "cá nhân",
+      "dân tộc",
+      "gia đình",
+      "nhà nước"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 71 trích dẫn: \"Hạt nhân của xã hội chính là gia đình\".",
+    "textbookRef": "Giáo trình tr. 71",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-9",
+    "chapter": 7,
+    "number": 9,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Theo Ph. Ăngghen (tr. 71), nhân tố quyết định trong lịch sử xét đến cùng là sản xuất và tái sản xuất ra đời sống trực tiếp, bao gồm hai loại là:",
+    "options": [
+      "Sản xuất ra tư liệu sinh hoạt (thực phẩm, quần áo, nhà ở, công cụ) và sản xuất ra con người (duy trì nòi giống)",
+      "Sản xuất vũ khí và sản xuất văn hóa phẩm",
+      "Sản xuất công nghiệp nặng và sản xuất nông nghiệp sạch",
+      "Sản xuất điện năng và sản xuất dịch vụ tài chính"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 71 trích nguyên văn luận điểm nổi tiếng của Ph. Ăngghen.",
+    "textbookRef": "Giáo trình tr. 71",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-10",
+    "chapter": 7,
+    "number": 10,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Vì sao nói \"Gia đình là tổ ấm, mang lại các giá trị hạnh phúc, sự hài hòa trong đời sống cá nhân của mỗi thành viên\"?",
+    "options": [
+      "Vì chỉ có người lao động mới được sống trong gia đình",
+      "Vì trong gia đình, cá nhân được đùm bọc vật chất và giáo dục tâm hồn; trẻ thơ được an toàn lớn khôn, người già có nơi nương tựa, người lao động được phục hồi sức khỏe và tinh thần",
+      "Vì gia đình là nơi duy nhất có thu nhập bằng tiền mặt",
+      "Vì trong gia đình không bao giờ có quy tắc đạo đức hay nghĩa vụ"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 71 giải thích rõ giá trị của gia đình như một tổ ấm cho mọi lứa tuổi.",
+    "textbookRef": "Giáo trình tr. 71",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-11",
+    "chapter": 7,
+    "number": 11,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Gia đình đóng vai trò là \"cầu nối\" giữa hai chủ thể nào?",
+    "options": [
+      "Giữa hai quốc gia láng giềng",
+      "Giữa doanh nghiệp và ngân hàng",
+      "Giữa các tôn giáo khác nhau",
+      "Giữa cá nhân và xã hội"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 71-72: Mục 7.1.2.3 - Gia đình là cầu nối giữa cá nhân và xã hội.",
+    "textbookRef": "Giáo trình tr. 71-72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-12",
+    "chapter": 7,
+    "number": 12,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Giáo trình trình bày 4 chức năng cơ bản nào của gia đình (mục 7.1.3.1 đến 7.1.3.4)?",
+    "options": [
+      "Truyền giáo; tổ chức lễ hội; nghiên cứu khoa học; y tế cộng đồng",
+      "Quản lý hành chính; xét xử pháp lý; bảo vệ an ninh; đối ngoại quốc tế",
+      "Tái sản xuất ra con người; nuôi dưỡng, giáo dục; kinh tế và tổ chức tiêu dùng; thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình",
+      "Sản xuất công nghiệp; xuất khẩu hàng hóa; thu thuế; bảo hiểm"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 72-73 nêu 4 chức năng cơ bản (ngoài ra còn nhắc thêm chức năng văn hóa và chức năng chính trị ở cuối tr. 73).",
+    "textbookRef": "Giáo trình tr. 72-73",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-13",
+    "chapter": 7,
+    "number": 13,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Chức năng nào được coi là chức năng ĐẶC THÙ của gia đình mà KHÔNG một cộng đồng nào có thể thay thế được?",
+    "options": [
+      "Chức năng tái sản xuất ra con người",
+      "Chức năng giáo dục",
+      "Chức năng chính trị",
+      "Chức năng kinh tế"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 72: Đây là chức năng đặc thù của gia đình, không một cộng đồng nào có thể thay thế.",
+    "textbookRef": "Giáo trình tr. 72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-14",
+    "chapter": 7,
+    "number": 14,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Chức năng nào của gia đình vừa đáp ứng nhu cầu tâm sinh lý tự nhiên và duy trì nòi giống, vừa đáp ứng nhu cầu sức lao động và duy trì sự trường tồn của xã hội?",
+    "options": [
+      "Chức năng văn hóa",
+      "Chức năng tổ chức tiêu dùng",
+      "Chức năng tái sản xuất ra con người",
+      "Chức năng chính trị"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 72 trình bày hai tầng ý nghĩa (tự nhiên/gia đình và xã hội) của chức năng tái sản xuất ra con người.",
+    "textbookRef": "Giáo trình tr. 72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-15",
+    "chapter": 7,
+    "number": 15,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Trong chức năng \"nuôi dưỡng, giáo dục\", mỗi thành viên trong gia đình đồng thời giữ những vai trò nào?",
+    "options": [
+      "Chỉ cha mẹ là người giáo dục, con cái hoàn toàn thụ động",
+      "Chỉ nhà trường mới là chủ thể giáo dục duy nhất",
+      "Chỉ ông bà có vai trò giáo dục, cha mẹ không liên quan",
+      "Vừa là chủ thể giáo dục, vừa là khách thể chịu sự giáo dục, vừa là người sáng tạo vừa là người thụ hưởng giá trị văn hóa"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 72: mỗi thành viên đều vừa là chủ thể sáng tạo, chủ thể giáo dục, đồng thời là người thụ hưởng và khách thể chịu sự giáo dục.",
+    "textbookRef": "Giáo trình tr. 72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-16",
+    "chapter": 7,
+    "number": 16,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Điểm ĐẶC THÙ của gia đình mà các đơn vị kinh tế khác trong xã hội KHÔNG có được là gì?",
+    "options": [
+      "Gia đình là đơn vị duy nhất sản xuất máy móc công nghiệp",
+      "Gia đình là đơn vị duy nhất tham gia quá trình sản xuất và tái sản xuất ra sức lao động của xã hội",
+      "Gia đình là đơn vị duy nhất sử dụng tiền mặt trong tiêu dùng",
+      "Gia đình là đơn vị duy nhất nộp thuế thu nhập"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 72: đặc thù của gia đình mà các đơn vị kinh tế khác không có được là gia đình là đơn vị duy nhất tham gia sản xuất và tái sản xuất ra sức lao động của xã hội.",
+    "textbookRef": "Giáo trình tr. 72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-17",
+    "chapter": 7,
+    "number": 17,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Chức năng nào của gia đình được giáo trình đánh giá là \"chức năng thường xuyên\", đảm bảo sự cân bằng tâm lý, bảo vệ chăm sóc sức khỏe người ốm, người già, trẻ em?",
+    "options": [
+      "Chức năng chính trị",
+      "Chức năng kinh tế và tổ chức tiêu dùng",
+      "Chức năng tái sản xuất ra con người",
+      "Chức năng thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 73: Đây là chức năng thường xuyên của gia đình...",
+    "textbookRef": "Giáo trình tr. 73",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-18",
+    "chapter": 7,
+    "number": 18,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Ngoài 4 chức năng cơ bản, cuối mục 7.1.3.4 (tr. 73), giáo trình còn nêu thêm hai chức năng nào của gia đình?",
+    "options": [
+      "Chức năng quân sự và chức năng ngoại giao",
+      "Chức năng tín dụng và chức năng kiểm toán",
+      "Chức năng văn hóa và chức năng chính trị",
+      "Chức năng tư pháp và chức năng lập pháp"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 73: Ngoài những chức năng trên, gia đình còn có chức năng văn hóa, chức năng chính trị.",
+    "textbookRef": "Giáo trình tr. 73",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-19",
+    "chapter": 7,
+    "number": 19,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Trong gia đình, quan hệ nào nảy sinh trực tiếp từ quan hệ hôn nhân?",
+    "options": [
+      "Quan hệ đồng nghiệp",
+      "Quan hệ huyết thống (cha mẹ và con cái)",
+      "Quan hệ chính trị",
+      "Quan hệ láng giềng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 70: Quan hệ huyết thống là quan hệ giữa những người cùng dòng máu, nảy sinh từ quan hệ hôn nhân.",
+    "textbookRef": "Giáo trình tr. 70",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-20",
+    "chapter": 7,
+    "number": 20,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Trong xã hội, gia đình được ví như bộ phận nào của \"một cơ thể sống hoàn chỉnh\"?",
+    "options": [
+      "Tế bào",
+      "Hệ thần kinh",
+      "Vỏ bọc bên ngoài",
+      "Bộ phận dư thừa"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 71: Có thể ví xã hội như một cơ thể sống hoàn chỉnh, trong đó gia đình được xem là tế bào, một thiết chế cơ sở đầu tiên.",
+    "textbookRef": "Giáo trình tr. 71",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-21",
+    "chapter": 7,
+    "number": 21,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Theo giáo trình (tr. 71), môi trường tốt nhất để mỗi cá nhân được yêu thương, nuôi dưỡng, chăm sóc, trưởng thành, phát triển là:",
+    "options": [
+      "Khu vui chơi giải trí",
+      "Mạng xã hội",
+      "Nơi làm việc",
+      "Gia đình"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 71: Gia đình là môi trường tốt nhất để mỗi cá nhân được yêu thương, nuôi dưỡng, chăm sóc, trưởng thành, phát triển.",
+    "textbookRef": "Giáo trình tr. 71",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-22",
+    "chapter": 7,
+    "number": 22,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Gia đình là cộng đồng xã hội đầu tiên đáp ứng nhu cầu nào của mỗi cá nhân?",
+    "options": [
+      "Nhu cầu quan hệ xã hội",
+      "Nhu cầu tín dụng ngân hàng",
+      "Nhu cầu thăng tiến chính trị",
+      "Nhu cầu xuất khẩu hàng hóa"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 71: Gia đình là cộng đồng xã hội đầu tiên đáp ứng nhu cầu quan hệ xã hội của mỗi cá nhân.",
+    "textbookRef": "Giáo trình tr. 71",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-23",
+    "chapter": 7,
+    "number": 23,
+    "section": "7.1",
+    "difficulty": "Trung bình",
+    "question": "Vì sao giáo trình khẳng định hôn nhân \"ngay từ đầu đã mang bản chất người, nhân văn và nhân đạo\"?",
+    "options": [
+      "Vì hôn nhân chỉ dựa trên mục đích tăng tài sản vật chất",
+      "Vì hôn nhân chỉ xuất hiện trong xã hội công nghiệp hiện đại",
+      "Vì hôn nhân là hình thức quan hệ tính giao đặc trưng của con người, gắn với sự phù hợp về tâm lý, sức khỏe và nhất là trạng thái tình cảm",
+      "Vì hôn nhân hoàn toàn không liên quan đến tình cảm giữa nam và nữ"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 70 giải thích rõ bản chất người, nhân văn và nhân đạo của hôn nhân.",
+    "textbookRef": "Giáo trình tr. 70",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-24",
+    "chapter": 7,
+    "number": 24,
+    "section": "7.1",
+    "difficulty": "Trung bình",
+    "question": "Mối quan hệ giữa các yếu tố cơ bản của gia đình (hôn nhân, huyết thống, nuôi dưỡng) có tính chất gì?",
+    "options": [
+      "Chỉ biến đổi do thời tiết và khí hậu thay đổi",
+      "Có mối liên hệ chặt chẽ với nhau và biến đổi, phát triển phụ thuộc vào trình độ phát triển kinh tế và thể chế chính trị - xã hội",
+      "Tồn tại hoàn toàn tách rời, không ảnh hưởng lẫn nhau",
+      "Hoàn toàn bất biến, không phụ thuộc vào kinh tế hay thể chế xã hội"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 70 đoạn cuối mục 7.1.1 khẳng định tính liên hệ chặt chẽ và sự phụ thuộc vào KT và thể chế CT-XH.",
+    "textbookRef": "Giáo trình tr. 70",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-25",
+    "chapter": 7,
+    "number": 25,
+    "section": "7.1",
+    "difficulty": "Trung bình",
+    "question": "Vì sao giáo trình khẳng định mức độ tác động của gia đình đối với xã hội KHÔNG hoàn toàn giống nhau ở mọi giai đoạn lịch sử?",
+    "options": [
+      "Vì nó phụ thuộc vào bản chất của từng xã hội, đường lối chính sách của giai cấp cầm quyền và vào chính bản thân mô hình, kết cấu, đặc điểm của mỗi hình thức gia đình trong lịch sử",
+      "Vì gia đình hoàn toàn tách khỏi thể chế chính trị - xã hội",
+      "Vì chỉ có xã hội nguyên thủy mới có gia đình",
+      "Vì gia đình không chịu tác động của pháp luật"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 71 giải thích rõ sự khác nhau về mức độ tác động qua các giai đoạn lịch sử.",
+    "textbookRef": "Giáo trình tr. 71",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-26",
+    "chapter": 7,
+    "number": 26,
+    "section": "7.1",
+    "difficulty": "Trung bình",
+    "question": "Tính chất \"hai chiều\" trong vai trò cầu nối giữa cá nhân và xã hội của gia đình thể hiện như thế nào?",
+    "options": [
+      "Xã hội chỉ tác động trực tiếp lên cá nhân mà bỏ qua hoàn toàn vai trò của gia đình",
+      "Gia đình là cộng đồng đầu tiên cá nhân học quan hệ xã hội và đáp ứng nhu cầu xã hội; ngược lại, nhiều thông tin, hiện tượng xã hội thông qua lăng kính gia đình để tác động tích cực hoặc tiêu cực đến cá nhân",
+      "Gia đình ngăn cản hoàn toàn cá nhân tiếp xúc với xã hội bên ngoài",
+      "Gia đình chỉ truyền đạt thông tin từ cá nhân lên nhà nước mà không có chiều ngược lại"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 71-72 phân tích đầy đủ hai chiều tác động qua lại này.",
+    "textbookRef": "Giáo trình tr. 71-72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-27",
+    "chapter": 7,
+    "number": 27,
+    "section": "7.1",
+    "difficulty": "Trung bình",
+    "question": "Theo giáo trình (tr. 71), điều kiện tiên quyết để mỗi cá nhân cảm thấy bình yên, hạnh phúc, có động lực phấn đấu lao động sáng tạo và đóng góp tích cực cho xã hội là gì?",
+    "options": [
+      "Chỉ cần có trình độ học vấn cao",
+      "Chỉ cần sống một mình tách biệt hoàn toàn với gia đình",
+      "Sự yên ổn, hòa thuận và hạnh phúc của gia đình",
+      "Không cần bất kỳ mối quan hệ xã hội nào ngoài công việc"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 71: Chỉ khi con người được yên ấm, hòa thuận trong gia đình, thì mới có thể yên tâm lao động, sáng tạo và đóng góp sức mình cho xã hội.",
+    "textbookRef": "Giáo trình tr. 71",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-28",
+    "chapter": 7,
+    "number": 28,
+    "section": "7.1",
+    "difficulty": "Trung bình",
+    "question": "Vì sao chức năng tái sản xuất ra con người diễn ra trong từng gia đình nhưng KHÔNG chỉ là việc riêng của mỗi gia đình mà là vấn đề của xã hội?",
+    "options": [
+      "Vì nhà nước trực tiếp quyết định tên của từng đứa trẻ",
+      "Vì mọi trẻ em sinh ra đều phải sống tách rời khỏi cha mẹ",
+      "Vì gia đình không có quyền chăm sóc con cái",
+      "Vì việc thực hiện chức năng này quyết định đến mật độ dân cư và nguồn lực lao động của một quốc gia và quốc tế"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 72: vì quyết định mật độ dân cư và nguồn lực lao động quốc gia, quốc tế; tùy từng nơi sẽ khuyến khích hoặc hạn chế.",
+    "textbookRef": "Giáo trình tr. 72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-29",
+    "chapter": 7,
+    "number": 29,
+    "section": "7.1",
+    "difficulty": "Trung bình",
+    "question": "Khi thực hiện chức năng \"nuôi dưỡng, giáo dục\", hai khuynh hướng lệch lạc nào cần phải tránh theo giáo trình (tr. 72)?",
+    "options": [
+      "Coi trọng giáo dục gia đình mà hạ thấp giáo dục xã hội, hoặc ngược lại coi trọng giáo dục xã hội mà hạ thấp giáo dục gia đình",
+      "Dạy con cả đạo đức lẫn kiến thức khoa học",
+      "Kết hợp chặt chẽ giữa gia đình, nhà trường và xã hội",
+      "Cha mẹ trang bị kiến thức văn hóa và phương pháp giáo dục"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 72: Cần tránh khuynh hướng coi trọng giáo dục gia đình mà hạ thấp giáo dục của xã hội hoặc ngược lại.",
+    "textbookRef": "Giáo trình tr. 72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-30",
+    "chapter": 7,
+    "number": 30,
+    "section": "7.1",
+    "difficulty": "Trung bình",
+    "question": "Chức năng \"tổ chức tiêu dùng\" của gia đình được hiểu cụ thể là gì?",
+    "options": [
+      "Không quan tâm đến sở thích hay sức khỏe cá nhân của thành viên",
+      "Sử dụng hợp lý các khoản thu nhập của thành viên để đảm bảo đời sống vật chất và tinh thần, cùng việc sử dụng quỹ thời gian nhàn rỗi tạo môi trường văn hóa lành mạnh",
+      "Chi tiêu tối đa toàn bộ thu nhập vào các mặt hàng xa xỉ",
+      "Chỉ mua sắm phục vụ sản xuất nông nghiệp"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 73 định nghĩa rõ chức năng tổ chức tiêu dùng của gia đình.",
+    "textbookRef": "Giáo trình tr. 73",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-31",
+    "chapter": 7,
+    "number": 31,
+    "section": "7.1",
+    "difficulty": "Trung bình",
+    "question": "Với chức năng \"văn hóa\", gia đình giữ vai trò kép nào?",
+    "options": [
+      "Chỉ là nơi tiếp nhận thụ động văn hóa nước ngoài",
+      "Chỉ thực hiện trong dịp lễ Tết cổ truyền",
+      "Chỉ là nơi bảo quản đồ cổ truyền thống",
+      "Không chỉ là nơi lưu giữ truyền thống văn hóa, phong tục tập quán mà còn là nơi sáng tạo và thụ hưởng các giá trị văn hóa của xã hội"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 73: gia đình không chỉ là nơi lưu giữ mà còn là nơi sáng tạo và thụ hưởng những giá trị văn hóa của xã hội.",
+    "textbookRef": "Giáo trình tr. 73",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-32",
+    "chapter": 7,
+    "number": 32,
+    "section": "7.1",
+    "difficulty": "Trung bình",
+    "question": "Với chức năng \"chính trị\", gia đình đóng vai trò gì trong xã hội?",
+    "options": [
+      "Là tổ chức lập pháp ban hành hiến pháp",
+      "Là cơ quan quyền lực nhà nước cao nhất ở địa phương",
+      "Là nơi thực hiện tổ chức chính sách, pháp luật của nhà nước và quy chế (hương ước) làng xã, hưởng lợi từ hệ thống đó; là cầu nối quan hệ giữa nhà nước với công dân",
+      "Hoàn toàn tách biệt khỏi hệ thống pháp luật"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 73 giải thích rõ nội dung chức năng chính trị của gia đình.",
+    "textbookRef": "Giáo trình tr. 73",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-33",
+    "chapter": 7,
+    "number": 33,
+    "section": "7.1",
+    "difficulty": "Trung bình",
+    "question": "Theo giáo trình (tr. 71), hai yếu tố quyết định trật tự xã hội của một thời đại lịch sử nhất định và một nước nhất định theo Ph. Ăngghen là:",
+    "options": [
+      "Số lượng quân đội và diện tích lãnh thổ",
+      "Trình độ thương mại điện tử và số lượng ngân hàng",
+      "Trình độ phát triển của lao động và trình độ phát triển của gia đình",
+      "Tỷ lệ tôn giáo và khí hậu địa lý"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 71 trích nguyên văn Ph. Ăngghen: một mặt là trình độ phát triển của lao động và mặt khác là trình độ phát triển của gia đình.",
+    "textbookRef": "Giáo trình tr. 71",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-34",
+    "chapter": 7,
+    "number": 34,
+    "section": "7.1",
+    "difficulty": "Trung bình",
+    "question": "Vì sao chức năng kinh tế của gia đình có sự khác nhau về quy mô sản xuất, sở hữu tư liệu sản xuất qua từng thời kỳ lịch sử?",
+    "options": [
+      "Vì thu nhập của mọi gia đình luôn cố định không đổi",
+      "Vì pháp luật cấm gia đình tham gia hoạt động kinh tế",
+      "Vì gia đình không liên quan đến phương thức sản xuất xã hội",
+      "Vì nó thay đổi tùy theo từng giai đoạn phát triển của xã hội"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 73: tùy theo từng giai đoạn phát triển của xã hội, chức năng kinh tế gia đình có sự khác nhau về quy mô, sở hữu, cách tổ chức sản xuất và phân phối.",
+    "textbookRef": "Giáo trình tr. 73",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-35",
+    "chapter": 7,
+    "number": 35,
+    "section": "7.1",
+    "difficulty": "Trung bình",
+    "question": "Việc chăm sóc lẫn nhau giữa các thành viên trong gia đình (nhất là người ốm, người già, trẻ em) có ý nghĩa kép nào theo mục 7.1.3.4?",
+    "options": [
+      "Chỉ là nghĩa vụ hành chính bắt buộc theo hợp đồng",
+      "Vừa là nhu cầu tình cảm, vừa là trách nhiệm, đạo lý, lương tâm của mỗi người",
+      "Chỉ xuất phát từ lợi ích thừa kế tài sản",
+      "Chỉ có ý nghĩa đối với riêng trẻ em dưới 6 tuổi"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 73: Sự quan tâm, chăm sóc lẫn nhau vừa là nhu cầu tình cảm vừa là trách nhiệm, đạo lý, lương tâm của mỗi người.",
+    "textbookRef": "Giáo trình tr. 73",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-36",
+    "chapter": 7,
+    "number": 36,
+    "section": "7.1",
+    "difficulty": "Trung bình",
+    "question": "Vì sao nói giáo dục gia đình có \"mỗi người đều là chủ thể giáo dục\" chứ không phải chỉ có cha mẹ dạy con?",
+    "options": [
+      "Vì trong gia đình diễn ra sự tác động, học hỏi hai chiều giữa các thế hệ và giữa các thành viên với nhau (ví dụ ông bà, cha mẹ cũng học hỏi công nghệ mới, lối sống mới từ con cháu)",
+      "Vì con cái có quyền thay cha mẹ quyết định toàn bộ tài chính gia đình",
+      "Vì gia đình không cần bất kỳ quy tắc đạo lý nào",
+      "Vì trường học không dạy kỹ năng giao tiếp"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 72: mỗi thành viên vừa là chủ thể giáo dục vừa là khách thể chịu sự giáo dục.",
+    "textbookRef": "Giáo trình tr. 72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-37",
+    "chapter": 7,
+    "number": 37,
+    "section": "7.1",
+    "difficulty": "Trung bình",
+    "question": "Theo giáo trình (tr. 71), mối quan hệ giữa gia đình tốt và xã hội tốt được Chủ tịch Hồ Chí Minh diễn đạt là mối quan hệ như thế nào?",
+    "options": [
+      "Quan hệ đối nghịch: gia đình phát triển thì xã hội suy giảm",
+      "Quan hệ một chiều: xã hội không ảnh hưởng gì tới gia đình",
+      "Quan hệ biện chứng tác động qua lại: xã hội tốt thì gia đình tốt, gia đình tốt thì xã hội mới tốt",
+      "Quan hệ độc lập: gia đình tốt hay xấu không ảnh hưởng tới xã hội"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 71 trích dẫn câu nói của Chủ tịch Hồ Chí Minh.",
+    "textbookRef": "Giáo trình tr. 71",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-38",
+    "chapter": 7,
+    "number": 38,
+    "section": "7.1",
+    "difficulty": "Khó",
+    "question": "Điểm KHÁC BIỆT về cách hình thành giữa \"quan hệ hôn nhân\" và \"quan hệ huyết thống\" trong gia đình là:",
+    "options": [
+      "Quan hệ hôn nhân là quan hệ tự nhiên giữa cha mẹ và con cái",
+      "Cả hai đều không chịu sự điều chỉnh của đạo lý hay pháp luật",
+      "Quan hệ huyết thống do pháp luật tự đặt ra mà không liên quan đến hôn nhân",
+      "Quan hệ hôn nhân hình thành trên cơ sở tự nguyện tình cảm và được pháp luật thừa nhận; quan hệ huyết thống là quan hệ tự nhiên giữa những người cùng dòng máu, nảy sinh từ quan hệ hôn nhân"
+    ],
+    "answerIndex": 3,
+    "explanation": "Đối chiếu trực tiếp phân tích hai khái niệm ở tr. 70.",
+    "textbookRef": "Giáo trình tr. 70",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-39",
+    "chapter": 7,
+    "number": 39,
+    "section": "7.1",
+    "difficulty": "Khó",
+    "question": "Trong gia đình có con nuôi hợp pháp, mối quan hệ gắn kết chủ yếu nào phát sinh mạnh mẽ bên cạnh trách nhiệm pháp lý?",
+    "options": [
+      "Quan hệ thuê mướn lao động",
+      "Quan hệ nuôi dưỡng",
+      "Quan hệ đồng hương",
+      "Quan hệ huyết thống sinh học"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 70: Dù hình thành từ hình thức nào, trong gia đình tất yếu nảy sinh quan hệ nuôi dưỡng.",
+    "textbookRef": "Giáo trình tr. 70",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-40",
+    "chapter": 7,
+    "number": 40,
+    "section": "7.1",
+    "difficulty": "Khó",
+    "question": "Vì sao trong bất kỳ xã hội nào, giai cấp cầm quyền muốn quản lý xã hội theo yêu cầu của mình đều coi trọng xây dựng và củng cố gia đình?",
+    "options": [
+      "Vì nhiều nội dung quản lý xã hội không chỉ thông qua thiết chế xã hội mà còn thông qua hoạt động của gia đình để tác động đến mỗi con người, giúp nghĩa vụ và quyền lợi cá nhân được thực hiện với sự hợp tác của gia đình",
+      "Vì không cần hệ thống pháp luật khi đã có gia đình",
+      "Vì gia đình thay thế hoàn toàn bộ máy hành chính nhà nước",
+      "Vì gia đình có quyền ban hành luật hình sự riêng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 72 giải thích rất rõ vai trò trung gian quản lý xã hội của thiết chế gia đình.",
+    "textbookRef": "Giáo trình tr. 72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-41",
+    "chapter": 7,
+    "number": 41,
+    "section": "7.1",
+    "difficulty": "Khó",
+    "question": "Hệ quả xã hội nào được giáo trình cảnh báo nếu \"quan hệ tình cảm gia đình rạn nứt\"?",
+    "options": [
+      "Xã hội trở nên ổn định và kỷ luật hơn",
+      "Quan hệ tình cảm trong xã hội cũng có nguy cơ đổ vỡ",
+      "Không có bất kỳ ảnh hưởng nào đến cộng đồng",
+      "Chức năng kinh tế gia đình sẽ tăng gấp đôi"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 73: Khi quan hệ tình cảm gia đình rạn nứt, nguy cơ quan hệ tình cảm trong xã hội cũng có nguy cơ đổ vỡ.",
+    "textbookRef": "Giáo trình tr. 73",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-42",
+    "chapter": 7,
+    "number": 42,
+    "section": "7.1",
+    "difficulty": "Khó",
+    "question": "Để thực hiện tốt chức năng nuôi dưỡng, giáo dục trong gia đình, giáo trình đặt ra yêu cầu gì đối với mỗi người cha, người mẹ?",
+    "options": [
+      "Chỉ áp dụng hình thức răn đe nghiêm khắc",
+      "Giao phó toàn bộ trách nhiệm dạy đạo đức cho nhà trường",
+      "Phải có kiến thức cơ bản, tương đối toàn diện về mọi mặt, văn hóa, học vấn, đặc biệt là phương pháp giáo dục",
+      "Chỉ cần đáp ứng đầy đủ tiền bạc cho con tiêu dùng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 72 nêu rõ yêu cầu về kiến thức và phương pháp giáo dục đối với cha mẹ.",
+    "textbookRef": "Giáo trình tr. 72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-43",
+    "chapter": 7,
+    "number": 43,
+    "section": "7.1",
+    "difficulty": "Khó",
+    "question": "Tại sao nói chức năng \"kinh tế\" của gia đình vừa đáp ứng nhu cầu nội bộ gia đình vừa đóng góp to lớn cho xã hội?",
+    "options": [
+      "Vì gia đình nắm giữ toàn bộ dự trữ ngoại hối quốc gia",
+      "Vì chức năng kinh tế là chức năng riêng có duy nhất của gia đình",
+      "Vì kinh tế gia đình không bao giờ thay đổi theo giai đoạn lịch sử",
+      "Vì không chỉ đảm bảo nguồn sinh sống, nuôi dạy con cái mà còn trực tiếp góp phần vào quá trình sản xuất và tái sản xuất ra của cải, sức lao động và sự giàu có của xã hội"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 73 đoạn kết mục 7.1.3.3 khẳng định ý nghĩa kép của chức năng kinh tế gia đình.",
+    "textbookRef": "Giáo trình tr. 73",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-44",
+    "chapter": 7,
+    "number": 44,
+    "section": "7.1",
+    "difficulty": "Khó",
+    "question": "Phát biểu nào sau đây là SAI về chức năng giáo dục của gia đình?",
+    "options": [
+      "Nhà trường và các đoàn thể xã hội có thể thay thế hoàn toàn 100% chức năng giáo dục của gia đình",
+      "Giáo dục gia đình có ý nghĩa rất quan trọng đối với sự hình thành nhân cách, đạo đức, lối sống của mỗi người",
+      "Giáo dục gia đình cần gắn liền với giáo dục xã hội",
+      "Khi mới sinh ra, mỗi người trước hết chịu sự giáo dục từ cha mẹ và người thân trong gia đình"
+    ],
+    "answerIndex": 0,
+    "explanation": "Sai vì tr. 72 khẳng định dù trong xã hội có nhà trường, đoàn thể, chính quyền... vẫn KHÔNG thể thay thế chức năng giáo dục của gia đình.",
+    "textbookRef": "Giáo trình tr. 72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-45",
+    "chapter": 7,
+    "number": 45,
+    "section": "7.1",
+    "difficulty": "Khó",
+    "question": "Chức năng tái sản xuất ra con người của gia đình mang xu hướng \"hạn chế\" hay \"khuyến khích\" phụ thuộc vào yếu tố nào?",
+    "options": [
+      "Hoàn toàn không chịu ảnh hưởng của điều kiện dân số xã hội",
+      "Luôn luôn được khuyến khích sinh không giới hạn ở mọi thời đại",
+      "Luôn luôn bị hạn chế ở mọi quốc gia trên thế giới",
+      "Tùy theo từng nơi, phụ thuộc vào nhu cầu của xã hội (về mật độ dân cư và nguồn lực lao động)"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 72: tùy theo từng nơi, phụ thuộc vào nhu cầu của xã hội, chức năng này được thực hiện theo xu hướng hạn chế hay khuyến khích.",
+    "textbookRef": "Giáo trình tr. 72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-46",
+    "chapter": 7,
+    "number": 46,
+    "section": "7.1",
+    "difficulty": "Khó",
+    "question": "Trong gia đình, hành vi nào sau đây thể hiện trực tiếp nghĩa vụ \"báo hiếu, kính trọng\" tương ứng với nghĩa vụ yêu thương của cha mẹ (tr. 75)?",
+    "options": [
+      "Con cái có nghĩa vụ biết ơn, kính trọng, nghe lời dạy bảo đúng đắn của cha mẹ",
+      "Anh chị em hoàn toàn không có nghĩa vụ đùm bọc lẫn nhau",
+      "Con cái không cần quan tâm đến đời sống tinh thần của cha mẹ khi trưởng thành",
+      "Cha mẹ chỉ có nghĩa vụ với con cái đến khi con vào tiểu học"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 75 nêu rõ tương quan nghĩa vụ giữa cha mẹ và con cái.",
+    "textbookRef": "Giáo trình tr. 75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-47",
+    "chapter": 7,
+    "number": 47,
+    "section": "7.1",
+    "difficulty": "Vận dụng cao",
+    "question": "Từ luận điểm của Ph. Ăngghen (tr. 71) về \"hai loại sản xuất\", nhận định nào giải thích chính xác nhất tầm quan trọng sống còn của gia đình đối với sự tồn tại của loài người?",
+    "options": [
+      "Trật tự xã hội chỉ phụ thuộc duy nhất vào trình độ công nghệ thông tin",
+      "Tái sản xuất ra con người không phải là chức năng xã hội",
+      "Nếu thiếu gia đình để thực hiện tái sản xuất ra con người và cung cấp sức lao động thì trật tự xã hội và bản thân xã hội loài người không thể duy trì và phát triển",
+      "Chỉ cần sản xuất tư liệu sinh hoạt là xã hội tự tồn tại mãi mãi"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 71: Không có gia đình để tái tạo ra con người thì xã hội không thể tồn tại và phát triển.",
+    "textbookRef": "Giáo trình tr. 71",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-48",
+    "chapter": 7,
+    "number": 48,
+    "section": "7.1",
+    "difficulty": "Vận dụng cao",
+    "question": "Một cặp vợ chồng trẻ đầu tư thời gian đọc sách cùng con, sử dụng quỹ thời gian cuối tuần để dã ngoại thể thao lành mạnh và phân bổ hợp lý ngân sách tiết kiệm giáo dục. Cách làm này thực hiện kết hợp nổi bật những chức năng nào?",
+    "options": [
+      "Không thuộc bất kỳ chức năng nào của gia đình",
+      "Chức năng nuôi dưỡng - giáo dục, chức năng tổ chức tiêu dùng hợp lý và chức năng thỏa mãn nhu cầu tâm sinh lý - duy trì tình cảm",
+      "Chỉ duy nhất chức năng chính trị",
+      "Chỉ duy nhất chức năng tái sản xuất ra con người"
+    ],
+    "answerIndex": 1,
+    "explanation": "Vận dụng tổng hợp mục 7.1.3.2, 7.1.3.3 và 7.1.3.4 (tr. 72-73).",
+    "textbookRef": "Giáo trình tr. 72-73",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-49",
+    "chapter": 7,
+    "number": 49,
+    "section": "7.1",
+    "difficulty": "Vận dụng cao",
+    "question": "Một quốc gia có tỷ lệ sinh giảm xuống mức báo động gây già hóa dân số nhanh chóng (như lưu ý đối với Việt Nam đầu thập niên 2020) cho thấy mối liên hệ giữa chức năng nào của gia đình với chiến lược phát triển quốc gia?",
+    "options": [
+      "Chức năng văn hóa làm giảm nhu cầu sinh con",
+      "Gia đình đã mất hết mọi vai trò tế bào của xã hội",
+      "Chức năng tái sản xuất ra con người không chỉ là chuyện riêng của từng gia đình mà quyết định trực tiếp đến nguồn lực lao động và sự phát triển bền vững của quốc gia",
+      "Chức năng chính trị thay thế hoàn toàn chức năng kinh tế"
+    ],
+    "answerIndex": 2,
+    "explanation": "Kết hợp tr. 72 (mục 7.1.3.1) và tr. 77 (dân số Việt Nam chuyển sang già hóa, thông điệp mỗi cặp vợ chồng nên sinh đủ hai con).",
+    "textbookRef": "Giáo trình tr. 72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-50",
+    "chapter": 7,
+    "number": 50,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Bốn cơ sở cơ bản để xây dựng gia đình trong thời kỳ quá độ lên CNXH được giáo trình trình bày (mục 7.2) là:",
+    "options": [
+      "Cơ sở địa lý; cơ sở dân tộc; cơ sở tôn giáo; cơ sở quân sự",
+      "Cơ sở kinh tế - xã hội; cơ sở chính trị - xã hội; cơ sở văn hóa; chế độ hôn nhân tiến bộ",
+      "Cơ sở dòng họ; cơ sở đẳng cấp; cơ sở tài sản; cơ sở tâm lý",
+      "Cơ sở công nghiệp; cơ sở nông nghiệp; cơ sở dịch vụ; cơ sở thương mại"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 73-75 trình bày 4 mục: 7.2.1 KT-XH; 7.2.2 CT-XH; 7.2.3 Văn hóa; 7.2.4 Chế độ hôn nhân tiến bộ.",
+    "textbookRef": "Giáo trình tr. 73-75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-51",
+    "chapter": 7,
+    "number": 51,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Cốt lõi của quan hệ sản xuất mới tạo cơ sở kinh tế - xã hội để xây dựng gia đình bình đẳng trong thời kỳ quá độ lên CNXH là gì?",
+    "options": [
+      "Chế độ kinh tế bao cấp hoàn toàn không có thị trường",
+      "Chế độ thuế lũy tiến đối với mọi hộ gia đình đông con",
+      "Chế độ sở hữu tư nhân tuyệt đối về ruộng đất của người đàn ông",
+      "Chế độ sở hữu xã hội chủ nghĩa đối với tư liệu sản xuất từng bước hình thành và thay thế chế độ sở hữu tư nhân về tư liệu sản xuất"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 73: Cốt lõi của QHSX mới ấy là chế độ sở hữu XHCN đối với TLSX từng bước hình thành và thay thế sở hữu tư nhân.",
+    "textbookRef": "Giáo trình tr. 73",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-52",
+    "chapter": 7,
+    "number": 52,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Theo quan điểm Mác - Lênin (tr. 73), nguồn gốc sâu xa gây nên tình trạng thống trị của người đàn ông trong gia đình và sự bất bình đẳng nam - nữ trước đây là gì?",
+    "options": [
+      "Chế độ tư hữu về tư liệu sản xuất và sự thống trị về kinh tế của người đàn ông",
+      "Sự khác biệt về tâm lý sở thích giữa nam và nữ",
+      "Chính sách bảo hiểm xã hội của nhà nước",
+      "Sự phát triển của hệ thống giáo dục phổ thông"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 73: Xóa bỏ chế độ tư hữu về TLSX là xóa bỏ nguồn gốc gây nên sự thống trị của người đàn ông trong gia đình; sự thống trị đó là kết quả của sự thống trị về kinh tế.",
+    "textbookRef": "Giáo trình tr. 73",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-53",
+    "chapter": 7,
+    "number": 53,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Cơ sở CHÍNH TRỊ - XÃ HỘI để xây dựng gia đình trong thời kỳ quá độ lên CNXH là gì?",
+    "options": [
+      "Việc thành lập các tập đoàn kinh tế tư nhân đa quốc gia",
+      "Việc khôi phục chế độ quân chủ chuyên chế",
+      "Việc giải thể toàn bộ hệ thống pháp luật về hôn nhân",
+      "Việc thiết lập chính quyền nhà nước của giai cấp công nhân và nhân dân lao động, nhà nước xã hội chủ nghĩa"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 74: Cơ sở chính trị để xây dựng gia đình trong quá trình quá độ lên CNXH là việc thiết lập chính quyền nhà nước XHCN.",
+    "textbookRef": "Giáo trình tr. 74",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-54",
+    "chapter": 7,
+    "number": 54,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Văn bản pháp luật nào thể hiện rõ nét nhất vai trò của Nhà nước XHCN trong việc bảo vệ hạnh phúc gia đình và giải phóng phụ nữ (tr. 74)?",
+    "options": [
+      "Luật Hôn nhân và Gia đình cùng hệ thống chính sách xã hội (bình đẳng giới, dân số, việc làm, y tế, BHXH...)",
+      "Chỉ có hương ước truyền thống của từng làng",
+      "Luật Thương mại quốc tế",
+      "Các quy định nội bộ của từng dòng họ"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 74 nêu rõ Luật Hôn nhân và Gia đình cùng hệ thống chính sách xã hội.",
+    "textbookRef": "Giáo trình tr. 74",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-55",
+    "chapter": 7,
+    "number": 55,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Trong thời kỳ quá độ lên CNXH, nền tảng của những giá trị văn hóa mới chi phối việc xây dựng gia đình là gì?",
+    "options": [
+      "Những hủ tục phong kiến trọng nam khinh nữ",
+      "Những giá trị văn hóa được xây dựng trên nền tảng tư tưởng chính trị của giai cấp công nhân",
+      "Những định kiến dòng họ khép kín",
+      "Lối sống thực dụng vị kỷ tuyệt đối"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 74: những giá trị văn hóa được xây dựng trên nền tảng tư tưởng chính trị của giai cấp công nhân từng bước hình thành và giữ vai trò chi phối.",
+    "textbookRef": "Giáo trình tr. 74",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-56",
+    "chapter": 7,
+    "number": 56,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Chế độ hôn nhân tiến bộ (mục 7.2.4) bao gồm 3 đặc trưng cơ bản nào?",
+    "options": [
+      "Hôn nhân sắp đặt; hôn nhân đa thê; hôn nhân không cần đăng ký",
+      "Hôn nhân vụ lợi; hôn nhân cùng đẳng cấp; hôn nhân trọn đời không được ly hôn",
+      "Hôn nhân tự nguyện; hôn nhân một vợ một chồng, vợ chồng bình đẳng; hôn nhân được đảm bảo về pháp lý",
+      "Hôn nhân thử nghiệm; hôn nhân theo hợp đồng kinh tế; hôn nhân không cần tình yêu"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 74-75 trình bày 3 tiểu mục: 7.2.4.1 Hôn nhân tự nguyện; 7.2.4.2 Một vợ một chồng, vợ chồng bình đẳng; 7.2.4.3 Đảm bảo về pháp lý.",
+    "textbookRef": "Giáo trình tr. 74-75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-57",
+    "chapter": 7,
+    "number": 57,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Hôn nhân tiến bộ bắt nguồn từ cơ sở trực tiếp nào?",
+    "options": [
+      "Lợi ích chính trị của dòng họ",
+      "Sự ép buộc của hai bên gia đình",
+      "Tình yêu giữa nam và nữ",
+      "Sự môn đăng hộ đối về tài sản"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 74: Hôn nhân tiến bộ là hôn nhân xuất phát từ tình yêu giữa nam và nữ.",
+    "textbookRef": "Giáo trình tr. 74",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-58",
+    "chapter": 7,
+    "number": 58,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Điền vào chỗ trống luận điểm của Ph. Ăngghen (tr. 74): \"... nếu nghĩa vụ của vợ chồng là thương yêu nhau thì nghĩa vụ của những kẻ thương yêu nhau há chẳng phải là kết hôn với nhau và ...\"",
+    "options": [
+      "chỉ quan tâm đến tài sản chung",
+      "phải sống chung với bố mẹ chồng",
+      "phải sinh thật nhiều con",
+      "không được kết hôn với người khác"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 74 trích nguyên văn luận điểm của Ph. Ăngghen.",
+    "textbookRef": "Giáo trình tr. 74",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-59",
+    "chapter": 7,
+    "number": 59,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Theo Ph. Ăngghen (tr. 75), \"nếu tình yêu đã hoàn toàn phai nhạt hoặc bị một tình yêu say đắm mới át đi\", thì điều gì là hợp lý cho cả đôi bên và cho xã hội?",
+    "options": [
+      "Ly hôn",
+      "Tái hôn không cần ly hôn",
+      "Chịu đựng suốt đời",
+      "Bỏ rơi con cái"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 75 trích nguyên văn Ph. Ăngghen: \"...thì ly hôn sẽ là điều hay cho cả đôi bên cũng như cho cả xã hội\".",
+    "textbookRef": "Giáo trình tr. 75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-60",
+    "chapter": 7,
+    "number": 60,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Thủ tục pháp lý bắt buộc để xã hội thừa nhận quan hệ hôn nhân hợp pháp là gì?",
+    "options": [
+      "Chỉ cần hai gia đình thỏa thuận bằng lời nói",
+      "Đăng ký kết hôn tại cơ quan nhà nước có thẩm quyền",
+      "Chỉ cần tổ chức tiệc cưới tại nhà hàng",
+      "Chỉ cần thông báo trên mạng xã hội"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 75: khi đã thỏa thuận đi đến kết hôn (đưa quan hệ riêng vào quan hệ xã hội) phải có sự thừa nhận của xã hội qua thủ tục pháp lý.",
+    "textbookRef": "Giáo trình tr. 75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-61",
+    "chapter": 7,
+    "number": 61,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Mối quan hệ nào sau đây thuộc phạm vi \"hệ thống chính sách xã hội\" bảo vệ quyền lợi các thành viên gia đình ở mục 7.2.2?",
+    "options": [
+      "Chính sách tỷ giá hối đoái",
+      "Cạnh tranh giá cả hàng hóa xuất khẩu",
+      "Bình đẳng giới, dân số, việc làm, y tế, bảo hiểm xã hội",
+      "Tổ chức biểu diễn nghệ thuật chuyên nghiệp"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 74 liệt kê rõ các chính sách xã hội gắn với Luật Hôn nhân và Gia đình.",
+    "textbookRef": "Giáo trình tr. 74",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-62",
+    "chapter": 7,
+    "number": 62,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Theo giáo trình (tr. 74), ở giai đoạn lịch sử nào nhân dân lao động lần đầu tiên được thực hiện quyền của mình mà không có sự phân biệt nam và nữ?",
+    "options": [
+      "Trong thời kỳ đầu của chủ nghĩa tư bản",
+      "Trong xã hội phong kiến phương Đông",
+      "Trong xã hội chiếm hữu nô lệ cổ đại",
+      "Khi thiết lập chính quyền nhà nước xã hội chủ nghĩa của giai cấp công nhân và nhân dân lao động"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 74: Trong đó, lần đầu tiên trong lịch sử, nhân dân lao động được thực hiện quyền của mình không có sự phân biệt nam và nữ.",
+    "textbookRef": "Giáo trình tr. 74",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-63",
+    "chapter": 7,
+    "number": 63,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Sự phát triển của yếu tố nào trong xã hội cung cấp tri thức, làm thay đổi nhận thức và điều chỉnh các quan hệ gia đình (mục 7.2.3)?",
+    "options": [
+      "Hệ thống giáo dục, đào tạo, khoa học và công nghệ",
+      "Chỉ riêng thị trường bất động sản",
+      "Chỉ riêng hệ thống giao thông vận tải",
+      "Chỉ riêng hoạt động khai thác khoáng sản"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 74: Sự phát triển hệ thống giáo dục, đào tạo, khoa học và công nghệ của xã hội cung cấp kiến thức, nhận thức mới...",
+    "textbookRef": "Giáo trình tr. 74",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-64",
+    "chapter": 7,
+    "number": 64,
+    "section": "7.2",
+    "difficulty": "Trung bình",
+    "question": "Vì sao việc xóa bỏ chế độ tư hữu về tư liệu sản xuất lại là cơ sở để hôn nhân thực hiện trên cơ sở tình yêu chứ không vì lý do kinh tế, địa vị xã hội?",
+    "options": [
+      "Vì xã hội sẽ cấm hoàn toàn mọi hình thức lao động của phụ nữ",
+      "Vì nó biến lao động tư nhân trong gia đình thành lao động xã hội trực tiếp, giúp phụ nữ có địa vị bình đẳng với đàn ông trong xã hội và độc lập về kinh tế",
+      "Vì đàn ông sẽ mất toàn bộ quyền lợi trong gia đình",
+      "Vì từ đó mọi cặp vợ chồng không cần chi tiêu sinh hoạt nữa"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 74 phân tích rõ ý nghĩa giải phóng phụ nữ và độc lập kinh tế để tình yêu trở thành cơ sở của hôn nhân.",
+    "textbookRef": "Giáo trình tr. 74",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-65",
+    "chapter": 7,
+    "number": 65,
+    "section": "7.2",
+    "difficulty": "Trung bình",
+    "question": "Vì sao giáo trình lưu ý \"hôn nhân tự nguyện không bác bỏ việc cha mẹ quan tâm, hướng dẫn con cái nhận thức đúng, có trách nhiệm trong việc kết hôn\"?",
+    "options": [
+      "Vì cha mẹ vẫn có toàn quyền quyết định thay con cái",
+      "Vì pháp luật yêu cầu cha mẹ phải ký đơn kết hôn thay con",
+      "Vì con cái không có quyền tự lựa chọn người bạn đời",
+      "Vì hôn nhân tự nguyện phản đối sự áp đặt của cha mẹ chứ không phủ nhận tình thương, kinh nghiệm sống và sự định hướng lành mạnh từ gia đình"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 74 phân biệt rõ giữa \"sự áp đặt\" (bác bỏ) và \"sự quan tâm, hướng dẫn đúng đắn\" (nên có).",
+    "textbookRef": "Giáo trình tr. 74",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-66",
+    "chapter": 7,
+    "number": 66,
+    "section": "7.2",
+    "difficulty": "Trung bình",
+    "question": "Vì sao hôn nhân tiến bộ bao hàm quyền tự do ly hôn khi tình yêu không còn, nhưng KHÔNG khuyến khích việc ly hôn?",
+    "options": [
+      "Vì ly hôn là hành vi bị cấm tuyệt đối theo pháp luật xã hội chủ nghĩa",
+      "Vì nhà nước thu phí rất cao đối với người ly hôn",
+      "Vì ly hôn để lại hậu quả nhất định cho xã hội, cho cả vợ, chồng và đặc biệt là con cái; cần ngăn chặn trường hợp nông nổi hoặc lợi dụng lý do ích kỷ vụ lợi",
+      "Vì ly hôn chỉ ảnh hưởng đến riêng người chồng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 75 giải thích rõ mặt nhân văn và trách nhiệm xã hội xung quanh quyền tự do ly hôn.",
+    "textbookRef": "Giáo trình tr. 75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-67",
+    "chapter": 7,
+    "number": 67,
+    "section": "7.2",
+    "difficulty": "Trung bình",
+    "question": "Theo Ph. Ăngghen (tr. 75), chế độ \"một vợ một chồng\" trong các xã hội có tư hữu trước đây thực chất có hạn chế gì?",
+    "options": [
+      "Thực chất chỉ là đối với người phụ nữ (chế độ một vợ một chồng về phía người vợ, chứ không phải về phía người chồng) nhằm bảo đảm thừa kế tài sản cho con của người đàn ông",
+      "Thực chất chưa từng xuất hiện trước thế kỷ XX",
+      "Thực chất hoàn toàn bình đẳng tuyệt đối giữa vợ và chồng",
+      "Thực chất chỉ áp dụng cho tầng lớp nô lệ không có tài sản"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 75 trích nguyên văn nhận định sâu sắc của Ph. Ăngghen.",
+    "textbookRef": "Giáo trình tr. 75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-68",
+    "chapter": 7,
+    "number": 68,
+    "section": "7.2",
+    "difficulty": "Trung bình",
+    "question": "Vai trò của \"cơ sở văn hóa\" (hệ thống giáo dục, đào tạo, khoa học và công nghệ) đối với việc xây dựng gia đình trong thời kỳ quá độ là gì?",
+    "options": [
+      "Chỉ đào tạo nghề cho người chưa kết hôn",
+      "Cung cấp cho các thành viên kiến thức, nhận thức mới, làm nền tảng hình thành giá trị, chuẩn mực mới để điều chỉnh các mối quan hệ gia đình",
+      "Thay thế hoàn toàn cơ sở kinh tế và cơ sở chính trị",
+      "Không ảnh hưởng gì đến ứng xử giữa vợ chồng, cha mẹ và con cái"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 74: Thiếu đi cơ sở văn hóa, hoặc cơ sở văn hóa không đi liền với cơ sở kinh tế, chính trị, thì việc xây dựng gia đình sẽ lệch lạc, không đạt hiệu quả cao.",
+    "textbookRef": "Giáo trình tr. 74",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-69",
+    "chapter": 7,
+    "number": 69,
+    "section": "7.2",
+    "difficulty": "Trung bình",
+    "question": "Trong gia đình theo chế độ hôn nhân một vợ một chồng, vợ chồng bình đẳng trong thời kỳ quá độ lên CNXH, quyền tự do của vợ chồng được thể hiện ra sao?",
+    "options": [
+      "Tự do lựa chọn các vấn đề riêng chính đáng (nghề nghiệp, công tác xã hội, học tập...) đồng thời thống nhất giải quyết những vấn đề chung của gia đình (ăn, ở, nuôi dạy con cái...)",
+      "Chỉ người chồng được quyền chọn nghề nghiệp và học tập nâng cao",
+      "Người vợ phải từ bỏ công tác xã hội sau khi kết hôn",
+      "Mỗi người hoàn toàn tự ý quyết định mọi chuyện không cần bàn bạc với bạn đời"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 75 nêu rõ sự kết hợp giữa tự do chính đáng cá nhân và sự thống nhất trong việc chung gia đình.",
+    "textbookRef": "Giáo trình tr. 75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-70",
+    "chapter": 7,
+    "number": 70,
+    "section": "7.2",
+    "difficulty": "Trung bình",
+    "question": "Quan hệ vợ chồng bình đẳng có vai trò gì đối với các mối quan hệ khác trong gia đình?",
+    "options": [
+      "Xóa bỏ hoàn toàn nghĩa vụ kính trọng cha mẹ của con cái",
+      "Chỉ ảnh hưởng đến hai vợ chồng, không liên quan đến con cái",
+      "Làm giảm uy tín của cha mẹ trước con cái",
+      "Là cơ sở cho sự bình đẳng trong quan hệ giữa cha mẹ và con cái và quan hệ giữa anh chị em với nhau"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 75: Quan hệ vợ chồng bình đẳng là cơ sở cho sự bình đẳng trong quan hệ giữa cha mẹ - con cái và anh chị em.",
+    "textbookRef": "Giáo trình tr. 75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-71",
+    "chapter": 7,
+    "number": 71,
+    "section": "7.2",
+    "difficulty": "Trung bình",
+    "question": "Vì sao việc thực hiện thủ tục pháp lý trong hôn nhân KHÔNG ngăn cản quyền tự do kết hôn và tự do ly hôn chính đáng?",
+    "options": [
+      "Vì tòa án không bao giờ giải quyết các vụ việc ly hôn",
+      "Ngược lại, đó là cơ sở pháp lý để thực hiện các quyền đó một cách đầy đủ nhất, ngăn chặn kẻ lợi dụng và bảo vệ hạnh phúc của cá nhân, gia đình",
+      "Vì chỉ áp dụng cho người lần đầu kết hôn",
+      "Vì thủ tục pháp lý chỉ mang tính hình thức không có hiệu lực thi hành"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 75 khẳng định thủ tục pháp lý là sự tôn trọng tình yêu, trách nhiệm xã hội và là cơ sở bảo vệ quyền tự do chính đáng.",
+    "textbookRef": "Giáo trình tr. 75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-72",
+    "chapter": 7,
+    "number": 72,
+    "section": "7.2",
+    "difficulty": "Trung bình",
+    "question": "Trong chế độ hôn nhân một vợ một chồng, khi xảy ra mâu thuẫn giữa cha mẹ và con cái hoặc giữa anh chị em do chênh lệch tuổi tác, nhu cầu, sở thích riêng, hướng giải quyết đúng đắn là gì?",
+    "options": [
+      "Phủ nhận toàn bộ khác biệt sở thích giữa các thế hệ",
+      "Mỗi thành viên tách riêng không giao tiếp với nhau nữa",
+      "Cần được mọi người quan tâm, chia sẻ và cùng giải quyết trên cơ sở bình đẳng, tôn trọng lẫn nhau",
+      "Người lớn tuổi luôn áp đặt tuyệt đối ý kiến lên người trẻ"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 75 nêu rõ: mâu thuẫn do chênh lệch tuổi tác, nhu cầu, sở thích là khó tránh khỏi; cần được mọi người quan tâm, chia sẻ để giải quyết.",
+    "textbookRef": "Giáo trình tr. 75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-73",
+    "chapter": 7,
+    "number": 73,
+    "section": "7.2",
+    "difficulty": "Trung bình",
+    "question": "Câu nói của Ph. Ăngghen: \"Chỉ riêng hôn nhân dựa trên cơ sở tình yêu mới hợp đạo đức thì cũng chỉ riêng hôn nhân trong đó tình yêu được duy trì, mới hợp đạo đức mà thôi\" nhấn mạnh nguyên tắc nào?",
+    "options": [
+      "Hôn nhân bắt buộc phải kéo dài mãi mãi dù không còn tình cảm",
+      "Hôn nhân không cần xuất phát từ tình yêu tự nguyện",
+      "Hôn nhân có thể duy trì đa thê miễn là có tình yêu",
+      "Quyền tự do ly hôn chính đáng khi tình yêu không còn tồn tại trong hôn nhân"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 75 trích nguyên văn nhận định của Ph. Ăngghen khi phân tích quyền tự do ly hôn.",
+    "textbookRef": "Giáo trình tr. 75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-74",
+    "chapter": 7,
+    "number": 74,
+    "section": "7.2",
+    "difficulty": "Trung bình",
+    "question": "Công cụ chủ yếu giúp Nhà nước XHCN xóa bỏ những luật lệ cũ kỹ, lạc hậu đè nặng lên vai người phụ nữ và bảo vệ hạnh phúc gia đình là:",
+    "options": [
+      "Các quy ước không chính thức trên mạng xã hội",
+      "Chỉ dựa vào lời khuyên cá nhân",
+      "Hệ thống pháp luật và chính sách xã hội",
+      "Các phong tục tập quán khép kín"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 74: Nhà nước chính là công cụ xóa bỏ những luật lệ cũ kỹ, lạc hậu... thể hiện rõ nét nhất ở vai trò của hệ thống pháp luật (Luật HN&GĐ) và chính sách xã hội.",
+    "textbookRef": "Giáo trình tr. 74",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-75",
+    "chapter": 7,
+    "number": 75,
+    "section": "7.2",
+    "difficulty": "Khó",
+    "question": "Chọn nhận định SAI khi nói về mối quan hệ giữa \"tình yêu\" và \"thủ tục pháp lý\" trong hôn nhân tiến bộ:",
+    "options": [
+      "Khi hai người thỏa thuận kết hôn là đưa quan hệ riêng vào quan hệ xã hội nên cần sự thừa nhận của xã hội qua pháp luật",
+      "Vì hôn nhân dựa trên tình yêu tự nguyện nên việc đăng ký kết hôn là hoàn toàn thừa thãi và xâm phạm tự do cá nhân",
+      "Tình yêu giữa nam và nữ là vấn đề riêng tư, xã hội không can thiệp",
+      "Đăng ký kết hôn giúp bảo vệ quyền lợi hợp pháp của vợ, chồng và con cái"
+    ],
+    "answerIndex": 1,
+    "explanation": "Sai vì tr. 75 khẳng định rõ đăng ký kết hôn là thủ tục bắt buộc, bảo vệ quyền lợi và thể hiện trách nhiệm với gia đình, xã hội.",
+    "textbookRef": "Giáo trình tr. 75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-76",
+    "chapter": 7,
+    "number": 76,
+    "section": "7.2",
+    "difficulty": "Khó",
+    "question": "Mối quan hệ biện chứng giữa cơ sở kinh tế, chính trị và văn hóa trong xây dựng gia đình mới được giáo trình (tr. 74) cảnh báo điều gì?",
+    "options": [
+      "Thiếu đi cơ sở văn hóa, hoặc cơ sở văn hóa không đi liền với cơ sở kinh tế, chính trị, thì việc xây dựng gia đình sẽ lệch lạc, không đạt hiệu quả cao",
+      "Cơ sở kinh tế tự động sản sinh đầy đủ giá trị văn hóa gia đình mà không cần giáo dục",
+      "Cơ sở chính trị mâu thuẫn đối kháng với cơ sở văn hóa",
+      "Chỉ cần một trong ba cơ sở là đủ xây dựng gia đình hoàn hảo"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 74 đoạn cuối mục 7.2.3 khẳng định rõ yêu cầu gắn kết đồng bộ 3 cơ sở.",
+    "textbookRef": "Giáo trình tr. 74",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-77",
+    "chapter": 7,
+    "number": 77,
+    "section": "7.2",
+    "difficulty": "Khó",
+    "question": "Hôn nhân một vợ một chồng là kết quả tất yếu của hôn nhân xuất phát từ tình yêu vì đặc điểm bản chất nào của tình yêu?",
+    "options": [
+      "Vì tình yêu luôn gắn với lợi ích vật chất",
+      "Vì pháp luật của mọi chế độ phong kiến đều cấm đa thê",
+      "Bản chất của tình yêu là không thể chia sẻ được",
+      "Vì quy định của phong tục làng xã cổ đại"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 75: Bản chất của tình yêu là không thể chia sẻ được, nên hôn nhân một vợ một chồng là kết quả tất yếu của hôn nhân xuất phát từ tình yêu.",
+    "textbookRef": "Giáo trình tr. 75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-78",
+    "chapter": 7,
+    "number": 78,
+    "section": "7.2",
+    "difficulty": "Khó",
+    "question": "Vì sao chế độ hôn nhân tiến bộ KHÔNG chấp nhận \"hôn nhân sắp đặt, cưỡng ép\" của cha mẹ?",
+    "options": [
+      "Vì hôn nhân sắp đặt không tốn kém chi phí tổ chức",
+      "Vì hôn nhân xuất phát từ tình yêu tự nguyện đảm bảo cho nam nữ quyền tự do lựa chọn bạn đời; sự áp đặt sẽ hạn chế tình yêu và hạnh phúc gia đình",
+      "Vì pháp luật cấm cha mẹ tham dự lễ cưới của con",
+      "Vì cha mẹ không có quyền quan tâm hay hướng dẫn con cái"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 74: chừng nào hôn nhân không xây dựng trên tình yêu thì tình yêu, hạnh phúc gia đình bị hạn chế; hôn nhân tự nguyện không chấp nhận sự áp đặt của cha mẹ.",
+    "textbookRef": "Giáo trình tr. 74",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-79",
+    "chapter": 7,
+    "number": 79,
+    "section": "7.2",
+    "difficulty": "Khó",
+    "question": "Trong lịch sử loài người, theo giáo trình (tr. 75), chế độ hôn nhân một vợ một chồng xuất hiện rất sớm khi có sự kiện kinh tế nào?",
+    "options": [
+      "Sự sụp đổ của chủ nghĩa tư bản ở châu Âu",
+      "Sự ra đời của cuộc Cách mạng công nghiệp lần thứ tư",
+      "Sự phát triển của hệ thống ngân hàng trung ương",
+      "Sự thắng lợi của chế độ tư hữu đối với chế độ công xã nguyên thủy"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 75: Hôn nhân một vợ một chồng đã xuất hiện rất sớm trong lịch sử, khi có sự thắng lợi của chế độ tư hữu đối với xã hội công xã nguyên thủy.",
+    "textbookRef": "Giáo trình tr. 75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-80",
+    "chapter": 7,
+    "number": 80,
+    "section": "7.2",
+    "difficulty": "Khó",
+    "question": "Khi nói \"Xóa bỏ chế độ tư hữu làm cho sự thống trị về kinh tế của người đàn ông không còn, từ đó sự thống trị của người đàn ông trong gia đình tự nó sẽ tiêu tan\", luận điểm này nhấn mạnh vai trò của yếu tố nào?",
+    "options": [
+      "Cơ sở kinh tế - xã hội (quan hệ sở hữu và lao động) quyết định địa vị bình đẳng trong gia đình",
+      "Bất bình đẳng giới chỉ do khác biệt thể chất sinh học",
+      "Chỉ cần tuyên truyền miệng là xóa bỏ ngay bất bình đẳng giới",
+      "Phụ nữ không nên tham gia lao động xã hội"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 73-74 phân tích mối quan hệ giữa sở hữu tư liệu sản xuất, kinh tế và địa vị của phụ nữ trong gia đình.",
+    "textbookRef": "Giáo trình tr. 73-74",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-81",
+    "chapter": 7,
+    "number": 81,
+    "section": "7.2",
+    "difficulty": "Vận dụng cao",
+    "question": "Một cặp đôi sống chung như vợ chồng nhiều năm, có con chung nhưng từ chối đăng ký kết hôn với lý do \"chỉ cần tình yêu tự nguyện là đủ, không cần tờ giấy pháp lý\". Quan điểm của Chương 7 về trường hợp này là gì?",
+    "options": [
+      "Chỉ cần có sự đồng thuận của cha mẹ hai bên là có đầy đủ giá trị pháp lý",
+      "Chưa đáp ứng đầy đủ chế độ hôn nhân tiến bộ; việc thiếu cơ sở pháp lý tiềm ẩn rủi ro lớn cho quyền lợi của người phụ nữ, trẻ em và không thể hiện đầy đủ trách nhiệm cá nhân - xã hội",
+      "Hoàn toàn phù hợp với 3 nguyên tắc của chế độ hôn nhân tiến bộ",
+      "Phù hợp với khuyến khích của Ph. Ăngghen về bỏ thủ tục pháp lý"
+    ],
+    "answerIndex": 1,
+    "explanation": "Vận dụng mục 7.2.4.3 (tr. 75): hôn nhân tiến bộ đòi hỏi cả tự nguyện lẫn đảm bảo về pháp lý để bảo vệ cá nhân, gia đình và con cái.",
+    "textbookRef": "Giáo trình tr. 75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-82",
+    "chapter": 7,
+    "number": 82,
+    "section": "7.2",
+    "difficulty": "Vận dụng cao",
+    "question": "Chừng nào và ở đâu hệ thống chính sách, pháp luật của nhà nước về bình đẳng giới, phòng chống bạo lực gia đình và an sinh xã hội còn chưa hoàn thiện thì hệ quả trực tiếp sẽ là gì?",
+    "options": [
+      "Mâu thuẫn thế hệ trong gia đình sẽ tự động biến mất",
+      "Gia đình sẽ tự động trở nên bình đẳng hơn nhờ tập quán cổ truyền",
+      "Phụ nữ không còn cần đến Luật Hôn nhân và Gia đình",
+      "Việc xây dựng gia đình mới và đảm bảo hạnh phúc gia đình sẽ còn gặp nhiều hạn chế"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 74: Chừng nào và ở đâu, hệ thống chính sách, pháp luật chưa hoàn thiện thì việc xây dựng gia đình và đảm bảo hạnh phúc gia đình còn hạn chế.",
+    "textbookRef": "Giáo trình tr. 74",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-83",
+    "chapter": 7,
+    "number": 83,
+    "section": "7.2",
+    "difficulty": "Vận dụng cao",
+    "question": "Đâu là sự khác biệt BẢN CHẤT giữa chế độ hôn nhân một vợ một chồng thời xã hội cũ (dựa trên tư hữu) và chế độ hôn nhân một vợ một chồng trong thời kỳ quá độ lên CNXH?",
+    "options": [
+      "Thời quá độ lên CNXH chỉ ràng buộc người chồng chứ không ràng buộc người vợ",
+      "Thời quá độ lên CNXH không còn chế độ một vợ một chồng nữa",
+      "Thời cũ nhằm tập trung, thừa kế tài sản về tay người đàn ông và chủ yếu ràng buộc người phụ nữ; trong thời kỳ quá độ hướng tới giải phóng phụ nữ, dựa trên tình yêu tự nguyện và bình đẳng thực sự giữa vợ và chồng",
+      "Không có bất kỳ sự khác biệt bản chất nào"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 75 phân tích rõ sự khác biệt về bản chất giữa hai thời kỳ.",
+    "textbookRef": "Giáo trình tr. 75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-84",
+    "chapter": 7,
+    "number": 84,
+    "section": "7.2",
+    "difficulty": "Vận dụng cao",
+    "question": "Chị A và anh B đều đi làm, có thu nhập ổn định, cùng chia sẻ việc nhà và tôn trọng quyền học nâng cao của nhau; đồng thời đăng ký kết hôn hợp pháp tại UBND xã. Trường hợp này phản ánh đồng bộ những cơ sở nào của Chương 7?",
+    "options": [
+      "Độc lập kinh tế giúp bình đẳng giới (cơ sở KT-XH), thực hiện đầy đủ 3 nội dung chế độ hôn nhân tiến bộ (tự nguyện, một vợ một chồng bình đẳng, đảm bảo pháp lý) và sự bảo hộ của pháp luật (cơ sở CT-XH)",
+      "Chỉ phản ánh cơ sở tâm lý cá nhân mà không liên quan đến pháp luật",
+      "Trái với tinh thần chia sẻ trách nhiệm trong gia đình truyền thống",
+      "Chỉ thể hiện chức năng tái sản xuất ra con người"
+    ],
+    "answerIndex": 0,
+    "explanation": "Vận dụng tổng hợp toàn bộ mục 7.2 (tr. 73-75).",
+    "textbookRef": "Giáo trình tr. 73-75",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-85",
+    "chapter": 7,
+    "number": 85,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Theo giáo trình (tr. 76), có ba yếu tố cơ bản tác động đến gia đình Việt Nam trong thời kỳ quá độ lên CNXH là gì?",
+    "options": [
+      "Tập quán bộ lạc; luật tục cổ đại; văn hóa du mục",
+      "Chiến tranh lạnh; chế độ phong kiến; nền kinh tế tự cung tự cấp",
+      "Địa hình núi cao; số lượng tôn giáo; mật độ giao thông đô thị",
+      "Kinh tế thị trường định hướng XHCN nhiều thành phần; CNH-HĐH gắn với kinh tế tri thức, toàn cầu hóa, hội nhập và KH-CN; chủ trương của Đảng và chính sách pháp luật của Nhà nước"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 76 trình bày rõ 3 yếu tố: Thứ nhất (KTTT định hướng XHCN); Thứ hai (CNH-HĐH, kinh tế tri thức, toàn cầu hóa, KH-CN); Thứ ba (chủ trương của Đảng, chính sách pháp luật Nhà nước).",
+    "textbookRef": "Giáo trình tr. 76",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-86",
+    "chapter": 7,
+    "number": 86,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Dưới tác động của kinh tế thị trường định hướng XHCN nhiều thành phần, gia đình Việt Nam ngày càng trở thành một đơn vị như thế nào?",
+    "options": [
+      "Đơn vị kinh tế độc lập, có khả năng thích ứng nhanh với những thay đổi của thực tiễn",
+      "Đơn vị kinh tế khép kín tự cung tự cấp hoàn toàn",
+      "Đơn vị không có nhu cầu tiêu dùng dịch vụ xã hội",
+      "Đơn vị hành chính do ngân sách bao cấp 100%"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 76: làm cho gia đình ngày càng trở thành một đơn vị kinh tế độc lập, có khả năng thích ứng nhanh với thực tiễn.",
+    "textbookRef": "Giáo trình tr. 76",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-87",
+    "chapter": 7,
+    "number": 87,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Quá trình toàn cầu hóa và hội nhập quốc tế mang lại giá trị tiến bộ nào cho gia đình Việt Nam hiện đại?",
+    "options": [
+      "Buộc mọi gia đình phải có từ 5 con trở lên",
+      "Khôi phục lại chế độ gia trưởng phong kiến",
+      "Dân chủ hóa các quan hệ trong gia đình; tôn trọng tự do cá nhân; cải thiện vai trò của người phụ nữ cả trong gia đình và ngoài xã hội",
+      "Loại bỏ nhu cầu học tập nâng cao của phụ nữ"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 76 nêu rõ các giá trị tiến bộ mà hội nhập mang lại cho gia đình Việt Nam.",
+    "textbookRef": "Giáo trình tr. 76",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-88",
+    "chapter": 7,
+    "number": 88,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Mặt trái của việc lạm dụng phương tiện công nghệ cao trong mỗi gia đình hiện đại được giáo trình (tr. 76) hình tượng hóa là gì?",
+    "options": [
+      "Làm tăng số lượng bữa cơm sum họp đầy đủ",
+      "Tạo nên những \"ốc đảo\" ngay trong mỗi gia đình khiến cá nhân sống khép kín, ít giao lưu, chia sẻ trực tiếp",
+      "Xóa bỏ hoàn toàn mâu thuẫn giữa các thế hệ",
+      "Tạo nên những \"pháo đài\" vững chắc về tình cảm"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 76: lạm dụng phương tiện công nghệ cao tạo nên những \"ốc đảo\" ngay trong mỗi gia đình khiến cá nhân sống khép kín, ít giao lưu, chia sẻ trực tiếp.",
+    "textbookRef": "Giáo trình tr. 76",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-89",
+    "chapter": 7,
+    "number": 89,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Quy mô gia đình Việt Nam ngày nay có xu hướng biến đổi như thế nào so với gia đình truyền thống?",
+    "options": [
+      "Giữ nguyên mô hình tam đại, tứ đại đồng đường",
+      "Mở rộng thêm nhiều thế hệ cùng chung sống",
+      "Thu nhỏ lại, số thành viên ít đi",
+      "Không có bất kỳ sự biến đổi nào"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 76: Quy mô gia đình ngày nay tồn tại xu hướng thu nhỏ hơn so với trước kia, số thành viên trong gia đình trở nên ít đi.",
+    "textbookRef": "Giáo trình tr. 76",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-90",
+    "chapter": 7,
+    "number": 90,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Mô hình gia đình PHỔ BIẾN nhất ở Việt Nam hiện nay là gì?",
+    "options": [
+      "Gia đình hạt nhân quy mô nhỏ (thường chỉ có hai thế hệ: cha mẹ - con cái)",
+      "Gia đình truyền thống ba đến bốn thế hệ chung sống",
+      "Gia đình đa thê",
+      "Đại gia đình dòng họ trên 30 người"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 77: Gia đình Việt Nam hiện đại chỉ có hai thế hệ chung sống: cha mẹ - con cái... phổ biến nhất vẫn là loại gia đình hạt nhân quy mô nhỏ.",
+    "textbookRef": "Giáo trình tr. 77",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-91",
+    "chapter": 7,
+    "number": 91,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Trong gia đình Việt Nam TRUYỀN THỐNG, nhu cầu về con cái thể hiện trên ba phương diện nào (tr. 77)?",
+    "options": [
+      "Chủ động trì hoãn sinh con đến sau 40 tuổi",
+      "Chỉ sinh một con duy nhất không phân biệt trai gái",
+      "Không cần sinh con chỉ nhận con nuôi",
+      "Phải có con, càng đông con càng tốt và nhất thiết phải có con trai nối dõi"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 77 nêu rõ ba phương diện của nhu cầu con cái trong gia đình truyền thống.",
+    "textbookRef": "Giáo trình tr. 77",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-92",
+    "chapter": 7,
+    "number": 92,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Bước sang thập niên đầu thế kỷ XXI, dân số Việt Nam đang chuyển sang giai đoạn nào nên thông điệp mới trong kế hoạch hóa gia đình là gì?",
+    "options": [
+      "Giai đoạn dân số siêu trẻ; cấm sinh con thứ hai trên toàn quốc",
+      "Giai đoạn già hóa dân số; thông điệp mới là mỗi cặp vợ chồng nên sinh đủ hai con",
+      "Giai đoạn giảm dân số 50%; khuyến khích mỗi nhà sinh từ 5 con trở lên",
+      "Giai đoạn dân số ổn định tuyệt đối; không cần chính sách dân số"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 77: dân số Việt Nam đang chuyển sang giai đoạn già hóa... thông điệp mới trong kế hoạch hóa gia đình là mỗi cặp vợ chồng nên sinh đủ hai con.",
+    "textbookRef": "Giáo trình tr. 77",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-93",
+    "chapter": 7,
+    "number": 93,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Hai bước chuyển mang tính bước ngoặt của kinh tế gia đình Việt Nam được giáo trình (tr. 77) khái quát là:",
+    "options": [
+      "Từ kinh tế hàng hóa quay về tự cấp tự túc; từ toàn cầu hóa quay về khép kín",
+      "Từ kinh tế tự cấp tự túc thành kinh tế hàng hóa; từ đơn vị sản xuất hàng hóa đáp ứng thị trường quốc gia thành tổ chức kinh tế của nền kinh tế thị trường hiện đại đáp ứng thị trường toàn cầu",
+      "Từ kinh tế tiêu dùng chuyển sang kinh tế bao cấp hoàn toàn",
+      "Từ kinh tế công nghiệp quay về săn bắt hái lượm"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 77 trình bày chính xác hai bước chuyển mang tính bước ngoặt của kinh tế gia đình.",
+    "textbookRef": "Giáo trình tr. 77",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-94",
+    "chapter": 7,
+    "number": 94,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Trong gia đình Việt Nam hiện nay, chức năng nào có xu hướng chuyển đổi từ \"đơn vị kinh tế\" sang chủ yếu là \"đơn vị tình cảm\" (mục biến đổi chức năng tâm sinh lý, tr. 78)?",
+    "options": [
+      "Chức năng thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình",
+      "Chức năng xuất nhập khẩu",
+      "Chức năng lập pháp",
+      "Chức năng quân sự"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 78: nhu cầu thỏa mãn tâm lý - tình cảm đang tăng lên do gia đình có xu hướng chuyển đổi chủ yếu là đơn vị kinh tế sang chủ yếu là đơn vị tình cảm.",
+    "textbookRef": "Giáo trình tr. 78",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-95",
+    "chapter": 7,
+    "number": 95,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Theo điều tra năm 2006 của Tổng cục Thống kê, Bộ VH-TT&DL và UNICEF (tr. 78), số vụ ly hôn ở Việt Nam năm 2000 và năm 2005 lần lượt là bao nhiêu?",
+    "options": [
+      "Năm 2000: 10.000 vụ; năm 2005: 100.000 vụ",
+      "Năm 2000: 65.929 vụ; năm 2005: 51.361 vụ",
+      "Năm 2000: 25.000 vụ; năm 2005: 30.000 vụ",
+      "Năm 2000: 51.361 vụ; năm 2005: 65.929 vụ"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 78 nêu chính xác: Năm 2000 có 51.361 vụ ly hôn; năm 2005 có 65.929 vụ ly hôn.",
+    "textbookRef": "Giáo trình tr. 78",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-96",
+    "chapter": 7,
+    "number": 96,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Theo nghiên cứu xã hội học năm 2019 của TS. Nguyễn Minh Hòa (ĐH KHXH&NV TP.HCM) được trích trong giáo trình (tr. 78), tỷ lệ ly hôn / kết hôn ở Việt Nam là:",
+    "options": [
+      "50,0% (2 cặp kết hôn có 1 cặp ly hôn)",
+      "5,5% (20 cặp kết hôn có 1 cặp ly hôn)",
+      "31,4% (tức khoảng 3 cặp kết hôn thì có 1 cặp ly hôn)",
+      "10,2% (10 cặp kết hôn có 1 cặp ly hôn)"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 78: Tỷ lệ ly hôn / kết hôn ở Việt Nam là 31,4%, tức 3 cặp kết hôn thì lại có 1 cặp ly hôn.",
+    "textbookRef": "Giáo trình tr. 78",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-97",
+    "chapter": 7,
+    "number": 97,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Trong gia đình Việt Nam hiện nay, ngoài mô hình người đàn ông - người chồng làm chủ gia đình, giáo trình (tr. 79) chỉ ra còn ít nhất hai mô hình nào khác?",
+    "options": [
+      "Nhà nước làm chủ gia đình thay bố mẹ",
+      "Không còn ai làm chủ gia đình trong mọi trường hợp",
+      "Người phụ nữ - người vợ làm chủ gia đình và cả hai người cùng làm chủ gia đình",
+      "Chỉ có ông nội làm chủ và chỉ có con cả làm chủ"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 79 nêu rõ 3 mô hình làm chủ gia đình hiện nay: người chồng, người vợ, hoặc cả hai cùng làm chủ.",
+    "textbookRef": "Giáo trình tr. 79",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-98",
+    "chapter": 7,
+    "number": 98,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Theo giáo trình (tr. 79), thách thức lớn nhất đặt ra cho quan hệ giữa các thế hệ trong gia đình Việt Nam hiện nay là gì?",
+    "options": [
+      "Sự giống nhau tuyệt đối về sở thích giữa ông bà và cháu",
+      "Mâu thuẫn do không biết đọc chữ",
+      "Người trẻ luôn phủ nhận công nghệ hiện đại",
+      "Mâu thuẫn giữa các thế hệ do sự khác biệt về tuổi tác, giá trị sống khi cùng chung sống với nhau (càng nhiều thế hệ thì mâu thuẫn càng lớn)"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 79: thách thức lớn nhất đặt ra cho gia đình Việt Nam là mâu thuẫn giữa các thế hệ... Gia đình càng nhiều thế hệ, mâu thuẫn càng lớn.",
+    "textbookRef": "Giáo trình tr. 79",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-99",
+    "chapter": 7,
+    "number": 99,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Giáo trình (mục 7.3.3, tr. 79-80) nêu ra bao nhiêu phương hướng cơ bản xây dựng và phát triển gia đình Việt Nam trong thời kỳ quá độ lên CNXH?",
+    "options": [
+      "3 phương hướng",
+      "4 phương hướng",
+      "5 phương hướng",
+      "6 phương hướng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 79-80 trình bày 4 phương hướng từ 7.3.3.1 đến 7.3.3.4.",
+    "textbookRef": "Giáo trình tr. 79-80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-100",
+    "chapter": 7,
+    "number": 100,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Phương hướng thứ nhất (7.3.3.1) xây dựng và phát triển gia đình Việt Nam là gì?",
+    "options": [
+      "Tăng cường sự lãnh đạo của Đảng, nâng cao nhận thức của xã hội về xây dựng và phát triển gia đình Việt Nam",
+      "Kế thừa những giá trị của gia đình truyền thống đồng thời tiếp thu những tiến bộ của nhân loại",
+      "Tiếp tục phát triển và nâng cao chất lượng phong trào xây dựng gia đình văn hóa",
+      "Đẩy mạnh phát triển kinh tế - xã hội, nâng cao đời sống vật chất, kinh tế hộ gia đình"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 79: 7.3.3.1. Tăng cường sự lãnh đạo của Đảng, nâng cao nhận thức của xã hội về xây dựng và phát triển gia đình Việt Nam.",
+    "textbookRef": "Giáo trình tr. 79",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-101",
+    "chapter": 7,
+    "number": 101,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Phương hướng thứ hai (7.3.3.2) là gì?",
+    "options": [
+      "Tăng cường sự lãnh đạo của Đảng",
+      "Đẩy mạnh phát triển kinh tế - xã hội, nâng cao đời sống vật chất, kinh tế hộ gia đình",
+      "Kế thừa giá trị gia đình truyền thống",
+      "Nâng cao chất lượng phong trào xây dựng gia đình văn hóa"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 80: 7.3.3.2. Đẩy mạnh phát triển kinh tế - xã hội, nâng cao đời sống vật chất, kinh tế hộ gia đình.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-102",
+    "chapter": 7,
+    "number": 102,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Phương hướng thứ ba (7.3.3.3) là gì?",
+    "options": [
+      "Kế thừa những giá trị của gia đình truyền thống đồng thời tiếp thu những tiến bộ của nhân loại về gia đình trong xây dựng gia đình Việt Nam hiện nay",
+      "Xóa bỏ hoàn toàn mọi giá trị của gia đình truyền thống",
+      "Chỉ tiếp thu mô hình gia đình phương Tây",
+      "Chỉ phát triển kinh tế trang trại xuất khẩu"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 80: 7.3.3.3. Kế thừa những giá trị của gia đình truyền thống đồng thời tiếp thu những tiến bộ của nhân loại về gia đình.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-103",
+    "chapter": 7,
+    "number": 103,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Phương hướng thứ tư (7.3.3.4) là gì?",
+    "options": [
+      "Giảm vai trò của cộng đồng dân cư trong xây dựng văn hóa",
+      "Chấm dứt phong trào bình xét danh hiệu gia đình văn hóa",
+      "Tách gia đình khỏi sự lãnh đạo của các cấp ủy Đảng",
+      "Tiếp tục phát triển và nâng cao chất lượng phong trào xây dựng gia đình văn hóa"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 80: 7.3.3.4. Tiếp tục phát triển và nâng cao chất lượng phong trào xây dựng gia đình văn hóa.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-104",
+    "chapter": 7,
+    "number": 104,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Nội dung cơ bản trực tiếp trong xây dựng và phát triển gia đình mới ở Việt Nam hiện nay (tr. 79) là xây dựng gia đình như thế nào?",
+    "options": [
+      "Giàu có bằng mọi giá, không cần hòa thuận",
+      "Đông con, gia trưởng, khép kín",
+      "No ấm, bình đẳng, tiến bộ và hạnh phúc",
+      "Biệt lập với cộng đồng xóm giềng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 79: Nội dung cơ bản trực tiếp trong xây dựng và phát triển gia đình mới ở Việt Nam hiện nay là xây dựng gia đình no ấm, bình đẳng, tiến bộ và hạnh phúc.",
+    "textbookRef": "Giáo trình tr. 79",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-105",
+    "chapter": 7,
+    "number": 105,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Thực chất của việc xây dựng gia đình mới trong phong trào \"gia đình văn hóa\" (tr. 80) nhằm góp phần xây dựng điều gì?",
+    "options": [
+      "Xây dựng mô hình gia đình khép kín không giao lưu xã hội",
+      "Xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc, hướng tới hình thành con người mới Việt Nam",
+      "Chỉ để xếp hạng thi đua hành chính giữa các tỉnh",
+      "Phục hồi chế độ gia trưởng phong kiến"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 80 đoạn đầu mục 7.3.3.4 khẳng định thực chất của việc xây dựng gia đình mới.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-106",
+    "chapter": 7,
+    "number": 106,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Theo giáo trình (tr. 77), ngoài việc thực hiện chức năng giáo dục đạo đức truyền thống, nội dung giáo dục gia đình hiện đại nhấn mạnh việc trang bị điều gì cho con cái?",
+    "options": [
+      "Thói quen khép kín ít giao tiếp xã hội",
+      "Kinh nghiệm sản xuất tự cung tự cấp thời phong kiến",
+      "Kiến thức khoa học hiện đại, công cụ để con cái hội nhập với thế giới",
+      "Lối sống thực dụng hưởng thụ cá nhân"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 78: hướng đến giáo dục kiến thức khoa học hiện đại, trang bị công cụ để con cái hội nhập với thế giới.",
+    "textbookRef": "Giáo trình tr. 78",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-107",
+    "chapter": 7,
+    "number": 107,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Khi nhắc đến \"gia đình đơn thân\" và \"mô hình gia đình hạt nhân\" tại Việt Nam, giáo trình (tr. 77) nhận xét như thế nào?",
+    "options": [
+      "Gia đình đơn thân chiếm số ít cá biệt; gia đình hạt nhân quy mô nhỏ vẫn là phổ biến nhất",
+      "Gia đình đơn thân đã thay thế hoàn toàn gia đình hạt nhân",
+      "Chưa từng tồn tại gia đình đơn thân ở Việt Nam",
+      "Gia đình 4 thế hệ chiếm trên 90% hiện nay"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 77 ghi nhận chính xác thực trạng cơ cấu gia đình Việt Nam hiện đại.",
+    "textbookRef": "Giáo trình tr. 77",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-108",
+    "chapter": 7,
+    "number": 108,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Một trong những giá trị gia đình Việt Nam được giữ gìn tốt đẹp trong đời sống xóm giềng truyền thống được giáo trình nêu tại tr. 80 là:",
+    "options": [
+      "Ma chay cưới hỏi kéo dài tốn kém",
+      "Tính cục bộ khép kín theo dòng họ",
+      "Tâm lý trọng nam khinh nữ",
+      "Đoàn kết tình làng, nghĩa xóm"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 80: truyền thống vừa cố kết trong gia đình lại vừa đoàn kết tình làng, nghĩa xóm.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-109",
+    "chapter": 7,
+    "number": 109,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Theo giáo trình (tr. 79), khi càng có nhiều thế hệ cùng chung sống dưới một mái nhà trong bối cảnh biến đổi nhanh hiện nay thì điều gì dễ xảy ra?",
+    "options": [
+      "Người già tự động từ bỏ mọi giá trị truyền thống",
+      "Mâu thuẫn giữa các thế hệ càng lớn",
+      "Người trẻ tự động từ bỏ mọi giá trị hiện đại",
+      "Mâu thuẫn giữa các thế hệ hoàn toàn biến mất"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 79: Gia đình càng nhiều thế hệ, mâu thuẫn càng lớn.",
+    "textbookRef": "Giáo trình tr. 79",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-110",
+    "chapter": 7,
+    "number": 110,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Đâu là nơi đầu tiên con người học được cách tôn trọng, yêu thương, chia sẻ và thực hành nghĩa vụ xã hội?",
+    "options": [
+      "Gia đình",
+      "Công ty nước ngoài",
+      "Diễn đàn trực tuyến",
+      "Thương trường quốc tế"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 71: Gia đình là môi trường đầu tiên mà mỗi cá nhân học được quan hệ với xã hội.",
+    "textbookRef": "Giáo trình tr. 71",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-111",
+    "chapter": 7,
+    "number": 111,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Cơ quan/tổ chức nào có vai trò quan trọng trong việc định hướng, nâng cao nhận thức từ trung ương đến cơ sở về xây dựng gia đình Việt Nam hiện nay (7.3.3.1)?",
+    "options": [
+      "Chỉ riêng các công ty công nghệ",
+      "Chỉ riêng các câu lạc bộ thể thao",
+      "Chỉ riêng các doanh nghiệp tư nhân",
+      "Các cấp ủy Đảng, chính quyền và các tổ chức đoàn thể từ trung ương đến cơ sở"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 79: Tiếp tục đẩy mạnh công tác tuyên truyền để các cấp ủy, chính quyền, các tổ chức đoàn thể từ trung ương đến cơ sở nhận thức sâu sắc về vị trí, vai trò và tầm quan trọng của gia đình.",
+    "textbookRef": "Giáo trình tr. 79",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-112",
+    "chapter": 7,
+    "number": 112,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Theo giáo trình (tr. 78), kết quả nghiên cứu năm 2019 cho thấy ở Việt Nam trung bình cứ khoảng mấy cặp kết hôn thì lại có 1 cặp ly hôn?",
+    "options": [
+      "10 cặp",
+      "15 cặp",
+      "3 cặp",
+      "6 cặp"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 78: tỷ lệ ly hôn / kết hôn ở Việt Nam là 31,4%, tức 3 cặp kết hôn thì lại có 1 cặp ly hôn.",
+    "textbookRef": "Giáo trình tr. 78",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-113",
+    "chapter": 7,
+    "number": 113,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Trong phong trào xây dựng gia đình văn hóa, yếu tố nào sau đây đảm bảo gia đình góp phần tích cực vào đời sống chung ở khu dân cư?",
+    "options": [
+      "Hạn chế tiếp xúc với hàng xóm láng giềng",
+      "Thực hiện tốt nghĩa vụ công dân và đoàn kết tương trợ trong cộng đồng dân cư",
+      "Chỉ quan tâm đến lợi ích riêng của gia đình mình",
+      "Sống khép kín, không tham gia bất kỳ hoạt động cộng đồng nào"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 80 liệt kê 4 tiêu chí cụ thể của mô hình gia đình văn hóa.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-114",
+    "chapter": 7,
+    "number": 114,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Theo giáo trình (tr. 78), khi đề cập đến sự biến đổi quan hệ gia đình, mục tiêu bảo vệ trẻ em và phụ nữ đòi hỏi xã hội kiên quyết phòng chống hành vi nào?",
+    "options": [
+      "Bạo lực gia đình và xâm hại tình dục",
+      "Đầu tư cho con cái học ngoại ngữ",
+      "Thực hiện bình đẳng giới trong gia đình",
+      "Chia sẻ việc nhà giữa vợ và chồng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 78 (và tr. 55) đều nhấn mạnh đấu tranh phòng chống bạo lực gia đình, xâm hại.",
+    "textbookRef": "Giáo trình tr. 78",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-115",
+    "chapter": 7,
+    "number": 115,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Vai trò của \"đạo lý gia đình\" khi xã hội Việt Nam hội nhập sâu rộng quốc tế là gì?",
+    "options": [
+      "Loại bỏ quyền tự do lựa chọn nghề nghiệp của thế hệ trẻ",
+      "Khôi phục lại tình trạng trọng nam khinh nữ",
+      "Ngăn cản hoàn toàn việc tiếp thu khoa học công nghệ hiện đại",
+      "Góp phần giữ gìn bản sắc dân tộc, tạo chỗ dựa tinh thần vững chắc và điều chỉnh tích cực nhân cách con người trước mặt trái của cơ chế thị trường"
+    ],
+    "answerIndex": 3,
+    "explanation": "Kết hợp mục 7.3.1 (tr. 76) và mục 7.3.3.3 (tr. 80).",
+    "textbookRef": "Giáo trình tr. 76",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-116",
+    "chapter": 7,
+    "number": 116,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Những biểu hiện MẶT TRÁI nào của kinh tế thị trường, CNH-HĐH và hội nhập đang đe dọa xói mòn giá trị đạo đức truyền thống gia đình Việt Nam (tr. 76)?",
+    "options": [
+      "Thu nhập gia đình tăng, số con giảm hợp lý, cha mẹ có điều kiện đầu tư nuôi dạy con tốt hơn",
+      "Vai trò phụ nữ được nâng cao và tôn trọng tự do cá nhân",
+      "Bữa cơm gia đình hiếm khi đủ đông; cha mẹ ít thời gian cho con; lối sống thực dụng, ích kỷ, đề cao hưởng thụ; văn hóa ứng xử xuống cấp; ly hôn, ly thân, sống thử và nạo phá thai trong giới trẻ gia tăng",
+      "Hệ thống dịch vụ xã hội ngày càng đa dạng, đáp ứng phong phú nhu cầu thành viên"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 76 trình bày rõ cả mặt tích cực lẫn những thách thức mặt trái.",
+    "textbookRef": "Giáo trình tr. 76",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-117",
+    "chapter": 7,
+    "number": 117,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Hạn chế nào của \"chính sách an sinh xã hội\" đối với gia đình Việt Nam được giáo trình (tr. 76) thẳng thắn chỉ ra?",
+    "options": [
+      "Chính sách an sinh xã hội lấy hộ gia đình làm đối tượng thụ hưởng còn hạn chế (ngoài gia đình có công, hộ nghèo, DTTS, hoàn cảnh đặc biệt khó khăn), cần tăng cường chính sách phục vụ trực tiếp nhu cầu phát triển của gia đình",
+      "Chính sách an sinh xã hội đã hoàn hảo tuyệt đối không cần bổ sung",
+      "Chính sách an sinh xã hội chỉ tập trung vào người độc thân ở đô thị",
+      "Nhà nước không có bất kỳ chính sách nào cho gia đình chính sách"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 76 chỉ rõ hạn chế thực tế trong thiết kế chính sách an sinh xã hội theo đối tượng hộ gia đình.",
+    "textbookRef": "Giáo trình tr. 76",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-118",
+    "chapter": 7,
+    "number": 118,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Mặt TÍCH CỰC (chức năng tích cực) của xu hướng thu nhỏ quy mô gia đình thành gia đình hạt nhân là gì?",
+    "options": [
+      "Chấm dứt hoàn toàn tình trạng ly hôn ở đô thị",
+      "Sự bình đẳng nam nữ được đề cao hơn, cuộc sống riêng tư của con người được tôn trọng hơn, tránh được những mâu thuẫn trong đời sống gia đình truyền thống nhiều thế hệ",
+      "Giảm khả năng thích nghi của gia đình với thời đại mới",
+      "Tăng sự phụ thuộc kinh tế của con cái trưởng thành vào ông bà"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 76-77 phân tích rõ chức năng tích cực của sự biến đổi quy mô gia đình.",
+    "textbookRef": "Giáo trình tr. 76-77",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-119",
+    "chapter": 7,
+    "number": 119,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Mặt PHẢN CHỨC NĂNG (hạn chế) của xu hướng thu nhỏ quy mô gia đình được giáo trình (tr. 77) chỉ ra là gì?",
+    "options": [
+      "Làm giảm sự tôn trọng đời sống riêng tư của mỗi cá nhân",
+      "Buộc mọi gia đình phải quay về sống chung 4 thế hệ",
+      "Khiến thời gian làm việc của người lao động giảm xuống bằng không",
+      "Tạo sự ngăn cách không gian giữa các thành viên, gây khó khăn trong giữ gìn tình cảm và giá trị văn hóa truyền thống; mối quan hệ gia đình dễ trở nên rời rạc, lỏng lẻo"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 77 trình bày rõ mặt phản chức năng của biến đổi quy mô gia đình.",
+    "textbookRef": "Giáo trình tr. 77",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-120",
+    "chapter": 7,
+    "number": 120,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Trong gia đình hiện đại, việc sinh đẻ khác với gia đình truyền thống ở điểm nào cơ bản nhất?",
+    "options": [
+      "Mỗi gia đình đều không có quyền tự giác lựa chọn thời điểm sinh con",
+      "Hoàn toàn phụ thuộc vào yếu tố ngẫu nhiên và bắt buộc sinh con trai nối dõi",
+      "Nhờ thành tựu y học hiện đại, việc sinh đẻ được tiến hành chủ động, tự giác khi xác định số lượng con và thời điểm sinh con, đồng thời chịu sự điều chỉnh bởi chính sách xã hội của nhà nước",
+      "Sự bền vững của hôn nhân chỉ phụ thuộc duy nhất vào việc có con trai hay không"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 77 phân tích rõ sự biến đổi của chức năng tái sản xuất ra con người.",
+    "textbookRef": "Giáo trình tr. 77",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-121",
+    "chapter": 7,
+    "number": 121,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Vì sao kinh tế gia đình Việt Nam hiện nay gặp khó khăn, trở ngại trong bối cảnh hội nhập kinh tế và cạnh tranh sản phẩm hàng hóa toàn cầu?",
+    "options": [
+      "Vì kinh tế gia đình đều có quy mô tập đoàn đa quốc gia quá lớn",
+      "Vì phần lớn kinh tế gia đình có quy mô nhỏ, lao động ít và tự sản xuất là chính",
+      "Vì sản phẩm hàng hóa không có nhu cầu tiêu thụ trên thị trường",
+      "Vì nhà nước cấm hộ gia đình sản xuất hàng hóa"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 77: Nguyên nhân là do kinh tế gia đình phần lớn là quy mô nhỏ, lao động ít và tự sản xuất là chính.",
+    "textbookRef": "Giáo trình tr. 77",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-122",
+    "chapter": 7,
+    "number": 122,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Xu hướng biến đổi trong \"chức năng giáo dục (xã hội hóa)\" của gia đình Việt Nam hiện nay (tr. 78) biểu hiện như thế nào?",
+    "options": [
+      "Giáo dục xã hội hoàn toàn biến mất, chỉ còn giáo dục trong gia đình",
+      "Gia đình cắt giảm hoàn toàn chi tiêu cho học tập của con cái",
+      "Đầu tư tài chính của gia đình cho giáo dục con cái tăng lên; nội dung hướng đến kiến thức khoa học hiện đại, trang bị công cụ để con cái hội nhập với thế giới (không chỉ giáo dục đạo đức ứng xử truyền thống)",
+      "Nội dung giáo dục chỉ dừng lại ở lễ nghi trong dòng họ và làng xã"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 78 nêu rõ xu hướng đầu tư tài chính và mở rộng nội dung giáo dục.",
+    "textbookRef": "Giáo trình tr. 78",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-123",
+    "chapter": 7,
+    "number": 123,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Điểm TƯƠNG ĐỒNG giữa giáo dục gia đình truyền thống và giáo dục của xã hội mới được giáo trình (tr. 78) chỉ ra là gì?",
+    "options": [
+      "Tiếp tục nhấn mạnh sự hy sinh của cá nhân cho cộng đồng",
+      "Đều giảm vai trò rèn luyện đạo đức nhân cách",
+      "Coi trọng lối sống cá nhân ích kỷ hưởng thụ",
+      "Đều không cần sự phối hợp với nhà trường"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 78: Điểm tương đồng giữa giáo dục gia đình truyền thống và giáo dục của xã hội mới là tiếp tục nhấn mạnh sự hy sinh của cá nhân cho cộng đồng.",
+    "textbookRef": "Giáo trình tr. 78",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-124",
+    "chapter": 7,
+    "number": 124,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Trong sự biến đổi tiêu dùng, gia đình Việt Nam hiện đại đang tiến tới xu hướng gì?",
+    "options": [
+      "Ngừng sử dụng các dịch vụ xã hội bên ngoài",
+      "Hoàn toàn tự dệt vải, tự trồng lương thực để tiêu dùng khép kín",
+      "Chỉ tiêu dùng sản phẩm do chính gia đình làm ra",
+      "Trở thành đơn vị tiêu dùng quan trọng của xã hội, tiến tới \"tiêu dùng sản phẩm do người khác làm ra\" (hàng hóa, dịch vụ xã hội)"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 77: gia đình Việt Nam đang tiến tới \"tiêu dùng sản phẩm do người khác làm ra\", tức là sử dụng hàng hóa dịch vụ xã hội.",
+    "textbookRef": "Giáo trình tr. 77",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-125",
+    "chapter": 7,
+    "number": 125,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Trong bối cảnh phát triển kinh tế thị trường và hội nhập hiện nay, người \"chủ gia đình\" thường được quan niệm là người như thế nào (tr. 79)?",
+    "options": [
+      "Người không quan tâm đến việc gia đình",
+      "Bắt buộc phải là người không tham gia lao động xã hội",
+      "Là người có những phẩm chất, năng lực và đóng góp vượt trội được các thành viên coi trọng; ngoài ra còn có đòi hỏi là người kiếm ra nhiều tiền",
+      "Bắt buộc phải là người đàn ông cao tuổi nhất bất kể đóng góp"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 79 nêu rõ sự đổi mới về phẩm chất của người lãnh đạo gia đình hiện nay.",
+    "textbookRef": "Giáo trình tr. 79",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-126",
+    "chapter": 7,
+    "number": 126,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Sự khác biệt về định hướng giá trị gây nên mâu thuẫn thế hệ trong gia đình Việt Nam thường biểu hiện như thế nào (tr. 79)?",
+    "options": [
+      "Người già thường hướng về giá trị truyền thống, có xu hướng bảo thủ, áp đặt nhận thức cho người trẻ; ngược lại, tuổi trẻ thường hướng tới giá trị hiện đại, có xu hướng phủ nhận yếu tố truyền thống",
+      "Giữa các thế hệ hoàn toàn không có sự khác biệt nào về quan niệm sống",
+      "Cả hai thế hệ đều chỉ hướng tới quá khứ phong kiến",
+      "Người già luôn phủ nhận truyền thống còn người trẻ luôn bảo thủ"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 79 mô tả trực tiếp sự đối lập định hướng giá trị giữa người già và tuổi trẻ.",
+    "textbookRef": "Giáo trình tr. 79",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-127",
+    "chapter": 7,
+    "number": 127,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Người cao tuổi gặp khó khăn tâm lý gì khi quy mô gia đình bị thu nhỏ từ đa thế hệ sang hạt nhân (tr. 79)?",
+    "options": [
+      "Phải nuôi dạy quá nhiều cháu trong cùng một nhà",
+      "Đối mặt với sự cô đơn, thiếu thốn về tình cảm",
+      "Không còn quyền tự do đi lại",
+      "Mất hoàn toàn lương hưu theo quy định"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 79: Còn khi quy mô gia đình bị biến đổi, người cao tuổi phải đối mặt với sự cô đơn, thiếu thốn về tình cảm.",
+    "textbookRef": "Giáo trình tr. 79",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-128",
+    "chapter": 7,
+    "number": 128,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Bên cạnh việc gia tăng ly hôn, giáo trình (tr. 78) liệt kê những hệ lụy xã hội nào phát sinh trong đời sống gia đình dưới tác động mặt trái của cơ chế thị trường?",
+    "options": [
+      "Mọi cặp đôi đều dễ dàng kết hôn sớm hơn",
+      "Giảm hoàn toàn áp lực công việc hiện đại",
+      "Chỉ có sự tăng số lượng phòng trọ sinh viên",
+      "Tăng số hộ gia đình đơn thân, độc thân, kết hôn đồng tính, sinh con ngoài giá thú; bạo hành gia đình, người già cô đơn, trẻ em sống ích kỷ, bi kịch gia đình..."
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 78 nêu rõ các thách thức và hệ lụy phức tạp trong quan hệ hôn nhân và gia đình.",
+    "textbookRef": "Giáo trình tr. 78",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-129",
+    "chapter": 7,
+    "number": 129,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Trong phương hướng 7.3.3.1 (tr. 79), \"no ấm\" trong tiêu chí gia đình mới được hiểu chính xác là gì?",
+    "options": [
+      "Tài sản khổng lồ dù không cần lao động cống hiến",
+      "Sự cào bằng thu nhập hoàn toàn giữa mọi hộ dân",
+      "Chỉ thỏa mãn nhu cầu ăn uống vật chất, bỏ qua tinh thần",
+      "Sự thỏa mãn những nhu cầu về vật chất và tinh thần cơ bản phù hợp với khả năng lao động và cống hiến của mỗi gia đình"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 79 giải thích rõ nội hàm chữ \"no ấm\".",
+    "textbookRef": "Giáo trình tr. 79",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-130",
+    "chapter": 7,
+    "number": 130,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Trong phương hướng 7.3.3.2 (tr. 80), Nhà nước có chính sách ưu tiên hỗ trợ phát triển kinh tế hộ gia đình cho những nhóm đối tượng nào?",
+    "options": [
+      "Gia đình liệt sĩ, gia đình thương bệnh binh, gia đình các dân tộc ít người, gia đình nghèo, gia đình đang sinh sống ở vùng sâu, vùng xa, vùng khó khăn",
+      "Chỉ hỗ trợ doanh nghiệp nước ngoài",
+      "Chỉ ưu tiên cho các gia đình tỷ phú ở trung tâm đô thị",
+      "Chỉ hỗ trợ gia đình không tham gia lao động sản xuất"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 80 liệt kê đầy đủ các nhóm đối tượng được ưu tiên hỗ trợ.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-131",
+    "chapter": 7,
+    "number": 131,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Giải pháp tài chính - sản xuất nào được nêu trong phương hướng 7.3.3.2 (tr. 80) nhằm giúp các gia đình xóa đói giảm nghèo và vươn lên làm giàu chính đáng?",
+    "options": [
+      "Phát tiền trợ cấp vô điều kiện để gia đình không cần sản xuất",
+      "Tạo điều kiện vay vốn ngắn hạn và dài hạn, chuyển dịch cơ cấu sản xuất, mở rộng phát triển kinh tế, đẩy mạnh loại hình kinh tế trang trại, hỗ trợ sản xuất hàng hóa và xuất khẩu dùng nguyên liệu tại chỗ",
+      "Cấm hộ gia đình vay vốn ngân hàng để phát triển trang trại",
+      "Ngừng tiêu thụ sản phẩm sử dụng nguyên liệu tại chỗ"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 80 trình bày rõ các biện pháp hỗ trợ phát triển kinh tế hộ gia đình.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-132",
+    "chapter": 7,
+    "number": 132,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Trong phương hướng 7.3.3.3 (tr. 80), những giá trị TỐT ĐẸP nào của gia đình truyền thống cần kế thừa và phát huy?",
+    "options": [
+      "Tính cục bộ theo dòng họ địa phương",
+      "Sự bất bình đẳng về giới và bất bình đẳng giữa các thế hệ",
+      "Truyền thống vừa cố kết trong gia đình lại vừa đoàn kết tình làng, nghĩa xóm; tình yêu gia đình gắn chặt với tình yêu dân tộc",
+      "Những nghi lễ rườm rà tốn kém trong ma chay, cưới hỏi"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 80 chỉ rõ cả những giá trị cần kế thừa lẫn những hủ tục, hạn chế cần loại bỏ.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-133",
+    "chapter": 7,
+    "number": 133,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Trong phương hướng 7.3.3.3 (tr. 80), những giá trị KHÔNG CÒN HỢP LÝ nào của gia đình truyền thống cần được loại bỏ?",
+    "options": [
+      "Tình làng nghĩa xóm đoàn kết gắn bó",
+      "Tình yêu gia đình gắn với tình yêu đất nước",
+      "Lòng biết ơn, hiếu thảo với ông bà cha mẹ",
+      "Tính cục bộ theo dòng họ địa phương; nghi lễ rườm rà tốn kém trong ma chay, cưới hỏi; sự bất bình đẳng về giới, bất bình đẳng giữa các thế hệ"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 80 liệt kê cụ thể các hạn chế của gia đình truyền thống cần loại bỏ.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-134",
+    "chapter": 7,
+    "number": 134,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Theo phương hướng 7.3.3.4 (tr. 80), danh hiệu \"gia đình văn hóa\" hướng tới những tiêu chuẩn nào?",
+    "options": [
+      "Chỉ cần gia đình có nhà cao cửa rộng và thu nhập cao nhất xã",
+      "Gia đình ấm no, hòa thuận, tiến bộ, khỏe mạnh và hạnh phúc; thực hiện tốt nghĩa vụ công dân; thực hiện kế hoạch hóa gia đình; đoàn kết tương trợ trong cộng đồng dân cư",
+      "Chỉ cần gia đình có đông con trai nối dõi",
+      "Chỉ cần gia đình đóng góp nhiều tiền cho lễ hội"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 80 nêu rõ nội dung mô hình gia đình văn hóa.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-135",
+    "chapter": 7,
+    "number": 135,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Bệnh hình thức nào cần tránh trong phong trào xây dựng gia đình văn hóa được giáo trình (tr. 80) cảnh báo?",
+    "options": [
+      "Xu hướng bình xét công bằng, dân chủ theo tiêu chí thống nhất",
+      "Xu hướng đáp ứng nguyện vọng, tâm tư, tình cảm của nhân dân",
+      "Xu hướng chạy theo thành tích, phản ánh không thực chất phong trào và chất lượng gia đình văn hóa",
+      "Xu hướng tiếp thu và dự báo các biến đổi về gia đình trong thời kỳ mới"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 80: Tuy nhiên cần tránh xu hướng chạy theo thành tích, phản ánh không thực chất phong trào và chất lượng gia đình văn hóa.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-136",
+    "chapter": 7,
+    "number": 136,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Trong gia đình Việt Nam truyền thống, người giáo dục trực tiếp đứa trẻ và người đảm bảo đời sống tinh thần cho người cao tuổi được thực hiện như thế nào so với gia đình hiện đại (tr. 79)?",
+    "options": [
+      "Truyền thống: trẻ sinh ra lớn lên dưới sự dạy dỗ trực tiếp của ông bà, cha mẹ; người cao tuổi sống chung con cháu được đáp ứng đủ tình cảm. Hiện nay: giáo dục trẻ gần như bị phó mặc cho nhà trường; người cao tuổi dễ cô đơn khi quy mô gia đình thu nhỏ",
+      "Truyền thống và hiện đại hoàn toàn không có khác biệt nào",
+      "Truyền thống: trẻ chỉ học ở nhà trường; Hiện nay: trẻ hoàn toàn học ở nhà",
+      "Hiện nay người cao tuổi luôn sống chung 4 thế hệ đông đúc hơn xưa"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 79 phân tích rõ sự đối chiếu giữa gia đình truyền thống và hiện đại.",
+    "textbookRef": "Giáo trình tr. 79",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-137",
+    "chapter": 7,
+    "number": 137,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Động lực trực tiếp giúp xây dựng nền nếp, hòa thuận, kỷ cương trong mỗi gia đình Việt Nam hiện nay (theo mục 7.3.3.1, tr. 79) là gì?",
+    "options": [
+      "Tăng quyền lực độc đoán của người chồng",
+      "Xây dựng mối quan hệ dân chủ, bình đẳng giữa các thành viên trong gia đình",
+      "Hạn chế sự tham gia ý kiến của con cái và người vợ",
+      "Mỗi thành viên tự sống tách biệt hoàn toàn không trao đổi"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 79: chú trọng xây dựng mối quan hệ dân chủ bình đẳng giữa các thành viên, tạo nên sự nền nếp, hòa thuận, kỷ cương trong gia đình.",
+    "textbookRef": "Giáo trình tr. 79",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-138",
+    "chapter": 7,
+    "number": 138,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Vì sao công tác tuyên truyền cho các cấp ủy, chính quyền, tổ chức đoàn thể từ trung ương đến cơ sở về vị trí, vai trò của gia đình lại là yêu cầu hàng đầu (tr. 79)?",
+    "options": [
+      "Vì nhận thức sâu sắc tầm quan trọng của gia đình được coi là một trong những động lực quan trọng quyết định thành công sự phát triển bền vững KT-XH trong CNH-HĐH, xây dựng và bảo vệ Tổ quốc",
+      "Vì đây chỉ là hoạt động mang tính lễ nghi trong Ngày Gia đình Việt Nam",
+      "Vì gia đình chỉ liên quan đến riêng Hội Liên hiệp Phụ nữ",
+      "Vì các cấp ủy cơ sở không cần quan tâm đến đời sống gia đình"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 79 đoạn đầu mục 7.3.3.1.",
+    "textbookRef": "Giáo trình tr. 79",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-139",
+    "chapter": 7,
+    "number": 139,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Hành động nào của cha mẹ giúp giảm bớt tác động tiêu cực từ \"lạm dụng phương tiện công nghệ cao\" trong gia đình?",
+    "options": [
+      "Mua cho mỗi thành viên nhiều thiết bị màn hình riêng để ai ở yên phòng nấy",
+      "Không bao giờ trao đổi với con cái sau giờ làm việc",
+      "Cấm hoàn toàn con cái học tin học và ngoại ngữ trực tuyến",
+      "Dành thời gian cho bữa cơm sum họp, cùng trò chuyện, chơi thể thao và hướng dẫn con sử dụng công nghệ có giới hạn lành mạnh"
+    ],
+    "answerIndex": 3,
+    "explanation": "Khắc phục thách thức \"ốc đảo\" trong gia đình và bữa cơm thiếu đủ đầy nêu tại tr. 76.",
+    "textbookRef": "Giáo trình tr. 76",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-140",
+    "chapter": 7,
+    "number": 140,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Vì sao giáo trình (tr. 77) cho rằng \"đặc trưng của kinh tế gia đình thời nay còn đang trong quá trình chuyển sang sản xuất kinh doanh hàng hóa chuyên sâu\"?",
+    "options": [
+      "Vì Việt Nam không có nhu cầu phát triển kinh tế trang trại",
+      "Vì các hộ gia đình không chịu sự tác động của kinh tế thị trường",
+      "Vì phần lớn hộ gia đình vẫn có quy mô nhỏ, lao động ít và tự sản xuất là chính nên gặp khó khăn khi cạnh tranh hội nhập",
+      "Vì mọi hộ gia đình đã hoàn thành xuất khẩu trực tiếp sang châu Âu"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 77 phân tích nguyên nhân hạn chế của kinh tế gia đình trong hội nhập.",
+    "textbookRef": "Giáo trình tr. 77",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-141",
+    "chapter": 7,
+    "number": 141,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Những tiêu chí xây dựng \"gia đình văn hóa\" phải đảm bảo đặc điểm gì để thực sự đi vào đời sống nhân dân (tr. 80)?",
+    "options": [
+      "Thay đổi tùy hứng hàng tháng theo từng cán bộ bình xét",
+      "Thật phức tạp và tốn kém kinh phí để tạo tính trang trọng",
+      "Phù hợp và có ý nghĩa thiết thực với đời sống của nhân dân",
+      "Tách rời hoàn toàn khỏi nghĩa vụ công dân tại địa phương"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 80: Các tiêu chí xây dựng gia đình văn hóa phải phù hợp và có ý nghĩa thiết thực với đời sống của nhân dân.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-142",
+    "chapter": 7,
+    "number": 142,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Tại sao nói việc giáo dục đạo đức và nhân cách trong gia đình không chỉ là nhiệm vụ của riêng \"giáo dục gia đình\" mà còn gắn với \"giáo dục nhà trường\" và \"chính sách xã hội\"?",
+    "options": [
+      "Vì sự gắn kết đồng bộ tạo môi trường giáo dục lành mạnh, toàn diện cho trẻ em, khắc phục tình trạng phó mặc một phía hoặc khủng hoảng niềm tin vào nhà trường",
+      "Vì trẻ em chỉ chịu tác động từ bạn bè cùng lớp",
+      "Vì cha mẹ không có quyền dạy con cách ứng xử trong gia đình",
+      "Vì nhà trường chỉ dạy kiến thức mà không bao giờ liên quan đến đạo đức"
+    ],
+    "answerIndex": 0,
+    "explanation": "Kết hợp tr. 72 (không hạ thấp một trong hai phía) và tr. 78 (thực trạng phó mặc cho nhà trường và yêu cầu xây dựng phương pháp mới về giáo dục gia đình).",
+    "textbookRef": "Giáo trình tr. 72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-143",
+    "chapter": 7,
+    "number": 143,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Điểm tích cực nổi bật trong việc \"chủ động điều chỉnh thời điểm sinh con\" ở các gia đình hiện đại là gì?",
+    "options": [
+      "Ngăn cản phụ nữ tham gia thị trường lao động",
+      "Giúp cha mẹ chuẩn bị tốt hơn về sức khỏe, tâm lý, kinh tế để chăm sóc, giáo dục con cái và cân bằng phát triển sự nghiệp",
+      "Làm giảm chất lượng chăm sóc sức khỏe sinh sản",
+      "Làm giảm tuổi thọ trung bình của dân số"
+    ],
+    "answerIndex": 1,
+    "explanation": "Phù hợp tinh thần tr. 76-77: chủ động, tự giác xác định số con và thời điểm sinh con giúp nuôi dưỡng con tốt hơn.",
+    "textbookRef": "Giáo trình tr. 76-77",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-144",
+    "chapter": 7,
+    "number": 144,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Theo giáo trình (tr. 76), khi nói \"nhịp sống hối hả với vòng quay của công việc và học hành\" đã tác động đến sinh hoạt gia đình như thế nào?",
+    "options": [
+      "Khiến những bữa cơm sum họp đầy đủ của gia đình hiếm hoi hơn, quỹ thời gian cha mẹ dành cho con cái cũng bị giảm dần",
+      "Giúp tất cả thành viên ăn đủ ba bữa cùng nhau mỗi ngày",
+      "Tăng gấp đôi thời gian rảnh rỗi để gia đình đi du lịch",
+      "Loại bỏ hoàn toàn áp lực công việc cho người trưởng thành"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 76 nêu trực tiếp thực trạng nhịp sống hiện đại tác động đến bữa cơm gia đình và thời gian cho con.",
+    "textbookRef": "Giáo trình tr. 76",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-145",
+    "chapter": 7,
+    "number": 145,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Trong gia đình hiện đại, biểu hiện nào cho thấy \"xu hướng dân chủ hóa\" các mối quan hệ?",
+    "options": [
+      "Người chồng độc quyền quyết định mọi việc từ tài chính đến học hành của con",
+      "Các thành viên không có trách nhiệm chung gì với gia đình",
+      "Cha mẹ bắt buộc con cái theo nghề nghiệp của mình dù con không muốn",
+      "Vợ chồng cùng bàn bạc, tôn trọng ý kiến của nhau và lắng nghe nguyện vọng chính đáng của con cái, người lớn tuổi"
+    ],
+    "answerIndex": 3,
+    "explanation": "Phù hợp mục 7.3.1 (tr. 76), 7.2.4.2 (tr. 75) và 7.3.3.1 (tr. 79).",
+    "textbookRef": "Giáo trình tr. 76",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-146",
+    "chapter": 7,
+    "number": 146,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Nhận định nào sau đây ĐÚNG về tác động của \"việc đầu tư tài chính cho giáo dục con cái tăng lên\" trong gia đình Việt Nam hiện nay?",
+    "options": [
+      "Chứng tỏ gia đình không còn quan tâm đến kết quả học tập của con",
+      "Làm giảm chất lượng nguồn nhân lực quốc gia",
+      "Cho thấy gia đình ngày càng nhận thức cao vai trò tri thức, kỹ năng hội nhập; tuy nhiên cần đi đôi với đồng hành dạy đạo đức, lối sống chứ không chỉ đầu tư tiền bạc",
+      "Đảm bảo 100% trẻ em đều không cần sự định hướng tinh thần của cha mẹ"
+    ],
+    "answerIndex": 2,
+    "explanation": "Kết hợp tr. 78 (đầu tư tài chính tăng, hướng đến khoa học hiện đại và hội nhập) với yêu cầu giáo dục toàn diện đạo đức nhân cách (tr. 72, 78).",
+    "textbookRef": "Giáo trình tr. 78",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-147",
+    "chapter": 7,
+    "number": 147,
+    "section": "7.3",
+    "difficulty": "Trung bình",
+    "question": "Sự biến đổi nào trong kinh tế gia đình (tr. 77) đòi hỏi mỗi hộ gia đình phải nâng cao chất lượng sản phẩm, liên kết chuỗi và ứng dụng KH-CN?",
+    "options": [
+      "Xu hướng giảm hoàn toàn quy mô giao lưu thương mại",
+      "Bước chuyển sang sản xuất hàng hóa hướng tới đáp ứng nhu cầu thị trường quốc gia và toàn cầu trong điều kiện cạnh tranh hội nhập",
+      "Xu hướng ngừng sử dụng công nghệ trong sản xuất nông nghiệp",
+      "Bước quay trở lại sản xuất tự cung tự cấp trong phạm vi hộ gia đình"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 77 nêu rõ hai bước chuyển và thách thức cạnh tranh hàng hóa toàn cầu của kinh tế gia đình.",
+    "textbookRef": "Giáo trình tr. 77",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-148",
+    "chapter": 7,
+    "number": 148,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Trong bối cảnh CNH-HĐH gắn với kinh tế tri thức và hội nhập, mối quan hệ giữa \"số lượng con cái\" và \"điều kiện đầu tư nuôi dạy con\" biến đổi như thế nào?",
+    "options": [
+      "Cha mẹ giảm hoàn toàn sự đầu tư giáo dục cho con",
+      "Số lượng con cái không hề thay đổi so với xã hội nông nghiệp cổ truyền",
+      "Số lượng con cái tăng mạnh dẫn đến thu nhập bình quân tăng gấp đôi",
+      "Số lượng con cái có xu hướng giảm, thu nhập gia đình tăng lên nên cha mẹ có điều kiện đầu tư và nuôi dưỡng con cái tốt hơn"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 76: Trong các gia đình, số lượng con cái có xu hướng giảm, thu nhập gia đình tăng lên, cha mẹ có điều kiện đầu tư và nuôi dưỡng con cái tốt hơn.",
+    "textbookRef": "Giáo trình tr. 76",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-149",
+    "chapter": 7,
+    "number": 149,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Ngoài gia đình hạt nhân phổ biến, giáo trình (tr. 77) ghi nhận sự xuất hiện cá biệt của loại hình gia đình nào ở Việt Nam hiện nay?",
+    "options": [
+      "Gia đình đơn thân",
+      "Gia đình lãnh chúa",
+      "Gia đình mẫu hệ nguyên thủy",
+      "Gia đình tập đoàn"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 77: cá biệt còn có số ít gia đình đơn thân, nhưng phổ biến nhất vẫn là loại gia đình hạt nhân quy mô nhỏ.",
+    "textbookRef": "Giáo trình tr. 77",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-150",
+    "chapter": 7,
+    "number": 150,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Mối quan hệ vị trí giữa \"giáo dục gia đình\" và \"giáo dục xã hội\" đã chuyển đổi như thế nào từ truyền thống sang hiện đại (tr. 78)?",
+    "options": [
+      "Cả hai thời kỳ hoàn toàn không có sự liên hệ giữa gia đình và xã hội",
+      "Truyền thống: giáo dục gia đình là cơ sở của giáo dục xã hội; Hiện nay: giáo dục xã hội bao trùm lên giáo dục gia đình và đưa ra những mục tiêu, yêu cầu của giáo dục xã hội cho giáo dục gia đình",
+      "Truyền thống: chỉ có giáo dục xã hội; Hiện nay: chỉ có giáo dục gia đình",
+      "Hiện nay giáo dục gia đình hoàn toàn áp đặt mục tiêu lên hệ thống giáo dục quốc gia"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 78 mở đầu mục biến đổi chức năng giáo dục nêu rõ sự chuyển dịch này.",
+    "textbookRef": "Giáo trình tr. 78",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-151",
+    "chapter": 7,
+    "number": 151,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Những hiện tượng tiêu cực nào trong xã hội và nhà trường khiến kỳ vọng, niềm tin của bậc cha mẹ vào hệ thống giáo dục xã hội về rèn luyện đạo đức, nhân cách cho con giảm đi phần nào (tr. 78)?",
+    "options": [
+      "Sự phổ cập kiến thức khoa học hiện đại",
+      "Chính sách hỗ trợ hộ nghèo và học sinh vùng cao",
+      "Sự gia tăng của các hiện tượng tiêu cực trong xã hội và trong nhà trường; trẻ em hư, bỏ học sớm, lang thang, nghiện hút ma túy, mại dâm...",
+      "Việc tăng đầu tư tài chính cho giáo dục ngoại ngữ"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 78 nêu rõ thực trạng làm giảm kỳ vọng và bộc lộ sự lúng túng của một số gia đình trong chăm sóc, giáo dục trẻ.",
+    "textbookRef": "Giáo trình tr. 78",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-152",
+    "chapter": 7,
+    "number": 152,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Thách thức về mặt TÌNH CẢM đối với trẻ em và người lớn khi tỷ lệ gia đình chỉ có một con tăng lên được giáo trình (tr. 78) dự báo là gì?",
+    "options": [
+      "Trẻ em sẽ tự động có nhiều kỹ năng chia sẻ hơn với anh chị em",
+      "Làm mất hoàn toàn khoảng cách giàu nghèo giữa các hộ gia đình",
+      "Người cao tuổi không còn cần sự quan tâm tình cảm nữa",
+      "Đời sống tâm lý - tình cảm của nhiều trẻ em và cả người lớn sẽ kém phong phú hơn do thiếu đi tình cảm giữa anh, chị em trong cuộc sống gia đình"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 78 lưu ý trực tiếp hệ quả tâm lý - tình cảm của xu hướng gia đình một con.",
+    "textbookRef": "Giáo trình tr. 78",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-153",
+    "chapter": 7,
+    "number": 153,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Theo số liệu tr. 78, tỷ lệ vụ ly hôn tăng từ năm 2000 (51.361 vụ) lên năm 2005 (65.929 vụ) tương đương mức tăng xấp xỉ bao nhiêu phần trăm?",
+    "options": [
+      "Khoảng 80%",
+      "Khoảng 10%",
+      "Khoảng 28,4%",
+      "Khoảng 50%"
+    ],
+    "answerIndex": 2,
+    "explanation": "Tính toán trực tiếp từ số liệu tr. 78: (65.929 - 51.361) / 51.361 ≈ 28,36% (~28,4%).",
+    "textbookRef": "Giáo trình tr. 78",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-154",
+    "chapter": 7,
+    "number": 154,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Áp lực nào từ cuộc sống hiện đại được giáo trình (tr. 78) chỉ ra khiến cho hôn nhân trở nên khó khăn hơn đối với nhiều người trong xã hội?",
+    "options": [
+      "Thời gian nhàn rỗi quá nhiều mỗi ngày",
+      "Sự thiếu vắng hoàn toàn phương tiện liên lạc",
+      "Giá nhà ở giảm quá thấp",
+      "Công việc căng thẳng, không ổn định, di chuyển nhiều..."
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 78: sức ép từ cuộc sống hiện đại (công việc căng thẳng, không ổn định, di chuyển nhiều...) khiến hôn nhân trở nên khó khăn với nhiều người.",
+    "textbookRef": "Giáo trình tr. 78",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-155",
+    "chapter": 7,
+    "number": 155,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Theo giáo trình (tr. 81), công tác bình xét danh hiệu \"gia đình văn hóa\" phải tuân thủ những nguyên tắc nào?",
+    "options": [
+      "Cấp chứng nhận đồng loạt cho 100% hộ dân để đạt thành tích thi đua",
+      "Tiến hành theo tiêu chí thống nhất, trên nguyên tắc công bằng, dân chủ, đáp ứng nguyện vọng, tâm tư, tình cảm, tạo sự đồng tình hưởng ứng của nhân dân",
+      "Mỗi thôn áp dụng tiêu chí hoàn toàn trái ngược nhau",
+      "Giao cho một cá nhân tự quyết định không cần ý kiến cộng đồng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 81 khẳng định rõ nguyên tắc công bằng, dân chủ và tiêu chí thống nhất trong bình xét gia đình văn hóa.",
+    "textbookRef": "Giáo trình tr. 81",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-156",
+    "chapter": 7,
+    "number": 156,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Nhận định nào sau đây đánh giá ĐÚNG tinh thần của phương hướng 7.3.3.3 về mối quan hệ giữa \"truyền thống\" và \"hiện đại\"?",
+    "options": [
+      "Kế thừa có chọn lọc những giá trị tốt đẹp của gia đình truyền thống (tình làng nghĩa xóm, yêu gia đình - yêu dân tộc), loại bỏ hủ tục (cục bộ dòng họ, bất bình đẳng giới/thế hệ), đồng thời tiếp thu tiến bộ của nhân loại",
+      "Phủ nhận sạch trơn truyền thống dân tộc để sao chép hoàn toàn mô hình gia đình nước ngoài",
+      "Bảo tồn nguyên vẹn 100% phong tục gia đình cũ bao gồm cả bất bình đẳng giới",
+      "Chỉ kế thừa truyền thống mà từ chối mọi giá trị tiến bộ của nhân loại"
+    ],
+    "answerIndex": 0,
+    "explanation": "Đúng tinh thần biện chứng kế thừa - phát triển ở giáo trình tr. 80.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-157",
+    "chapter": 7,
+    "number": 157,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Trong phương hướng 7.3.3.1 (tr. 79), \"gia đình hạnh phúc\" được hiểu một cách đầy đủ nhất là gì?",
+    "options": [
+      "Chỉ là sự vắng mặt của các cuộc tranh luận trong nhà",
+      "Chỉ là việc có đủ tài sản vật chất dư thừa",
+      "Chỉ là thành tích học tập cao của con cái",
+      "Không chỉ là no ấm, dân chủ, bình đẳng, tiến bộ mà còn là tổng thể những nét đẹp trong đời sống văn hóa tinh thần mỗi gia đình, trong quan hệ với cộng đồng, xã hội và giữa các thành viên"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 79 định nghĩa sâu sắc và toàn diện về \"gia đình hạnh phúc\".",
+    "textbookRef": "Giáo trình tr. 79",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-158",
+    "chapter": 7,
+    "number": 158,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Trong sự biến đổi của gia đình Việt Nam, hiện tượng \"bạo lực gia đình, xâm hại tình dục, bi kịch gia đình\" bắt nguồn chủ yếu từ những nguyên nhân nào được giáo trình (tr. 78) chỉ ra?",
+    "options": [
+      "Từ việc nâng cao chất lượng giáo dục toàn diện",
+      "Từ việc tăng cường tuyên truyền bình đẳng giới",
+      "Tác động mặt trái của cơ chế thị trường, lối sống thực dụng ích kỷ, coi nhẹ giá trị đạo đức truyền thống và sự thiếu hụt kỹ năng, nhận thức pháp luật",
+      "Từ việc xây dựng gia đình văn hóa thực chất"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 76 & 78 chỉ rõ tác động mặt trái của cơ chế thị trường khiến giá trị truyền thống bị coi nhẹ và phát sinh nhiều bi kịch.",
+    "textbookRef": "Giáo trình tr. 76",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-159",
+    "chapter": 7,
+    "number": 159,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Câu nào sau đây SAI khi tổng kết toàn bộ Chương 7 (Vấn đề gia đình trong thời kỳ quá độ lên CNXH)?",
+    "options": [
+      "Quy mô gia đình Việt Nam đang thu nhỏ lại, mô hình gia đình hạt nhân (2 thế hệ) là phổ biến nhất",
+      "Theo giáo trình, nhà trường hiện nay có thể thay thế hoàn toàn chức năng nuôi dưỡng, giáo dục của gia đình",
+      "Thông điệp mới trong chính sách dân số Việt Nam khi bước sang giai đoạn già hóa dân số là mỗi cặp vợ chồng nên sinh đủ hai con",
+      "Trong chế độ hôn nhân tiến bộ, tình yêu tự nguyện phải đi liền với sự bảo đảm về mặt pháp lý"
+    ],
+    "answerIndex": 1,
+    "explanation": "Sai vì tr. 72 khẳng định rõ nhà trường, đoàn thể và các cộng đồng khác KHÔNG thể thay thế chức năng giáo dục của gia đình.",
+    "textbookRef": "Giáo trình tr. 72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-160",
+    "chapter": 7,
+    "number": 160,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Khi bàn về \"xây dựng gia đình hiện đại, phù hợp với tiến trình CNH-HĐH và hội nhập quốc tế\", điều nào phản ánh đúng tiêu chuẩn mục tiêu cuối cùng nêu tại trang 80?",
+    "options": [
+      "Để gia đình thực sự là tế bào lành mạnh của xã hội, là tổ ấm của mỗi người",
+      "Để xóa bỏ hoàn toàn tình cảm dòng họ và tình làng nghĩa xóm",
+      "Để mỗi cá nhân sống tách rời không gắn kết với cộng đồng",
+      "Để gia đình chỉ còn là một đơn vị tiêu dùng dịch vụ đơn thuần"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 80: Tất cả nhằm hướng tới thực hiện mục tiêu làm cho gia đình thực sự là tế bào lành mạnh của xã hội, là tổ ấm của mỗi người.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-161",
+    "chapter": 7,
+    "number": 161,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Phát biểu nào sau đây phản ánh đúng mối quan hệ giữa \"tính tự nguyện\" trong hôn nhân hiện đại và \"chính sách dân số\" ở Việt Nam hiện nay?",
+    "options": [
+      "Nhà nước ép buộc hành chính từng gia đình phải sinh con theo lịch cố định",
+      "Chỉ có gia đình nông thôn mới phải quan tâm đến chính sách dân số",
+      "Các cặp vợ chồng chủ động, tự giác kế hoạch hóa số lượng và thời điểm sinh con, đồng thời hưởng ứng định hướng xã hội nhân văn (sinh đủ hai con trong bối cảnh già hóa dân số) vì lợi ích cả gia đình lẫn quốc gia",
+      "Việc sinh con hoàn toàn tách rời khỏi bối cảnh già hóa dân số của đất nước"
+    ],
+    "answerIndex": 2,
+    "explanation": "Kết hợp tr. 72 (mối quan hệ riêng - xã hội trong tái sản xuất con người) và tr. 77 (chủ động tự giác gắn với thông điệp sinh đủ hai con).",
+    "textbookRef": "Giáo trình tr. 72",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-162",
+    "chapter": 7,
+    "number": 162,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Ở phương hướng 7.3.3.4 (tr. 80), câu nào sau đây thể hiện đúng yêu cầu đối với việc nhân rộng các mô hình gia đình văn hóa?",
+    "options": [
+      "Cần tiếp thu và dự báo những biến đổi về gia đình trong thời kỳ mới, đề xuất hướng giải quyết những thách thức trong lĩnh vực gia đình",
+      "Chỉ áp dụng mô hình gia đình văn hóa tại khu vực thành thị",
+      "Không cần quan tâm tới những thách thức mới phát sinh trong thời đại số",
+      "Cố định một mô hình gia đình cứng nhắc từ 50 năm trước không điều chỉnh"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 80: nhân rộng các mô hình gia đình văn hóa... cần tiếp thu và dự báo những biến đổi về gia đình trong thời kỳ mới.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-163",
+    "chapter": 7,
+    "number": 163,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "So sánh mô hình gia đình Việt Nam đầu thế kỷ XX với đầu thế kỷ XXI về hai tiêu chí \"quy mô\" và \"mô hình chủ hộ\", cặp biến đổi nào là ĐÚNG?",
+    "options": [
+      "Quy mô: tăng lên 10 con/hộ; Chủ hộ: chỉ có nhà nước làm chủ",
+      "Quy mô: từ hạt nhân → đại gia đình 4 thế hệ; Chủ hộ: từ bình đẳng → độc tôn nam giới",
+      "Cả hai tiêu chí đều giữ nguyên không đổi qua hơn một thế kỷ",
+      "Quy mô: từ đại gia đình nhiều thế hệ → hạt nhân (2 thế hệ); Chủ hộ: từ độc tôn nam giới → đa dạng (chồng, vợ, hoặc cả hai cùng làm chủ)"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tổng hợp từ mục 7.3.2.1 (tr. 76-77) và mục 7.3.2.3 (tr. 79).",
+    "textbookRef": "Giáo trình tr. 76-77",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-164",
+    "chapter": 7,
+    "number": 164,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Tại sao giáo trình nhấn mạnh cần kết hợp \"tình yêu gia đình gắn chặt với tình yêu dân tộc\" khi xây dựng gia đình Việt Nam mới?",
+    "options": [
+      "Vì muốn xóa bỏ tình cảm cá nhân giữa vợ chồng",
+      "Vì đây là giá trị cốt lõi của truyền thống gia đình Việt Nam: gia đình bền vững, trách nhiệm là nền tảng tạo nên công dân tốt, yêu nước và sẵn sàng cống hiến bảo vệ Tổ quốc",
+      "Vì đây chỉ là khẩu hiệu thời chiến tranh không còn ý nghĩa thời bình",
+      "Vì yêu gia đình đồng nghĩa với khép kín không quan tâm cộng đồng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 80: kết nối truyền thống yêu gia đình - yêu dân tộc với xây dựng tế bào lành mạnh của xã hội.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-165",
+    "chapter": 7,
+    "number": 165,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Giáo trình (tr. 77) nêu rõ vì sao xu hướng biến đổi quy mô gia đình lại \"đồng thời làm thay đổi hệ thống xã hội\"?",
+    "options": [
+      "Vì gia đình là tế bào của xã hội; khi quy mô, kết cấu, lối sống gia đình thay đổi (ít con hơn, sống riêng, nhu cầu dịch vụ tăng), nó đặt ra yêu cầu mới cho an sinh, nhà ở, chăm sóc người già, giáo dục và thị trường lao động xã hội",
+      "Vì gia đình thay thế hoàn toàn hệ thống chính trị quốc gia",
+      "Vì quy mô gia đình thu nhỏ không hề ảnh hưởng gì đến cấu trúc dân số",
+      "Vì tất cả hộ gia đình đều tự cung tự cấp dịch vụ y tế riêng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 77: làm thay đổi chính bản chất gia đình và cũng là thay đổi hệ thống xã hội, làm cho xã hội trở nên thích nghi và phù hợp hơn với thời đại mới.",
+    "textbookRef": "Giáo trình tr. 77",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-166",
+    "chapter": 7,
+    "number": 166,
+    "section": "7.3",
+    "difficulty": "Khó",
+    "question": "Theo giáo trình (tr. 80), mô hình kinh tế nông nghiệp nào được khuyến khích đẩy mạnh nhằm mở rộng phát triển kinh tế hộ gia đình?",
+    "options": [
+      "Kinh tế du canh du cư",
+      "Kinh tế trang trại",
+      "Kinh tế tự cung tự cấp khép kín",
+      "Kinh tế phát canh thu tô"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 80: chuyển dịch cơ cấu sản xuất, mở rộng phát triển kinh tế, đẩy mạnh loại hình kinh tế trang trại, vươn lên làm giàu chính đáng.",
+    "textbookRef": "Giáo trình tr. 80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-167",
+    "chapter": 7,
+    "number": 167,
+    "section": "7.3",
+    "difficulty": "Vận dụng cao",
+    "question": "Một gia đình trẻ ở đô thị có đầy đủ tiện nghi hiện đại nhưng cả bố mẹ và hai con đều dành phần lớn thời gian buổi tối nhìn vào điện thoại thông minh riêng biệt, ít trò chuyện cùng nhau. Hiện tượng này cảnh báo thách thức nào ở mục 7.3.1?",
+    "options": [
+      "Chứng minh chức năng kinh tế gia đình đã hoàn toàn bị xóa bỏ",
+      "Chứng minh hội nhập quốc tế chỉ có tác động tiêu cực 100%",
+      "Tình trạng tạo ra những \"ốc đảo\" ngay trong gia đình do lạm dụng công nghệ cao, dẫn đến đời sống khép kín và suy giảm sự chia sẻ, gắn kết tình cảm",
+      "Biểu hiện tích cực của việc dân chủ hóa tuyệt đối gia đình"
+    ],
+    "answerIndex": 2,
+    "explanation": "Vận dụng trực tiếp nhận định ở giáo trình tr. 76.",
+    "textbookRef": "Giáo trình tr. 76",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-168",
+    "chapter": 7,
+    "number": 168,
+    "section": "7.3",
+    "difficulty": "Vận dụng cao",
+    "question": "Dưới tác động của CNH và toàn cầu hóa, một số hộ gia đình mở rộng sản xuất, tích lũy tài sản trở nên giàu có, còn đại bộ phận gia đình khác trở thành lao động làm thuê khó tích lũy tài sản (tr. 78). Giải pháp tổng thể nào Nhà nước cần thực hiện theo giáo trình?",
+    "options": [
+      "Bỏ mặc hoàn toàn sự phân hóa giàu nghèo cho thị trường tự điều tiết",
+      "Chấm dứt toàn bộ chính sách an sinh cho hộ thu nhập thấp",
+      "Ngăn cấm mọi hộ gia đình mở rộng sản xuất kinh doanh",
+      "Chính sách hỗ trợ hộ nghèo, khắc phục khoảng cách giàu nghèo gia tăng; đồng thời củng cố chức năng xã hội hóa của gia đình, xây dựng phương pháp giáo dục gia đình mới và bảo đảm hài hòa lợi ích thành viên - gia đình - xã hội"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 78 đoạn kết mục 7.3.2.2 nêu đầy đủ cụm giải pháp này.",
+    "textbookRef": "Giáo trình tr. 78",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-169",
+    "chapter": 7,
+    "number": 169,
+    "section": "7.3",
+    "difficulty": "Vận dụng cao",
+    "question": "Từ phân tích sự biến đổi mô hình \"làm chủ gia đình\" (từ độc tôn nam giới sang 3 mô hình: chồng, vợ, hoặc cả hai cùng làm chủ), nhận định nào phản ánh ĐÚNG ý nghĩa xã hội học?",
+    "options": [
+      "Phản ánh xu hướng dân chủ hóa, nâng cao vị thế bình đẳng của phụ nữ và đề cao năng lực đóng góp thực tế thay vì định kiến giới tính cũ",
+      "Khẳng định mô hình người vợ làm chủ là trái với pháp luật Việt Nam",
+      "Khẳng định người kiếm ít tiền không có quyền tham gia ý kiến trong gia đình",
+      "Phản ánh sự sụp đổ hoàn toàn của nền tảng gia đình Việt Nam"
+    ],
+    "answerIndex": 0,
+    "explanation": "Vận dụng mục 7.3.2.3 (tr. 79) gắn với mục 7.2.4.2 (bình đẳng giới, tr. 75).",
+    "textbookRef": "Giáo trình tr. 79",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-170",
+    "chapter": 7,
+    "number": 170,
+    "section": "7.3",
+    "difficulty": "Vận dụng cao",
+    "question": "Một địa phương đạt tỷ lệ 99% hộ đạt danh hiệu \"Gia đình văn hóa\" trên giấy tờ, nhưng thực tế tình trạng bạo lực gia đình, tổ chức cưới hỏi xa hoa tốn kém và bỏ học sớm vẫn xảy ra khá phổ biến. Vấn đề nằm ở việc vi phạm những yêu cầu nào ở mục 7.3.3?",
+    "options": [
+      "Chứng tỏ kinh tế hộ gia đình ở đó quá phát triển",
+      "Chứng tỏ phong trào gia đình văn hóa không cần tồn tại nữa",
+      "Vi phạm yêu cầu chống chạy theo thành tích, thiếu bình xét thực chất công bằng dân chủ (7.3.3.4) và chưa loại bỏ được nghi lễ rườm rà, bất bình đẳng, cũng như thiếu nâng cao nhận thức thực tế (7.3.3.1, 7.3.3.3)",
+      "Chứng tỏ địa phương đã thực hiện quá tốt mục tiêu kế thừa văn hóa truyền thống"
+    ],
+    "answerIndex": 2,
+    "explanation": "Vận dụng tổng hợp mục 7.3.3.1, 7.3.3.3 và 7.3.3.4 (tr. 79-81).",
+    "textbookRef": "Giáo trình tr. 79-81",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-171",
+    "chapter": 7,
+    "number": 171,
+    "section": "7.3",
+    "difficulty": "Vận dụng cao",
+    "question": "Tại một xã vùng cao, việc hỗ trợ vốn vay ưu đãi chuyển đổi mô hình trồng cây dược liệu kết hợp với vận động bài trừ tảo hôn, xóa bỏ ma chay kéo dài tốn kém và tuyên truyền bình đẳng giới trong gia đình là sự vận dụng đồng bộ những phương hướng nào?",
+    "options": [
+      "Chỉ thực hiện chức năng chính trị mà bỏ qua chức năng kinh tế và văn hóa",
+      "Chỉ là biện pháp kinh tế thuần túy không liên quan đến gia đình",
+      "Đi ngược lại chủ trương bảo tồn bản sắc văn hóa dân tộc",
+      "Kết hợp phương hướng 7.3.3.1 (nâng cao nhận thức), 7.3.3.2 (phát triển kinh tế hộ gia đình, ưu tiên DTTS vùng khó khăn) và 7.3.3.3 (loại bỏ hủ tục, xây dựng gia đình hiện đại)"
+    ],
+    "answerIndex": 3,
+    "explanation": "Vận dụng tổng hợp 3 phương hướng đầu tiên của mục 7.3.3 (tr. 79-80).",
+    "textbookRef": "Giáo trình tr. 79-80",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-172",
+    "chapter": 7,
+    "number": 172,
+    "section": "7.3",
+    "difficulty": "Vận dụng cao",
+    "question": "Đọc nhận định: \"Gia đình Việt Nam trong thời kỳ quá độ không chỉ biến đổi một chiều thụ động trước kinh tế thị trường và hội nhập, mà chính sự biến đổi của gia đình cũng tạo ra động lực thúc đẩy sự phát triển của xã hội\". Đánh giá nào là CHÍNH XÁC?",
+    "options": [
+      "Đúng, nhưng chỉ đúng trong xã hội nông nghiệp cổ đại",
+      "Đúng, giáo trình tr. 79 khẳng định gia đình biến đổi toàn diện (quy mô, kết cấu, chức năng, quan hệ) và ngược lại sự biến đổi ấy tạo động lực thúc đẩy xã hội phát triển",
+      "Sai, gia đình chỉ hoàn toàn bị động, không bao giờ tác động ngược tới xã hội",
+      "Sai, gia đình Việt Nam không hề thay đổi gì về chức năng và quan hệ"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 79 đoạn kết mục 7.3.2.3 khẳng định rõ tác động biện chứng hai chiều này.",
+    "textbookRef": "Giáo trình tr. 79",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-173",
+    "chapter": 7,
+    "number": 173,
+    "section": "7.3",
+    "difficulty": "Vận dụng cao",
+    "question": "Nhận định tổng kết nào nối kết chặt chẽ cả Chương 5, Chương 6 và Chương 7 của giáo trình?",
+    "options": [
+      "Chỉ Chương 5 mới liên quan đến thời kỳ quá độ lên CNXH ở Việt Nam",
+      "Chương 6 và Chương 7 chỉ đề cập lý luận phương Tây mà không liên hệ thực tiễn Việt Nam",
+      "Trong thời kỳ quá độ lên CNXH, giải quyết đúng đắn cơ cấu giai cấp - liên minh (Ch.5), vấn đề dân tộc - tôn giáo (Ch.6) và xây dựng gia đình mới (Ch.7) đều hướng tới phát huy sức mạnh đại đoàn kết, con người phát triển toàn diện vì mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh",
+      "Ba chương 5, 6, 7 hoàn toàn biệt lập, không có mối liên hệ nào về mục tiêu xã hội chủ nghĩa"
+    ],
+    "answerIndex": 2,
+    "explanation": "Tổng hợp xuyên suốt Chương 5 (tr. 46-56), Chương 6 (tr. 57-69) và Chương 7 (tr. 70-81).",
+    "textbookRef": "Giáo trình tr. 46-56",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-174",
+    "chapter": 7,
+    "number": 174,
+    "section": "7.3",
+    "difficulty": "Vận dụng cao",
+    "question": "Khi phân tích câu nói \"Gia đình là cái nôi nuôi dưỡng cả đời người, đồng thời cũng là nơi chịu tác động trực tiếp nhất từ những biến động của xã hội\", luận cứ nào chứng minh rõ nhất ý nghĩa thời sự của Chương 7?",
+    "options": [
+      "Chỉ cần tập trung tăng trưởng GDP là gia đình sẽ tự khắc giải quyết mọi mâu thuẫn thế hệ và ly hôn",
+      "Gia đình chỉ là phạm trù riêng tư nên Nhà nước không cần xây dựng chiến lược phát triển gia đình",
+      "Xã hội hiện đại đã có thể thay thế hoàn toàn chức năng tâm sinh lý và nuôi dưỡng của gia đình",
+      "Sự phát triển bền vững của quốc gia trong CNH-HĐH và hội nhập không chỉ đo bằng tăng trưởng kinh tế mà còn phụ thuộc trực tiếp vào chất lượng tế bào gia đình về đạo đức, dân số, giáo dục, bình đẳng giới và hạnh phúc tinh thần"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tổng hợp xuyên suốt Chương 7 (tr. 70-81).",
+    "textbookRef": "Giáo trình tr. 70-81",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-175",
+    "chapter": 7,
+    "number": 175,
+    "section": "7.3",
+    "difficulty": "Vận dụng cao",
+    "question": "Một nghiên cứu cho thấy các hộ gia đình kinh tế khá giả vẫn có nguy cơ tan vỡ cao nếu thiếu sự chia sẻ cảm xúc và tôn trọng lẫn nhau. Kết luận này khẳng định vai trò ngày càng lớn của chức năng nào trong gia đình Việt Nam hiện đại?",
+    "options": [
+      "Chức năng thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình (sự chuyển dịch gia đình chủ yếu là đơn vị tình cảm)",
+      "Chức năng tái sản xuất ra tư liệu sản xuất",
+      "Chức năng chính trị - hành chính",
+      "Chức năng kinh tế thuần túy"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 78: nhấn mạnh xu hướng chuyển đổi gia đình chủ yếu là đơn vị kinh tế sang chủ yếu là đơn vị tình cảm.",
+    "textbookRef": "Giáo trình tr. 78",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  },
+  {
+    "id": "c7-176",
+    "chapter": 7,
+    "number": 176,
+    "section": "7.3",
+    "difficulty": "Vận dụng cao",
+    "question": "Khi bàn về nguyên nhân dẫn đến tình trạng \"một bộ phận bạn trẻ ngại kết hôn hoặc trì hoãn kết hôn\", những yếu tố nào từ phân tích của giáo trình (tr. 76-78) giải thích sát nhất hiện tượng này?",
+    "options": [
+      "Sức ép từ công việc căng thẳng, không ổn định, di chuyển nhiều; xu hướng đề cao tự do cá nhân; ảnh hưởng của lối sống thực dụng và tâm lý e ngại trước tỷ lệ ly hôn gia tăng",
+      "Chính sách nhà nước cấm thanh niên kết hôn trước 35 tuổi",
+      "Sự biến mất hoàn toàn của tình yêu nam nữ trong xã hội hiện đại",
+      "Việc tất cả gia đình đều sống chung 4 thế hệ không có không gian riêng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Vận dụng tổng hợp tr. 76 (lối sống, tự do cá nhân) và tr. 78 (tỷ lệ ly hôn 31,4%, sức ép công việc căng thẳng, không ổn định, di chuyển nhiều).",
+    "textbookRef": "Giáo trình tr. 76",
+    "deckId": "chuong_7",
+    "deckLabel": "Chương 7 (giáo trình)"
+  }
+]

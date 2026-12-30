@@ -1,0 +1,3251 @@
+[
+  {
+    "id": "c6-1",
+    "chapter": 6,
+    "number": 1,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Trước khi dân tộc xuất hiện, loài người đã trải qua các hình thức cộng đồng người từ thấp đến cao theo thứ tự nào?",
+    "options": [
+      "Bộ tộc → thị tộc → bộ lạc → dân tộc",
+      "Bộ lạc → thị tộc → bộ tộc → dân tộc",
+      "Thị tộc → bộ lạc → bộ tộc → dân tộc",
+      "Thị tộc → bộ tộc → bộ lạc → dân tộc"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 57: Trước khi dân tộc xuất hiện, loài người đã trải qua các hình thức cộng đồng từ thấp đến cao: thị tộc, bộ lạc, bộ tộc.",
+    "textbookRef": "Giáo trình tr. 57",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-2",
+    "chapter": 6,
+    "number": 2,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Ở phương Tây, dân tộc xuất hiện khi phương thức sản xuất nào được xác lập thay thế vai trò của phương thức sản xuất phong kiến?",
+    "options": [
+      "Phương thức sản xuất tư bản chủ nghĩa",
+      "Phương thức sản xuất chiếm hữu nô lệ",
+      "Phương thức sản xuất cộng sản nguyên thủy",
+      "Phương thức sản xuất tiểu nông"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 57: Ở phương Tây, dân tộc xuất hiện khi phương thức sản xuất tư bản chủ nghĩa được xác lập thay thế vai trò của phương thức sản xuất phong kiến.",
+    "textbookRef": "Giáo trình tr. 57",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-3",
+    "chapter": 6,
+    "number": 3,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Ở phương Đông, dân tộc được hình thành sớm trên cơ sở nào?",
+    "options": [
+      "Hoàn toàn không cần bất kỳ yếu tố văn hóa hay tâm lý chung nào",
+      "Khi nền đại công nghiệp tư bản chủ nghĩa đã phát triển cực thịnh",
+      "Sau khi hình thành các công ty cổ phần xuyên quốc gia",
+      "Trên cơ sở một nền văn hóa, tâm lý dân tộc phát triển tương đối chín muồi và cộng đồng kinh tế tuy còn kém phát triển, phân tán"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 57 trình bày rõ đặc điểm hình thành dân tộc ở phương Đông.",
+    "textbookRef": "Giáo trình tr. 57",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-4",
+    "chapter": 6,
+    "number": 4,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Theo nghĩa HẸP (nghĩa tộc người), dân tộc được hiểu là gì?",
+    "options": [
+      "Tập hợp những người cùng theo một tôn giáo trên phạm vi thế giới",
+      "Cộng đồng người có mối quan hệ chặt chẽ, bền vững, có sinh hoạt kinh tế chung, có ngôn ngữ riêng, nét đặc thù văn hóa và ý thức tự giác tộc người",
+      "Nhóm người có cùng trình độ thu nhập và nghề nghiệp",
+      "Toàn bộ nhân dân của một quốc gia có cùng lãnh thổ và nhà nước thống nhất"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 57 định nghĩa dân tộc theo nghĩa hẹp (tộc người).",
+    "textbookRef": "Giáo trình tr. 57",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-5",
+    "chapter": 6,
+    "number": 5,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Theo nghĩa RỘNG (nghĩa quốc gia), dân tộc chỉ điều gì?",
+    "options": [
+      "Một cộng đồng chỉ có chung phong tục tập quán mà không cần lãnh thổ hay nhà nước",
+      "Một cộng đồng người ổn định hợp thành nhân dân một nước, có lãnh thổ, quốc gia, nền kinh tế thống nhất, quốc ngữ chung và ý thức về sự thống nhất quốc gia",
+      "Tập hợp các giai cấp có cùng lợi ích kinh tế trên toàn cầu",
+      "Một nhóm nhỏ cư dân sống du canh du cư trên vùng núi"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 57 định nghĩa dân tộc theo nghĩa rộng (quốc gia).",
+    "textbookRef": "Giáo trình tr. 57",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-6",
+    "chapter": 6,
+    "number": 6,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Theo giáo trình, dân tộc có bao nhiêu đặc trưng cơ bản?",
+    "options": [
+      "6 đặc trưng",
+      "4 đặc trưng",
+      "3 đặc trưng",
+      "5 đặc trưng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 57-58 nêu 5 đặc trưng cơ bản của dân tộc.",
+    "textbookRef": "Giáo trình tr. 57-58",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-7",
+    "chapter": 6,
+    "number": 7,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Trong 5 đặc trưng cơ bản của dân tộc, đặc trưng nào là QUAN TRỌNG NHẤT?",
+    "options": [
+      "Cư trú tập trung trên một vùng lãnh thổ",
+      "Có ngôn ngữ riêng",
+      "Có chung một phương thức sinh hoạt kinh tế",
+      "Có nét tâm lý riêng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 57: Có chung một phương thức sinh hoạt kinh tế. Đây là đặc trưng quan trọng nhất của dân tộc.",
+    "textbookRef": "Giáo trình tr. 57",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-8",
+    "chapter": 6,
+    "number": 8,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Đặc trưng nào của dân tộc biểu hiện kết tinh trong nền văn hóa dân tộc và tạo nên bản sắc riêng của nền văn hóa dân tộc?",
+    "options": [
+      "Có nét tâm lý riêng (nét tâm lý dân tộc)",
+      "Có chung một phương thức sinh hoạt kinh tế",
+      "Có diện tích lãnh thổ rộng lớn",
+      "Có một nhà nước thống nhất"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 57: Có nét tâm lý riêng (nét tâm lý dân tộc) biểu hiện kết tinh trong nền văn hóa dân tộc và tạo nên bản sắc riêng của nền văn hóa dân tộc.",
+    "textbookRef": "Giáo trình tr. 57",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-9",
+    "chapter": 6,
+    "number": 9,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Yếu tố nào được coi là công cụ giao tiếp trên mọi lĩnh vực kinh tế, văn hóa, tình cảm của dân tộc?",
+    "options": [
+      "Ngôn ngữ",
+      "Phong tục cưới hỏi",
+      "Tín ngưỡng",
+      "Luật pháp quốc tế"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 57: Có ngôn ngữ riêng (trên cơ sở ngôn ngữ chung của quốc gia) làm công cụ giao tiếp trên mọi lĩnh vực: kinh tế, văn hóa, tình cảm...",
+    "textbookRef": "Giáo trình tr. 57",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-10",
+    "chapter": 6,
+    "number": 10,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Tổng hòa các đặc trưng cơ bản làm cho dân tộc trở thành hình thức cộng đồng như thế nào trong lịch sử?",
+    "options": [
+      "Hình thức cộng đồng sơ khai và dễ tan rã nhất",
+      "Hình thức cộng đồng chỉ có ở châu Âu",
+      "Hình thức cộng đồng chỉ tồn tại tạm thời trong thời phong kiến",
+      "Hình thức phát triển nhất và bền vững nhất trong các hình thức cộng đồng trong lịch sử"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 58: làm cho cộng đồng dân tộc trở thành hình thức phát triển nhất và bền vững nhất trong các hình thức cộng đồng trong lịch sử.",
+    "textbookRef": "Giáo trình tr. 58",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-11",
+    "chapter": 6,
+    "number": 11,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Ai là người phát hiện ra hai xu hướng khách quan của sự phát triển các dân tộc?",
+    "options": [
+      "Hồ Chí Minh",
+      "C. Mác",
+      "V.I. Lênin",
+      "Ph. Ăngghen"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 58: Nghiên cứu về vấn đề dân tộc, V.I. Lênin đã phát hiện ra hai xu hướng khách quan của sự phát triển các dân tộc.",
+    "textbookRef": "Giáo trình tr. 58",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-12",
+    "chapter": 6,
+    "number": 12,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Nội dung của xu hướng khách quan THỨ NHẤT trong sự phát triển dân tộc theo V.I. Lênin là gì?",
+    "options": [
+      "Các dân tộc muốn xóa bỏ hoàn toàn ngôn ngữ riêng để dùng một ngôn ngữ chung",
+      "Các cộng đồng dân cư muốn tách ra để thành lập các cộng đồng dân tộc độc lập",
+      "Các dân tộc trong từng quốc gia muốn liên hiệp lại với nhau",
+      "Các dân tộc tự nguyện từ bỏ chủ quyền lãnh thổ"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 58: Xu hướng thứ nhất: Do sự thức tỉnh, trưởng thành về ý thức dân tộc, các cộng đồng dân cư muốn tách ra để thành lập các cộng đồng dân tộc độc lập.",
+    "textbookRef": "Giáo trình tr. 58",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-13",
+    "chapter": 6,
+    "number": 13,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Nguyên nhân chủ yếu thúc đẩy xu hướng khách quan THỨ NHẤT là gì?",
+    "options": [
+      "Do sự giảm sút dân số ở các nước đang phát triển",
+      "Do sự phát triển của thương mại điện tử xuyên biên giới",
+      "Do nhu cầu xây dựng một tiền tệ chung duy nhất trên thế giới",
+      "Do sự thức tỉnh, sự trưởng thành của ý thức dân tộc và khát vọng sống độc lập, tự do"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 58: Do sự thức tỉnh, sự trưởng thành của ý thức dân tộc, các cộng đồng dân cư muốn được sống độc lập, tự do.",
+    "textbookRef": "Giáo trình tr. 58",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-14",
+    "chapter": 6,
+    "number": 14,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Nội dung của xu hướng khách quan THỨ HAI trong sự phát triển dân tộc theo V.I. Lênin là gì?",
+    "options": [
+      "Mỗi dân tộc chỉ phát triển biệt lập trong phạm vi khép kín",
+      "Các dân tộc trong từng quốc gia, thậm chí các dân tộc ở nhiều quốc gia muốn liên hiệp lại với nhau",
+      "Các dân tộc đóng cửa giao lưu kinh tế và văn hóa với thế giới",
+      "Các cộng đồng dân cư liên tục chia nhỏ thành nhiều tiểu quốc"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 58: Xu hướng thứ hai: Các dân tộc trong từng quốc gia, thậm chí các dân tộc ở nhiều quốc gia muốn liên hiệp lại với nhau.",
+    "textbookRef": "Giáo trình tr. 58",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-15",
+    "chapter": 6,
+    "number": 15,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Động lực kinh tế nào thúc đẩy mạnh mẽ xu hướng khách quan THỨ HAI (các dân tộc xích lại gần nhau)?",
+    "options": [
+      "Sự phát triển của lực lượng sản xuất, của giao lưu kinh tế, văn hóa làm mở rộng quan hệ giữa các dân tộc",
+      "Sự gia tăng của tư tưởng biệt lập địa phương",
+      "Sự suy giảm của hoạt động thương mại quốc tế",
+      "Chính sách khép kín biên giới quốc gia"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 58: Sự phát triển của lực lượng sản xuất, giao lưu kinh tế, văn hóa... xóa bỏ biệt lập, khép kín, thúc đẩy các dân tộc xích lại gần nhau.",
+    "textbookRef": "Giáo trình tr. 58",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-16",
+    "chapter": 6,
+    "number": 16,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Cương lĩnh dân tộc của chủ nghĩa Mác - Lênin do V.I. Lênin khái quát gồm bao nhiêu nội dung cơ bản?",
+    "options": [
+      "4 nội dung",
+      "2 nội dung",
+      "3 nội dung",
+      "5 nội dung"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 59-60 nêu 3 nội dung: (1) Các dân tộc hoàn toàn bình đẳng; (2) Các dân tộc được quyền tự quyết; (3) Liên hiệp công nhân tất cả các dân tộc.",
+    "textbookRef": "Giáo trình tr. 59-60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-17",
+    "chapter": 6,
+    "number": 17,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Ba nội dung cơ bản trong Cương lĩnh dân tộc của chủ nghĩa Mác - Lênin là gì?",
+    "options": [
+      "Bình đẳng dân tộc; tự quyết dân tộc; liên hiệp công nhân tất cả các dân tộc",
+      "Độc lập dân tộc; tự do tôn giáo; đại đoàn kết vùng miền",
+      "Tự chủ kinh tế; tự trị văn hóa; hợp tác quốc phòng",
+      "Xóa bỏ biên giới; thống nhất ngôn ngữ; hợp nhất nhà nước"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 59-60 trình bày nguyên văn 3 nội dung của Cương lĩnh dân tộc.",
+    "textbookRef": "Giáo trình tr. 59-60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-18",
+    "chapter": 6,
+    "number": 18,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Trong Cương lĩnh dân tộc, quyền nào được gọi là \"quyền thiêng liêng của các dân tộc\"?",
+    "options": [
+      "Quyền sở hữu vũ khí chiến lược",
+      "Quyền hoàn toàn bình đẳng giữa các dân tộc",
+      "Quyền can thiệp vào công việc nội bộ nước khác",
+      "Quyền đặc quyền kinh tế của dân tộc đông người"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 59: Quyền bình đẳng giữa các dân tộc là quyền thiêng liêng của các dân tộc.",
+    "textbookRef": "Giáo trình tr. 59",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-19",
+    "chapter": 6,
+    "number": 19,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "\"Quyền tự quyết của các dân tộc\" bao gồm hai quyền cơ bản nào?",
+    "options": [
+      "Quyền tự ý xâm chiếm lãnh thổ nước khác và quyền áp đặt văn hóa",
+      "Quyền miễn trừ mọi nghĩa vụ pháp lý quốc tế",
+      "Quyền tự do phân lập thành cộng đồng quốc gia dân tộc độc lập và quyền tự nguyện liên hiệp lại với các dân tộc khác trên cơ sở bình đẳng",
+      "Quyền đồng hóa dân tộc thiểu số và quyền cấm sử dụng tiếng mẹ đẻ"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 60: bao gồm quyền tự do phân lập thành cộng đồng quốc gia dân tộc độc lập và quyền tự nguyện liên hiệp lại với các dân tộc khác trên cơ sở bình đẳng.",
+    "textbookRef": "Giáo trình tr. 60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-20",
+    "chapter": 6,
+    "number": 20,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Nội dung nào được xác định là nội dung CƠ BẢN (liên kết cả 3 nội dung thành một chỉnh thể) trong Cương lĩnh dân tộc của V.I. Lênin?",
+    "options": [
+      "Các dân tộc hoàn toàn bình đẳng",
+      "Các dân tộc được quyền tự quyết",
+      "Liên hiệp công nhân tất cả các dân tộc",
+      "Đồng nhất hóa các nền kinh tế"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 60: Đây là nội dung cơ bản trong Cương lĩnh dân tộc của V.I. Lênin... đóng vai trò liên kết cả ba nội dung thành một chỉnh thể.",
+    "textbookRef": "Giáo trình tr. 60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-21",
+    "chapter": 6,
+    "number": 21,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Việt Nam là quốc gia có bao nhiêu dân tộc anh em cùng chung sống?",
+    "options": [
+      "53 dân tộc",
+      "52 dân tộc",
+      "56 dân tộc",
+      "54 dân tộc"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 60: Việt Nam có 54 dân tộc anh em cùng chung sống, phân bố rải rác trên địa bàn cả nước.",
+    "textbookRef": "Giáo trình tr. 60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-22",
+    "chapter": 6,
+    "number": 22,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Giáo trình nêu ra bao nhiêu đặc điểm nổi bật của dân tộc Việt Nam?",
+    "options": [
+      "6 đặc điểm",
+      "7 đặc điểm",
+      "5 đặc điểm",
+      "4 đặc điểm"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 60-61 nêu 6 đặc điểm nổi bật (Thứ nhất... Thứ sáu...).",
+    "textbookRef": "Giáo trình tr. 60-61",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-23",
+    "chapter": 6,
+    "number": 23,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Theo số liệu được ghi trong giáo trình (tr. 60), dân tộc Kinh ở Việt Nam chiếm tỷ lệ bao nhiêu phần trăm dân số cả nước?",
+    "options": [
+      "80,5%",
+      "90,3%",
+      "75,7%",
+      "85,7%"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 60: Dân tộc đông nhất là dân tộc Kinh 73.594.341 người, chiếm 85,7% dân số cả nước.",
+    "textbookRef": "Giáo trình tr. 60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-24",
+    "chapter": 6,
+    "number": 24,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Theo số liệu được ghi trong giáo trình (tr. 60), 53 dân tộc thiểu số chiếm tỷ lệ bao nhiêu phần trăm dân số cả nước?",
+    "options": [
+      "12,5%",
+      "14,3%",
+      "18,7%",
+      "10,2%"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 60: 53 dân tộc thiểu số với 12.252.656 người, chiếm 14,3% dân số.",
+    "textbookRef": "Giáo trình tr. 60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-25",
+    "chapter": 6,
+    "number": 25,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Mặc dù chỉ chiếm 14,3% dân số, 53 dân tộc thiểu số ở Việt Nam cư trú trên khoảng bao nhiêu diện tích lãnh thổ cả nước?",
+    "options": [
+      "Toàn bộ 100% diện tích",
+      "Trên 1/2 diện tích",
+      "Trên 3/4 diện tích",
+      "Trên 1/4 diện tích"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 61: 53 dân tộc thiểu số Việt Nam lại cư trú trên 3/4 diện tích lãnh thổ và ở những vị trí trọng yếu.",
+    "textbookRef": "Giáo trình tr. 61",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-26",
+    "chapter": 6,
+    "number": 26,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Nhóm dân tộc thiểu số nào sau đây có số dân LỚN HƠN 1 triệu người (theo liệt kê của giáo trình tr. 60)?",
+    "options": [
+      "Tày, Nùng, Thái, Mường, Khơ-me, Mông",
+      "Chứt, Lô Lô, Mảng, Pà Thẻn",
+      "La Hủ, Ngái, Bố Y, Cơ Lao",
+      "Cống, Si La, Pu Péo, Rơ Măm, Ơ Đu, Brau"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 60: có dân tộc với số dân lớn hơn 1 triệu người (Tày, Nùng, Thái, Mường, Khơ-me, Mông...).",
+    "textbookRef": "Giáo trình tr. 60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-27",
+    "chapter": 6,
+    "number": 27,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Nhóm dân tộc thiểu số nào sau đây chỉ có số dân vài trăm người (theo liệt kê của giáo trình tr. 60)?",
+    "options": [
+      "Kinh, Hoa, Dao",
+      "Cống, Si La, Pu Péo, Rơ Măm, Ơ Đu, Brau",
+      "Mường, Khơ-me, Mông",
+      "Tày, Nùng, Thái"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 60: có dân tộc chỉ vài trăm người (Cống, Si la, Pu Péo, Rơ măm, Ơ Đu, Brau...).",
+    "textbookRef": "Giáo trình tr. 60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-28",
+    "chapter": 6,
+    "number": 28,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Đặc điểm cư trú cơ bản của các dân tộc ở Việt Nam là gì?",
+    "options": [
+      "Các dân tộc thiểu số chỉ tập trung ở các đồng bằng lớn ven biển",
+      "Mỗi dân tộc sống khép kín trong một vùng lãnh thổ riêng biệt",
+      "Dân tộc Kinh chỉ cư trú ở khu vực Tây Nguyên",
+      "Các dân tộc cư trú xen kẽ nhau, không có lãnh thổ tộc người riêng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 61: Các dân tộc ở Việt Nam sống phân tán, xen kẽ và không có lãnh thổ tộc người riêng.",
+    "textbookRef": "Giáo trình tr. 61",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-29",
+    "chapter": 6,
+    "number": 29,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Đặc điểm nào góp phần tạo nên nền văn hóa Việt Nam \"thống nhất trong đa dạng\"?",
+    "options": [
+      "Các dân tộc không có kho tàng văn hóa dân gian riêng",
+      "Chỉ có văn hóa dân tộc Kinh được coi là văn hóa Việt Nam",
+      "Mỗi dân tộc có bản sắc văn hóa riêng cùng chung lịch sử dựng nước và giữ nước",
+      "Các dân tộc từ bỏ hoàn toàn phong tục riêng để dùng chung một kiểu trang phục"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 61: Nền văn hóa Việt Nam là nền văn hóa thống nhất trong đa dạng.",
+    "textbookRef": "Giáo trình tr. 61",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-30",
+    "chapter": 6,
+    "number": 30,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Theo giáo trình (tr. 62), tên gọi tổ chức xã hội truyền thống của các dân tộc Kinh, Thái, Êđê, Khmer lần lượt là gì?",
+    "options": [
+      "Kinh: xóm, làng, xã; Thái: bản, mường; Êđê: buôn, xã; Khmer: phum, xóc",
+      "Kinh: buôn, xã; Thái: phum, xóc; Êđê: xóm, làng; Khmer: bản, mường",
+      "Kinh: bản, mường; Thái: xóm, làng; Êđê: phum, xóc; Khmer: buôn, xã",
+      "Tất cả đều gọi chung là buôn, làng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 62 nêu chính xác: Kinh có xóm, làng, xã; Thái có bản, mường; Êđê có buôn, xã; Khmer có phum, xóc.",
+    "textbookRef": "Giáo trình tr. 62",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-31",
+    "chapter": 6,
+    "number": 31,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Đảng ta xác định việc giải quyết đúng đắn vấn đề dân tộc là nhiệm vụ mang tính chất gì?",
+    "options": [
+      "Nhiệm vụ ngắn hạn mang tính tình thế",
+      "Nhiệm vụ thứ yếu sau nhiệm vụ đối ngoại",
+      "Nhiệm vụ riêng của các tỉnh miền núi",
+      "Nhiệm vụ có tính chiến lược nhằm phát huy sức mạnh tổng hợp và tiềm năng của từng dân tộc"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 62: coi việc giải quyết đúng đắn vấn đề dân tộc là nhiệm vụ có tính chiến lược nhằm phát huy sức mạnh tổng hợp, cũng như tiềm năng của từng dân tộc.",
+    "textbookRef": "Giáo trình tr. 62",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-32",
+    "chapter": 6,
+    "number": 32,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH (Bổ sung, phát triển năm 2011) khẳng định 4 từ khóa cốt lõi nào trong chính sách dân tộc của Việt Nam?",
+    "options": [
+      "Độc lập, đối lập, phân tầng và bảo thủ",
+      "Bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển",
+      "Tách biệt, tự trị, cạnh tranh và đồng hóa",
+      "Bảo hộ, kiểm soát, ưu đãi và khép kín"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 62: \"Thực hiện chính sách bình đẳng, đoàn kết, tôn trọng và giúp nhau giữa các dân tộc, tạo mọi điều kiện để các dân tộc cùng phát triển...\"",
+    "textbookRef": "Giáo trình tr. 62",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-33",
+    "chapter": 6,
+    "number": 33,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Đại hội XII của Đảng nhấn mạnh cần tạo chuyển biến rõ rệt trong phát triển KT-VH-XH vùng đồng bào dân tộc thiểu số, nhất là ở 4 vùng nào?",
+    "options": [
+      "Tây Bắc, Tây Nguyên, Tây Nam Bộ, Tây duyên hải miền Trung",
+      "Chỉ riêng vùng Tây Bắc và Tây Nguyên",
+      "Bắc Trung Bộ, Tây Nguyên, Đồng bằng sông Hồng, Đông Bắc",
+      "Đông Bắc, Đồng bằng sông Hồng, Đông Nam Bộ, Hải đảo xa bờ"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 62 trích nguyên văn Đại hội XII: nhất là các vùng Tây Bắc, Tây Nguyên, Tây Nam Bộ, Tây duyên hải miền Trung.",
+    "textbookRef": "Giáo trình tr. 62",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-34",
+    "chapter": 6,
+    "number": 34,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Chính sách dân tộc của Đảng và Nhà nước Việt Nam hiện nay được triển khai toàn diện trên 5 lĩnh vực nào?",
+    "options": [
+      "Giáo dục, y tế, môi trường, giao thông, thủy lợi",
+      "Chính trị, tôn giáo, gia đình, pháp luật, ngoại giao",
+      "Chính trị, kinh tế, văn hóa, xã hội, an ninh quốc phòng",
+      "Kinh tế, thương mại, du lịch, nông nghiệp, tài chính"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 62-63 trình bày 5 gạch đầu dòng: Về chính trị; Về kinh tế; Về văn hóa; Về xã hội; Về an ninh quốc phòng.",
+    "textbookRef": "Giáo trình tr. 62-63",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-35",
+    "chapter": 6,
+    "number": 35,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Trong 5 lĩnh vực chính sách dân tộc ở Việt Nam, lĩnh vực nào được coi là \"nền tảng để tăng cường đoàn kết và thực hiện quyền bình đẳng dân tộc\"?",
+    "options": [
+      "Chỉ riêng lĩnh vực ngoại giao",
+      "Phát triển kinh tế - xã hội của các dân tộc",
+      "Chỉ riêng lĩnh vực du lịch",
+      "Chỉ riêng lĩnh vực văn hóa nghệ thuật"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 63: Phát triển kinh tế - xã hội của các dân tộc là nền tảng để tăng cường đoàn kết và thực hiện quyền bình đẳng dân tộc, là cơ sở từng bước khắc phục chênh lệch.",
+    "textbookRef": "Giáo trình tr. 63",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-36",
+    "chapter": 6,
+    "number": 36,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Hai nghĩa phổ biến của khái niệm \"dân tộc\" được sử dụng hiện nay là gì?",
+    "options": [
+      "Nghĩa kinh tế và nghĩa tôn giáo",
+      "Nghĩa cổ đại và nghĩa trung đại",
+      "Nghĩa tự nhiên và nghĩa nhân tạo",
+      "Nghĩa hẹp (tộc người) và nghĩa rộng (quốc gia)"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 57 trình bày hai nghĩa phổ biến: nghĩa hẹp (tộc người) và nghĩa rộng (quốc gia).",
+    "textbookRef": "Giáo trình tr. 57",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-37",
+    "chapter": 6,
+    "number": 37,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Bản sắc riêng của nền văn hóa dân tộc được tạo nên chủ yếu từ đặc trưng nào sau đây?",
+    "options": [
+      "Tỷ lệ đô thị hóa hàng năm",
+      "Cơ cấu xuất nhập khẩu hàng hóa",
+      "Số lượng khu công nghiệp hiện đại",
+      "Nét tâm lý riêng (nét tâm lý dân tộc)"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 57: Có nét tâm lý riêng biểu hiện kết tinh trong nền văn hóa dân tộc và tạo nên bản sắc riêng.",
+    "textbookRef": "Giáo trình tr. 57",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-38",
+    "chapter": 6,
+    "number": 38,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Đại hội XI (2011) của Đảng khẳng định mối quan hệ giữa các dân tộc trong đại gia đình Việt Nam là:",
+    "options": [
+      "Bình đẳng, đoàn kết, giúp đỡ nhau cùng tiến bộ, thực hiện thắng lợi sự nghiệp xây dựng và bảo vệ Tổ quốc",
+      "Cạnh tranh loại trừ nhau trong kinh tế",
+      "Phát triển tách rời nhau theo từng vùng địa lý",
+      "Phân biệt theo quy mô số dân"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 62 trích nguyên văn Đại hội XI (2011).",
+    "textbookRef": "Giáo trình tr. 62",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-39",
+    "chapter": 6,
+    "number": 39,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Theo giáo trình, mối quan hệ giữa \"dân tộc\" (quốc gia) và \"nhà nước\" được thể hiện như thế nào?",
+    "options": [
+      "Dân tộc chỉ tồn tại khi không có pháp luật thống nhất",
+      "Một nhà nước hiện đại luôn tách rời khỏi cộng đồng dân tộc",
+      "Dân tộc - quốc gia và nhà nước là thống nhất không thể tách rời; dân tộc nào cũng có một nhà nước nhất định và nhà nước nào cũng của một dân tộc nhất định",
+      "Dân tộc và nhà nước hoàn toàn độc lập, không liên quan đến nhau"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 58: Dân tộc - quốc gia là thống nhất không thể tách rời. Dân tộc nào cũng có một nhà nước nhất định và nhà nước nào cũng của một dân tộc nhất định.",
+    "textbookRef": "Giáo trình tr. 58",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-40",
+    "chapter": 6,
+    "number": 40,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Vì sao \"có chung một phương thức sinh hoạt kinh tế\" lại được coi là đặc trưng quan trọng nhất của dân tộc?",
+    "options": [
+      "Vì ngôn ngữ và văn hóa không có vai trò gì trong cộng đồng dân tộc",
+      "Vì các mối quan hệ kinh tế là cơ sở liên kết các bộ phận, các thành viên của dân tộc, tạo nên nền tảng vững chắc của cộng đồng dân tộc",
+      "Vì kinh tế là yếu tố duy nhất dễ thay đổi theo mùa vụ",
+      "Vì chỉ có yếu tố này mới xuất hiện ở phương Đông"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 57 giải thích: Các mối quan hệ kinh tế là cơ sở liên kết các bộ phận, các thành viên của dân tộc, tạo nên nền tảng vững chắc của cộng đồng dân tộc.",
+    "textbookRef": "Giáo trình tr. 57",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-41",
+    "chapter": 6,
+    "number": 41,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Trong đặc trưng về lãnh thổ, dân tộc có thể cư trú theo những cách nào?",
+    "options": [
+      "Không cần gắn liền với bất kỳ vùng lãnh thổ nào",
+      "Có thể cư trú tập trung trên một vùng lãnh thổ của một quốc gia, hoặc cư trú đan xen với nhiều dân tộc anh em",
+      "Chỉ được phép cư trú tập trung tại một tỉnh duy nhất",
+      "Bắt buộc phải sống tách biệt hoàn toàn với mọi dân tộc khác"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 57: Có thể cư trú tập trung trên một vùng lãnh thổ của một quốc gia, hoặc cư trú đan xen với nhiều dân tộc anh em.",
+    "textbookRef": "Giáo trình tr. 57",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-42",
+    "chapter": 6,
+    "number": 42,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Điểm khác biệt cốt lõi giữa khái niệm dân tộc theo nghĩa rộng và theo nghĩa hẹp khi vận dụng ở Việt Nam là gì?",
+    "options": [
+      "Nghĩa rộng chỉ 54 tộc người riêng lẻ; nghĩa hẹp chỉ quốc gia Việt Nam thống nhất",
+      "Nghĩa hẹp chỉ áp dụng cho các nước phương Tây, không dùng ở Việt Nam",
+      "Hai nghĩa này hoàn toàn trùng khít, không có sự phân biệt",
+      "Nghĩa rộng chỉ quốc gia - dân tộc Việt Nam thống nhất; nghĩa hẹp chỉ từng tộc người trong số 54 dân tộc anh em (như Kinh, Tày, Thái, Mường...)"
+    ],
+    "answerIndex": 3,
+    "explanation": "Đối chiếu tr. 57 và tr. 60: nghĩa rộng = quốc gia - dân tộc Việt Nam; nghĩa hẹp = tộc người (54 dân tộc anh em).",
+    "textbookRef": "Giáo trình tr. 57",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-43",
+    "chapter": 6,
+    "number": 43,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Trong điều kiện chủ nghĩa đế quốc, hai xu hướng khách quan của sự phát triển dân tộc vận động như thế nào?",
+    "options": [
+      "Không có sự khác biệt nào so với chế độ xã hội chủ nghĩa",
+      "Xu hướng thứ nhất biến mất hoàn toàn trong thời đại đế quốc chủ nghĩa",
+      "Gặp nhiều khó khăn, trở ngại: xu hướng độc lập bị chính sách xâm lược xóa bỏ; xu hướng liên hiệp tự nguyện bị phủ nhận và thay bằng các khối liên hiệp áp đặt",
+      "Cả hai xu hướng đều được thực hiện thuận lợi trên tinh thần tự nguyện, bình đẳng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 58 phân tích rõ cách chủ nghĩa đế quốc cản trở cả hai xu hướng khách quan này.",
+    "textbookRef": "Giáo trình tr. 58",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-44",
+    "chapter": 6,
+    "number": 44,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Trong phạm vi các quốc gia xã hội chủ nghĩa có nhiều dân tộc, hai xu hướng khách quan biểu hiện ra sao?",
+    "options": [
+      "Tác động cùng chiều, bổ sung, hỗ trợ cho nhau: từng dân tộc nỗ lực tự chủ, phồn vinh đồng thời xích lại gần nhau, hòa hợp hơn trên cơ sở tự nguyện, bình đẳng",
+      "Chỉ tồn tại xu hướng thứ hai và xóa bỏ hoàn toàn bản sắc từng dân tộc",
+      "Mâu thuẫn đối kháng gay gắt không thể dung hòa",
+      "Chỉ tồn tại xu hướng thứ nhất khiến các dân tộc tách rời nhau"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 58: Ở các quốc gia XHCN, hai xu hướng này tác động cùng chiều, bổ sung, hỗ trợ cho nhau.",
+    "textbookRef": "Giáo trình tr. 58",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-45",
+    "chapter": 6,
+    "number": 45,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Sự \"xích lại gần nhau\" giữa các dân tộc trong chế độ xã hội chủ nghĩa có làm mất đi bản sắc riêng của từng dân tộc không?",
+    "options": [
+      "Có, tất cả các dân tộc sẽ bị đồng nhất hoàn toàn về văn hóa",
+      "Không, ngược lại nó bảo lưu, gìn giữ và phát huy những tinh hoa, bản sắc của từng dân tộc đồng thời làm phong phú giá trị chung",
+      "Có, chỉ giữ lại bản sắc của dân tộc chiếm đa số",
+      "Không, vì các dân tộc hoàn toàn không được phép giao lưu văn hóa với nhau"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 58: sự hòa nhập đó không xóa bỏ sắc thái đặc thù của từng dân tộc; ngược lại, nó bảo lưu, gìn giữ và phát huy tinh hoa, bản sắc của từng dân tộc.",
+    "textbookRef": "Giáo trình tr. 58",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-46",
+    "chapter": 6,
+    "number": 46,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Trên phạm vi thế giới hiện nay, xu hướng thứ hai biểu hiện rõ nhất qua hoạt động hợp tác nào?",
+    "options": [
+      "Các quốc gia khép kín hoàn toàn nền kinh tế",
+      "Cắt đứt mọi quan hệ ngoại giao giữa các nước khác nhau về trình độ phát triển",
+      "Hình thành các liên minh khu vực, hội nhập quốc tế và liên minh toàn cầu giải quyết các vấn đề chung của nhân loại (môi trường, hòa bình, dịch bệnh, dân số...)",
+      "Duy trì chủ nghĩa thực dân kiểu cũ ở các thuộc địa"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 59 nêu rõ biểu hiện khu vực và toàn cầu của xu hướng thứ hai ngày nay.",
+    "textbookRef": "Giáo trình tr. 59",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-47",
+    "chapter": 6,
+    "number": 47,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Trong một quốc gia có nhiều dân tộc, để quyền bình đẳng dân tộc được thực hiện trong THỰC TẾ (chứ không chỉ trên pháp luật), điều gì có ý nghĩa cơ bản?",
+    "options": [
+      "Chỉ cần tuyên bố trên Hiến pháp là đủ",
+      "Chỉ đầu tư phát triển cho các khu vực đã giàu có sẵn",
+      "Chuyển toàn bộ các dân tộc thiểu số lên sống chung ở thủ đô",
+      "Từng bước khắc phục sự chênh lệch về trình độ phát triển kinh tế, văn hóa giữa các dân tộc do lịch sử để lại"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 59: quyền bình đẳng phải được pháp luật bảo vệ và thực hiện trong thực tế, trong đó việc khắc phục chênh lệch phát triển KT-VH có ý nghĩa cơ bản.",
+    "textbookRef": "Giáo trình tr. 59",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-48",
+    "chapter": 6,
+    "number": 48,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Trong quan hệ giữa các quốc gia - dân tộc, quyền bình đẳng dân tộc gắn liền với cuộc đấu tranh chống lại những hiện tượng nào?",
+    "options": [
+      "Phân biệt chủng tộc, chủ nghĩa bá quyền; chống áp bức, bóc lột của các nước tư bản phát triển đối với các nước lạc hậu, chậm phát triển về kinh tế",
+      "Chống ứng dụng tiến bộ khoa học kỹ thuật vào sản xuất",
+      "Chống hoạt động giao lưu văn hóa và thương mại quốc tế",
+      "Chống việc học ngoại ngữ trong nhà trường"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 60 nêu rõ nội hàm bình đẳng dân tộc trong quan hệ quốc tế.",
+    "textbookRef": "Giáo trình tr. 60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-49",
+    "chapter": 6,
+    "number": 49,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Khi xem xét giải quyết quyền dân tộc tự quyết, cần phải đứng vững trên lập trường của giai cấp nào?",
+    "options": [
+      "Tầng lớp quý tộc",
+      "Giai cấp công nhân",
+      "Giai cấp tư sản",
+      "Tầng lớp tiểu chủ"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 60: Khi xem xét giải quyết quyền tự quyết của dân tộc cần đứng vững trên lập trường của giai cấp công nhân.",
+    "textbookRef": "Giáo trình tr. 60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-50",
+    "chapter": 6,
+    "number": 50,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Đứng vững trên lập trường giai cấp công nhân khi giải quyết quyền dân tộc tự quyết đòi hỏi điều gì?",
+    "options": [
+      "Phủ nhận hoàn toàn quyền độc lập của các dân tộc nhỏ",
+      "Ủng hộ mọi yêu sách đòi tách ra của bất kỳ nhóm lợi ích nào",
+      "Ủng hộ các phong trào dân tộc tiến bộ, kiên quyết đấu tranh chống lại những mưu toan lợi dụng quyền dân tộc tự quyết làm chiêu bài can thiệp nội bộ, đòi chia rẽ dân tộc",
+      "Đồng nhất quyền tự quyết với chủ nghĩa biệt lập hẹp hòi"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 60 nêu rõ hai vế bắt buộc khi giải quyết quyền dân tộc tự quyết.",
+    "textbookRef": "Giáo trình tr. 60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-51",
+    "chapter": 6,
+    "number": 51,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Nội dung \"Liên hiệp công nhân tất cả các dân tộc\" phản ánh sự thống nhất giữa hai sự nghiệp nào?",
+    "options": [
+      "Sự nghiệp tôn giáo và sự nghiệp khoa học",
+      "Sự nghiệp thương mại hóa và sự nghiệp đô thị hóa",
+      "Sự nghiệp quân sự và sự nghiệp dân số",
+      "Sự nghiệp giải phóng dân tộc và sự nghiệp giải phóng giai cấp"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 60: phản ánh bản chất quốc tế của giai cấp công nhân và phản ánh sự thống nhất giữa sự nghiệp giải phóng dân tộc và giải phóng giai cấp.",
+    "textbookRef": "Giáo trình tr. 60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-52",
+    "chapter": 6,
+    "number": 52,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Đặc điểm \"các dân tộc cư trú xen kẽ nhau\" ở Việt Nam mang lại mặt THUẬN LỢI nào?",
+    "options": [
+      "Tạo điều kiện tăng cường mở rộng giao lưu, giúp đỡ lẫn nhau cùng phát triển và tạo nên nền văn hóa thống nhất trong đa dạng",
+      "Làm mất đi nhu cầu xây dựng chính sách dân tộc của Nhà nước",
+      "Loại bỏ hoàn toàn mọi khả năng phát sinh mâu thuẫn trong sinh hoạt",
+      "Khiến mỗi dân tộc tự tách biệt thành lãnh thổ riêng dễ quản lý hơn"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 61 nêu rõ mặt thuận lợi của việc cư trú xen kẽ.",
+    "textbookRef": "Giáo trình tr. 61",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-53",
+    "chapter": 6,
+    "number": 53,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Bên cạnh mặt thuận lợi, đặc điểm cư trú xen kẽ nhau của các dân tộc Việt Nam cũng tiềm ẩn khó khăn nào cần lưu ý?",
+    "options": [
+      "Trong sinh sống có thể nảy sinh mâu thuẫn, xung đột nhỏ, tạo kẽ hở để các yếu tố bên ngoài lợi dụng làm ảnh hưởng sự ổn định và thống nhất đất nước",
+      "Làm mất quyền bình đẳng trước pháp luật của công dân",
+      "Ngăn cản hoàn toàn sự giao lưu văn hóa giữa các vùng miền",
+      "Khiến dân tộc đa số đồng hóa cưỡng bức hoàn toàn dân tộc thiểu số"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 61 nêu rõ hai mặt (thuận lợi và thách thức) của đặc điểm cư trú xen kẽ.",
+    "textbookRef": "Giáo trình tr. 61",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-54",
+    "chapter": 6,
+    "number": 54,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Vì sao nói các dân tộc thiểu số ở Việt Nam cư trú trên các địa bàn có \"vị trí chiến lược quan trọng\"?",
+    "options": [
+      "Vì toàn bộ các nhà máy công nghiệp nặng đều tập trung ở đó",
+      "Vì đây là những vùng duy nhất có mật độ dân số đô thị cao nhất cả nước",
+      "Vì không có bất kỳ mối liên hệ nào với an ninh quốc phòng",
+      "Vì chủ yếu cư trú ở vùng biên giới, hải đảo, vùng sâu vùng xa và một số dân tộc có quan hệ dòng tộc với các dân tộc ở các nước láng giềng và khu vực"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 61: vùng biên giới, hải đảo, vùng sâu vùng xa; có quan hệ dòng tộc với dân tộc ở các nước láng giềng (Hoa, Thái, Mông, Khơme...).",
+    "textbookRef": "Giáo trình tr. 61",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-55",
+    "chapter": 6,
+    "number": 55,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Tình trạng \"phát triển không đều\" giữa các dân tộc ở Việt Nam hiện nay biểu hiện trên những phương diện nào?",
+    "options": [
+      "Chỉ khác nhau về món ăn truyền thống và trang phục lễ hội",
+      "Cả về kinh tế (một số ít còn khai thác tự nhiên, trình độ thấp) lẫn văn hóa - xã hội (dân trí, chuyên môn kỹ thuật, tổ chức đời sống)",
+      "Không còn bất kỳ chênh lệch kinh tế - xã hội nào sau Đổi mới",
+      "Chỉ khác nhau về tên gọi thôn, bản, buôn, phum"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 61 phân tích sự chênh lệch trên cả hai phương diện kinh tế và văn hóa - xã hội.",
+    "textbookRef": "Giáo trình tr. 61",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-56",
+    "chapter": 6,
+    "number": 56,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Truyền thống đoàn kết gắn bó lâu đời của các dân tộc Việt Nam bắt nguồn từ yêu cầu lịch sử nào?",
+    "options": [
+      "Từ nhu cầu cạnh tranh nội bộ giữa các vùng miền",
+      "Từ việc chỉ có một tộc người duy nhất sinh sống từ thời cổ đại",
+      "Từ yêu cầu của quá trình cải biến tự nhiên và nhu cầu hợp sức đấu tranh chống ngoại xâm, bảo vệ đất nước",
+      "Từ sự áp đặt của các đế chế bên ngoài"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 61: do yêu cầu của quá trình cải biến tự nhiên và nhu cầu hợp sức đấu tranh chống giặc ngoại xâm, bảo vệ đất nước.",
+    "textbookRef": "Giáo trình tr. 61",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-57",
+    "chapter": 6,
+    "number": 57,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Vì sao việc \"phát triển dân số hợp lý cho các dân tộc thiểu số ít người\" được Đảng và Nhà nước ta đặc biệt quan tâm?",
+    "options": [
+      "Vì có những dân tộc số dân rất ít (chỉ vài trăm người), gặp nhiều khó khăn trong tổ chức cuộc sống, bảo tồn tiếng nói, văn hóa và duy trì giống nòi",
+      "Vì các dân tộc rất ít người đã chiếm quá nửa dân số cả nước",
+      "Vì muốn giảm số lượng dân tộc của Việt Nam xuống dưới 50",
+      "Vì các dân tộc này chỉ cư trú tại khu vực trung tâm thành phố lớn"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 60 giải thích trực tiếp khó khăn của các dân tộc chỉ có vài trăm người.",
+    "textbookRef": "Giáo trình tr. 60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-58",
+    "chapter": 6,
+    "number": 58,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Về CHÍNH TRỊ, chính sách dân tộc của Đảng và Nhà nước ta kiên quyết đấu tranh chống những tư tưởng sai trái nào?",
+    "options": [
+      "Tư tưởng tương trợ giữa các dân tộc anh em",
+      "Kỳ thị và chia rẽ dân tộc; tư tưởng dân tộc lớn, dân tộc hẹp hòi, dân tộc cực đoan; khắc phục tư tưởng tự ti, mặc cảm dân tộc",
+      "Tư tưởng nâng cao nhận thức chính trị của công dân",
+      "Tư tưởng giữ gìn bản sắc văn hóa dân tộc"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 62 nêu đầy đủ các tư tưởng sai trái cần chống và khắc phục.",
+    "textbookRef": "Giáo trình tr. 62",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-59",
+    "chapter": 6,
+    "number": 59,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Về KINH TẾ, chính sách dân tộc hiện nay chủ trương phát triển mô hình nào phù hợp với điều kiện vùng đồng bào dân tộc thiểu số?",
+    "options": [
+      "Duy trì hoàn toàn kinh tế tự cung tự cấp khép kín để bảo tồn truyền thống",
+      "Thu hồi toàn bộ tư liệu sản xuất để bao cấp tập trung",
+      "Áp đặt cùng một loại cây trồng cho mọi vùng núi trên cả nước",
+      "Phát triển nền kinh tế hàng hóa nhiều thành phần, kinh tế thị trường định hướng XHCN phù hợp đặc điểm từng vùng, từng dân tộc để khai thác thế mạnh địa phương"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 62: có chính sách phát triển kinh tế hàng hóa phù hợp điều kiện từng vùng, từng dân tộc để làm giàu cho mình và đóng góp cho Tổ quốc.",
+    "textbookRef": "Giáo trình tr. 62",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-60",
+    "chapter": 6,
+    "number": 60,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Về VĂN HÓA, chính sách dân tộc của Việt Nam hướng tới mục tiêu nào?",
+    "options": [
+      "Chỉ phát triển văn hóa của dân tộc đa số",
+      "Hạn chế giao lưu văn hóa với các nước trong khu vực",
+      "Xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc; giữ gìn và phát huy văn hóa truyền thống các tộc người; đào tạo cán bộ văn hóa; mở rộng giao lưu văn hóa",
+      "Xóa bỏ hoàn toàn các lễ hội truyền thống dân tộc thiểu số"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 62-63 trình bày cụ thể chính sách dân tộc về văn hóa.",
+    "textbookRef": "Giáo trình tr. 62-63",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-61",
+    "chapter": 6,
+    "number": 61,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Về XÃ HỘI, chính sách dân tộc của Việt Nam được thực hiện thông qua các biện pháp thiết thực nào?",
+    "options": [
+      "Tập trung ngân sách an sinh chủ yếu cho khu vực đô thị loại đặc biệt",
+      "Giảm vai trò của đội ngũ cán bộ, tổ chức chính trị - xã hội ở cơ sở",
+      "Áp dụng một mức chuẩn nghèo và giáo dục cứng nhắc không xét đặc thù vùng cao",
+      "Thực hiện chính sách xã hội, an sinh xã hội; phát triển KT-XH, xóa đói giảm nghèo, dân số, y tế, giáo dục có chú ý đặc thù từng vùng, từng dân tộc; phát huy vai trò hệ thống chính trị cơ sở"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 63 nêu rõ chính sách dân tộc về xã hội.",
+    "textbookRef": "Giáo trình tr. 63",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-62",
+    "chapter": 6,
+    "number": 62,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Về AN NINH - QUỐC PHÒNG, chính sách dân tộc nhấn mạnh việc xây dựng thế trận nào trong vùng đồng bào dân tộc?",
+    "options": [
+      "Tăng cường quan hệ quân dân, tạo thế trận quốc phòng toàn dân trong vùng đồng bào dân tộc",
+      "Chỉ dựa vào lực lượng chuyên trách, không cần phối hợp với nhân dân",
+      "Tách rời hoàn toàn công tác quốc phòng khỏi nhiệm vụ bảo đảm an sinh xã hội",
+      "Chuyển toàn bộ dân cư vùng biên giới về nội địa"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 63: phối hợp chặt chẽ các lực lượng trên từng địa bàn; tăng cường quan hệ quân dân, tạo thế trận quốc phòng toàn dân trong vùng đồng bào dân tộc.",
+    "textbookRef": "Giáo trình tr. 63",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-63",
+    "chapter": 6,
+    "number": 63,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Trong Cương lĩnh dân tộc, quyền tự quyết dân tộc chỉ có thể được đảm bảo vững chắc khi gắn liền với điều kiện nào?",
+    "options": [
+      "Chính sách bảo hộ cực đoan khép kín",
+      "Quyền hoàn toàn bình đẳng giữa các dân tộc và tinh thần đoàn kết giai cấp công nhân các dân tộc",
+      "Sự thống trị tuyệt đối của một cường quốc kinh tế",
+      "Việc xóa bỏ toàn bộ giao lưu kinh tế quốc tế"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 60 nhấn mạnh sự thống nhất hữu cơ giữa 3 nội dung trong Cương lĩnh dân tộc.",
+    "textbookRef": "Giáo trình tr. 60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-64",
+    "chapter": 6,
+    "number": 64,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Yếu tố nào dưới đây KHÔNG thuộc 6 đặc điểm nổi bật của dân tộc Việt Nam theo giáo trình?",
+    "options": [
+      "Có sự chênh lệch về số dân giữa các tộc người",
+      "Có truyền thống đoàn kết gắn bó lâu đời",
+      "Mỗi dân tộc đều có lãnh thổ riêng biệt, khép kín hoàn toàn",
+      "Các dân tộc cư trú xen kẽ nhau"
+    ],
+    "answerIndex": 2,
+    "explanation": "Sai vì tr. 61 khẳng định rõ các dân tộc ở Việt Nam sống phân tán, xen kẽ và KHÔNG có lãnh thổ tộc người riêng.",
+    "textbookRef": "Giáo trình tr. 61",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-65",
+    "chapter": 6,
+    "number": 65,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Những yếu tố nào trong kho tàng văn hóa dân gian của các dân tộc thiểu số Việt Nam được giáo trình nêu làm ví dụ?",
+    "options": [
+      "Các làn điệu dân ca, các điệu múa, các bản trường ca",
+      "Chỉ có kiến trúc cao tầng đô thị",
+      "Chỉ có nghệ thuật điện ảnh kỹ thuật số",
+      "Chỉ có văn học viết chữ Quốc ngữ hiện đại"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 62: bao gồm các làn điệu dân ca, các điệu múa, các bản trường ca...",
+    "textbookRef": "Giáo trình tr. 62",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-66",
+    "chapter": 6,
+    "number": 66,
+    "section": "6.1",
+    "difficulty": "Khó",
+    "question": "Nhân tố nào quyết định sự hình thành yếu tố \"dân tộc\" phát triển cao hơn so với \"bộ lạc\" và \"bộ tộc\" khi xét theo nghĩa hẹp (tộc người)?",
+    "options": [
+      "Chỉ cần có số lượng dân số đông hơn gấp đôi bộ lạc",
+      "Kế thừa và phát triển cao hơn các nhân tố tộc người ở bộ lạc, bộ tộc và thể hiện thành ý thức tự giác tộc người của cư dân cộng đồng đó",
+      "Hoàn toàn đoạn tuyệt với mọi giá trị văn hóa của bộ tộc trước đó",
+      "Có quân đội riêng tách khỏi nhà nước trung ương"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 57: kế thừa và phát triển cao hơn những nhân tố tộc người ở bộ lạc, bộ tộc và thể hiện thành ý thức tự giác tộc người.",
+    "textbookRef": "Giáo trình tr. 57",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-67",
+    "chapter": 6,
+    "number": 67,
+    "section": "6.1",
+    "difficulty": "Khó",
+    "question": "Nhận định nào sau đây là SAI về đặc trưng của dân tộc?",
+    "options": [
+      "Vận mệnh dân tộc một phần rất quan trọng gắn với việc xác lập và bảo vệ lãnh thổ của đất nước",
+      "Dân tộc - quốc gia nào cũng có một nhà nước và pháp luật thống nhất",
+      "Ngôn ngữ là công cụ giao tiếp quan trọng trên mọi lĩnh vực của đời sống dân tộc",
+      "Ở phương Đông, dân tộc chỉ xuất hiện sau khi chủ nghĩa tư bản đã phát triển hoàn chỉnh"
+    ],
+    "answerIndex": 3,
+    "explanation": "Sai vì tr. 57 nêu rõ ở phương Đông, dân tộc hình thành trên cơ sở văn hóa, tâm lý tương đối chín muồi và cộng đồng kinh tế còn kém phát triển, phân tán (sớm hơn phương Tây).",
+    "textbookRef": "Giáo trình tr. 57",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-68",
+    "chapter": 6,
+    "number": 68,
+    "section": "6.1",
+    "difficulty": "Khó",
+    "question": "Theo chủ nghĩa Mác - Lênin, điều kiện xã hội căn bản nào để xóa bỏ triệt để tình trạng áp bức dân tộc?",
+    "options": [
+      "Chỉ cần ký kết thêm các hiệp định thương mại tự do",
+      "Trong điều kiện CNXH, khi tình trạng áp bức giai cấp và người bóc lột người bị thủ tiêu thì tình trạng áp bức dân tộc cũng bị xóa bỏ",
+      "Phải xóa bỏ hoàn toàn sự khác biệt về ngôn ngữ giữa mọi quốc gia",
+      "Phải sáp nhập tất cả các nước trên thế giới thành một quốc gia duy nhất"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 58: chỉ trong điều kiện CNXH, khi tình trạng áp bức giai cấp, người bóc lột người bị thủ tiêu thì tình trạng áp bức dân tộc cũng bị xóa bỏ.",
+    "textbookRef": "Giáo trình tr. 58",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-69",
+    "chapter": 6,
+    "number": 69,
+    "section": "6.1",
+    "difficulty": "Khó",
+    "question": "Trong bối cảnh toàn cầu hóa hiện nay, lợi ích giữa từng quốc gia và lợi ích toàn cầu đòi hỏi mỗi dân tộc phải có thái độ như thế nào?",
+    "options": [
+      "Sao chép toàn bộ mô hình văn hóa của các nước phát triển",
+      "Hoặc khép kín hoàn toàn, hoặc từ bỏ hoàn toàn chủ quyền để hội nhập",
+      "Phải thực hiện chính sách độc lập, tự chủ để mở cửa hội nhập vào dòng vận động chung của nhân loại, đồng thời tìm giải pháp giữ gìn, phát huy bản sắc riêng",
+      "Chỉ quan tâm đến lợi ích riêng, bất chấp vấn đề môi trường và hòa bình chung"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 59: mỗi dân tộc, mỗi quốc gia phải biết thực hiện chính sách độc lập tự chủ để mở cửa hội nhập, đồng thời giữ gìn, phát huy bản sắc mình.",
+    "textbookRef": "Giáo trình tr. 59",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-70",
+    "chapter": 6,
+    "number": 70,
+    "section": "6.1",
+    "difficulty": "Khó",
+    "question": "Tại sao nói \"Liên hiệp công nhân tất cả các dân tộc\" đóng vai trò liên kết cả 3 nội dung trong Cương lĩnh dân tộc thành một chỉnh thể?",
+    "options": [
+      "Vì đoàn kết giai cấp công nhân các dân tộc có vai trò quyết định đến việc xem xét, thực hiện bình đẳng dân tộc, quyền tự quyết và tạo sức mạnh bảo đảm thắng lợi trước chủ nghĩa đế quốc",
+      "Vì nội dung này chỉ áp dụng cho các nước đã hoàn thành chủ nghĩa cộng sản",
+      "Vì nó thay thế hoàn toàn nhu cầu xây dựng nhà nước dân tộc độc lập",
+      "Vì giai cấp công nhân không quan tâm đến quyền bình đẳng của các dân tộc thiểu số"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 60 giải thích vai trò kết nối của nội dung thứ ba.",
+    "textbookRef": "Giáo trình tr. 60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-71",
+    "chapter": 6,
+    "number": 71,
+    "section": "6.1",
+    "difficulty": "Khó",
+    "question": "Chọn câu SAI khi nói về quyền dân tộc tự quyết trong Cương lĩnh dân tộc của chủ nghĩa Mác - Lênin:",
+    "options": [
+      "Bao gồm quyền tự do phân lập và quyền tự nguyện liên hiệp trên cơ sở bình đẳng",
+      "Là quyền làm chủ của mỗi dân tộc, quyền tự quyết định chế độ chính trị - xã hội và con đường phát triển của dân tộc mình",
+      "Phải kiên quyết chống mọi âm mưu lợi dụng chiêu bài tự quyết để can thiệp vào công việc nội bộ của các nước",
+      "Đồng nghĩa với việc khuyến khích mọi tộc người trong cùng một quốc gia thống nhất tách ra thành nước riêng trong mọi hoàn cảnh"
+    ],
+    "answerIndex": 3,
+    "explanation": "Sai vì tr. 60 khẳng định phải đứng trên lập trường GCCN, chống việc lợi dụng chiêu bài tự quyết để chia rẽ dân tộc; quyền tự quyết bao gồm cả tự nguyện liên hiệp.",
+    "textbookRef": "Giáo trình tr. 60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-72",
+    "chapter": 6,
+    "number": 72,
+    "section": "6.1",
+    "difficulty": "Khó",
+    "question": "Trong lịch sử và hiện tại ở Việt Nam, mối quan hệ giữa dân tộc đa số (Kinh) và 53 dân tộc thiểu số có đặc trưng nổi bật gì?",
+    "options": [
+      "Hoàn toàn không có sự tương trợ về kinh tế giữa miền xuôi và miền núi",
+      "Dân tộc đa số luôn cô lập hoàn toàn khỏi các dân tộc thiểu số",
+      "Các dân tộc coi nhau như anh em đùm bọc lẫn nhau, chung sức xây dựng và bảo vệ Tổ quốc; không có tình trạng dân tộc đa số cưỡng bức đồng hóa thôn tính dân tộc ít người",
+      "Thường xuyên diễn ra sự chia cắt lãnh thổ theo từng tộc người riêng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 60-61 khẳng định truyền thống đùm bọc lẫn nhau, không có tình trạng cưỡng bức đồng hóa thôn tính.",
+    "textbookRef": "Giáo trình tr. 60-61",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-73",
+    "chapter": 6,
+    "number": 73,
+    "section": "6.1",
+    "difficulty": "Khó",
+    "question": "Chọn nhận định ĐÚNG NHẤT về vai trò của già làng, già bản ở nhiều dân tộc thiểu số Việt Nam:",
+    "options": [
+      "Có uy tín lớn trong cộng đồng, góp phần gắn kết và giữ gìn các giá trị văn hóa truyền thống tốt đẹp",
+      "Thay thế hoàn toàn vai trò của chính quyền cơ sở theo pháp luật",
+      "Không còn bất kỳ ảnh hưởng nào trong đời sống cộng đồng hiện đại",
+      "Chỉ tồn tại ở vùng đồng bằng Bắc Bộ"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 62: Già làng, già bản ở nhiều dân tộc thiểu số có uy tín cao.",
+    "textbookRef": "Giáo trình tr. 62",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-74",
+    "chapter": 6,
+    "number": 74,
+    "section": "6.1",
+    "difficulty": "Khó",
+    "question": "Vì sao giáo trình khẳng định chính sách dân tộc của Đảng và Nhà nước ta mang tính \"cách mạng, tiến bộ và mang tính nhân văn sâu sắc\"?",
+    "options": [
+      "Vì chỉ chú trọng hỗ trợ nhóm dân tộc có quy mô trên 1 triệu người",
+      "Vì không bỏ sót bất kỳ dân tộc nào, không cho phép khinh miệt, kỳ thị, chia rẽ; tôn trọng quyền làm chủ và phát huy nội lực mỗi dân tộc kết hợp sự giúp đỡ của các dân tộc anh em",
+      "Vì sao chép nguyên xi mô hình của các nước phương Tây",
+      "Vì miễn hoàn toàn mọi nghĩa vụ pháp luật cho vùng dân tộc thiểu số"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 63 giải thích trực tiếp ba tính chất cách mạng, tiến bộ và nhân văn sâu sắc.",
+    "textbookRef": "Giáo trình tr. 63",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-75",
+    "chapter": 6,
+    "number": 75,
+    "section": "6.1",
+    "difficulty": "Khó",
+    "question": "Theo giáo trình, nhận thức sai lệch nào trong nội bộ vùng đồng bào dân tộc thiểu số cần phải \"khắc phục\" bên cạnh việc chống \"tư tưởng dân tộc lớn\"?",
+    "options": [
+      "Tinh thần đoàn kết tương trợ cộng đồng",
+      "Ý thức giữ gìn tiếng nói truyền thống",
+      "Tư tưởng tự ti, mặc cảm dân tộc",
+      "Tinh thần hiếu học và bảo vệ môi trường"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 62: chống tư tưởng dân tộc lớn, dân tộc hẹp hòi, dân tộc cực đoan; khắc phục tư tưởng tự ti, mặc cảm dân tộc...",
+    "textbookRef": "Giáo trình tr. 62",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-76",
+    "chapter": 6,
+    "number": 76,
+    "section": "6.1",
+    "difficulty": "Khó",
+    "question": "Phương châm đúng đắn nhất trong hỗ trợ phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số hiện nay là gì?",
+    "options": [
+      "Bao cấp 100% lâu dài để đồng bào không cần lao động sản xuất",
+      "Chỉ di dời người dân chứ không đầu tư hạ tầng tại chỗ",
+      "Để các vùng khó khăn tự cạnh tranh hoàn toàn không có chính sách ưu tiên",
+      "Phát huy nội lực của mỗi dân tộc kết hợp với sự hỗ trợ, giúp đỡ hiệu quả của Nhà nước và các dân tộc anh em trong cả nước"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 63: phát huy nội lực của mỗi dân tộc kết hợp với sự giúp đỡ có hiệu quả của các dân tộc anh em trong cả nước.",
+    "textbookRef": "Giáo trình tr. 63",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-77",
+    "chapter": 6,
+    "number": 77,
+    "section": "6.1",
+    "difficulty": "Khó",
+    "question": "Tại sao giáo trình lưu ý \"xóa bỏ biệt lập, khép kín\" trong xu hướng thứ hai không đồng nghĩa với \"xóa bỏ đặc thù dân tộc\"?",
+    "options": [
+      "Vì văn hóa không bao giờ có sự giao lưu tiếp biến",
+      "Vì các dân tộc liên hiệp chỉ mang tính hình thức",
+      "Vì xu hướng thứ hai chỉ diễn ra trong lĩnh vực quân sự",
+      "Vì liên hiệp trên cơ sở tự nguyện, bình đẳng làm giàu thêm giá trị chung của quốc gia - nhân loại thông qua việc giữ gìn và phát huy tinh hoa của từng dân tộc"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 58 phân tích sự thống nhất biện chứng giữa hòa hợp và bảo tồn bản sắc.",
+    "textbookRef": "Giáo trình tr. 58",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-78",
+    "chapter": 6,
+    "number": 78,
+    "section": "6.1",
+    "difficulty": "Khó",
+    "question": "Khi phân tích đặc điểm \"dân tộc thiểu số cư trú trên 3/4 diện tích lãnh thổ ở vùng biên giới, hải đảo, vùng sâu vùng xa\", yêu cầu cốt lõi nhất đối với chính sách của Nhà nước là gì?",
+    "options": [
+      "Phải kết hợp chặt chẽ phát triển kinh tế - xã hội, nâng cao đời sống nhân dân với củng cố quốc phòng, an ninh và xây dựng thế trận quốc phòng toàn dân vững chắc",
+      "Chỉ đầu tư du lịch cao cấp mà không hỗ trợ giảm nghèo",
+      "Chỉ đầu tư cơ sở hạ tầng quân sự mà không đầu tư y tế, giáo dục",
+      "Hạn chế tối đa hoạt động giao thương hợp pháp qua biên giới"
+    ],
+    "answerIndex": 0,
+    "explanation": "Kết hợp đặc điểm 3 (tr. 61) với chính sách kinh tế, xã hội và quốc phòng an ninh (tr. 62-63).",
+    "textbookRef": "Giáo trình tr. 61",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-79",
+    "chapter": 6,
+    "number": 79,
+    "section": "6.1",
+    "difficulty": "Khó",
+    "question": "Điểm nào sau đây phản ánh đúng quan điểm của chủ nghĩa Mác - Lênin về vai trò lịch sử của đấu tranh chống áp bức dân tộc?",
+    "options": [
+      "Là trở ngại lớn nhất cho sự phát triển của lực lượng sản xuất",
+      "Là đấu tranh vì sự phát triển và tiến bộ chung của nhân loại",
+      "Đi ngược lại mục tiêu giải phóng giai cấp",
+      "Chỉ có ý nghĩa trong phạm vi một bộ lạc cổ đại"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 58: Đấu tranh chống lại sự nô dịch và áp bức dân tộc chính là đấu tranh vì sự phát triển và tiến bộ chung của nhân loại.",
+    "textbookRef": "Giáo trình tr. 58",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-80",
+    "chapter": 6,
+    "number": 80,
+    "section": "6.1",
+    "difficulty": "Vận dụng cao",
+    "question": "So sánh quá trình hình thành dân tộc ở phương Tây và phương Đông, kết luận nào phản ánh ĐÚNG sự đa dạng lịch sử?",
+    "options": [
+      "Mọi quốc gia trên thế giới đều phải trải qua đúng mô hình công nghiệp tư bản mới có thể hình thành dân tộc",
+      "Phương Tây không có bản sắc văn hóa riêng còn phương Đông không có sinh hoạt kinh tế chung",
+      "Phương Tây gắn với sự ra đời của CNTB xóa bỏ cát cứ phong kiến; phương Đông hình thành sớm từ nhu cầu gắn kết văn hóa, tâm lý, kinh tế cộng đồng và bảo vệ đất nước",
+      "Cả phương Đông lẫn phương Tây đều xuất hiện dân tộc sau Chiến tranh thế giới thứ hai"
+    ],
+    "answerIndex": 2,
+    "explanation": "Tổng hợp từ giáo trình tr. 57 về sự khác biệt điều kiện hình thành dân tộc ở phương Tây và phương Đông.",
+    "textbookRef": "Giáo trình tr. 57",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-81",
+    "chapter": 6,
+    "number": 81,
+    "section": "6.1",
+    "difficulty": "Vận dụng cao",
+    "question": "Một số ví dụ như ASEAN, EU cùng hợp tác phát triển kinh tế và ứng phó biến đổi khí hậu đồng thời mỗi nước thành viên vẫn bảo vệ chủ quyền, độc lập và bản sắc văn hóa riêng minh chứng cho điều gì?",
+    "options": [
+      "Sự vận động đồng thời của cả hai xu hướng khách quan mà V.I. Lênin đã phát hiện trong điều kiện thế giới hiện đại",
+      "Sự phủ nhận hoàn toàn của xu hướng thứ nhất",
+      "Chỉ là hệ quả của chính sách đồng hóa văn hóa cưỡng bức",
+      "Chứng minh khái niệm quốc gia - dân tộc đã lỗi thời hoàn toàn"
+    ],
+    "answerIndex": 0,
+    "explanation": "Vận dụng tr. 58-59: độc lập tự chủ (xu hướng 1) gắn kết hữu cơ với liên kết khu vực, giải quyết vấn đề chung toàn cầu (xu hướng 2).",
+    "textbookRef": "Giáo trình tr. 58-59",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-82",
+    "chapter": 6,
+    "number": 82,
+    "section": "6.1",
+    "difficulty": "Vận dụng cao",
+    "question": "Nhận định nào sau đây phản ánh đúng giá trị của Cương lĩnh dân tộc Mác - Lênin đối với việc hoạch định chính sách dân tộc ở các quốc gia XHCN hiện nay?",
+    "options": [
+      "Cương lĩnh chỉ giải quyết quan hệ đối ngoại, không liên quan đến chính sách đối nội trong nước đa dân tộc",
+      "Cương lĩnh chỉ có giá trị lịch sử trước năm 1917 và không còn phù hợp trong thế kỷ XXI",
+      "Cương lĩnh là cơ sở lý luận khoa học giúp kết hợp hài hòa bảo đảm bình đẳng thực chất (thu hẹp chênh lệch KT-VH), giữ vững chủ quyền thống nhất quốc gia và phát huy đoàn kết giữa các dân tộc",
+      "Cương lĩnh chỉ áp dụng cho những nước có một dân tộc duy nhất"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 60: Cương lĩnh dân tộc là cơ sở lý luận của đường lối, chính sách dân tộc của các Đảng Cộng sản và Nhà nước xã hội chủ nghĩa.",
+    "textbookRef": "Giáo trình tr. 60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-83",
+    "chapter": 6,
+    "number": 83,
+    "section": "6.1",
+    "difficulty": "Vận dụng cao",
+    "question": "Một đề xuất chính sách cho rằng: \"Nên gom toàn bộ 53 dân tộc thiểu số về một khu hành chính tự trị riêng và xóa bỏ tiếng nói riêng để học thống nhất một ngôn ngữ cho dễ phát triển\". Quan điểm này vi phạm trực tiếp những đặc điểm và nguyên tắc nào trong Chương 6?",
+    "options": [
+      "Hoàn toàn phù hợp với chính sách dân tộc về văn hóa của Đảng ta",
+      "Phù hợp với đặc điểm phát triển không đều giữa các vùng miền",
+      "Phù hợp với Cương lĩnh dân tộc của V.I. Lênin",
+      "Vi phạm nguyên tắc bình đẳng, tôn trọng bản sắc văn hóa - ngôn ngữ và phá vỡ đặc điểm cư trú xen kẽ, thống nhất trong đa dạng của cộng đồng các dân tộc Việt Nam"
+    ],
+    "answerIndex": 3,
+    "explanation": "Trái ngược cả Cương lĩnh dân tộc (tr. 59-60), đặc điểm dân tộc VN (tr. 60-62) và chính sách dân tộc của Đảng (tr. 62-63).",
+    "textbookRef": "Giáo trình tr. 59-60",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-84",
+    "chapter": 6,
+    "number": 84,
+    "section": "6.1",
+    "difficulty": "Vận dụng cao",
+    "question": "Khi triển khai một chương trình mục tiêu quốc gia phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi (như trồng dược liệu gắn với du lịch cộng đồng), giải pháp đó đang thực hiện kết hợp những lĩnh vực nào trong chính sách dân tộc?",
+    "options": [
+      "Chỉ duy nhất lĩnh vực hành chính công",
+      "Kinh tế (khai thác thế mạnh hàng hóa địa phương), Văn hóa (bảo tồn bản sắc qua du lịch) và Xã hội (giảm nghèo, nâng cao đời sống, giữ ổn định địa bàn)",
+      "Chỉ duy nhất lĩnh vực an ninh quốc phòng",
+      "Hoàn toàn không liên quan đến chính sách dân tộc"
+    ],
+    "answerIndex": 1,
+    "explanation": "Vận dụng tổng hợp chính sách dân tộc toàn diện 5 lĩnh vực ở tr. 62-63.",
+    "textbookRef": "Giáo trình tr. 62-63",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-85",
+    "chapter": 6,
+    "number": 85,
+    "section": "6.1",
+    "difficulty": "Vận dụng cao",
+    "question": "Phát biểu nào sau đây SAI khi nói về mối quan hệ giữa \"tính thống nhất\" và \"tính đa dạng\" của nền văn hóa Việt Nam?",
+    "options": [
+      "Cả 54 dân tộc đều chung lịch sử dựng nước, giữ nước và ý thức về một quốc gia độc lập, thống nhất",
+      "Phải hướng vào củng cố sự thống nhất trên nền sức mạnh tinh thần chung, đồng thời khai thác, phát triển sắc thái văn hóa của từng dân tộc",
+      "Để củng cố sự thống nhất quốc gia, cần loại bỏ dần phong tục, làn điệu dân ca riêng của các dân tộc ít người",
+      "Văn hóa ăn, mặc, phong tục, kiến trúc phong phú của từng dân tộc làm nên nền văn hóa Việt Nam rực rỡ"
+    ],
+    "answerIndex": 2,
+    "explanation": "Sai vì tr. 62 khẳng định phải đồng thời khai thác, phát triển mọi sắc thái và giá trị văn hóa của các dân tộc.",
+    "textbookRef": "Giáo trình tr. 62",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-86",
+    "chapter": 6,
+    "number": 86,
+    "section": "6.1",
+    "difficulty": "Vận dụng cao",
+    "question": "Một câu hỏi trắc nghiệm đặt giả định: \"Nếu Việt Nam có sự chênh lệch lớn về tỷ lệ dân số (Kinh 85,7%, 53 dân tộc khác 14,3%), vì sao trong Quốc hội và bộ máy nhà nước vẫn cần cơ chế bảo đảm sự tham gia đại diện thích đáng của đồng bào dân tộc thiểu số?\"",
+    "options": [
+      "Nhằm tạo đặc quyền phân biệt đối xử ngược lại với dân tộc đa số",
+      "Nhằm thể hiện quyền bình đẳng thực chất về chính trị, bảo đảm tiếng nói, nguyện vọng và đặc thù của mọi dân tộc đều được phản ánh trong chính sách quốc gia",
+      "Vì Hiến pháp yêu cầu các dân tộc phải tách riêng cơ quan lập pháp",
+      "Vì dân tộc Kinh không có đại biểu trong Quốc hội"
+    ],
+    "answerIndex": 1,
+    "explanation": "Vận dụng nguyên tắc bình đẳng chính trị trong Cương lĩnh dân tộc (tr. 59) và đặc điểm, chính sách dân tộc Việt Nam (tr. 60-63).",
+    "textbookRef": "Giáo trình tr. 59",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-87",
+    "chapter": 6,
+    "number": 87,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin, tôn giáo có ba nguồn gốc cơ bản nào?",
+    "options": [
+      "Nguồn gốc ngôn ngữ, nguồn gốc chữ viết và nguồn gốc nghệ thuật",
+      "Nguồn gốc pháp lý, nguồn gốc hành chính và nguồn gốc quân sự",
+      "Nguồn gốc địa lý, nguồn gốc khí hậu và nguồn gốc dân số",
+      "Nguồn gốc kinh tế - xã hội, nguồn gốc nhận thức và nguồn gốc tâm lý"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 63-64 nêu rõ 3 nguồn gốc của tôn giáo: kinh tế - xã hội, nhận thức và tâm lý.",
+    "textbookRef": "Giáo trình tr. 63-64",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-88",
+    "chapter": 6,
+    "number": 88,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Trong xã hội nguyên thủy, vì sao con người gán cho tự nhiên những sức mạnh và thần thánh hóa nó?",
+    "options": [
+      "Do trình độ lực lượng sản xuất thấp kém, con người cảm thấy yếu đuối và bất lực trước tự nhiên rộng lớn, thần bí",
+      "Do khoa học tự nhiên đã giải thích trọn vẹn mọi hiện tượng vũ trụ",
+      "Do nhu cầu quản lý các doanh nghiệp công nghiệp lớn",
+      "Do sự phát triển của thương mại điện tử quốc tế"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 63: Trong xã hội nguyên thủy, do trình độ LLSX thấp kém, con người bất lực trước tự nhiên nên thần thánh hóa sức mạnh tự nhiên.",
+    "textbookRef": "Giáo trình tr. 63",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-89",
+    "chapter": 6,
+    "number": 89,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Theo giáo trình, nguồn gốc sâu xa nhất của tôn giáo là nguồn gốc nào?",
+    "options": [
+      "Sự yếu kém của trình độ lực lượng sản xuất, sự bần cùng về kinh tế, áp bức về chính trị và bất lực trước bất công xã hội (nguồn gốc kinh tế - xã hội)",
+      "Việc ban hành Hiến pháp ở các quốc gia hiện đại",
+      "Sự gia tăng của giao lưu thương mại toàn cầu",
+      "Sự phát triển của nghệ thuật điêu khắc cổ đại"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 63 khẳng định đây là nguồn gốc sâu xa của tôn giáo.",
+    "textbookRef": "Giáo trình tr. 63",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-90",
+    "chapter": 6,
+    "number": 90,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Thực chất nguồn gốc NHẬN THỨC của tôn giáo là gì?",
+    "options": [
+      "Sự phân chia địa giới hành chính giữa các địa phương",
+      "Việc mọi bí ẩn tự nhiên đều đã được giải mã xong",
+      "Việc con người từ chối hoàn toàn mọi hình thức tư duy",
+      "Sự tuyệt đối hóa, cường điệu về mặt chủ thể của nhận thức con người, biến nội dung khách quan thành cái siêu nhiên, thần thánh"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 63 định nghĩa rõ thực chất nguồn gốc nhận thức của tôn giáo.",
+    "textbookRef": "Giáo trình tr. 63",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-91",
+    "chapter": 6,
+    "number": 91,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Ngoài sự sợ hãi trước sức mạnh của tự nhiên và xã hội, nguồn gốc TÂM LÝ của tôn giáo còn nảy sinh những tình cảm tích cực nào?",
+    "options": [
+      "Tư duy thực dụng ích kỷ tuyệt đối",
+      "Thái độ thờ ơ hoàn toàn với gia đình và xã hội",
+      "Lòng biết ơn, sự kính trọng, tình yêu trong quan hệ giữa con người với tự nhiên và giữa con người với con người",
+      "Sự thù hằn và chia rẽ giữa các cộng đồng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 64: làm nảy sinh những tình cảm như lòng biết ơn, sự kính trọng, tình yêu...",
+    "textbookRef": "Giáo trình tr. 64",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-92",
+    "chapter": 6,
+    "number": 92,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Theo Ph. Ăngghen, tôn giáo là một hình thái ý thức xã hội phản ánh hiện thực khách quan như thế nào?",
+    "options": [
+      "Không hề liên quan gì đến cuộc sống hàng ngày của con người",
+      "Phản ánh một cách hoang đường, hư ảo hiện thực khách quan vào đầu óc con người",
+      "Phản ánh chính xác, khoa học tuyệt đối mọi quy luật tự nhiên",
+      "Phản ánh riêng lĩnh vực kinh tế thị trường hiện đại"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 64 trích dẫn câu nói kinh điển của Ph. Ăngghen về sự phản ánh hư ảo trong đầu óc con người.",
+    "textbookRef": "Giáo trình tr. 64",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-93",
+    "chapter": 6,
+    "number": 93,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Giữa hai khái niệm \"tín ngưỡng\" và \"tôn giáo\", khái niệm nào có phạm vi RỘNG hơn?",
+    "options": [
+      "Tôn giáo",
+      "Không có khái niệm nào rộng hơn",
+      "Tín ngưỡng",
+      "Hai khái niệm hoàn toàn đồng nhất"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 64: Tín ngưỡng là một khái niệm rộng hơn tôn giáo.",
+    "textbookRef": "Giáo trình tr. 64",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-94",
+    "chapter": 6,
+    "number": 94,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Những hình thức nào sau đây là ví dụ điển hình của TÍN NGƯỠNG truyền thống Việt Nam được giáo trình nêu?",
+    "options": [
+      "Thờ cúng tổ tiên, thờ Mẫu, thờ anh hùng dân tộc",
+      "Hệ thống lý luận kinh tế chính trị học",
+      "Hoạt động của các hiệp hội ngành nghề",
+      "Coi bói trục lợi và truyền bá hủ tục mê muội"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 64 nêu ví dụ tín ngưỡng: thờ cúng tổ tiên, thờ Mẫu, thờ anh hùng dân tộc...",
+    "textbookRef": "Giáo trình tr. 64",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-95",
+    "chapter": 6,
+    "number": 95,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Khái niệm TÔN GIÁO thường bao gồm những yếu tố cấu thành đặc trưng nào để phân biệt với tín ngưỡng dân gian thông thường?",
+    "options": [
+      "Chỉ có niềm tin tự phát trong từng hộ gia đình",
+      "Có giáo lý, giáo luật, lễ nghi và tổ chức giáo hội",
+      "Chỉ có nghi lễ vào dịp Tết Nguyên đán",
+      "Chỉ có các quy định hành chính của địa phương"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 64: tôn giáo thường có giáo lý, giáo luật, lễ nghi và các tổ chức giáo hội.",
+    "textbookRef": "Giáo trình tr. 64",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-96",
+    "chapter": 6,
+    "number": 96,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Mê tín dị đoan được hiểu là gì theo giáo trình?",
+    "options": [
+      "Phong tục mừng thọ và lễ hội văn hóa truyền thống",
+      "Hoạt động sinh hoạt tôn giáo hợp pháp tại cơ sở thờ tự",
+      "Mọi hình thức thờ cúng tổ tiên trong gia đình Việt Nam",
+      "Niềm tin cuồng vọng vào các lực lượng siêu nhiên đến mức mê muội với hành vi cực đoan, thái quá, trái với văn hóa, đạo đức, pháp luật, gây tổn hại cho cá nhân và cộng đồng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 64 định nghĩa rõ mê tín dị đoan.",
+    "textbookRef": "Giáo trình tr. 64",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-97",
+    "chapter": 6,
+    "number": 97,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Giáo trình nêu ra bao nhiêu nguyên nhân chủ yếu khiến tôn giáo vẫn còn tồn tại trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "options": [
+      "3 nguyên nhân",
+      "5 nguyên nhân",
+      "6 nguyên nhân",
+      "4 nguyên nhân"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 65-66 nêu 5 nguyên nhân: nhận thức, kinh tế, tâm lý, chính trị - xã hội và văn hóa.",
+    "textbookRef": "Giáo trình tr. 65-66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-98",
+    "chapter": 6,
+    "number": 98,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Năm nguyên nhân tồn tại của tôn giáo trong thời kỳ quá độ lên CNXH theo giáo trình gồm:",
+    "options": [
+      "Nhận thức, kinh tế, tâm lý, chính trị - xã hội, văn hóa",
+      "Khí hậu, ngôn ngữ, giáo dục, thể thao, du lịch",
+      "Địa lý, dân số, ngoại giao, quân sự, công nghệ",
+      "Huyết thống, hôn nhân, dòng họ, nghề nghiệp, tuổi tác"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 65-66 trình bày đầy đủ 5 nguyên nhân.",
+    "textbookRef": "Giáo trình tr. 65-66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-99",
+    "chapter": 6,
+    "number": 99,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Trong mối quan hệ giữa tồn tại xã hội và ý thức xã hội, tôn giáo được đánh giá là hình thái ý thức xã hội như thế nào?",
+    "options": [
+      "Không hề liên quan đến lịch sử nhân loại",
+      "Chỉ mới xuất hiện trong thế kỷ XX",
+      "Một trong những hình thái ý thức xã hội bảo thủ nhất, ăn sâu vào tiềm thức qua nhiều thế hệ",
+      "Thay đổi nhanh nhất, biến mất ngay khi kinh tế thay đổi"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 65: ý thức xã hội thường bảo thủ hơn so với sự biến đổi của tồn tại xã hội, trong đó tôn giáo là một trong những hình thái ý thức xã hội bảo thủ nhất.",
+    "textbookRef": "Giáo trình tr. 65",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-100",
+    "chapter": 6,
+    "number": 100,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Những phương châm nào thể hiện khả năng thích nghi, đồng hành cùng dân tộc của các tôn giáo dưới chủ nghĩa xã hội (tr. 65)?",
+    "options": [
+      "\"Đóng cửa giao lưu xã hội\"",
+      "\"Phủ nhận mọi nghĩa vụ công dân\"",
+      "\"Tách biệt hoàn toàn khỏi cộng đồng\"",
+      "\"Đồng hành cùng dân tộc\", \"sống tốt đời, đẹp đạo\", \"sống phúc âm giữa lòng dân tộc\""
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 65 nêu rõ ba phương châm tích cực này.",
+    "textbookRef": "Giáo trình tr. 65",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-101",
+    "chapter": 6,
+    "number": 101,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Chủ nghĩa Mác - Lênin đề ra bao nhiêu nguyên tắc cơ bản trong việc giải quyết vấn đề tôn giáo trong quá trình xây dựng CNXH?",
+    "options": [
+      "4 nguyên tắc",
+      "6 nguyên tắc",
+      "5 nguyên tắc",
+      "3 nguyên tắc"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 66 nêu 5 nguyên tắc cơ bản (Một là... Năm là...).",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-102",
+    "chapter": 6,
+    "number": 102,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Nguyên tắc THỨ NHẤT của chủ nghĩa Mác - Lênin về giải quyết vấn đề tôn giáo là gì?",
+    "options": [
+      "Đồng nhất mọi tín đồ với các phần tử vi phạm pháp luật",
+      "Khắc phục dần những ảnh hưởng tiêu cực của tôn giáo trong đời sống xã hội phải gắn liền với quá trình cải tạo xã hội cũ, xây dựng xã hội mới",
+      "Chỉ sử dụng biện pháp hành chính để giải quyết mọi vấn đề tư tưởng",
+      "Tập trung cấm đoán hoàn toàn các lễ nghi tôn giáo truyền thống"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 66: Một là, khắc phục dần những ảnh hưởng tiêu cực của tôn giáo phải gắn liền với quá trình cải tạo xã hội cũ, xây dựng xã hội mới.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-103",
+    "chapter": 6,
+    "number": 103,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Nguyên tắc THỨ HAI yêu cầu tôn trọng và bảo đảm quyền gì của mọi công dân?",
+    "options": [
+      "Quyền buộc người khác phải cải đạo theo ý muốn cá nhân",
+      "Quyền miễn trừ mọi nghĩa vụ công dân khi có tôn giáo",
+      "Quyền phân biệt đối xử giữa người có đạo và không có đạo",
+      "Quyền tự do tín ngưỡng và không tín ngưỡng của mọi công dân"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 66: Hai là, tôn trọng và bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng của mọi công dân.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-104",
+    "chapter": 6,
+    "number": 104,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Nguyên tắc THỨ BA của chủ nghĩa Mác - Lênin về giải quyết vấn đề tôn giáo nhấn mạnh điều gì?",
+    "options": [
+      "Thực hiện đoàn kết những người theo tôn giáo với những người không theo tôn giáo, đoàn kết các tôn giáo hợp pháp, đoàn kết dân tộc xây dựng và bảo vệ Tổ quốc",
+      "Phân tách khu dân cư riêng cho người có đạo và không có đạo",
+      "Chỉ ưu tiên đoàn kết giữa các tín đồ cùng một giáo phái",
+      "Nghiêm cấm các tôn giáo hợp pháp giao lưu với nhau"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 66 trình bày rõ nguyên tắc thứ ba.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-105",
+    "chapter": 6,
+    "number": 105,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Nguyên tắc THỨ TƯ đòi hỏi phải phân biệt rõ hai mặt nào trong vấn đề tôn giáo?",
+    "options": [
+      "Mặt chính trị và mặt tư tưởng",
+      "Mặt địa lý và mặt khí hậu",
+      "Mặt học thuật và mặt giải trí",
+      "Mặt thương mại và mặt công nghiệp"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 66: Bốn là, phải phân biệt rõ hai mặt chính trị và tư tưởng trong vấn đề tôn giáo.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-106",
+    "chapter": 6,
+    "number": 106,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Nguyên tắc THỨ NĂM khi xem xét, đánh giá và giải quyết các vấn đề liên quan đến tôn giáo yêu cầu phải có quan điểm gì?",
+    "options": [
+      "Quan điểm siêu hình, bất biến",
+      "Quan điểm phiến diện, áp đặt",
+      "Quan điểm lịch sử - cụ thể",
+      "Quan điểm cào bằng tuyệt đối"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 66: Năm là, phải có quan điểm lịch sử - cụ thể khi giải quyết vấn đề tôn giáo.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-107",
+    "chapter": 6,
+    "number": 107,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Giáo trình nêu ra bao nhiêu đặc điểm cơ bản của tôn giáo ở Việt Nam?",
+    "options": [
+      "7 đặc điểm",
+      "6 đặc điểm",
+      "4 đặc điểm",
+      "5 đặc điểm"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 66-67 nêu 6 đặc điểm (Thứ nhất... Thứ sáu...).",
+    "textbookRef": "Giáo trình tr. 66-67",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-108",
+    "chapter": 6,
+    "number": 108,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Những tôn giáo nào sau đây được giáo trình xếp vào nhóm tôn giáo DU NHẬP TỪ BÊN NGOÀI vào Việt Nam?",
+    "options": [
+      "Tín ngưỡng thờ anh hùng dân tộc",
+      "Tín ngưỡng thờ cúng tổ tiên và thờ Mẫu",
+      "Cao Đài, Hòa Hảo, Tứ Ân Hiếu Nghĩa, Bửu Sơn Kỳ Hương",
+      "Phật giáo, Công giáo, Tin lành, Hồi giáo, Baha'i"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 66 phân loại rõ tôn giáo du nhập từ bên ngoài (Phật giáo, Công giáo, Tin lành, Hồi giáo, Baha'i...) và tôn giáo hình thành trong nước.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-109",
+    "chapter": 6,
+    "number": 109,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Những tôn giáo nào sau đây được giáo trình xếp vào nhóm tôn giáo HÌNH THÀNH TẠI VIỆT NAM (nội sinh)?",
+    "options": [
+      "Công giáo, Tin lành, Hồi giáo, Baha'i",
+      "Phật giáo và Công giáo",
+      "Cao Đài, Hòa Hảo, Tứ Ân Hiếu Nghĩa, Bửu Sơn Kỳ Hương",
+      "Bà la môn và Tin lành"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 66 liệt kê: tôn giáo hình thành từ trong nước như Cao Đài, Hòa Hảo, Tứ Ân Hiếu Nghĩa, Bửu Sơn Kỳ Hương...",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-110",
+    "chapter": 6,
+    "number": 110,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Theo số liệu của Ban Tôn giáo Chính phủ năm 2011 được trích trong giáo trình (tr. 66), Việt Nam có khoảng bao nhiêu tín đồ tôn giáo?",
+    "options": [
+      "Hơn 60 triệu tín đồ (chiếm hơn 2/3 dân số)",
+      "Khoảng 5 triệu tín đồ",
+      "Khoảng 10 triệu tín đồ",
+      "Hơn 25 triệu tín đồ (chiếm hơn 1/4 dân số)"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 66: Theo số liệu của Ban Tôn giáo Chính phủ năm 2011, nước ta có hơn 25 triệu tín đồ (chiếm hơn 1/4 dân số).",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-111",
+    "chapter": 6,
+    "number": 111,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Theo số liệu năm 2011 trong giáo trình (tr. 66), hai tôn giáo có số lượng tín đồ lớn nhất ở Việt Nam là:",
+    "options": [
+      "Phật giáo (khoảng 10 triệu) và Công giáo (6,1 triệu)",
+      "Hồi giáo (6,1 triệu) và Hòa Hảo (10 triệu)",
+      "Tin lành (1,5 triệu) và Hòa Hảo (1,2 triệu)",
+      "Cao Đài (2,4 triệu) và Hồi giáo (100.000)"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 66: Phật giáo ~10 triệu, Công giáo 6,1 triệu, Cao Đài 2,4 triệu, Tin Lành 1,5 triệu, Hòa Hảo 1,2 triệu, Hồi giáo ~100.000.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-112",
+    "chapter": 6,
+    "number": 112,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Theo số liệu cập nhật trong giáo trình (tr. 66-67), tại thời điểm biên soạn có bao nhiêu tôn giáo đã được công nhận tư cách pháp nhân ở Việt Nam?",
+    "options": [
+      "20 tôn giáo",
+      "13 tôn giáo",
+      "6 tôn giáo",
+      "10 tôn giáo"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 66-67: Nước ta hiện nay có 13 tôn giáo đã được công nhận tư cách pháp nhân và trên 40 tổ chức tôn giáo được công nhận hoặc đăng ký hoạt động.",
+    "textbookRef": "Giáo trình tr. 66-67",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-113",
+    "chapter": 6,
+    "number": 113,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Theo số liệu giáo trình (tr. 67), trên 40 tổ chức tôn giáo đã được công nhận hoặc đăng ký hoạt động tại Việt Nam có khoảng bao nhiêu cơ sở thờ tự?",
+    "options": [
+      "Hơn 5.000 cơ sở",
+      "Hơn 50.000 cơ sở",
+      "Hơn 23.250 cơ sở",
+      "Hơn 12.000 cơ sở"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 67: khoảng 24 triệu tín đồ, 95.000 chức sắc, 200.000 chức việc và hơn 23.250 cơ sở thờ tự.",
+    "textbookRef": "Giáo trình tr. 67",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-114",
+    "chapter": 6,
+    "number": 114,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Đặc điểm nổi bật thứ hai về mối quan hệ chung sống giữa các tôn giáo ở Việt Nam là gì?",
+    "options": [
+      "Mỗi tôn giáo sống cô lập trên một hòn đảo riêng",
+      "Thường xuyên xảy ra chiến tranh tôn giáo kéo dài giữa các vùng miền",
+      "Chỉ có một tôn giáo được phép hoạt động hợp pháp",
+      "Đa dạng, đan xen, chung sống hòa bình và không có xung đột, chiến tranh tôn giáo"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 67: Tôn giáo ở Việt Nam đa dạng, đan xen, chung sống hòa bình và không có xung đột, chiến tranh tôn giáo.",
+    "textbookRef": "Giáo trình tr. 67",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-115",
+    "chapter": 6,
+    "number": 115,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Đặc điểm thứ ba về thành phần xã hội của tín đồ các tôn giáo ở Việt Nam là gì?",
+    "options": [
+      "Phần lớn là nhân dân lao động, có lòng yêu nước, tinh thần dân tộc",
+      "Chỉ gồm tầng lớp quý tộc và địa chủ cũ",
+      "Tách rời hoàn toàn khỏi cuộc sống lao động sản xuất",
+      "Phần lớn là người nước ngoài sinh sống ngắn hạn"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 67: Tín đồ các tôn giáo Việt Nam phần lớn là nhân dân lao động, có lòng yêu nước, tinh thần dân tộc.",
+    "textbookRef": "Giáo trình tr. 67",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-116",
+    "chapter": 6,
+    "number": 116,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Đảng ta khẳng định: \"Tín ngưỡng, tôn giáo là ... của một bộ phận nhân dân.\"",
+    "options": [
+      "nhu cầu vật chất bắt buộc",
+      "nhu cầu tinh thần",
+      "công cụ kinh tế",
+      "trở ngại tuyệt đối"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 67: \"Tín ngưỡng, tôn giáo là nhu cầu tinh thần của một bộ phận nhân dân.\"",
+    "textbookRef": "Giáo trình tr. 67",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-117",
+    "chapter": 6,
+    "number": 117,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Trong giáo trình (tr. 68), chính sách tôn giáo của Đảng và Nhà nước ta hiện nay bao gồm bao nhiêu nội dung gạch đầu dòng cơ bản?",
+    "options": [
+      "4 nội dung",
+      "6 nội dung",
+      "7 nội dung",
+      "5 nội dung"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 68 liệt kê 6 nội dung chính sách tôn giáo.",
+    "textbookRef": "Giáo trình tr. 68",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-118",
+    "chapter": 6,
+    "number": 118,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Việc thực hiện chính sách tôn giáo ở Việt Nam là trách nhiệm của lực lượng nào?",
+    "options": [
+      "Chỉ riêng Mặt trận Tổ quốc Việt Nam",
+      "Chỉ riêng Ban Tôn giáo Chính phủ",
+      "Chỉ riêng các chức sắc tôn giáo",
+      "Của cả hệ thống chính trị do Đảng lãnh đạo"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 68: Thực hiện chính sách tôn giáo là trách nhiệm của cả hệ thống chính trị do Đảng lãnh đạo.",
+    "textbookRef": "Giáo trình tr. 68",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-119",
+    "chapter": 6,
+    "number": 119,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Trong công tác tôn giáo, Nhà nước thực hiện chức năng quản lý của mình thông qua công cụ nào?",
+    "options": [
+      "Mệnh lệnh hành chính tùy tiện",
+      "Chỉ thông qua vận động truyền miệng",
+      "Chính sách và pháp luật",
+      "Quy định nội bộ riêng của từng giáo xứ"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 68: Nhà nước thực hiện chức năng quản lý của mình thông qua chính sách, pháp luật.",
+    "textbookRef": "Giáo trình tr. 68",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-120",
+    "chapter": 6,
+    "number": 120,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Vai trò của các đoàn thể nhân dân và Mặt trận Tổ quốc trong chính sách tôn giáo là gì?",
+    "options": [
+      "Vận động các tín đồ và chức sắc tôn giáo phấn đấu xây dựng cuộc sống \"tốt đời, đẹp đạo\"",
+      "Soạn thảo giáo lý và giáo luật cho các tôn giáo",
+      "Cấm các chức sắc tôn giáo hoạt động xã hội",
+      "Ban hành văn bản luật hình sự"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 68: Các đoàn thể nhân dân và Mặt trận Tổ quốc có nhiệm vụ vận động các tín đồ và chức sắc tôn giáo phấn đấu xây dựng cuộc sống \"tốt đời, đẹp đạo\".",
+    "textbookRef": "Giáo trình tr. 68",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-121",
+    "chapter": 6,
+    "number": 121,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Tôn giáo là một hiện tượng xã hội có tính chất nào sau đây?",
+    "options": [
+      "Hoàn toàn không thay đổi theo điều kiện lịch sử - xã hội",
+      "Chỉ tồn tại trong phạm vi một quốc gia duy nhất",
+      "Tính lịch sử, tính quần chúng và tính chính trị (khi xã hội có giai cấp)",
+      "Chỉ xuất hiện ngẫu nhiên trong thời đại công nghiệp"
+    ],
+    "answerIndex": 2,
+    "explanation": "Kiến thức lý luận kinh điển Mác - Lênin về 3 tính chất cơ bản của tôn giáo (lịch sử, quần chúng, chính trị) phổ biến trong ngân hàng đề thi CNXHKH, phù hợp với nội dung mục 6.2.1.",
+    "textbookRef": "Trang 57 – 69 (Giáo trình đính kèm)",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-122",
+    "chapter": 6,
+    "number": 122,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Tôn giáo nào trong số liệu năm 2011 (tr. 66) có khoảng 100.000 tín đồ ở Việt Nam?",
+    "options": [
+      "Phật giáo Hòa Hảo",
+      "Cao Đài",
+      "Tin Lành",
+      "Hồi giáo"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 66: Hồi giáo khoảng 100.000 tín đồ.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-123",
+    "chapter": 6,
+    "number": 123,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Tôn giáo nào trong số liệu năm 2011 (tr. 66) có khoảng 2,4 triệu tín đồ ở Việt Nam?",
+    "options": [
+      "Cao Đài",
+      "Tin Lành",
+      "Phật giáo Hòa Hảo",
+      "Hồi giáo"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 66: Cao Đài 2,4 triệu tín đồ; Tin Lành 1,5 triệu; Hòa Hảo 1,2 triệu.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-124",
+    "chapter": 6,
+    "number": 124,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Tôn giáo nào trong số liệu năm 2011 (tr. 66) có khoảng 1,5 triệu tín đồ ở Việt Nam?",
+    "options": [
+      "Công giáo",
+      "Tin Lành",
+      "Hòa Hảo",
+      "Cao Đài"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 66: Tin Lành 1,5 triệu tín đồ.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-125",
+    "chapter": 6,
+    "number": 125,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Tôn giáo nào trong số liệu năm 2011 (tr. 66) có khoảng 1,2 triệu tín đồ ở Việt Nam?",
+    "options": [
+      "Tin Lành",
+      "Hòa Hảo",
+      "Cao Đài",
+      "Hồi giáo"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 66: Hòa Hảo 1,2 triệu tín đồ.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-126",
+    "chapter": 6,
+    "number": 126,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Vì sao nói ngay cả những vấn đề đã được khoa học chứng minh thì vẫn có thể là điều kiện cho tôn giáo tồn tại?",
+    "options": [
+      "Vì khoa học luôn phủ nhận thực tại khách quan",
+      "Vì pháp luật cấm phổ biến kiến thức khoa học",
+      "Vì con người không bao giờ học hỏi được tri thức mới",
+      "Vì do trình độ dân trí thấp, con người chưa nhận thức được đầy đủ những thành tựu đó"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 63: ngay cả những vấn đề đã được khoa học chứng minh, nhưng do trình độ dân trí thấp, chưa nhận thức đầy đủ thì vẫn là điều kiện cho tôn giáo ra đời và tồn tại.",
+    "textbookRef": "Giáo trình tr. 63",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-127",
+    "chapter": 6,
+    "number": 127,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Về phương diện thế giới quan, giáo trình phân biệt thế giới quan tôn giáo và thế giới quan Mác-xít như thế nào?",
+    "options": [
+      "Thế giới quan tôn giáo là duy tâm, đối lập với thế giới quan duy vật Mác-xít; song trong thực tiễn những người cộng sản luôn tôn trọng quyền tự do tín ngưỡng và không tín ngưỡng của nhân dân",
+      "Thế giới quan Mác-xít là duy tâm còn tôn giáo là duy vật",
+      "Do khác biệt thế giới quan nên nhà nước XHCN cấm mọi sinh hoạt tín ngưỡng hợp pháp",
+      "Hai thế giới quan hoàn toàn giống hệt nhau về triết học"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 64 chỉ rõ sự phân biệt giữa thế giới quan lý luận và thái độ tôn trọng tự do tín ngưỡng trong thực tiễn.",
+    "textbookRef": "Giáo trình tr. 64",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-128",
+    "chapter": 6,
+    "number": 128,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Sự khác nhau về quan niệm \"thiên đường\" hay xã hội hạnh phúc giữa chủ nghĩa xã hội hiện thực và tôn giáo là gì?",
+    "options": [
+      "Chủ nghĩa xã hội hiện thực không quan tâm đến đời sống hạnh phúc của con người",
+      "Cả hai đều chỉ hướng về thế giới bên kia",
+      "Tôn giáo hướng tới thế giới bên kia (hư ảo), còn những người cộng sản hướng con người vào xây dựng xã hội văn minh, hạnh phúc ngay ở thế giới thực",
+      "Tôn giáo phủ nhận hoàn toàn các giá trị đạo đức hướng thiện"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 64-65 giải thích rõ sự khác biệt này.",
+    "textbookRef": "Giáo trình tr. 64-65",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-129",
+    "chapter": 6,
+    "number": 129,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Những giá trị tích cực nào của tôn giáo phù hợp với văn hóa, đạo đức xã hội được giáo trình ghi nhận?",
+    "options": [
+      "Phủ nhận trách nhiệm công dân trước pháp luật",
+      "Đoàn kết, hướng thiện, quan tâm đến con người",
+      "Khuyến khích thái độ thờ ơ với cộng đồng",
+      "Cổ súy lối sống xa hoa, lãng phí"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 64: ở mức độ nhất định, tôn giáo chứa đựng một số giá trị phù hợp với văn hóa, đạo đức xã hội như: đoàn kết, hướng thiện, quan tâm đến con người...",
+    "textbookRef": "Giáo trình tr. 64",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-130",
+    "chapter": 6,
+    "number": 130,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Thái độ đúng đắn đối với \"tín ngưỡng, tôn giáo\" và \"mê tín dị đoan\" theo giáo trình là gì?",
+    "options": [
+      "Tôn trọng và bảo đảm quyền tự do tín ngưỡng, tôn giáo hợp pháp; đồng thời từng bước loại bỏ mê tín dị đoan nhằm làm lành mạnh đời sống tinh thần xã hội",
+      "Cấm đoán cả tín ngưỡng dân gian lẫn mê tín dị đoan",
+      "Đồng nhất thờ cúng tổ tiên với mê tín dị đoan",
+      "Khuyến khích cả mê tín dị đoan vì coi đó là tự do tín ngưỡng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 64: cùng với việc tôn trọng, bảo đảm quyền tự do tín ngưỡng, tôn giáo cần loại bỏ dần mê tín dị đoan.",
+    "textbookRef": "Giáo trình tr. 64",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-131",
+    "chapter": 6,
+    "number": 131,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Vì sao nguyên nhân KINH TẾ vẫn khiến tôn giáo tồn tại trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "options": [
+      "Vì nền kinh tế số cấm hoạt động tín ngưỡng",
+      "Vì thời kỳ quá độ đã xóa bỏ hoàn toàn mọi chênh lệch thu nhập",
+      "Vì còn tồn tại nhiều thành phần kinh tế, bất bình đẳng và chênh lệch đời sống vật chất - tinh thần; các yếu tố may rủi ngẫu nhiên vẫn tác động mạnh đến con người",
+      "Vì mọi người dân đều không cần quan tâm đến đời sống vật chất nữa"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 65 giải thích cụ thể nguyên nhân kinh tế.",
+    "textbookRef": "Giáo trình tr. 65",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-132",
+    "chapter": 6,
+    "number": 132,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Vì sao trong điều kiện khoa học công nghệ thông tin, sinh học, vật liệu mới phát triển vượt bậc, nguyên nhân NHẬN THỨC của tôn giáo vẫn chưa mất hẳn?",
+    "options": [
+      "Vì con người không còn nhu cầu hiểu biết thế giới",
+      "Vì khoa học hiện đại đã dừng hoàn toàn việc nghiên cứu tự nhiên",
+      "Vì nhận thức của con người không bao giờ tiến bộ được",
+      "Vì thế giới khách quan là vô cùng, vô tận, còn nhận thức của con người là một quá trình và luôn có giới hạn trước những điều khoa học chưa giải thích hết"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 65: thế giới khách quan vô cùng vô tận, nhận thức con người là một quá trình và có giới hạn.",
+    "textbookRef": "Giáo trình tr. 65",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-133",
+    "chapter": 6,
+    "number": 133,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Nguyên nhân VĂN HÓA góp phần duy trì sự tồn tại khách quan của tín ngưỡng, tôn giáo trong thời kỳ quá độ vì sao?",
+    "options": [
+      "Vì văn hóa truyền thống không có sự kế thừa chọn lọc",
+      "Vì sinh hoạt tín ngưỡng tôn giáo đáp ứng phần nào nhu cầu văn hóa tinh thần, có ý nghĩa nhất định về giáo dục đạo đức, lối sống và gắn với nghi lễ truyền thống của một bộ phận dân cư",
+      "Vì tôn giáo thay thế hoàn toàn hệ thống giáo dục quốc dân",
+      "Vì mọi tác phẩm nghệ thuật đều bắt buộc mang tính tôn giáo"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 66 phân tích nguyên nhân văn hóa.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-134",
+    "chapter": 6,
+    "number": 134,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Trong nguyên tắc thứ tư, \"mặt tư tưởng\" của tôn giáo thể hiện điều gì và cách giải quyết phù hợp là gì?",
+    "options": [
+      "Không tồn tại trong thời kỳ quá độ lên CNXH",
+      "Là hành vi vi phạm pháp luật hình sự cần trấn áp tức thời",
+      "Là sự đối kháng không thể điều hòa giữa các giai cấp",
+      "Thể hiện sự tín ngưỡng trong tôn giáo; là việc giải quyết lâu dài, thường xuyên thông qua giáo dục, nâng cao dân trí và cải tạo xã hội mới chứ không dùng mệnh lệnh cưỡng bức"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 66: Mặt tư tưởng thể hiện sự tín ngưỡng trong tôn giáo; khắc phục dần những ảnh hưởng tiêu cực là việc làm thường xuyên và lâu dài.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-135",
+    "chapter": 6,
+    "number": 135,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Trong nguyên tắc thứ tư, \"mặt chính trị\" cần đấu tranh loại bỏ trong vấn đề tôn giáo là gì?",
+    "options": [
+      "Là sự lợi dụng tôn giáo của một số phần tử để gây chia rẽ, đi ngược lại lợi ích dân tộc và sự nghiệp xây dựng xã hội mới",
+      "Là việc giữ gìn kiến trúc nghệ thuật của chùa, nhà thờ",
+      "Là nhu cầu cầu nguyện, sinh hoạt lễ nghi bình thường của tín đồ",
+      "Là hoạt động từ thiện nhân đạo của các cơ sở tôn giáo hợp pháp"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 66: Mặt chính trị là sự lợi dụng tôn giáo gây hại cho sự nghiệp xây dựng xã hội mới; đấu tranh loại bỏ phải vừa khẩn trương, kiên quyết, vừa thận trọng và có sách lược phù hợp.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-136",
+    "chapter": 6,
+    "number": 136,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Vì sao nguyên tắc thứ năm đòi hỏi phải có \"quan điểm lịch sử - cụ thể\" khi giải quyết vấn đề tôn giáo?",
+    "options": [
+      "Vì mỗi địa phương đều có một Hiến pháp riêng về tôn giáo",
+      "Vì quan điểm lịch sử - cụ thể cho phép phủ nhận mọi quyền tự do tín ngưỡng",
+      "Vì ở những thời kỳ lịch sử khác nhau, vai trò, tác động cũng như quan điểm, thái độ của các giáo hội, giáo sĩ, giáo dân trên các lĩnh vực xã hội có sự khác biệt",
+      "Vì mọi tôn giáo đều giữ nguyên vai trò như nhau suốt hàng nghìn năm"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 66 giải thích rõ lý do cần quan điểm lịch sử - cụ thể.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-137",
+    "chapter": 6,
+    "number": 137,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Vai trò của hàng ngũ chức sắc các tôn giáo ở Việt Nam được giáo trình nhận định như thế nào?",
+    "options": [
+      "Có vai trò, vị trí quan trọng trong giáo hội, có uy tín, ảnh hưởng lớn với tín đồ; nhìn chung xu hướng tiến bộ trong hàng ngũ chức sắc ngày càng phát triển",
+      "Thay thế vai trò của cơ quan hành pháp ở địa phương",
+      "Không có bất kỳ ảnh hưởng nào đến đời sống tinh thần của tín đồ",
+      "Chỉ hoạt động bên ngoài lãnh thổ Việt Nam"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 67 nêu rõ vai trò, nhiệm vụ truyền bá giáo lý, chăm lo đời sống tâm linh và xu hướng tiến bộ của hàng ngũ chức sắc.",
+    "textbookRef": "Giáo trình tr. 67",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-138",
+    "chapter": 6,
+    "number": 138,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Đặc điểm thứ năm \"các tôn giáo ở Việt Nam đều có quan hệ với các tổ chức, cá nhân tôn giáo ở nước ngoài\" đặt ra yêu cầu gì trong công tác quản lý và đối ngoại?",
+    "options": [
+      "Chỉ cho phép các tôn giáo nội sinh giao lưu quốc tế",
+      "Không cần bất kỳ khuôn khổ pháp lý nào đối với quan hệ đối ngoại tôn giáo",
+      "Phải bảo đảm kết hợp giữa mở rộng giao lưu hợp tác quốc tế với việc bảo đảm độc lập, chủ quyền quốc gia và tuân thủ pháp luật",
+      "Phải cấm toàn bộ mọi hoạt động giao lưu quốc tế của các tôn giáo"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 67: kết hợp mở rộng giao lưu hợp tác quốc tế với bảo đảm độc lập, chủ quyền, không để lợi dụng can thiệp vào công việc nội bộ.",
+    "textbookRef": "Giáo trình tr. 67",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-139",
+    "chapter": 6,
+    "number": 139,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Đâu KHÔNG PHẢI là nội dung trong chính sách tôn giáo của Đảng và Nhà nước ta hiện nay (tr. 68)?",
+    "options": [
+      "Thực hiện đoàn kết người có tín ngưỡng tôn giáo với người không có tín ngưỡng tôn giáo",
+      "Cưỡng ép các tổ chức tôn giáo sáp nhập thành một giáo hội duy nhất",
+      "Thực hiện quyền tự do tín ngưỡng và không tín ngưỡng của công dân trên cơ sở pháp luật",
+      "Phát huy vai trò tích cực của đồng bào có đạo trong xây dựng cuộc sống \"tốt đời, đẹp đạo\""
+    ],
+    "answerIndex": 1,
+    "explanation": "Chính sách tôn giáo tr. 68 tôn trọng sự đa dạng, tự do tín ngưỡng hợp pháp và bình đẳng giữa các tôn giáo.",
+    "textbookRef": "Giáo trình tr. 68",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-140",
+    "chapter": 6,
+    "number": 140,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Theo chính sách tôn giáo của Việt Nam (tr. 68), các quan hệ quốc tế và đối ngoại về tôn giáo phải tuân theo nguyên tắc nào?",
+    "options": [
+      "Mỗi tổ chức tôn giáo tự ký kết hiệp ước chính trị độc lập với chính phủ nước ngoài",
+      "Chỉ tuân theo quy định của một tổ chức tôn giáo duy nhất",
+      "Hoàn toàn không được phép duy trì quan hệ quốc tế về tôn giáo",
+      "Phải theo chế độ, chính sách chung về quan hệ quốc tế đối ngoại của Nhà nước"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 68: Những quan hệ quốc tế và đối ngoại về tôn giáo hoặc có liên quan đến tôn giáo phải theo chế độ, chính sách chung về quan hệ quốc tế đối ngoại của Nhà nước.",
+    "textbookRef": "Giáo trình tr. 68",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-141",
+    "chapter": 6,
+    "number": 141,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Vì sao nói tôn giáo mang \"tính quần chúng\"?",
+    "options": [
+      "Vì tôn giáo là hiện tượng xã hội phổ biến ở hầu hết các quốc gia, dân tộc với đông đảo tín đồ là nhân dân lao động, đồng thời là nơi sinh hoạt văn hóa tinh thần của một bộ phận quần chúng",
+      "Vì mọi công dân trên thế giới bắt buộc phải theo cùng một tôn giáo",
+      "Vì tôn giáo thay thế hoàn toàn vai trò của nhà nước",
+      "Vì chỉ có tầng lớp lao động mới được quyền nghiên cứu triết học"
+    ],
+    "answerIndex": 0,
+    "explanation": "Phù hợp số liệu giáo trình tr. 66-67 (hơn 25 triệu tín đồ, phần lớn là nhân dân lao động) và lý luận phổ biến của môn CNXHKH.",
+    "textbookRef": "Giáo trình tr. 66-67",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-142",
+    "chapter": 6,
+    "number": 142,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Vì sao nói tôn giáo mang \"tính lịch sử\"?",
+    "options": [
+      "Vì tôn giáo là sản phẩm của con người gắn với những điều kiện lịch sử tự nhiên và xã hội xác định; nó có sự hình thành, tồn tại, biến đổi theo tiến trình lịch sử",
+      "Vì tôn giáo đã tồn tại bất biến ngay từ khi trái đất mới hình thành",
+      "Vì tôn giáo không chịu bất kỳ ảnh hưởng nào từ sự thay đổi kinh tế - xã hội",
+      "Vì tất cả tôn giáo đều ra đời trong cùng một năm"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 64 & 66: Tôn giáo là sản phẩm của con người, gắn với điều kiện lịch sử tự nhiên và xã hội xác định; vai trò thay đổi theo từng thời kỳ lịch sử.",
+    "textbookRef": "Giáo trình tr. 64",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-143",
+    "chapter": 6,
+    "number": 143,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Điền từ còn thiếu trong nhận định về vai trò giải tỏa tâm lý của tôn giáo (tr. 64): \"Tôn giáo đã đáp ứng nhu cầu ... của một bộ phận nhân dân, góp phần bù đắp những hụt hẫng trong cuộc sống, an ủi, xoa dịu nỗi đau.\"",
+    "options": [
+      "công nghệ",
+      "quân sự",
+      "tài chính",
+      "tinh thần"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 64: \"Tôn giáo đã đáp ứng nhu cầu tinh thần của một bộ phận nhân dân...\"",
+    "textbookRef": "Giáo trình tr. 64",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-144",
+    "chapter": 6,
+    "number": 144,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Số lượng chức sắc và chức việc của các tổ chức tôn giáo được công nhận hoặc đăng ký hoạt động ở Việt Nam theo giáo trình (tr. 67) tương ứng là:",
+    "options": [
+      "Khoảng 23.250 chức sắc và 95.000 chức việc",
+      "Khoảng 95.000 chức sắc và 200.000 chức việc",
+      "Khoảng 200.000 chức sắc và 95.000 chức việc",
+      "Khoảng 10.000 chức sắc và 20.000 chức việc"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 67: khoảng 24 triệu tín đồ, 95.000 chức sắc, 200.000 chức việc và hơn 23.250 cơ sở thờ tự.",
+    "textbookRef": "Giáo trình tr. 67",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-145",
+    "chapter": 6,
+    "number": 145,
+    "section": "6.2",
+    "difficulty": "Trung bình",
+    "question": "Mục đích của việc nghiêm cấm mọi hành vi chia rẽ vì lý do tín ngưỡng tôn giáo là gì?",
+    "options": [
+      "Nhằm buộc mọi tôn giáo phải ngừng hoạt động",
+      "Nhằm xóa bỏ sự khác biệt về nghi lễ giữa các tôn giáo",
+      "Nhằm bảo vệ khối đại đoàn kết toàn dân tộc, đoàn kết lương - giáo và sự ổn định xã hội để cùng xây dựng, bảo vệ Tổ quốc",
+      "Nhằm chỉ bảo vệ riêng quyền lợi của người không theo tôn giáo"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 66 & 68: nghiêm cấm hành vi chia rẽ để củng cố khối đại đoàn kết toàn dân tộc.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-146",
+    "chapter": 6,
+    "number": 146,
+    "section": "6.2",
+    "difficulty": "Khó",
+    "question": "Một người dân bỏ tiền triệu đi cầu may, tin vào lời phán rằng không cần đi bệnh viện chữa bệnh chỉ cần uống nước tro bùa sẽ khỏi. Hành vi này được phân loại chính xác là gì?",
+    "options": [
+      "Hoạt động văn hóa cộng đồng lành mạnh",
+      "Mê tín dị đoan vì mê muội, phản khoa học và gây tổn hại trực tiếp cho sức khỏe, tài sản cá nhân",
+      "Sinh hoạt tôn giáo chuẩn mực có giáo luật",
+      "Tín ngưỡng dân gian cần được bảo tồn nguyên trạng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Đối chiếu định nghĩa mê tín dị đoan tr. 64: hành vi cực đoan, gây tổn hại cho cá nhân và cộng đồng.",
+    "textbookRef": "Giáo trình tr. 64",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-147",
+    "chapter": 6,
+    "number": 147,
+    "section": "6.2",
+    "difficulty": "Khó",
+    "question": "Khi bàn về nguyên nhân CHÍNH TRỊ - XÃ HỘI, giáo trình lưu ý hai mặt nào đang tồn tại song song?",
+    "options": [
+      "Chỉ tồn tại mặt tiêu cực tuyệt đối của mọi tôn giáo",
+      "Chỉ tồn tại sự đồng nhất hoàn toàn giữa tôn giáo và chính trị nhà nước",
+      "Tôn giáo không có bất kỳ mối liên hệ nào với đời sống chính trị - xã hội",
+      "Một mặt, một số giá trị đạo đức, nhân đạo của tôn giáo phù hợp với CNXH và thích nghi tích cực; mặt khác, vẫn tồn tại tình trạng một số thế lực lợi dụng tôn giáo cho mục đích chính trị riêng cùng các bất ổn trên thế giới"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 65 trình bày khách quan cả mặt tích cực thích nghi lẫn nguy cơ bị lợi dụng và tác động từ bất ổn thế giới.",
+    "textbookRef": "Giáo trình tr. 65",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-148",
+    "chapter": 6,
+    "number": 148,
+    "section": "6.2",
+    "difficulty": "Khó",
+    "question": "Trong nguyên tắc thứ hai, câu nào thể hiện ĐÚNG tinh thần bình đẳng trước pháp luật?",
+    "options": [
+      "Công dân không có tôn giáo có quyền hạn chính trị cao hơn người có tôn giáo",
+      "Công dân có tôn giáo được ưu tiên miễn toàn bộ thuế thu nhập cá nhân",
+      "Công dân có tôn giáo hay không có tôn giáo đều bình đẳng trước pháp luật, đều có quyền lợi và nghĩa vụ như nhau",
+      "Công dân chỉ được tự do theo tôn giáo nhưng không được quyền không theo tôn giáo nào"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 66 khẳng định quyền tự do cả hai chiều (tín ngưỡng và không tín ngưỡng) và sự bình đẳng quyền lợi, nghĩa vụ trước pháp luật.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-149",
+    "chapter": 6,
+    "number": 149,
+    "section": "6.2",
+    "difficulty": "Khó",
+    "question": "Theo số liệu năm 2011 của Ban Tôn giáo Chính phủ trong giáo trình (tr. 66), hãy sắp xếp 4 tôn giáo sau theo thứ tự số lượng tín đồ GIẢM DẦN:",
+    "options": [
+      "Cao Đài → Tin Lành → Phật giáo → Hồi giáo",
+      "Phật giáo → Công giáo → Cao Đài → Tin Lành",
+      "Công giáo → Phật giáo → Tin Lành → Cao Đài",
+      "Phật giáo → Cao Đài → Công giáo → Hòa Hảo"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 66: Phật giáo (~10 triệu) > Công giáo (6,1 triệu) > Cao Đài (2,4 triệu) > Tin Lành (1,5 triệu) > Hòa Hảo (1,2 triệu) > Hồi giáo (~100.000).",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-150",
+    "chapter": 6,
+    "number": 150,
+    "section": "6.2",
+    "difficulty": "Khó",
+    "question": "Điều gì giải thích chính xác nhất việc Việt Nam có tới hàng chục triệu tín đồ của nhiều tôn giáo khác nhau nhưng lại KHÔNG có xung đột hay chiến tranh tôn giáo?",
+    "options": [
+      "Truyền thống văn hóa dung hợp, tín đồ đều là nhân dân lao động yêu nước, chung sống đan xen hòa bình, tôn trọng niềm tin nhau cùng chính sách nhất quán về đoàn kết tôn giáo của Đảng và Nhà nước",
+      "Vì các tôn giáo ở Việt Nam đều có giáo lý giống hệt nhau 100%",
+      "Vì Việt Nam chỉ có một tôn giáo duy nhất trên thực tế",
+      "Vì không có sự giao lưu tiếp xúc giữa người theo các tôn giáo khác nhau"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tổng hợp từ đặc điểm 1, 2, 3 (tr. 66-67) và quan điểm, chính sách tôn giáo (tr. 67-68).",
+    "textbookRef": "Giáo trình tr. 66-67",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-151",
+    "chapter": 6,
+    "number": 151,
+    "section": "6.2",
+    "difficulty": "Khó",
+    "question": "Đánh giá nào sau đây thể hiện đúng tính nhất quán trong đường lối tôn giáo của Đảng và Nhà nước Việt Nam?",
+    "options": [
+      "Chỉ bảo đảm quyền cho tôn giáo nội sinh và hạn chế tôn giáo du nhập",
+      "Thả nổi mọi hoạt động tự xưng không cần quản lý pháp luật",
+      "Vừa tôn trọng, bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng hợp pháp, phát huy giá trị đạo đức tốt đẹp; vừa giữ vững kỷ cương pháp luật, ngăn chặn mọi hành vi lợi dụng tín ngưỡng gây tổn hại lợi ích Tổ quốc và nhân dân",
+      "Chỉ coi trọng phát triển kinh tế mà bỏ qua nhu cầu tinh thần của đồng bào có đạo"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 67-68 thể hiện rõ hai vế thống nhất biện chứng trong quan điểm, chính sách tôn giáo của Việt Nam.",
+    "textbookRef": "Giáo trình tr. 67-68",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-152",
+    "chapter": 6,
+    "number": 152,
+    "section": "6.2",
+    "difficulty": "Khó",
+    "question": "Trong câu hỏi trắc nghiệm môn CNXHKH, phát biểu nào sau đây về nguồn gốc TÔN GIÁO là KHÔNG ĐÚNG?",
+    "options": [
+      "Nguồn gốc kinh tế - xã hội bắt nguồn từ trình độ LLSX thấp và sự bất lực trước thiên tai, bất công xã hội",
+      "Tôn giáo phản ánh hư ảo hiện thực khách quan nhưng vẫn mang tính đền bù, an ủi tinh thần",
+      "Nguồn gốc nhận thức là sự tuyệt đối hóa chủ thể nhận thức trước những điều chưa biết hoặc hiểu chưa đầy đủ",
+      "Nguồn gốc tâm lý chỉ sinh ra cảm xúc tiêu cực sợ hãi, hoàn toàn không có lòng biết ơn hay tình yêu thương"
+    ],
+    "answerIndex": 3,
+    "explanation": "Sai vì tr. 64 nêu rõ nguồn gốc tâm lý còn nảy sinh những tình cảm tích cực như lòng biết ơn, sự kính trọng, tình yêu giữa người với tự nhiên và giữa người với người.",
+    "textbookRef": "Giáo trình tr. 64",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-153",
+    "chapter": 6,
+    "number": 153,
+    "section": "6.2",
+    "difficulty": "Khó",
+    "question": "Chọn cặp ghép ĐÚNG giữa tôn giáo và nguồn gốc hình thành được nêu ở trang 66:",
+    "options": [
+      "Hồi giáo: hình thành trong nước; Tứ Ân Hiếu Nghĩa: du nhập từ bên ngoài",
+      "Phật giáo: du nhập từ bên ngoài; Phật giáo Hòa Hảo: hình thành trong nước",
+      "Công giáo: nội sinh; Cao Đài: du nhập từ bên ngoài",
+      "Baha'i: hình thành trong nước; Bửu Sơn Kỳ Hương: du nhập từ bên ngoài"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 66: Phật giáo du nhập từ bên ngoài; Phật giáo Hòa Hảo hình thành trong nước.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-154",
+    "chapter": 6,
+    "number": 154,
+    "section": "6.2",
+    "difficulty": "Khó",
+    "question": "Theo số liệu giáo trình (tr. 66-67), trong các tôn giáo sau đây, tôn giáo nào KHÔNG được liệt kê trong danh sách 13 tôn giáo đã được công nhận tư cách pháp nhân?",
+    "options": [
+      "Minh Lý đạo - Tam Tông miếu",
+      "Tứ Ân Hiếu Nghĩa",
+      "Tín ngưỡng thờ cúng tổ tiên",
+      "Bà la môn"
+    ],
+    "answerIndex": 2,
+    "explanation": "Tín ngưỡng thờ cúng tổ tiên là tín ngưỡng truyền thống dân gian, không phải một trong 13 tổ chức tôn giáo được công nhận tư cách pháp nhân liệt kê ở tr. 66-67.",
+    "textbookRef": "Giáo trình tr. 66-67",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-155",
+    "chapter": 6,
+    "number": 155,
+    "section": "6.2",
+    "difficulty": "Vận dụng cao",
+    "question": "Một ý kiến cho rằng: \"Chỉ cần thu nhập bình quân đầu người tăng cao và khoa học phát triển là tôn giáo sẽ tự động biến mất sau một thế hệ\". Ý kiến này chưa chính xác vì đã bỏ qua điều gì?",
+    "options": [
+      "Bỏ qua quy luật nhà nước phải xóa bỏ ngay bằng biện pháp hành chính",
+      "Bỏ qua việc khoa học luôn khuyến khích mê tín dị đoan",
+      "Bỏ qua việc tôn giáo hoàn toàn không liên quan đến đời sống kinh tế",
+      "Bỏ qua tính bảo thủ, ăn sâu vào tâm lý - tiềm thức nhiều thế hệ, nhu cầu tinh thần - văn hóa và tính vô tận của nhận thức con người"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tổng hợp 5 nguyên nhân tồn tại (tr. 65-66): kinh tế chỉ là một trong 5 nguyên nhân; tâm lý, văn hóa và giới hạn nhận thức làm tôn giáo tồn tại lâu dài, khách quan.",
+    "textbookRef": "Giáo trình tr. 65-66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-156",
+    "chapter": 6,
+    "number": 156,
+    "section": "6.2",
+    "difficulty": "Vận dụng cao",
+    "question": "Khi xử lý một vụ việc lợi dụng danh nghĩa hoạt động từ thiện tôn giáo để lừa đảo chiếm đoạt tài sản, cơ quan chức năng phải tuân thủ nguyên tắc nào để vừa đúng pháp luật vừa giữ vững đoàn kết?",
+    "options": [
+      "Xử lý hành vi vi phạm pháp luật của cá nhân cụ thể (mặt chính trị/pháp lý), tuyệt đối không quy chụp, kỳ thị giáo hội hay đông đảo tín đồ chân chính (mặt tư tưởng, tự do tín ngưỡng)",
+      "Đóng cửa toàn bộ các cơ sở tôn giáo hợp pháp trong cả tỉnh",
+      "Bỏ qua hành vi lừa đảo vì người vi phạm mang danh nghĩa tôn giáo",
+      "Cấm mọi tín đồ tham gia hoạt động từ thiện xã hội"
+    ],
+    "answerIndex": 0,
+    "explanation": "Vận dụng nguyên tắc 2 (tôn trọng tự do tín ngưỡng), 3 (đoàn kết) và 4 (phân biệt rõ mặt chính trị - tư tưởng) ở tr. 66.",
+    "textbookRef": "Giáo trình tr. 66",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-157",
+    "chapter": 6,
+    "number": 157,
+    "section": "6.2",
+    "difficulty": "Vận dụng cao",
+    "question": "Một câu hỏi phân tích đặt ra: \"Nếu trong tương lai, trình độ dân trí cao hơn, khoa học giải thích thêm nhiều quy luật tự nhiên và xã hội đảm bảo công bằng hơn, nhưng một bộ phận nhân dân vẫn tham gia sinh hoạt tôn giáo vì giá trị hướng thiện và truyền thống văn hóa gia đình — điều này chứng tỏ điều gì?\"",
+    "options": [
+      "Chứng tỏ khoa học hoàn toàn vô nghĩa trước đời sống xã hội",
+      "Chứng tỏ nguyên tắc tự do tín ngưỡng chỉ áp dụng cho người có thu nhập thấp",
+      "Chứng tỏ cần xóa bỏ ngay lập tức mọi giá trị văn hóa gia đình",
+      "Chứng tỏ tôn giáo có tính độc lập tương đối, không biến mất cơ học; chính sách đúng đắn là luôn tôn trọng quyền tự do tín ngưỡng, đồng thời hướng tới giá trị nhân văn tốt đẹp"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tổng hợp tr. 65-68: tính bảo thủ/tương đối độc lập của ý thức xã hội, nguyên nhân tâm lý - văn hóa và nguyên tắc tôn trọng tự do tín ngưỡng lâu dài.",
+    "textbookRef": "Giáo trình tr. 65-68",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-158",
+    "chapter": 6,
+    "number": 158,
+    "section": "6.3",
+    "difficulty": "Dễ",
+    "question": "Quan hệ giữa dân tộc và tôn giáo ở Việt Nam được thiết lập và củng cố trên cơ sở nào?",
+    "options": [
+      "Trên cơ sở cộng đồng quốc gia - dân tộc thống nhất",
+      "Trên cơ sở phủ nhận truyền thống tín ngưỡng tổ tiên",
+      "Trên cơ sở một tôn giáo giữ địa vị quốc giáo duy nhất",
+      "Trên cơ sở phân chia lãnh thổ theo từng tôn giáo riêng biệt"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 68: quan hệ dân tộc và tôn giáo được thiết lập và củng cố trên cơ sở cộng đồng quốc gia - dân tộc thống nhất.",
+    "textbookRef": "Giáo trình tr. 68",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-159",
+    "chapter": 6,
+    "number": 159,
+    "section": "6.3",
+    "difficulty": "Dễ",
+    "question": "Theo giáo trình (tr. 68-69), mối quan hệ giữa dân tộc và tôn giáo ở Việt Nam có bao nhiêu đặc điểm cơ bản?",
+    "options": [
+      "5 đặc điểm",
+      "2 đặc điểm",
+      "4 đặc điểm",
+      "3 đặc điểm"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 68-69 trình bày 4 đặc điểm (Thứ nhất... Thứ tư...).",
+    "textbookRef": "Giáo trình tr. 68-69",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-160",
+    "chapter": 6,
+    "number": 160,
+    "section": "6.3",
+    "difficulty": "Dễ",
+    "question": "Quan hệ giữa dân tộc và tôn giáo ở Việt Nam chịu sự chi phối mạnh mẽ bởi yếu tố văn hóa truyền thống nào?",
+    "options": [
+      "Tư tưởng phân lập vùng miền",
+      "Tín ngưỡng truyền thống (thờ cúng tổ tiên, thờ anh hùng dân tộc, những người có công với nước...)",
+      "Hệ thống triết học cổ đại phương Tây",
+      "Phong tục thương mại hiện đại"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 68-69: Đặc điểm thứ hai là chịu sự chi phối mạnh mẽ bởi tín ngưỡng truyền thống.",
+    "textbookRef": "Giáo trình tr. 68-69",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-161",
+    "chapter": 6,
+    "number": 161,
+    "section": "6.3",
+    "difficulty": "Dễ",
+    "question": "Theo giáo trình (tr. 69), có bao nhiêu quan điểm định hướng cơ bản trong giải quyết mối quan hệ dân tộc và tôn giáo ở Việt Nam hiện nay?",
+    "options": [
+      "3 quan điểm",
+      "2 quan điểm",
+      "5 quan điểm",
+      "4 quan điểm"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 69 trình bày 3 dấu đầu dòng định hướng giải quyết mối quan hệ dân tộc và tôn giáo ở Việt Nam hiện nay.",
+    "textbookRef": "Giáo trình tr. 69",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-162",
+    "chapter": 6,
+    "number": 162,
+    "section": "6.3",
+    "difficulty": "Dễ",
+    "question": "Mục 6.3.2 xác định việc tăng cường mối quan hệ tốt đẹp giữa dân tộc và tôn giáo, củng cố khối đại đoàn kết dân tộc và đoàn kết tôn giáo là vấn đề có ý nghĩa gì?",
+    "options": [
+      "Nhiệm vụ riêng của các địa phương miền núi",
+      "Nhiệm vụ thứ yếu so với các chương trình giải trí",
+      "Chiến lược, cơ bản, lâu dài và cấp bách của cách mạng Việt Nam",
+      "Nhiệm vụ ngắn hạn chỉ thực hiện trong một năm"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 69 trích nguyên văn: là vấn đề chiến lược, cơ bản, lâu dài và cấp bách của cách mạng Việt Nam.",
+    "textbookRef": "Giáo trình tr. 69",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-163",
+    "chapter": 6,
+    "number": 163,
+    "section": "6.3",
+    "difficulty": "Trung bình",
+    "question": "Vì sao giáo trình lưu ý cần có công tác quản lý nhà nước phù hợp đối với các \"hiện tượng tôn giáo mới\" xuất hiện từ sau Đổi mới?",
+    "options": [
+      "Vì tín đồ không cần tuân thủ quy định về trật tự xã hội",
+      "Vì pháp luật cấm mọi hình thức sinh hoạt văn hóa mới",
+      "Vì các tôn giáo truyền thống yêu cầu cấm toàn bộ các nhóm tín ngưỡng mới",
+      "Vì nếu không có sự quản lý tốt, một số hiện tượng phát triển tự phát có thể ảnh hưởng tiêu cực đến đời sống cộng đồng và khối đại đoàn kết toàn dân tộc"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 69: cần được quản lý tốt nhằm bảo đảm sự ổn định xã hội và giải quyết tốt mối quan hệ dân tộc, tôn giáo.",
+    "textbookRef": "Giáo trình tr. 69",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-164",
+    "chapter": 6,
+    "number": 164,
+    "section": "6.3",
+    "difficulty": "Trung bình",
+    "question": "Định hướng thứ hai (tr. 69) yêu cầu giải quyết mối quan hệ dân tộc và tôn giáo phải đặt trong khuôn khổ nào?",
+    "options": [
+      "Đặt lợi ích giáo phái lên trên chủ quyền lãnh thổ quốc gia",
+      "Đặt trong mối quan hệ với cộng đồng quốc gia - dân tộc thống nhất theo định hướng xã hội chủ nghĩa",
+      "Tách biệt hoàn toàn khỏi lợi ích chung của quốc gia - dân tộc",
+      "Giải quyết tùy tiện theo từng nhóm nhỏ không theo pháp luật chung"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 69: phải đặt trong mối quan hệ với cộng đồng quốc gia - dân tộc thống nhất theo định hướng XHCN.",
+    "textbookRef": "Giáo trình tr. 69",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-165",
+    "chapter": 6,
+    "number": 165,
+    "section": "6.3",
+    "difficulty": "Trung bình",
+    "question": "Định hướng thứ ba (tr. 69) nêu rõ sự kết hợp giữa hai yêu cầu nào khi giải quyết quan hệ dân tộc và tôn giáo?",
+    "options": [
+      "Bỏ qua quyền tự do tín ngưỡng để đổi lấy tăng trưởng kinh tế",
+      "Chỉ bảo đảm quyền của dân tộc đa số và bỏ qua quyền của dân tộc thiểu số",
+      "Cho phép sử dụng tự do tín ngưỡng để vi phạm pháp luật địa phương",
+      "Bảo đảm quyền tự do tín ngưỡng, tôn giáo của nhân dân và quyền của các dân tộc thiểu số; đồng thời kiên quyết giữ vững kỷ cương, bảo vệ sự ổn định chung trước việc lợi dụng vào mục đích sai trái"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 69 nêu rõ cả hai yêu cầu song song trong định hướng thứ ba.",
+    "textbookRef": "Giáo trình tr. 69",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-166",
+    "chapter": 6,
+    "number": 166,
+    "section": "6.3",
+    "difficulty": "Trung bình",
+    "question": "Tín ngưỡng thờ cúng tổ tiên và thờ anh hùng dân tộc có tác dụng đặc biệt gì trong quan hệ dân tộc - tôn giáo ở Việt Nam?",
+    "options": [
+      "Chỉ được thực hành bởi một tộc người duy nhất ở vùng đồng bằng",
+      "Thay thế hoàn toàn vai trò của Hiến pháp và pháp luật",
+      "Tạo nên nét đặc thù văn hóa chung gắn kết mọi công dân Việt Nam không phân biệt dân tộc, tôn giáo, củng cố ý thức về cội nguồn thống nhất",
+      "Gây chia rẽ sâu sắc giữa người theo tôn giáo và người không theo tôn giáo"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giáo trình tr. 68-69: biểu hiện ở nhiều cấp độ trên phạm vi cả nước, không phân biệt dân tộc, tôn giáo, tạo nét đặc thù gắn kết cội nguồn.",
+    "textbookRef": "Giáo trình tr. 68-69",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-167",
+    "chapter": 6,
+    "number": 167,
+    "section": "6.3",
+    "difficulty": "Khó",
+    "question": "Trong 4 khu vực trọng điểm mà giáo trình (tr. 69) lưu ý cần đặc biệt quan tâm giải quyết tốt ổn định dân tộc - tôn giáo để giữ vững an ninh xã hội gồm những khu vực nào?",
+    "options": [
+      "Tây Bắc, Tây Nguyên, Tây Nam Bộ và Tây duyên hải miền Trung",
+      "Chỉ khu vực hải đảo xa bờ",
+      "Đông Bắc, Đồng bằng sông Hồng, Bắc Trung Bộ và Đông Nam Bộ",
+      "Chỉ hai thành phố Hà Nội và TP. Hồ Chí Minh"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giáo trình tr. 69 nêu rõ 4 khu vực trọng điểm: Tây Bắc, Tây Nguyên, Tây Nam Bộ và Tây duyên hải miền Trung.",
+    "textbookRef": "Giáo trình tr. 69",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-168",
+    "chapter": 6,
+    "number": 168,
+    "section": "6.3",
+    "difficulty": "Khó",
+    "question": "Một câu hỏi trắc nghiệm yêu cầu xác định phát biểu ĐÚNG về mối quan hệ giữa \"tín ngưỡng truyền thống\" và \"các tôn giáo\" ở Việt Nam:",
+    "options": [
+      "Người theo tôn giáo bị pháp luật cấm thực hành bất kỳ truyền thống nào nhớ về cội nguồn dân tộc",
+      "Tín ngưỡng truyền thống vẫn tồn tại bền vững song song và có sự giao thoa, ảnh hưởng mạnh mẽ đến đời sống tinh thần của cả người có đạo lẫn không có đạo",
+      "Các tôn giáo vào Việt Nam hoàn toàn xóa sạch tín ngưỡng thờ cúng tổ tiên của nhân dân",
+      "Tín ngưỡng truyền thống chỉ tồn tại trong sách lịch sử chứ không còn trong thực tế"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 68-69: tín ngưỡng truyền thống biểu hiện trên phạm vi cả nước, không phân biệt dân tộc hay tôn giáo.",
+    "textbookRef": "Giáo trình tr. 68-69",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-169",
+    "chapter": 6,
+    "number": 169,
+    "section": "6.3",
+    "difficulty": "Khó",
+    "question": "Vì sao giáo trình kết luận việc giải quyết tốt mối quan hệ dân tộc và tôn giáo có ý nghĩa trực tiếp đến mục tiêu \"dân giàu, nước mạnh, dân chủ, công bằng, văn minh\"?",
+    "options": [
+      "Vì đó là cách duy nhất để giảm số lượng cơ sở thờ tự",
+      "Vì điều đó giúp xóa bỏ ngay lập tức mọi sự khác biệt văn hóa địa phương",
+      "Vì vấn đề dân tộc và tôn giáo không còn ảnh hưởng gì đến phát triển kinh tế",
+      "Vì điều đó tạo nên sự đoàn kết thống nhất, phát huy sức mạnh tổng hợp của mọi công dân, giữ vững ổn định chính trị - trật tự an toàn xã hội cho sự nghiệp xây dựng và bảo vệ Tổ quốc"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình tr. 69 đoạn kết Chương 6 khẳng định rõ ý nghĩa này.",
+    "textbookRef": "Giáo trình tr. 69",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-170",
+    "chapter": 6,
+    "number": 170,
+    "section": "6.3",
+    "difficulty": "Vận dụng cao",
+    "question": "Tại một xã miền núi có cả đồng bào dân tộc thiểu số và nhiều tôn giáo cùng sinh sống, chính quyền phối hợp với già làng và các chức sắc tôn giáo tổ chức ngày hội Đại đoàn kết, tuyên truyền bảo vệ môi trường, hỗ trợ sinh kế giảm nghèo và phòng ngừa tệ nạn xã hội. Việc làm này minh họa sinh động nhất cho quan điểm nào ở Chương 6?",
+    "options": [
+      "Vận dụng đồng bộ các định hướng giải quyết quan hệ dân tộc - tôn giáo: phát huy uy tín chức sắc và truyền thống cộng đồng, đặt trên nền tảng quốc gia - dân tộc thống nhất và nâng cao đời sống vật chất - tinh thần",
+      "Vi phạm nguyên tắc tách biệt tôn giáo khỏi đời sống xã hội",
+      "Chỉ ưu tiên phát triển một dân tộc duy nhất ở địa bàn",
+      "Chỉ mang ý nghĩa phong trào văn nghệ ngắn hạn, không liên quan đến chính sách dân tộc - tôn giáo"
+    ],
+    "answerIndex": 0,
+    "explanation": "Vận dụng tổng hợp mục 6.1.2, 6.2.2 và 6.3.2 (tr. 62-69).",
+    "textbookRef": "Giáo trình tr. 62-69",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  },
+  {
+    "id": "c6-171",
+    "chapter": 6,
+    "number": 171,
+    "section": "6.3",
+    "difficulty": "Vận dụng cao",
+    "question": "Điểm khác biệt quan trọng khi giải quyết đồng thời cả vấn đề dân tộc VÀ vấn đề tôn giáo trong thời kỳ quá độ ở Việt Nam so với giải quyết tách rời từng vấn đề là gì?",
+    "options": [
+      "Vì ở Việt Nam không có sự đan xen giữa đồng bào dân tộc thiểu số và người theo tôn giáo",
+      "Vì hai vấn đề có sự gắn kết, tác động, chi phối lẫn nhau rất mật thiết trên thực tế ở nhiều địa bàn chiến lược; giải quyết đồng bộ giúp củng cố vững chắc khối đại đoàn kết và ổn định phát triển bền vững",
+      "Vì thực tế hai vấn đề này hoàn toàn giống hệt nhau, chỉ dùng một chính sách duy nhất là đủ",
+      "Vì có thể bỏ qua vấn đề tôn giáo nếu giải quyết xong vấn đề dân tộc"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giáo trình tr. 68-69: quan hệ dân tộc và tôn giáo là sự liên kết, tác động qua lại, chi phối lẫn nhau; giải quyết tốt ảnh hưởng trực tiếp đến ổn định và phát triển bền vững.",
+    "textbookRef": "Giáo trình tr. 68-69",
+    "deckId": "chuong_6",
+    "deckLabel": "Chương 6 (giáo trình)"
+  }
+]

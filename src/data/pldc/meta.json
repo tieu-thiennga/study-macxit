@@ -1,0 +1,16 @@
+{
+  "id": "pldc",
+  "shortName": "PLĐC",
+  "name": "Pháp luật Đại cương",
+  "subtitle": "Nhà nước & các ngành luật cơ bản",
+  "chapters": {
+    "1": "Khái niệm cơ bản về Nhà nước",
+    "2": "Bộ máy Nhà nước CHXHCN Việt Nam",
+    "3": "Pháp luật, QPPL, QHPL & VPPL",
+    "4": "Hình thức pháp luật & VBQPPL",
+    "5": "Hệ thống pháp luật Việt Nam",
+    "6": "Luật Dân sự & Tố tụng Dân sự",
+    "7": "Luật Hình sự & Tố tụng Hình sự",
+    "8": "Luật Hành chính & TTHC"
+  }
+}

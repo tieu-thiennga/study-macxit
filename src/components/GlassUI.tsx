@@ -13,7 +13,7 @@ export function DifficultyBadge({ difficulty }: { difficulty: Difficulty }) {
 
   return (
     <span
-      className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold border backdrop-blur-md whitespace-nowrap ${styles[difficulty]}`}
+      className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold border whitespace-nowrap ${styles[difficulty]}`}
     >
       {difficulty}
     </span>

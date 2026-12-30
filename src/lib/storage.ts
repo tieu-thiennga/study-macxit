@@ -6,6 +6,7 @@ const ACTIVE_USER_KEY = 'cnxhkh_lg_active_user_v1';
 const CNXH_STATE_PREFIX = 'cnxhkh_lg_state_v1_'; // Preserve existing user progress!
 const PLDC_STATE_PREFIX = 'pldc_state_v1_';
 const THEME_KEY = 'cnxhkh_pastel_theme_v2';
+const REDUCE_MOTION_KEY = 'study_reduce_motion_v1';
 
 export function todayISO(): string {
   const d = new Date();
@@ -46,6 +47,19 @@ export function getSavedTheme(): 'dark' | 'light' {
 export function saveTheme(theme: 'dark' | 'light'): void {
   try {
     localStorage.setItem(THEME_KEY, theme);
+  } catch { /* ignore */ }
+}
+
+export function getSavedReduceMotion(): boolean {
+  try {
+    return localStorage.getItem(REDUCE_MOTION_KEY) === 'true';
+  } catch { /* ignore */ }
+  return false;
+}
+
+export function saveReduceMotion(enabled: boolean): void {
+  try {
+    localStorage.setItem(REDUCE_MOTION_KEY, enabled ? 'true' : 'false');
   } catch { /* ignore */ }
 }
 

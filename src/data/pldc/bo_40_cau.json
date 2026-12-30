@@ -1,0 +1,802 @@
+[
+  {
+    "id": "law-s40-1",
+    "chapter": 1,
+    "number": 1,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Nguyên nhân cốt lõi của sự ra đời nhà nước là:",
+    "options": [
+      "Kết quả của 03 lần phân công lao động trong lịch sử",
+      "Kết quả của nền sản xuất hàng hóa cùng các hoạt động thương nghiệp",
+      "Nhu cầu về sự cần thiết phải có một tổ chức để dập tắt xung đột giai cấp",
+      "Nhu cầu về sự cần thiết phải có một tổ chức thay thế thị tộc - bộ lạc"
+    ],
+    "answerIndex": 2,
+    "explanation": "Khi tư hữu và mâu thuẫn giai cấp gay gắt đến mức không thể điều hòa được, nhà nước tất yếu ra đời để duy trì trật tự và dập tắt xung đột.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 1",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-2",
+    "chapter": 1,
+    "number": 2,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Tính giai cấp của nhà nước thể hiện ở chỗ:",
+    "options": [
+      "Nhà nước là một bộ máy trấn áp giai cấp",
+      "Nhà nước là một bộ máy của giai cấp này thống trị giai cấp khác",
+      "Nhà nước ra đời là sản phẩm của xã hội có giai cấp",
+      "Cả a, b, c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cả ba ý đều phản ánh bản chất giai cấp của nhà nước theo học thuyết Mác-Lênin.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 2",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-3",
+    "chapter": 1,
+    "number": 3,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Chủ quyền quốc gia là:",
+    "options": [
+      "Quyền độc lập tự quyết của quốc gia trong lĩnh vực đối nội",
+      "Quyền độc lập tự quyết của quốc gia trong lĩnh vực đối ngoại",
+      "Quyền ban hành văn bản pháp luật",
+      "Cả a, b, c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Chủ quyền quốc gia thể hiện tính độc lập tối cao về đối nội, đối ngoại và quyền lập pháp.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 3",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-4",
+    "chapter": 1,
+    "number": 4,
+    "section": "L1",
+    "difficulty": "Trung bình",
+    "question": "Chính sách nào sau đây thuộc về chức năng đối nội của nhà nước:",
+    "options": [
+      "Tiếp thu tinh hoa văn hóa nhân loại",
+      "Tương trợ tư pháp giữa các quốc gia",
+      "Tăng cường các mặt hàng xuất khẩu công nghệ cao",
+      "Cả a, b, c"
+    ],
+    "answerIndex": 2,
+    "explanation": "Xây dựng, định hướng sản xuất hàng hóa xuất khẩu là hoạt động quản lý kinh tế trong nước (đối nội); tiếp thu văn hóa và tương trợ tư pháp thuộc đối ngoại.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 4",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-5",
+    "chapter": 1,
+    "number": 5,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Lịch sử xã hội loài người đã tồn tại ... kiểu nhà nước, bao gồm các kiểu nhà nước là:",
+    "options": [
+      "4 – chủ nô – phong kiến – tư hữu – XHCN",
+      "4 – chủ nô – phong kiến – tư sản – XHCN",
+      "4 – chủ nô – chiếm hữu nô lệ – tư bản – XHCN",
+      "4 – địa chủ – nông nô, phong kiến – tư bản – XHCN"
+    ],
+    "answerIndex": 1,
+    "explanation": "Bốn kiểu nhà nước trong lịch sử: chủ nô, phong kiến, tư sản, xã hội chủ nghĩa.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 5",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-6",
+    "chapter": 3,
+    "number": 6,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Tính giai cấp của pháp luật thể hiện ở chỗ:",
+    "options": [
+      "Pháp luật là sản phẩm của xã hội có giai cấp",
+      "Pháp luật là ý chí của giai cấp thống trị",
+      "Pháp luật là công cụ để điều chỉnh các mối quan hệ giai cấp",
+      "Cả a, b, c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cả ba yếu tố đều thể hiện bản chất giai cấp của pháp luật.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 6",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-7",
+    "chapter": 1,
+    "number": 7,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Nhà nước là:",
+    "options": [
+      "Một tổ chức xã hội có giai cấp",
+      "Một tổ chức xã hội có chủ quyền quốc gia",
+      "Một tổ chức xã hội có luật lệ",
+      "Cả a, b, c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Nhà nước là tổ chức quyền lực chính trị công cộng đặc biệt có tính giai cấp, chủ quyền và pháp luật.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 7",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-8",
+    "chapter": 1,
+    "number": 8,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Hình thức nhà nước được thể hiện chủ yếu ở ... khía cạnh, đó là:",
+    "options": [
+      "3 – hình thức chính thể, hình thức cấu trúc nhà nước và chế độ KT – XH",
+      "3 – hình thức chính thể, hình thức cấu trúc nhà nước và chế độ chính trị",
+      "3 – hình thức chuyên chính, hình thức cấu trúc nhà nước và chế độ KT – XH",
+      "3 – hình thức chuyên chính, hình thức cấu trúc nhà nước và chế độ chính trị"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ba yếu tố cấu thành hình thức nhà nước: chính thể, cấu trúc và chế độ chính trị.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 8",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-9",
+    "chapter": 3,
+    "number": 9,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Để đảm bảo nguyên tắc thống nhất trong việc xây dựng và áp dụng pháp luật thì cần phải:",
+    "options": [
+      "Tôn trọng tính tối cao của Hiến pháp và Luật",
+      "Đảm bảo tính thống nhất của pháp luật",
+      "Cả hai câu trên đều đúng",
+      "Cả hai câu trên đều sai"
+    ],
+    "answerIndex": 2,
+    "explanation": "Cả hai yêu cầu đều cần thiết để bảo đảm pháp chế XHCN thống nhất.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 9",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-10",
+    "chapter": 3,
+    "number": 10,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Cấu thành của vi phạm pháp luật bao gồm:",
+    "options": [
+      "Giả định, quy định, chế tài",
+      "Chủ thể, khách thể",
+      "Mặt chủ quan, mặt khách quan",
+      "Cả b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cấu thành VPPL gồm 4 yếu tố: Chủ thể, Khách thể, Mặt chủ quan, Mặt khách quan. (Giả định, quy định, chế tài là của QPPL).",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 10",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-11",
+    "chapter": 2,
+    "number": 11,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Trong bộ máy nhà nước XHCN có sự:",
+    "options": [
+      "Phân quyền",
+      "Phân công, phân nhiệm (và phối hợp)",
+      "Phân công lao động",
+      "Tất cả đều đúng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Quyền lực nhà nước XHCN là thống nhất, có sự phân công, phối hợp giữa lập pháp, hành pháp, tư pháp.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 11",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-12",
+    "chapter": 3,
+    "number": 12,
+    "section": "L3",
+    "difficulty": "Trung bình",
+    "question": "Điền khuyết: “Pháp luật là hệ thống quy tắc xử sự mang tính ..., do ... ban hành và bảo đảm thực hiện, thể hiện ... của giai cấp thống trị và phụ thuộc vào các điều kiện ...”",
+    "options": [
+      "Bắt buộc – quốc hội – ý chí – chính trị",
+      "Bắt buộc chung – nhà nước – lý tưởng – chính trị",
+      "Bắt buộc – quốc hội – lý tưởng – kinh tế xã hội",
+      "Bắt buộc chung – nhà nước – ý chí – kinh tế xã hội"
+    ],
+    "answerIndex": 3,
+    "explanation": "Định nghĩa chuẩn về pháp luật: bắt buộc chung – nhà nước – ý chí – kinh tế xã hội.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 12",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-13",
+    "chapter": 4,
+    "number": 13,
+    "section": "L4",
+    "difficulty": "Dễ",
+    "question": "Trong lịch sử loài người đã có ... hình thức pháp luật, đó là:",
+    "options": [
+      "4 – tập quán pháp, tiền lệ pháp, điều lệ pháp và VBQPPL",
+      "3 – tập quán pháp, tiền lệ pháp, văn bản quy phạm pháp luật",
+      "2 – tập quán pháp và VBQPPL",
+      "1 – văn bản quy phạm pháp luật"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ba hình thức pháp luật phổ biến trong lịch sử: tập quán pháp, tiền lệ pháp và văn bản quy phạm pháp luật.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 13",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-14",
+    "chapter": 3,
+    "number": 14,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Quy phạm pháp luật là quy tắc xử sự mang tính ... do ... ban hành và bảo đảm thực hiện để điều chỉnh các ...",
+    "options": [
+      "Bắt buộc chung – nhà nước – quan hệ pháp luật",
+      "Bắt buộc – nhà nước – quan hệ xã hội",
+      "Bắt buộc chung – quốc hội – quan hệ xã hội",
+      "Bắt buộc chung – nhà nước – quan hệ xã hội"
+    ],
+    "answerIndex": 3,
+    "explanation": "QPPL điều chỉnh các quan hệ xã hội, biến chúng thành quan hệ pháp luật.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 14",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-15",
+    "chapter": 3,
+    "number": 15,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Chế tài có các loại sau:",
+    "options": [
+      "Chế tài hình sự và chế tài hành chính",
+      "Chế tài hình sự, chế tài hành chính và chế tài dân sự",
+      "Chế tài hình sự, chế tài hành chính, chế tài kỷ luật và chế tài dân sự",
+      "Chế tài hình sự, chế tài hành chính, chế tài kỷ luật, chế tài dân sự và chế tài bắt buộc"
+    ],
+    "answerIndex": 2,
+    "explanation": "Bốn loại chế tài pháp luật cơ bản: hình sự, hành chính, dân sự và kỷ luật.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 15",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-16",
+    "chapter": 4,
+    "number": 16,
+    "section": "L4",
+    "difficulty": "Dễ",
+    "question": "Tập quán pháp là:",
+    "options": [
+      "Biến đổi những tục lệ, tập quán có sẵn thành pháp luật",
+      "Biến đổi những thói quen xử sự trong lịch sử thành pháp luật",
+      "Biến đổi những quy phạm tôn giáo thành QPPL",
+      "Cả a, b, c"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tập quán pháp là việc Nhà nước thừa nhận một số tập quán lưu truyền trong xã hội làm pháp luật.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 16",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-17",
+    "chapter": 2,
+    "number": 17,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Cơ quan thường trực của Quốc hội là:",
+    "options": [
+      "Hội đồng dân tộc",
+      "Ủy ban Quốc hội",
+      "Ủy ban thường vụ Quốc hội",
+      "Cả a, b, c đều đúng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Ủy ban thường vụ Quốc hội là cơ quan thường trực của Quốc hội.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 17",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-18",
+    "chapter": 8,
+    "number": 18,
+    "section": "L8",
+    "difficulty": "Trung bình",
+    "question": "Ông A vận chuyển gia cầm bị bệnh, bị cơ quan có thẩm quyền phát hiện và buộc phải tiêu hủy hết số gia cầm bị bệnh này. Đây là biện pháp chế tài:",
+    "options": [
+      "Dân sự",
+      "Hình sự",
+      "Hành chính",
+      "Kỷ luật"
+    ],
+    "answerIndex": 2,
+    "explanation": "Buộc tiêu hủy hàng hóa, vật phẩm gây hại sức khỏe là biện pháp khắc phục hậu quả trong xử phạt vi phạm hành chính.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 18",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-19",
+    "chapter": 3,
+    "number": 19,
+    "section": "L3",
+    "difficulty": "Khó",
+    "question": "Trong quy phạm: “Người nào quảng cáo gian dối về hàng hóa, dịch vụ gây hậu quả nghiêm trọng đã bị xử phạt hành chính về hành vi này hoặc đã bị kết án về tội này, chưa được xóa án tích mà còn vi phạm thì bị phạt tiền từ 10 đến 100 triệu đồng, cải tạo không giam giữ đến 3 năm hoặc bị phạt tù từ 6 tháng đến 3 năm”. Bộ phận GIẢ ĐỊNH là:",
+    "options": [
+      "Người nào quảng cáo gian dối về hàng hóa dịch vụ",
+      "Người nào quảng cáo gian dối về hàng hóa dịch vụ gây hậu quả nghiêm trọng",
+      "Người nào quảng cáo gian dối gây hậu quả nghiêm trọng đã bị xử phạt hành chính",
+      "Toàn bộ phần trước chữ “thì”: Người nào quảng cáo gian dối... chưa được xóa án tích mà còn vi phạm"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giả định nêu đầy đủ chủ thể và toàn bộ hoàn cảnh, điều kiện (thường nằm trước chữ 'thì').",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 19",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-20",
+    "chapter": 3,
+    "number": 20,
+    "section": "L3",
+    "difficulty": "Trung bình",
+    "question": "Tư cách thể nhân (cá nhân) không được công nhận cho:",
+    "options": [
+      "Người có mặt tại Việt Nam nhưng không mang quốc tịch Việt Nam",
+      "Người chưa trưởng thành",
+      "Người mắc bệnh Down",
+      "Tất cả đều sai"
+    ],
+    "answerIndex": 3,
+    "explanation": "Mọi con người (công dân VN, người nước ngoài, người chưa thành niên hay khuyết tật) đều có tư cách thể nhân/cá nhân.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 20",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-21",
+    "chapter": 3,
+    "number": 21,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Năng lực của chủ thể bao gồm:",
+    "options": [
+      "Năng lực pháp luật và năng lực hành vi",
+      "Năng lực pháp luật và năng lực công dân",
+      "Năng lực hành vi và năng lực nhận thức",
+      "Năng lực pháp luật và năng lực nhận thức"
+    ],
+    "answerIndex": 0,
+    "explanation": "Năng lực chủ thể = Năng lực pháp luật + Năng lực hành vi.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 21",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-22",
+    "chapter": 2,
+    "number": 22,
+    "section": "L2",
+    "difficulty": "Khó",
+    "question": "Theo đáp án gốc bộ 40 câu, Chủ tịch nước CHXHCN Việt Nam có quyền (câu trắc nghiệm bẫy cũ):",
+    "options": [
+      "Bầu, miễn nhiệm, bãi nhiệm Thủ tướng",
+      "Bầu, miễn nhiệm, bãi nhiệm Chánh án TAND tối cao",
+      "Bầu, miễn nhiệm, bãi nhiệm Viện trưởng VKSND tối cao",
+      "Bổ nhiệm/miễn nhiệm các Bộ trưởng (theo nghị quyết QH)"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo Hiến pháp: Quốc hội bầu Thủ tướng, Chánh án, Viện trưởng; Chủ tịch nước đề nghị và ký quyết định bổ nhiệm/miễn nhiệm Phó Thủ tướng, Bộ trưởng căn cứ nghị quyết Quốc hội.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 22",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-23",
+    "chapter": 8,
+    "number": 23,
+    "section": "L8",
+    "difficulty": "Trung bình",
+    "question": "Một công ty xả chất thải ra sông làm cá chết hàng loạt, gây ô nhiễm nặng môi trường. Trách nhiệm pháp lý áp dụng đối với công ty này là:",
+    "options": [
+      "Trách nhiệm hành chính",
+      "Trách nhiệm hình sự",
+      "Trách nhiệm hành chính và trách nhiệm dân sự",
+      "Trách nhiệm hình sự và trách nhiệm dân sự"
+    ],
+    "answerIndex": 2,
+    "explanation": "Công ty bị xử phạt hành chính về bảo vệ môi trường đồng thời phải bồi thường thiệt hại dân sự cho người dân bị ảnh hưởng.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 23",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-24",
+    "chapter": 3,
+    "number": 24,
+    "section": "L3",
+    "difficulty": "Khó",
+    "question": "Chọn nhận định sai:",
+    "options": [
+      "Phó thủ tướng không nhất thiết phải là Đại biểu Quốc hội",
+      "Năng lực pháp luật xuất hiện từ khi con người được sinh ra",
+      "Năng lực lao động xuất hiện từ khi công dân đủ 16 tuổi",
+      "Năng lực pháp luật là tiền đề của năng lực hành vi"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo Bộ luật Lao động Việt Nam, độ tuổi tối thiểu để trở thành người lao động là đủ 15 tuổi (không phải 16 tuổi).",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 24",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-25",
+    "chapter": 3,
+    "number": 25,
+    "section": "L3",
+    "difficulty": "Khó",
+    "question": "Trong quan hệ mua bán nhà, khách thể là:",
+    "options": [
+      "Quyền sở hữu căn nhà của người mua",
+      "Quyền sở hữu số tiền của người bán",
+      "Căn nhà, số tiền",
+      "Cả A và B đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Trong lý luận QHPL, khách thể là lợi ích vật chất/tinh thần (quyền sở hữu căn nhà, số tiền) mà các chủ thể hướng tới.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 25",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-26",
+    "chapter": 8,
+    "number": 26,
+    "section": "L8",
+    "difficulty": "Trung bình",
+    "question": "Quy phạm quy định thường gặp trong pháp luật hành chính là:",
+    "options": [
+      "Quy định dứt khoát",
+      "Quy định tùy nghi",
+      "Quy định giao quyền",
+      "Tất cả đều sai"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pháp luật hành chính sử dụng phương pháp mệnh lệnh – phục tùng nên phổ biến loại quy định dứt khoát.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 26",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-27",
+    "chapter": 3,
+    "number": 27,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Các hình thức thực hiện pháp luật bao gồm:",
+    "options": [
+      "Tuân thủ pháp luật và thực thi pháp luật",
+      "Tuân thủ pháp luật và áp dụng pháp luật",
+      "Tuân thủ pháp luật, thi hành pháp luật, sử dụng pháp luật và áp dụng pháp luật",
+      "Chỉ gồm tuân thủ và sử dụng pháp luật"
+    ],
+    "answerIndex": 2,
+    "explanation": "Có 4 hình thức thực hiện pháp luật: tuân thủ, thi hành, sử dụng và áp dụng pháp luật.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 27",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-28",
+    "chapter": 2,
+    "number": 28,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Quyền nào sau đây của Chủ tịch nước là quyền trong lĩnh vực tư pháp:",
+    "options": [
+      "Công bố Luật, Pháp lệnh",
+      "Thực hiện các chuyến công du ngoại giao",
+      "Tuyên bố tình trạng chiến tranh",
+      "Quyền đặc xá / ân xá"
+    ],
+    "answerIndex": 3,
+    "explanation": "Quyền đặc xá/ân xá là thẩm quyền của Chủ tịch nước trong lĩnh vực tư pháp.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 28",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-29",
+    "chapter": 7,
+    "number": 29,
+    "section": "L7",
+    "difficulty": "Dễ",
+    "question": "Quyền công tố trước tòa (của Viện kiểm sát) là:",
+    "options": [
+      "Quyền truy tố cá nhân, tổ chức ra trước pháp luật",
+      "Quyền khiếu nại tố cáo của công dân",
+      "Quyền xác định tội phạm",
+      "Cả a, b, c"
+    ],
+    "answerIndex": 0,
+    "explanation": "Thực hành quyền công tố là hoạt động truy tố, buộc tội người phạm tội trước Tòa án.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 29",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-30",
+    "chapter": 2,
+    "number": 30,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Đảng lãnh đạo nhà nước thông qua:",
+    "options": [
+      "Đường lối, chủ trương, chính sách của Đảng trong từng thời kỳ",
+      "Tổ chức Đảng trong các cơ quan nhà nước",
+      "Đào tạo và giới thiệu những Đảng viên vào cơ quan nhà nước",
+      "Cả a, b, c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Đảng lãnh đạo bằng cương lĩnh, đường lối, tổ chức đảng và đội ngũ đảng viên.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 30",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-31",
+    "chapter": 7,
+    "number": 31,
+    "section": "L7",
+    "difficulty": "Trung bình",
+    "question": "Hội thẩm nhân dân khi tham gia xét xử có quyền:",
+    "options": [
+      "Tham gia xét hỏi người tham gia tố tụng",
+      "Tham gia bàn luận với thẩm phán về phương hướng xét xử",
+      "Nghị án (biểu quyết ngang quyền thẩm phán)",
+      "Cả a, b, c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Khi xét xử, Hội thẩm nhân dân độc lập và ngang quyền với Thẩm phán.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 31",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-32",
+    "chapter": 2,
+    "number": 32,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Cơ quan nhà nước nào giữ vững an ninh chính trị, trật tự an toàn xã hội của nhà nước ta:",
+    "options": [
+      "Bộ Quốc phòng",
+      "Bộ Ngoại giao",
+      "Bộ Công an",
+      "Cả a, b, c"
+    ],
+    "answerIndex": 2,
+    "explanation": "Bộ Công an phụ trách an ninh chính trị, trật tự an toàn xã hội; Bộ Quốc phòng bảo vệ chủ quyền, biên giới lãnh thổ.",
+    "textbookRef": "Đề 40 câu PLĐC • Câu 32",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-33",
+    "chapter": 3,
+    "number": 33,
+    "section": "L3",
+    "difficulty": "Trung bình",
+    "question": "Quy phạm: “Việc kết hôn phải được đăng ký tại cơ quan nhà nước có thẩm quyền, mọi hình thức kết hôn khác đều không có giá trị về mặt pháp lý” bao gồm bộ phận:",
+    "options": [
+      "Giả định",
+      "Quy định",
+      "Quy định và chế tài",
+      "Giả định và quy định"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo đáp án gốc bộ 40 câu, câu nêu trực tiếp cách thức bắt buộc phải thực hiện (bộ phận Quy định).",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 33",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-34",
+    "chapter": 3,
+    "number": 34,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Cơ sở truy cứu trách nhiệm pháp lý là:",
+    "options": [
+      "Nhân chứng",
+      "Vật chứng",
+      "Vi phạm pháp luật",
+      "Cả a và b đúng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Vi phạm pháp luật là cơ sở duy nhất để truy cứu trách nhiệm pháp lý.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 34",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-35",
+    "chapter": 2,
+    "number": 35,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Quốc hội nước CHXHCN Việt Nam có nhiệm kỳ mấy năm:",
+    "options": [
+      "4 năm",
+      "5 năm",
+      "6 năm",
+      "Tất cả đều sai"
+    ],
+    "answerIndex": 1,
+    "explanation": "Nhiệm kỳ của mỗi khóa Quốc hội Việt Nam là 5 năm.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 35",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-36",
+    "chapter": 6,
+    "number": 36,
+    "section": "L6",
+    "difficulty": "Dễ",
+    "question": "Quyền bình đẳng, quyền tự do tín ngưỡng là:",
+    "options": [
+      "Quyền chính trị",
+      "Quyền tài sản",
+      "Quyền nhân thân",
+      "Quyền đối nhân"
+    ],
+    "answerIndex": 2,
+    "explanation": "Các quyền gắn liền với cá nhân không trị giá được bằng tiền thuộc nhóm quyền nhân thân.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 36",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-37",
+    "chapter": 2,
+    "number": 37,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Việc sửa đổi, bổ sung Hiến pháp phải có ít nhất bao nhiêu đại biểu Quốc hội tán thành:",
+    "options": [
+      "Ít nhất 1/2 tổng số đại biểu",
+      "Ít nhất 2/3 tổng số đại biểu",
+      "Ít nhất 3/4 tổng số đại biểu",
+      "Tất cả đều sai"
+    ],
+    "answerIndex": 1,
+    "explanation": "Sửa đổi Hiến pháp cần ít nhất 2/3 tổng số đại biểu Quốc hội biểu quyết tán thành.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 37",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-38",
+    "chapter": 5,
+    "number": 38,
+    "section": "L5",
+    "difficulty": "Trung bình",
+    "question": "Thỏa ước lao động tập thể là thỏa thuận ... giữa tập thể người lao động với người sử dụng lao động:",
+    "options": [
+      "Bằng văn bản",
+      "Bằng miệng",
+      "Cả a và b đều đúng",
+      "Cả a và b đều sai"
+    ],
+    "answerIndex": 0,
+    "explanation": "Lưu ý: Bản gốc tô xanh 'Cả a và b' nhưng theo Bộ luật Lao động chuẩn, thỏa ước lao động tập thể BẮT BUỘC phải lập bằng văn bản (A).",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 38 (đính chính theo BLLĐ)",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-39",
+    "chapter": 6,
+    "number": 39,
+    "section": "L6",
+    "difficulty": "Dễ",
+    "question": "Đối tượng điều chỉnh của luật dân sự là:",
+    "options": [
+      "Các quan hệ vật chất",
+      "Các quan hệ tài sản",
+      "Các quan hệ nhân thân phi tài sản",
+      "Cả câu b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Luật Dân sự điều chỉnh hai nhóm quan hệ: quan hệ tài sản và quan hệ nhân thân.",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 39",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  },
+  {
+    "id": "law-s40-40",
+    "chapter": 5,
+    "number": 40,
+    "section": "L5",
+    "difficulty": "Trung bình",
+    "question": "Phương pháp điều chỉnh của ngành luật lao động là:",
+    "options": [
+      "Quyền uy, mệnh lệnh",
+      "Quyền uy, thỏa thuận (và sự tham gia của công đoàn)",
+      "Chỉ thỏa thuận tuyệt đối",
+      "Tất cả đều sai"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ngành luật lao động kết hợp phương pháp thỏa thuận (hợp đồng) và mệnh lệnh (nội quy, quản lý lao động).",
+    "textbookRef": "Bộ 40 câu PLĐC • Câu 40",
+    "deckId": "bo_40_cau",
+    "deckLabel": "Bộ 40 câu tổng hợp",
+    "deck": "s40"
+  }
+]

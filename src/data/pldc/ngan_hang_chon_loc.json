@@ -1,0 +1,2302 @@
+[
+  {
+    "id": "law-bank-1",
+    "chapter": 1,
+    "number": 1,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Trong xã hội cộng sản nguyên thủy, dân cư được phân bố theo:",
+    "options": [
+      "Đơn vị hành chính lãnh thổ",
+      "Hội đồng thị tộc, bộ lạc",
+      "Quan hệ huyết thống",
+      "Tôn giáo"
+    ],
+    "answerIndex": 2,
+    "explanation": "Xã hội cộng sản nguyên thủy tổ chức theo thị tộc – bộ lạc dựa trên quan hệ huyết thống.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-2",
+    "chapter": 1,
+    "number": 2,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Hình thái kinh tế - xã hội nào chưa có Nhà nước?",
+    "options": [
+      "Cộng sản chủ nghĩa",
+      "Chiếm hữu nô lệ",
+      "Tư bản chủ nghĩa",
+      "Cộng sản nguyên thủy"
+    ],
+    "answerIndex": 3,
+    "explanation": "Xã hội cộng sản nguyên thủy chưa có tư hữu và phân chia giai cấp nên chưa có Nhà nước.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-3",
+    "chapter": 1,
+    "number": 3,
+    "section": "L1",
+    "difficulty": "Trung bình",
+    "question": "Trong các quan điểm phi Mác-xít về nguồn gốc Nhà nước, quan điểm nào được coi là tiến bộ nhất?",
+    "options": [
+      "Thuyết thần học",
+      "Thuyết gia trưởng",
+      "Thuyết khế ước xã hội",
+      "Thuyết bạo lực"
+    ],
+    "answerIndex": 2,
+    "explanation": "Thuyết khế ước xã hội đề cao quyền tự nhiên, tự do và bình đẳng của công dân trong việc lập nên Nhà nước.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-4",
+    "chapter": 1,
+    "number": 4,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Quyền lực trong xã hội cộng sản nguyên thủy có đặc điểm:",
+    "options": [
+      "Mang tính cưỡng chế nhà nước",
+      "Chỉ phục vụ giai cấp thống trị",
+      "Hòa nhập vào xã hội và phục vụ lợi ích chung của các thành viên",
+      "Đứng trên xã hội, tách khỏi xã hội"
+    ],
+    "answerIndex": 2,
+    "explanation": "Xã hội CSNT có quyền lực xã hội tự quản, hòa nhập vào cộng đồng và phục vụ lợi ích chung.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-5",
+    "chapter": 1,
+    "number": 5,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Kiểu Nhà nước đầu tiên trong lịch sử là:",
+    "options": [
+      "Nhà nước phong kiến",
+      "Nhà nước tư sản",
+      "Nhà nước chủ nô",
+      "Nhà nước cộng sản nguyên thủy"
+    ],
+    "answerIndex": 2,
+    "explanation": "Nhà nước chủ nô là kiểu nhà nước đầu tiên xuất hiện trong lịch sử loài người.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-6",
+    "chapter": 1,
+    "number": 6,
+    "section": "L1",
+    "difficulty": "Trung bình",
+    "question": "Sự xuất hiện của nhà nước cổ đại nào có nguyên nhân chủ yếu do mâu thuẫn giai cấp gay gắt không thể điều hòa (điển hình ở châu Âu)?",
+    "options": [
+      "Nhà nước phương Đông",
+      "Nhà nước Aten",
+      "Các nhà nước du mục",
+      "Tất cả đều sai"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo Ph. Ăngghen, Nhà nước Aten là hình thái điển hình nhất ra đời trực tiếp từ đối kháng giai cấp nội tại.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-7",
+    "chapter": 1,
+    "number": 7,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Nhà nước có hai chức năng cơ bản là:",
+    "options": [
+      "Kinh tế và quân sự",
+      "Lập pháp và tư pháp",
+      "Đối nội và đối ngoại",
+      "Giáo dục và y tế"
+    ],
+    "answerIndex": 2,
+    "explanation": "Mọi nhà nước đều thực hiện hai nhóm chức năng lớn là đối nội và đối ngoại.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-8",
+    "chapter": 1,
+    "number": 8,
+    "section": "L1",
+    "difficulty": "Trung bình",
+    "question": "Khẳng định nào sau đây SAI khi nói về mối quan hệ giữa chức năng đối nội và đối ngoại?",
+    "options": [
+      "Chức năng đối nội giữ vai trò chủ yếu",
+      "Kết quả đối ngoại tác động ngược lại đối nội",
+      "Đối nội là cơ sở cho đối ngoại",
+      "Đối ngoại không liên quan gì đến đối nội"
+    ],
+    "answerIndex": 3,
+    "explanation": "Chức năng đối nội và đối ngoại có mối liên hệ biện chứng, tác động qua lại lẫn nhau.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-9",
+    "chapter": 1,
+    "number": 9,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Nguyên nhân sâu xa dẫn đến sự thay thế các kiểu Nhà nước trong lịch sử là:",
+    "options": [
+      "Ý chí chủ quan của người đứng đầu",
+      "Do quy ước quốc tế",
+      "Sự phát triển và thay thế các hình thái kinh tế - xã hội thông qua cách mạng xã hội",
+      "Sự thay đổi địa giới hành chính"
+    ],
+    "answerIndex": 2,
+    "explanation": "Khi cơ sở kinh tế thay đổi và mâu thuẫn LLSX - QHSX bùng nổ qua cách mạng xã hội thì kiểu nhà nước mới thay thế kiểu cũ.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-10",
+    "chapter": 1,
+    "number": 10,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Cơ sở kinh tế của nhà nước chủ nô là:",
+    "options": [
+      "Sở hữu ruộng đất phong kiến",
+      "Chế độ sở hữu của chủ nô đối với tư liệu sản xuất và nô lệ",
+      "Chế độ tư hữu tư bản bóc lột giá trị thặng dư",
+      "Chế độ công hữu TLSX"
+    ],
+    "answerIndex": 1,
+    "explanation": "Đặc trưng của chế độ chiếm hữu nô lệ là chủ nô sở hữu cả TLSX lẫn bản thân nô lệ.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-11",
+    "chapter": 1,
+    "number": 11,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Cơ sở kinh tế của nhà nước phong kiến là:",
+    "options": [
+      "Công hữu toàn dân",
+      "Địa chủ phong kiến sở hữu tư liệu sản xuất mà chủ yếu là ruộng đất",
+      "Chủ nô sở hữu nô lệ",
+      "Tư bản bóc lột giá trị thặng dư"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ruộng đất là tư liệu sản xuất chủ yếu trong xã hội phong kiến.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-12",
+    "chapter": 1,
+    "number": 12,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Hai giai cấp cơ bản trong xã hội tư bản là:",
+    "options": [
+      "Tăng lữ và quý tộc",
+      "Chủ nô và nô lệ",
+      "Địa chủ và nông dân",
+      "Tư sản và vô sản"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cơ cấu xã hội tư bản gồm hai giai cấp đối kháng cơ bản là tư sản và vô sản.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-13",
+    "chapter": 1,
+    "number": 13,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Quốc gia nào sau đây có hình thức cấu trúc là nhà nước liên bang?",
+    "options": [
+      "Trung Quốc",
+      "Pháp",
+      "Việt Nam",
+      "Ấn Độ"
+    ],
+    "answerIndex": 3,
+    "explanation": "Ấn Độ, Hoa Kỳ, Đức, Nga, Thụy Sĩ, Úc là các nhà nước liên bang.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-14",
+    "chapter": 1,
+    "number": 14,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Quốc gia nào sau đây có hình thức chính thể quân chủ lập hiến (hạn chế)?",
+    "options": [
+      "Hoa Kỳ",
+      "Đức",
+      "Pháp",
+      "Anh và Nhật Bản"
+    ],
+    "answerIndex": 3,
+    "explanation": "Anh, Nhật Bản, Bỉ, Hà Lan, Tây Ban Nha, Thái Lan theo chính thể quân chủ lập hiến.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-15",
+    "chapter": 1,
+    "number": 15,
+    "section": "L1",
+    "difficulty": "Trung bình",
+    "question": "Đặc trưng cơ bản nào giúp phân biệt Nhà nước với các tổ chức xã hội khác?",
+    "options": [
+      "Có mục tiêu từ thiện",
+      "Có nhiều hội viên tham gia",
+      "Có quyền lực công cộng đặc biệt, lãnh thổ, chủ quyền, ban hành pháp luật và thu thuế",
+      "Có điều lệ nội bộ"
+    ],
+    "answerIndex": 2,
+    "explanation": "Năm dấu hiệu đặc trưng của nhà nước phân biệt nó với mọi tổ chức xã hội khác.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-16",
+    "chapter": 1,
+    "number": 16,
+    "section": "L1",
+    "difficulty": "Trung bình",
+    "question": "Khẳng định nào đúng về hình thức chính thể Quân chủ chuyên chế?",
+    "options": [
+      "Không tồn tại trong lịch sử",
+      "Quyền lực chia sẻ giữa vua và nghị viện",
+      "Quyền lực tối cao do bầu cử",
+      "Quyền lực tối cao thuộc về một người theo phương thức cha truyền con nối"
+    ],
+    "answerIndex": 3,
+    "explanation": "Quân chủ chuyên chế tập trung toàn bộ quyền lực tối cao vào tay nhà vua theo nguyên tắc thừa kế.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-17",
+    "chapter": 1,
+    "number": 17,
+    "section": "L1",
+    "difficulty": "Trung bình",
+    "question": "Đặc điểm của nhà nước liên bang là:",
+    "options": [
+      "Có chủ quyền chung đồng thời mỗi bang thành viên có chủ quyền riêng",
+      "Có hai hệ thống cơ quan nhà nước và hai hệ thống pháp luật",
+      "Thường có cơ cấu nghị viện hai viện",
+      "Tất cả đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Nhà nước liên bang có sự phân chia quyền lực giữa chính quyền liên bang và các bang thành viên.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-18",
+    "chapter": 1,
+    "number": 18,
+    "section": "L1",
+    "difficulty": "Khó",
+    "question": "Theo Hiến pháp lịch sử Việt Nam, nước ta đã trải qua những bản Hiến pháp nào tính đến năm 2013?",
+    "options": [
+      "1946, 1954, 1980, 1992",
+      "1946, 1959, 1980, 1992, 2013",
+      "1945, 1959, 1980, 2001",
+      "1946, 1975, 1992, 2013"
+    ],
+    "answerIndex": 1,
+    "explanation": "Việt Nam có 5 bản Hiến pháp: 1946, 1959, 1980, 1992 (sửa đổi 2001) và Hiến pháp 2013 hiện hành.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.1 & 2",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-19",
+    "chapter": 2,
+    "number": 19,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Nguyên tắc tổ chức và hoạt động của Bộ máy Nhà nước CHXHCN Việt Nam KHÔNG bao gồm:",
+    "options": [
+      "Tập trung dân chủ",
+      "Đảng lãnh đạo",
+      "Tam quyền phân lập tuyệt đối",
+      "Quyền lực nhà nước thống nhất, có sự phân công, phối hợp"
+    ],
+    "answerIndex": 2,
+    "explanation": "Việt Nam không áp dụng nguyên tắc tam quyền phân lập mà tổ chức quyền lực thống nhất có phân công, phối hợp, kiểm soát.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.2",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-20",
+    "chapter": 2,
+    "number": 20,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Cơ quan duy nhất có quyền lập hiến và lập pháp ở Việt Nam là:",
+    "options": [
+      "Quốc hội",
+      "Tòa án nhân dân tối cao",
+      "Chủ tịch nước",
+      "Chính phủ"
+    ],
+    "answerIndex": 0,
+    "explanation": "Quốc hội là cơ quan đại biểu cao nhất của nhân dân, duy nhất có quyền lập hiến và lập pháp.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.2",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-21",
+    "chapter": 2,
+    "number": 21,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Cơ quan nào thực hiện chức năng thực hành quyền công tố và kiểm sát hoạt động tư pháp?",
+    "options": [
+      "Chính phủ",
+      "Bộ Công an",
+      "Tòa án nhân dân",
+      "Viện kiểm sát nhân dân"
+    ],
+    "answerIndex": 3,
+    "explanation": "Viện kiểm sát nhân dân thực hành quyền công tố và kiểm sát hoạt động tư pháp.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.2",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-22",
+    "chapter": 2,
+    "number": 22,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Cơ quan có quyền xét xử tội phạm và tuyên bản án hình sự là:",
+    "options": [
+      "Cơ quan điều tra",
+      "Tòa án nhân dân",
+      "Viện kiểm sát nhân dân",
+      "Ủy ban nhân dân"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo Hiến pháp, Tòa án nhân dân là cơ quan xét xử, thực hiện quyền tư pháp.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.2",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-23",
+    "chapter": 2,
+    "number": 23,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Người đứng đầu Nhà nước, thay mặt nước CHXHCN Việt Nam về đối nội và đối ngoại là:",
+    "options": [
+      "Chủ tịch Quốc hội",
+      "Chủ tịch nước",
+      "Thủ tướng Chính phủ",
+      "Chánh án TAND tối cao"
+    ],
+    "answerIndex": 1,
+    "explanation": "Chủ tịch nước là nguyên thủ quốc gia, do Quốc hội bầu trong số đại biểu Quốc hội.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.2",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-24",
+    "chapter": 2,
+    "number": 24,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Theo Hiến pháp Việt Nam, Chủ tịch nước do cơ quan nào bầu ra?",
+    "options": [
+      "Nhân dân trực tiếp bầu",
+      "Quốc hội bầu",
+      "Chính phủ bầu",
+      "HĐND các cấp bầu"
+    ],
+    "answerIndex": 1,
+    "explanation": "Quốc hội bầu Chủ tịch nước trong số đại biểu Quốc hội.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.2",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-25",
+    "chapter": 2,
+    "number": 25,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Thủ tướng Chính phủ nước CHXHCN Việt Nam do ai bầu ra?",
+    "options": [
+      "Nhân dân bầu",
+      "Quốc hội bầu theo sự giới thiệu của Chủ tịch nước",
+      "Ủy ban thường vụ Quốc hội bầu",
+      "Chính phủ bầu"
+    ],
+    "answerIndex": 1,
+    "explanation": "Quốc hội bầu, miễn nhiệm, bãi nhiệm Thủ tướng Chính phủ theo đề nghị của Chủ tịch nước.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.2",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-26",
+    "chapter": 2,
+    "number": 26,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Cơ quan hành chính có tên gọi là “Sở” thuộc chính quyền cấp nào?",
+    "options": [
+      "Cấp Trung ương",
+      "Cấp Tỉnh",
+      "Cấp Xã",
+      "Cấp Huyện"
+    ],
+    "answerIndex": 1,
+    "explanation": "Các cơ quan chuyên môn thuộc UBND cấp tỉnh gọi là Sở (cấp huyện gọi là Phòng).",
+    "textbookRef": "Ngân hàng PLĐC • Ch.2",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-27",
+    "chapter": 2,
+    "number": 27,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Chức danh nào sau đây bắt buộc phải là đại biểu Quốc hội?",
+    "options": [
+      "Bộ trưởng",
+      "Phó Thủ tướng Chính phủ",
+      "Thủ tướng Chính phủ",
+      "Chủ tịch UBND cấp tỉnh"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo Hiến pháp, Chủ tịch nước, Thủ tướng Chính phủ, Chủ tịch Quốc hội bắt buộc phải là đại biểu Quốc hội.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.2",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-28",
+    "chapter": 2,
+    "number": 28,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Mỗi năm, nếu không có kỳ họp bất thường, Quốc hội Việt Nam họp thường lệ mấy kỳ?",
+    "options": [
+      "4 kỳ",
+      "1 kỳ",
+      "2 kỳ",
+      "3 kỳ"
+    ],
+    "answerIndex": 2,
+    "explanation": "Quốc hội họp thường lệ mỗi năm 2 kỳ (giữa năm và cuối năm).",
+    "textbookRef": "Ngân hàng PLĐC • Ch.2",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-29",
+    "chapter": 2,
+    "number": 29,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Công dân muốn tham gia ứng cử đại biểu Quốc hội, HĐND phải đủ bao nhiêu tuổi trở lên?",
+    "options": [
+      "21 tuổi",
+      "20 tuổi",
+      "25 tuổi",
+      "18 tuổi"
+    ],
+    "answerIndex": 0,
+    "explanation": "Bầu cử: đủ 18 tuổi trở lên; ứng cử: đủ 21 tuổi trở lên.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.2",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-30",
+    "chapter": 2,
+    "number": 30,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Bản Hiến pháp đang có hiệu lực thi hành ở Việt Nam hiện nay là:",
+    "options": [
+      "Hiến pháp 2001",
+      "Hiến pháp 1980",
+      "Hiến pháp 1992",
+      "Hiến pháp 2013"
+    ],
+    "answerIndex": 3,
+    "explanation": "Hiến pháp năm 2013 (thông qua 28/11/2013, có hiệu lực 01/01/2014) là Hiến pháp hiện hành.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.2",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-31",
+    "chapter": 2,
+    "number": 31,
+    "section": "L2",
+    "difficulty": "Trung bình",
+    "question": "Cơ quan nào dưới đây KHÔNG phải là cơ quan nhà nước?",
+    "options": [
+      "Hội đồng nhân dân",
+      "Ủy ban nhân dân",
+      "Tòa án nhân dân",
+      "Đoàn Thanh niên Cộng sản Hồ Chí Minh"
+    ],
+    "answerIndex": 3,
+    "explanation": "Đoàn TNCS Hồ Chí Minh là tổ chức chính trị - xã hội trong hệ thống chính trị, không phải cơ quan nhà nước.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.2",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-32",
+    "chapter": 2,
+    "number": 32,
+    "section": "L2",
+    "difficulty": "Trung bình",
+    "question": "Khẳng định nào sau đây ĐÚNG về Hiến pháp Việt Nam?",
+    "options": [
+      "Là đạo luật cơ bản có hiệu lực pháp lý cao nhất",
+      "Quy định chế độ chính trị, kinh tế, quyền nghĩa vụ cơ bản công dân và tổ chức bộ máy nhà nước",
+      "Việc sửa đổi cần ít nhất 2/3 tổng số đại biểu Quốc hội tán thành",
+      "Tất cả đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cả ba ý đều phản ánh đúng vị trí đặc biệt của Hiến pháp.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.2",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-33",
+    "chapter": 2,
+    "number": 33,
+    "section": "L2",
+    "difficulty": "Trung bình",
+    "question": "Theo quy định Hiến pháp, công dân Việt Nam có quyền khiếu nại, tố cáo đối với:",
+    "options": [
+      "Hành vi trái pháp luật của cơ quan, tổ chức, cá nhân",
+      "Chỉ đối với cơ quan cấp xã",
+      "Chỉ khi được Tòa án cho phép",
+      "Không có quyền này"
+    ],
+    "answerIndex": 0,
+    "explanation": "Quyền khiếu nại, tố cáo là quyền hiến định cơ bản của công dân.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.2",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-34",
+    "chapter": 2,
+    "number": 34,
+    "section": "L2",
+    "difficulty": "Khó",
+    "question": "Nguyên tắc chung của pháp luật trong nhà nước pháp quyền là:",
+    "options": [
+      "Cơ quan nhà nước làm mọi điều pháp luật không cấm; công dân chỉ làm điều pháp luật cho phép",
+      "Cơ quan, công chức nhà nước chỉ được làm những gì pháp luật cho phép; công dân được làm mọi điều pháp luật không cấm",
+      "Cả hai bên đều làm mọi điều pháp luật không cấm",
+      "Cả hai bên đều chỉ làm điều pháp luật cho phép"
+    ],
+    "answerIndex": 1,
+    "explanation": "Nguyên tắc vàng giới hạn quyền lực nhà nước và bảo vệ tự do công dân.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.2 & 3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-35",
+    "chapter": 3,
+    "number": 35,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Ba thuộc tính (đặc trưng) cơ bản của pháp luật là:",
+    "options": [
+      "Tính tự nguyện; tính ngẫu nhiên; tính địa phương",
+      "Tính quy phạm phổ biến; tính xác định chặt chẽ về hình thức; tính được bảo đảm thực hiện bằng nhà nước",
+      "Tính tôn giáo; tính đạo đức; tính giai cấp",
+      "Tính cục bộ; tính bí mật; tính bất biến"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ba thuộc tính giúp phân biệt pháp luật với đạo đức, tập quán và quy tắc tôn giáo.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-36",
+    "chapter": 3,
+    "number": 36,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Chức năng nào KHÔNG phải là chức năng cơ bản của pháp luật?",
+    "options": [
+      "Điều chỉnh các quan hệ xã hội",
+      "Lập hiến và lập pháp",
+      "Bảo vệ các quan hệ xã hội",
+      "Giáo dục ý thức pháp luật"
+    ],
+    "answerIndex": 1,
+    "explanation": "Lập hiến và lập pháp là chức năng của Quốc hội, không phải chức năng của bản thân pháp luật.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-37",
+    "chapter": 3,
+    "number": 37,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Các hình thức thực hiện pháp luật bao gồm:",
+    "options": [
+      "Tuân thủ pháp luật",
+      "Thi hành pháp luật",
+      "Sử dụng pháp luật và Áp dụng pháp luật",
+      "Tất cả đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Bốn hình thức thực hiện pháp luật cơ bản: tuân thủ, thi hành, sử dụng và áp dụng.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-38",
+    "chapter": 3,
+    "number": 38,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "“Tuân thủ pháp luật” là hình thức thực hiện pháp luật trong đó chủ thể:",
+    "options": [
+      "Ra quyết định cá biệt áp dụng pháp luật",
+      "Thực hiện quyền chủ thể do pháp luật cho phép",
+      "Thực hiện nghĩa vụ bắt buộc bằng hành vi tích cực",
+      "Kiềm chế không tiến hành những hành vi mà pháp luật cấm (hành vi thụ động)"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tuân thủ = không làm điều luật cấm (thụ động). Thi hành = làm điều luật bắt buộc (tích cực).",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-39",
+    "chapter": 3,
+    "number": 39,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "“Thi hành pháp luật” là hình thức thực hiện pháp luật trong đó chủ thể:",
+    "options": [
+      "Tự quyết định thực hiện quyền cho phép",
+      "Thực hiện nghĩa vụ pháp lý bắt buộc bằng hành động tích cực",
+      "Kiềm chế không làm điều luật cấm",
+      "Ban hành quy phạm mới"
+    ],
+    "answerIndex": 1,
+    "explanation": "Thi hành pháp luật gắn với các quy phạm bắt buộc đòi hỏi hành động tích cực.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-40",
+    "chapter": 3,
+    "number": 40,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "“Sử dụng pháp luật” là hình thức thực hiện pháp luật trong đó chủ thể:",
+    "options": [
+      "Tự mình quyết định thực hiện hay không thực hiện quyền mà pháp luật cho phép",
+      "Không làm điều cấm",
+      "Bắt buộc phải thực hiện mọi nghĩa vụ",
+      "Nhân danh nhà nước xử phạt"
+    ],
+    "answerIndex": 0,
+    "explanation": "Sử dụng pháp luật gắn với các quy phạm trao quyền (quyền chủ thể).",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-41",
+    "chapter": 3,
+    "number": 41,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Hình thức thực hiện pháp luật nào LUÔN cần có sự tham gia của cơ quan nhà nước hoặc người có thẩm quyền?",
+    "options": [
+      "Sử dụng pháp luật",
+      "Tuân thủ pháp luật",
+      "Thi hành pháp luật",
+      "Áp dụng pháp luật"
+    ],
+    "answerIndex": 3,
+    "explanation": "Áp dụng pháp luật là hoạt động mang tính quyền lực nhà nước, chỉ do cơ quan/người có thẩm quyền thực hiện.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-42",
+    "chapter": 3,
+    "number": 42,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Năng lực pháp luật của cá nhân xuất hiện từ thời điểm nào?",
+    "options": [
+      "Từ khi đủ 6 tuổi",
+      "Từ khi cá nhân sinh ra (và chấm dứt khi chết)",
+      "Từ khi đủ 18 tuổi",
+      "Từ khi đủ 15 tuổi"
+    ],
+    "answerIndex": 1,
+    "explanation": "Năng lực pháp luật dân sự có từ lúc sinh ra; năng lực hành vi phát triển dần theo độ tuổi và nhận thức.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-43",
+    "chapter": 3,
+    "number": 43,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Sự kiện pháp lý gồm hai loại là:",
+    "options": [
+      "Chế tài và Quy định",
+      "Sự biến pháp lý và Hành vi pháp lý",
+      "Chủ thể và Khách thể",
+      "Giả định và Quy định"
+    ],
+    "answerIndex": 1,
+    "explanation": "Sự biến xảy ra ngoài ý chí con người (bão, chết tự nhiên); hành vi phụ thuộc ý chí con người (ký hợp đồng, kết hôn).",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-44",
+    "chapter": 3,
+    "number": 44,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Bốn yếu tố cấu thành vi phạm pháp luật là:",
+    "options": [
+      "Hành vi, Lời nói, Văn bản, Án lệ",
+      "Giả định, Quy định, Chế tài, Lỗi",
+      "Hình sự, Dân sự, Hành chính, Kỷ luật",
+      "Chủ thể, Khách thể, Mặt chủ quan, Mặt khách quan"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cần phân biệt rõ cấu thành VPPL (4 yếu tố) với cấu thành QPPL (3 bộ phận).",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-45",
+    "chapter": 3,
+    "number": 45,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Mặt chủ quan của vi phạm pháp luật gồm:",
+    "options": [
+      "Hành vi trái luật, hậu quả, quan hệ nhân quả",
+      "Quan hệ xã hội bị xâm hại",
+      "Năng lực hành vi và độ tuổi",
+      "Lỗi, động cơ, mục đích"
+    ],
+    "answerIndex": 3,
+    "explanation": "Trong đó Lỗi (cố ý trực tiếp, cố ý gián tiếp, vô ý do quá tự tin, vô ý do cẩu thả) là yếu tố bắt buộc.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-46",
+    "chapter": 3,
+    "number": 46,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Các loại vi phạm pháp luật thông thường gồm:",
+    "options": [
+      "Nội quy công ty và điều lệ đảng",
+      "Đạo đức, tôn giáo, tập quán",
+      "Hình sự, hành chính, dân sự, kỷ luật",
+      "Chỉ hình sự và dân sự"
+    ],
+    "answerIndex": 2,
+    "explanation": "Tương ứng là 4 loại trách nhiệm pháp lý: hình sự, hành chính, dân sự, kỷ luật.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-47",
+    "chapter": 3,
+    "number": 47,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Loại trách nhiệm pháp lý nghiêm khắc nhất theo pháp luật Việt Nam là:",
+    "options": [
+      "Trách nhiệm hành chính",
+      "Trách nhiệm dân sự",
+      "Trách nhiệm kỷ luật",
+      "Trách nhiệm hình sự"
+    ],
+    "answerIndex": 3,
+    "explanation": "Trách nhiệm hình sự áp dụng hình phạt (tù giam, chung thân, tử hình...) đối với tội phạm.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-48",
+    "chapter": 3,
+    "number": 48,
+    "section": "L3",
+    "difficulty": "Trung bình",
+    "question": "Khẳng định nào sau đây ĐÚNG về mối quan hệ giữa \"vi phạm pháp luật\" và \"trái pháp luật\"?",
+    "options": [
+      "Hai khái niệm hoàn toàn tách biệt",
+      "Vi phạm đạo đức luôn là vi phạm pháp luật",
+      "Mọi hành vi trái pháp luật đều là vi phạm pháp luật",
+      "Mọi hành vi vi phạm pháp luật đều là hành vi trái pháp luật"
+    ],
+    "answerIndex": 3,
+    "explanation": "Có hành vi trái luật nhưng chưa đủ yếu tố cấu thành VPPL (VD: phòng vệ chính đáng, người mất năng lực hành vi).",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-49",
+    "chapter": 3,
+    "number": 49,
+    "section": "L3",
+    "difficulty": "Trung bình",
+    "question": "Người bị tuyên bố MẤT năng lực hành vi dân sự phải dựa trên cơ sở nào?",
+    "options": [
+      "Quyết định của Tòa án trên cơ sở kết luận giám định pháp y tâm thần",
+      "Ý kiến của hàng xóm",
+      "Quyết định của Công an xã",
+      "Chỉ cần người thân ký đơn"
+    ],
+    "answerIndex": 0,
+    "explanation": "Chỉ có Tòa án mới có thẩm quyền tuyên bố một người mất hoặc bị hạn chế năng lực hành vi dân sự.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-50",
+    "chapter": 3,
+    "number": 50,
+    "section": "L3",
+    "difficulty": "Trung bình",
+    "question": "Điều kiện để một tổ chức có tư cách pháp nhân gồm:",
+    "options": [
+      "Được thành lập hợp pháp và có cơ cấu tổ chức chặt chẽ",
+      "Có tài sản độc lập và tự chịu trách nhiệm bằng tài sản đó",
+      "Nhân danh mình tham gia quan hệ pháp luật một cách độc lập",
+      "Cả A, B và C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Bốn dấu hiệu đặc trưng của pháp nhân theo Bộ luật Dân sự.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-51",
+    "chapter": 3,
+    "number": 51,
+    "section": "L3",
+    "difficulty": "Trung bình",
+    "question": "Mỗi quy phạm pháp luật trong văn bản thực tế có nhất thiết phải trình bày đủ cả 3 bộ phận (Giả định - Quy định - Chế tài) trong cùng một điều luật không?",
+    "options": [
+      "Chỉ được có duy nhất 1 bộ phận chế tài",
+      "Bắt buộc luôn đủ 3 bộ phận liền nhau",
+      "Chỉ áp dụng cho luật Hình sự",
+      "Không nhất thiết; có thể khuyết bộ phận hoặc nằm rải rác ở các điều luật khác nhau"
+    ],
+    "answerIndex": 3,
+    "explanation": "Một điều luật có thể chứa nhiều QPPL hoặc chỉ chứa 1 bộ phận (ví dụ quy phạm định nghĩa, nguyên tắc).",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-52",
+    "chapter": 3,
+    "number": 52,
+    "section": "L3",
+    "difficulty": "Trung bình",
+    "question": "Hoạt động “áp dụng tương tự quy phạm pháp luật” được tiến hành khi:",
+    "options": [
+      "Tòa án muốn bỏ qua luật hiện hành",
+      "Đã có QPPL trực tiếp điều chỉnh rõ ràng",
+      "Chưa có QPPL trực tiếp điều chỉnh nhưng có QPPL điều chỉnh trường hợp tương tự",
+      "Không có cả QPPL trực tiếp lẫn tương tự"
+    ],
+    "answerIndex": 2,
+    "explanation": "Khi thiếu quy phạm trực tiếp nhưng có quy phạm tương tự thì áp dụng tương tự quy phạm (tương tự luật).",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-53",
+    "chapter": 3,
+    "number": 53,
+    "section": "L3",
+    "difficulty": "Trung bình",
+    "question": "Anh A cướp xe máy của chị B. Khách thể của hành vi vi phạm pháp luật này là:",
+    "options": [
+      "Biển số xe",
+      "Hóa đơn mua xe",
+      "Chiếc xe máy",
+      "Quyền sở hữu tài sản của chị B (và an toàn tính mạng/sức khỏe)"
+    ],
+    "answerIndex": 3,
+    "explanation": "Khách thể bị tội phạm xâm hại là các quan hệ xã hội được pháp luật bảo vệ (quyền sở hữu tài sản).",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-54",
+    "chapter": 3,
+    "number": 54,
+    "section": "L3",
+    "difficulty": "Trung bình",
+    "question": "Pháp luật và đạo đức có mối quan hệ như thế nào?",
+    "options": [
+      "Mọi hành vi vi phạm đạo đức đều bị phạt tù",
+      "Hoàn toàn tách biệt không giao thoa",
+      "Đều mang tính quy phạm điều chỉnh hành vi; pháp luật là \"đạo đức tối thiểu\", hành vi vi phạm pháp luật có thể đồng thời vi phạm đạo đức",
+      "Đạo đức luôn có tính cưỡng chế nhà nước"
+    ],
+    "answerIndex": 2,
+    "explanation": "Quy phạm pháp luật và đạo đức giao thoa, bổ trợ cho nhau trong quản lý xã hội.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-55",
+    "chapter": 3,
+    "number": 55,
+    "section": "L3",
+    "difficulty": "Khó",
+    "question": "Trình tự 3 điều kiện để làm phát sinh, thay đổi hay chấm dứt một quan hệ pháp luật là:",
+    "options": [
+      "Chỉ cần có bản án của Tòa án",
+      "Có QPPL điều chỉnh, có năng lực chủ thể phù hợp và có sự kiện pháp lý xảy ra",
+      "Chỉ cần có mặt hai công dân",
+      "Chỉ cần có sự đồng ý bằng miệng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Thiếu một trong ba điều kiện này thì không hình thành quan hệ pháp luật cụ thể.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-56",
+    "chapter": 3,
+    "number": 56,
+    "section": "L3",
+    "difficulty": "Khó",
+    "question": "Trong mối quan hệ giữa pháp luật và kinh tế:",
+    "options": [
+      "Kinh tế và pháp luật không liên quan nhau",
+      "Pháp luật luôn đứng cao hơn kinh tế",
+      "Kinh tế giữ vai trò quyết định đối với pháp luật, nhưng pháp luật có tính độc lập tương đối và tác động trở lại kinh tế",
+      "Pháp luật quyết định hoàn toàn nền kinh tế"
+    ],
+    "answerIndex": 2,
+    "explanation": "Kinh tế là cơ sở hạ tầng quyết định kiến trúc thượng tầng (pháp luật), song pháp luật tác động trở lại mạnh mẽ.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-57",
+    "chapter": 3,
+    "number": 57,
+    "section": "L3",
+    "difficulty": "Khó",
+    "question": "Xét về mục đích, việc truy cứu trách nhiệm pháp lý KHÔNG nhằm mục đích nào sau đây?",
+    "options": [
+      "Trả thù cá nhân giữa người bị hại với người vi phạm",
+      "Phòng ngừa, nâng cao ý thức pháp luật chung",
+      "Cải tạo, giáo dục người vi phạm",
+      "Trừng phạt chủ thể vi phạm pháp luật"
+    ],
+    "answerIndex": 0,
+    "explanation": "Trách nhiệm pháp lý mang tính nhà nước, nhân đạo và phòng ngừa, không nhằm trả thù cá nhân.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-58",
+    "chapter": 3,
+    "number": 58,
+    "section": "L3",
+    "difficulty": "Khó",
+    "question": "Pháp chế xã hội chủ nghĩa đòi hỏi:",
+    "options": [
+      "Tôn trọng tính tối cao của Hiến pháp và Luật",
+      "Mọi cơ quan, tổ chức và công dân đều tuân thủ nghiêm chỉnh, chính xác pháp luật",
+      "Thường xuyên kiểm tra, giám sát và xử lý nghiêm vi phạm",
+      "Tất cả đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cả ba ý đều là yêu cầu và biện pháp cốt lõi tăng cường pháp chế XHCN.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.3",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-59",
+    "chapter": 4,
+    "number": 59,
+    "section": "L4",
+    "difficulty": "Dễ",
+    "question": "Nguyên tắc “không áp dụng hiệu lực hồi tố” của VBQPPL có nghĩa là:",
+    "options": [
+      "Văn bản chỉ áp dụng trong 1 năm",
+      "Văn bản không áp dụng đối với những hành vi xảy ra trước thời điểm văn bản đó có hiệu lực (trừ ngoại lệ có lợi)",
+      "Văn bản áp dụng vĩnh viễn",
+      "Văn bản chỉ áp dụng trong lãnh thổ Việt Nam"
+    ],
+    "answerIndex": 1,
+    "explanation": "Về nguyên tắc chung, pháp luật không hồi tố để bảo đảm ổn định và công bằng pháp lý.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.4",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-60",
+    "chapter": 4,
+    "number": 60,
+    "section": "L4",
+    "difficulty": "Dễ",
+    "question": "Hiệu lực của văn bản quy phạm pháp luật được xác định trên mấy phương diện?",
+    "options": [
+      "2 (thời gian, không gian)",
+      "3 (thời gian, không gian, đối tượng áp dụng)",
+      "1 phương diện",
+      "4 phương diện"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ba phương diện hiệu lực: thời gian, không gian và đối tượng áp dụng.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.4",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-61",
+    "chapter": 4,
+    "number": 61,
+    "section": "L4",
+    "difficulty": "Dễ",
+    "question": "Thứ bậc hiệu lực pháp lý GIẢM DẦN đúng của các VBQPPL ở Việt Nam là:",
+    "options": [
+      "Nghị định → Luật → Hiến pháp → Thông tư",
+      "Hiến pháp → Bộ luật, Luật → Pháp lệnh → Nghị định, Thông tư",
+      "Pháp lệnh → Hiến pháp → Luật → Nghị định",
+      "Bộ luật → Hiến pháp → Thông tư → Nghị định"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hiến pháp có hiệu lực tối cao, sau đó đến Luật/Bộ luật, Pháp lệnh và văn bản dưới luật.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.4",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-62",
+    "chapter": 4,
+    "number": 62,
+    "section": "L4",
+    "difficulty": "Dễ",
+    "question": "Ủy ban thường vụ Quốc hội có quyền ban hành loại VBQPPL nào?",
+    "options": [
+      "Nghị định, Quyết định",
+      "Hiến pháp, Luật",
+      "Pháp lệnh, Nghị quyết",
+      "Thông tư"
+    ],
+    "answerIndex": 2,
+    "explanation": "UBTVQH ban hành Pháp lệnh và Nghị quyết.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.4",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-63",
+    "chapter": 4,
+    "number": 63,
+    "section": "L4",
+    "difficulty": "Dễ",
+    "question": "Bộ trưởng, Thủ trưởng cơ quan ngang bộ ban hành loại VBQPPL nào?",
+    "options": [
+      "Hiến pháp",
+      "Nghị định",
+      "Thông tư",
+      "Pháp lệnh"
+    ],
+    "answerIndex": 2,
+    "explanation": "Bộ trưởng ban hành Thông tư (theo Luật Ban hành VBQPPL).",
+    "textbookRef": "Ngân hàng PLĐC • Ch.4",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-64",
+    "chapter": 4,
+    "number": 64,
+    "section": "L4",
+    "difficulty": "Dễ",
+    "question": "Hội đồng nhân dân các cấp ban hành loại VBQPPL nào?",
+    "options": [
+      "Nghị quyết",
+      "Nghị định",
+      "Thông tư",
+      "Lệnh"
+    ],
+    "answerIndex": 0,
+    "explanation": "HĐND các cấp ban hành Nghị quyết.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.4",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-65",
+    "chapter": 4,
+    "number": 65,
+    "section": "L4",
+    "difficulty": "Dễ",
+    "question": "Văn bản nào sau đây là VBQPPL do Quốc hội ban hành?",
+    "options": [
+      "Pháp lệnh, Nghị định",
+      "Hiến pháp, Luật (Bộ luật), Nghị quyết",
+      "Quyết định, Thông tư",
+      "Lệnh, Chỉ thị"
+    ],
+    "answerIndex": 1,
+    "explanation": "Quốc hội ban hành Hiến pháp, Bộ luật/Luật và Nghị quyết.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.4",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-66",
+    "chapter": 4,
+    "number": 66,
+    "section": "L4",
+    "difficulty": "Trung bình",
+    "question": "Hệ thống pháp luật nào được xếp vào nhóm pháp luật thành văn (Civil Law)?",
+    "options": [
+      "Không có hệ thống nào",
+      "Hệ thống pháp luật châu Âu lục địa và hệ thống pháp luật XHCN",
+      "Chỉ pháp luật cổ đại",
+      "Hệ thống pháp luật Anh – Mỹ (Common Law)"
+    ],
+    "answerIndex": 1,
+    "explanation": "Anh–Mỹ coi trọng án lệ (bất thành văn); châu Âu lục địa và XHCN coi trọng văn bản QPPL (thành văn).",
+    "textbookRef": "Ngân hàng PLĐC • Ch.4",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-67",
+    "chapter": 4,
+    "number": 67,
+    "section": "L4",
+    "difficulty": "Trung bình",
+    "question": "Văn bản áp dụng pháp luật (văn bản cá biệt) khác VBQPPL ở điểm nào?",
+    "options": [
+      "Áp dụng nhiều lần cho mọi công dân",
+      "Do Quốc hội ban hành duy nhất",
+      "Không có hiệu lực pháp lý",
+      "Chỉ áp dụng một lần cho chủ thể, vụ việc cụ thể và chấm dứt khi thực hiện xong"
+    ],
+    "answerIndex": 3,
+    "explanation": "Ví dụ: bản án, quyết định xử phạt vi phạm, quyết định bổ nhiệm cán bộ.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.4",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-68",
+    "chapter": 4,
+    "number": 68,
+    "section": "L4",
+    "difficulty": "Trung bình",
+    "question": "Văn bản luật điều chỉnh trình tự, thủ tục ban hành VBQPPL ở Việt Nam là:",
+    "options": [
+      "Luật Tổ chức Quốc hội",
+      "Bộ luật Dân sự",
+      "Luật Ban hành văn bản quy phạm pháp luật",
+      "Luật Tổ chức Chính phủ"
+    ],
+    "answerIndex": 2,
+    "explanation": "Luật Ban hành VBQPPL quy định hệ thống, thẩm quyền và quy trình soạn thảo, ban hành VBQPPL.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.4",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-69",
+    "chapter": 5,
+    "number": 69,
+    "section": "L5",
+    "difficulty": "Dễ",
+    "question": "Phân biệt giữa “hệ thống pháp luật” và “hệ thống văn bản quy phạm pháp luật”:",
+    "options": [
+      "Hai khái niệm hoàn toàn ngược lại",
+      "Hệ thống pháp luật là cấu trúc bên trong (QPPL, chế định, ngành luật); hệ thống VBQPPL là hình thức biểu hiện bên ngoài",
+      "Hệ thống VBQPPL là cấu trúc bên trong",
+      "Không có sự phân biệt nào"
+    ],
+    "answerIndex": 1,
+    "explanation": "Mặt trong = cấu trúc ngành luật/chế định/QPPL; mặt ngoài = hình thức thể hiện trong hệ thống VBQPPL.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.5",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-70",
+    "chapter": 5,
+    "number": 70,
+    "section": "L5",
+    "difficulty": "Dễ",
+    "question": "Để phân biệt ngành luật với đạo luật, nhận định nào đúng?",
+    "options": [
+      "Ngành luật là văn bản chứa các đạo luật",
+      "Đạo luật là văn bản chứa các QPPL, là nguồn của ngành luật",
+      "Mỗi ngành luật chỉ có duy nhất 1 đạo luật",
+      "Hai khái niệm trùng nhau 100%"
+    ],
+    "answerIndex": 1,
+    "explanation": "Một ngành luật có thể có nhiều đạo luật và văn bản dưới luật làm nguồn.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.5",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-71",
+    "chapter": 5,
+    "number": 71,
+    "section": "L5",
+    "difficulty": "Dễ",
+    "question": "Phương pháp “quyền uy – phục tùng” là phương pháp điều chỉnh đặc trưng của ngành luật nào?",
+    "options": [
+      "Dân sự và Hôn nhân gia đình",
+      "Hành chính và Hình sự",
+      "Thương mại quốc tế",
+      "Tất cả các ngành luật"
+    ],
+    "answerIndex": 1,
+    "explanation": "Các ngành luật công (Hình sự, Hành chính) sử dụng phương pháp mệnh lệnh, quyền uy – phục tùng.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.5",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-72",
+    "chapter": 5,
+    "number": 72,
+    "section": "L5",
+    "difficulty": "Dễ",
+    "question": "Phương pháp “bình đẳng, thỏa thuận, tự nguyện cam kết” là đặc trưng của ngành luật nào?",
+    "options": [
+      "Tố tụng hình sự",
+      "Hình sự",
+      "Dân sự",
+      "Hành chính"
+    ],
+    "answerIndex": 2,
+    "explanation": "Luật Dân sự đặt các bên vào địa vị pháp lý bình đẳng, tự do thỏa thuận theo luật định.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.5",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-73",
+    "chapter": 5,
+    "number": 73,
+    "section": "L5",
+    "difficulty": "Dễ",
+    "question": "Bốn tiêu chuẩn cơ bản để đánh giá mức độ hoàn thiện của một hệ thống pháp luật là:",
+    "options": [
+      "Chỉ cần xử phạt thật nặng",
+      "Chỉ cần có Hiến pháp",
+      "Tính toàn diện, tính đồng bộ, tính phù hợp và trình độ kỹ thuật pháp lý cao",
+      "Số lượng điều luật càng dài càng tốt"
+    ],
+    "answerIndex": 2,
+    "explanation": "Bốn tiêu chuẩn chuẩn mực của một hệ thống pháp luật hoàn thiện.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.5",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-74",
+    "chapter": 5,
+    "number": 74,
+    "section": "L5",
+    "difficulty": "Dễ",
+    "question": "Chế định “Quyền và nghĩa vụ cơ bản của công dân” thuộc ngành luật nào?",
+    "options": [
+      "Hành chính",
+      "Hiến pháp (Luật Nhà nước)",
+      "Dân sự",
+      "Lao động"
+    ],
+    "answerIndex": 1,
+    "explanation": "Luật Hiến pháp điều chỉnh chế độ chính trị, kinh tế, bộ máy nhà nước và quyền nghĩa vụ cơ bản của công dân.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.5",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-75",
+    "chapter": 5,
+    "number": 75,
+    "section": "L5",
+    "difficulty": "Trung bình",
+    "question": "Theo Bộ luật Lao động, người sử dụng lao động có trách nhiệm tuân thủ nguyên tắc nào về tiền lương?",
+    "options": [
+      "Chỉ trả bằng hiện vật",
+      "Trả lương theo sự thỏa thuận phù hợp quy định pháp luật và không thấp hơn mức lương tối thiểu",
+      "Tự ý trả thấp hơn mức lương tối thiểu vùng",
+      "Không cần hợp đồng lao động"
+    ],
+    "answerIndex": 1,
+    "explanation": "Tiền lương được thỏa thuận trong hợp đồng lao động và bảo đảm không thấp hơn mức lương tối thiểu.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.5",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-76",
+    "chapter": 5,
+    "number": 76,
+    "section": "L5",
+    "difficulty": "Dễ",
+    "question": "Theo giáo trình truyền thống (tr. 76–79), hệ thống pháp luật quốc nội Việt Nam gồm khoảng bao nhiêu nhóm ngành luật cơ bản?",
+    "options": [
+      "20 nhóm ngành luật",
+      "8 nhóm ngành luật",
+      "6 nhóm ngành luật",
+      "12 nhóm ngành luật"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tài liệu hướng dẫn ôn tập (tr. 6) lưu ý cần nhớ 12 nhóm ngành luật quốc nội cơ bản.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.5",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-77",
+    "chapter": 6,
+    "number": 77,
+    "section": "L6",
+    "difficulty": "Dễ",
+    "question": "Nội dung của quyền sở hữu tài sản bao gồm 3 quyền năng nào?",
+    "options": [
+      "Quyền chiếm hữu, quyền sử dụng, quyền định đoạt",
+      "Quyền cầm cố, thế chấp, bảo lãnh",
+      "Quyền khởi kiện, quyền kháng cáo, quyền thi hành",
+      "Quyền mua, quyền bán, quyền cho thuê"
+    ],
+    "answerIndex": 0,
+    "explanation": "Quyền sở hữu = Chiếm hữu + Sử dụng + Định đoạt.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.6",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-78",
+    "chapter": 6,
+    "number": 78,
+    "section": "L6",
+    "difficulty": "Dễ",
+    "question": "Theo Luật Dân sự, tài sản bao gồm những loại nào?",
+    "options": [
+      "Vật, tiền, giấy tờ có giá và quyền tài sản",
+      "Chỉ tiền mặt",
+      "Chỉ nhà đất và ô tô",
+      "Chỉ tài sản hữu hình"
+    ],
+    "answerIndex": 0,
+    "explanation": "Bốn nhóm tài sản theo quy định của Bộ luật Dân sự.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.6",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-79",
+    "chapter": 6,
+    "number": 79,
+    "section": "L6",
+    "difficulty": "Dễ",
+    "question": "Trong pháp luật Việt Nam có mấy hình thức thừa kế?",
+    "options": [
+      "3 hình thức",
+      "2 hình thức (theo di chúc và theo pháp luật)",
+      "1 hình thức",
+      "4 hình thức"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hai hình thức thừa kế: thừa kế theo di chúc và thừa kế theo pháp luật.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.6",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-80",
+    "chapter": 6,
+    "number": 80,
+    "section": "L6",
+    "difficulty": "Dễ",
+    "question": "Chế định “Pháp nhân”, “Cá nhân”, “Giao dịch dân sự” thuộc ngành luật nào?",
+    "options": [
+      "Hành chính",
+      "Dân sự",
+      "Hình sự",
+      "Tố tụng hình sự"
+    ],
+    "answerIndex": 1,
+    "explanation": "Đây là các chế định nền tảng của Luật Dân sự.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.6",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-81",
+    "chapter": 6,
+    "number": 81,
+    "section": "L6",
+    "difficulty": "Dễ",
+    "question": "Độ tuổi kết hôn theo Luật Hôn nhân và Gia đình Việt Nam (2014) là:",
+    "options": [
+      "Nam từ đủ 20 tuổi trở lên, nữ từ đủ 18 tuổi trở lên",
+      "Nam từ 21, nữ từ 19",
+      "Nam từ đủ 18, nữ từ đủ 16",
+      "Cả nam và nữ từ đủ 20 tuổi"
+    ],
+    "answerIndex": 0,
+    "explanation": "Khoản 1 Điều 8 Luật HN&GĐ 2014: Nam từ đủ 20 tuổi trở lên, nữ từ đủ 18 tuổi trở lên.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.6",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-82",
+    "chapter": 6,
+    "number": 82,
+    "section": "L6",
+    "difficulty": "Dễ",
+    "question": "Thủ tục kết hôn hợp pháp ở Việt Nam được thực hiện tại:",
+    "options": [
+      "Viện kiểm sát",
+      "Tòa án nhân dân",
+      "Chỉ tổ chức tiệc cưới",
+      "UBND có thẩm quyền (nơi bên nam hoặc bên nữ cư trú)"
+    ],
+    "answerIndex": 3,
+    "explanation": "Đăng ký kết hôn tại UBND cấp xã (hoặc huyện nếu có yếu tố nước ngoài) mới có giá trị pháp lý.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.6",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-83",
+    "chapter": 6,
+    "number": 83,
+    "section": "L6",
+    "difficulty": "Dễ",
+    "question": "Đạo luật nào quy định trình tự, thủ tục, các giai đoạn giải quyết các vụ án và việc dân sự?",
+    "options": [
+      "Bộ luật Dân sự",
+      "Bộ luật Tố tụng Dân sự",
+      "Bộ luật Hình sự",
+      "Bộ luật Lao động"
+    ],
+    "answerIndex": 1,
+    "explanation": "Luật nội dung (BLDS) quy định quyền/nghĩa vụ; Luật hình thức (BLTTDS) quy định trình tự tố tụng.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.6",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-84",
+    "chapter": 6,
+    "number": 84,
+    "section": "L6",
+    "difficulty": "Dễ",
+    "question": "Đương sự trong vụ án dân sự bao gồm:",
+    "options": [
+      "Bị can và Bị cáo",
+      "Nguyên đơn, Bị đơn, Người có quyền lợi và nghĩa vụ liên quan",
+      "Chỉ người làm chứng",
+      "Thẩm phán và Kiểm sát viên"
+    ],
+    "answerIndex": 1,
+    "explanation": "Cần phân biệt: vụ án dân sự (Nguyên đơn, Bị đơn) khác vụ án hình sự (Bị can, Bị cáo).",
+    "textbookRef": "Ngân hàng PLĐC • Ch.6",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-85",
+    "chapter": 6,
+    "number": 85,
+    "section": "L6",
+    "difficulty": "Dễ",
+    "question": "Bản án sơ thẩm dân sự (và hình sự) chưa có hiệu lực thi hành ngay mà thường có thời hạn kháng cáo là:",
+    "options": [
+      "30 ngày",
+      "60 ngày",
+      "15 ngày kể từ ngày tuyên án",
+      "7 ngày"
+    ],
+    "answerIndex": 2,
+    "explanation": "Thời hạn kháng cáo bản án sơ thẩm nói chung là 15 ngày kể từ ngày tuyên án.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.6 & 7",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-86",
+    "chapter": 6,
+    "number": 86,
+    "section": "L6",
+    "difficulty": "Dễ",
+    "question": "Bản án phúc thẩm của Tòa án nhân dân có hiệu lực thi hành khi nào?",
+    "options": [
+      "Sau 30 ngày",
+      "Sau 15 ngày",
+      "Sau 1 năm",
+      "Có hiệu lực pháp luật ngay sau khi tuyên án"
+    ],
+    "answerIndex": 3,
+    "explanation": "Bản án, quyết định phúc thẩm là chung thẩm, có hiệu lực pháp luật ngay từ ngày tuyên án.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.6 & 7",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-87",
+    "chapter": 6,
+    "number": 87,
+    "section": "L6",
+    "difficulty": "Trung bình",
+    "question": "Khách hàng là cá nhân vay tiền ngân hàng cho mục đích sinh hoạt tiêu dùng khởi kiện ngân hàng là loại vụ án nào?",
+    "options": [
+      "Vụ án lao động",
+      "Vụ án kinh tế (kinh doanh thương mại)",
+      "Vụ án hành chính",
+      "Vụ án dân sự"
+    ],
+    "answerIndex": 3,
+    "explanation": "Không có mục đích lợi nhuận kinh doanh nên thuộc tranh chấp dân sự.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.6",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-88",
+    "chapter": 6,
+    "number": 88,
+    "section": "L6",
+    "difficulty": "Trung bình",
+    "question": "Thủ tục “tái thẩm” được áp dụng để kháng nghị bản án đã có hiệu lực pháp luật khi nào?",
+    "options": [
+      "Khi phát hiện tình tiết mới quan trọng của vụ án mà đương sự/cơ quan không thể biết trước đó",
+      "Trong mọi vụ việc",
+      "Sau 5 ngày tuyên án",
+      "Khi đương sự không đồng ý bản án sơ thẩm"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tái thẩm gắn với tình tiết mới quan trọng; Giám đốc thẩm gắn với sai lầm nghiêm trọng trong áp dụng pháp luật/tố tụng.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.6 & 7",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-89",
+    "chapter": 6,
+    "number": 89,
+    "section": "L6",
+    "difficulty": "Trung bình",
+    "question": "Trong tố tụng dân sự, nghĩa vụ cung cấp chứng cứ và chứng minh thuộc về ai là chủ yếu?",
+    "options": [
+      "Đương sự",
+      "Tòa án",
+      "Viện kiểm sát",
+      "Cơ quan điều tra"
+    ],
+    "answerIndex": 0,
+    "explanation": "Khác với hình sự (cơ quan tố tụng chứng minh), trong dân sự đương sự có nghĩa vụ tự cung cấp chứng cứ.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.6",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-90",
+    "chapter": 6,
+    "number": 90,
+    "section": "L6",
+    "difficulty": "Khó",
+    "question": "Theo Luật HN&GĐ, trường hợp nào sau đây KHÔNG bị cấm kết hôn?",
+    "options": [
+      "Người nhiễm HIV/AIDS",
+      "Người đang có vợ hoặc có chồng",
+      "Có họ trong phạm vi ba đời",
+      "Cùng dòng máu về trực hệ"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pháp luật không cấm người nhiễm HIV/AIDS kết hôn (chỉ cấm tảo hôn, đang có vợ/chồng, trực hệ/3 đời...).",
+    "textbookRef": "Ngân hàng PLĐC • Ch.6",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-91",
+    "chapter": 6,
+    "number": 91,
+    "section": "L6",
+    "difficulty": "Khó",
+    "question": "Một người lập di chúc và đã giao bản di chúc cho người thừa kế, khi chưa chết người đó có thể hủy bỏ/sửa đổi di chúc không?",
+    "options": [
+      "Không thể hủy bỏ vì đã trao cho người khác",
+      "Phải được người thừa kế đồng ý",
+      "Có thể tự do hủy bỏ, sửa đổi bất cứ lúc nào",
+      "Phải xin phép UBND tỉnh"
+    ],
+    "answerIndex": 2,
+    "explanation": "Di chúc chỉ phát sinh hiệu lực khi người lập di chúc chết, nên khi còn sống họ có quyền sửa đổi, hủy bỏ.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.6",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-92",
+    "chapter": 7,
+    "number": 92,
+    "section": "L7",
+    "difficulty": "Dễ",
+    "question": "Theo Bộ luật Hình sự Việt Nam, tội phạm được chia thành mấy loại?",
+    "options": [
+      "4 loại (ít nghiêm trọng, nghiêm trọng, rất nghiêm trọng, đặc biệt nghiêm trọng)",
+      "5 loại",
+      "3 loại",
+      "2 loại"
+    ],
+    "answerIndex": 0,
+    "explanation": "Bốn loại tội phạm theo tính chất và mức độ nguy hiểm cho xã hội.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.7",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-93",
+    "chapter": 7,
+    "number": 93,
+    "section": "L7",
+    "difficulty": "Dễ",
+    "question": "Tội phạm ít nghiêm trọng có mức cao nhất của khung hình phạt tù là:",
+    "options": [
+      "Trên 15 năm tù, chung thân hoặc tử hình",
+      "Đến 7 năm tù",
+      "Đến 15 năm tù",
+      "Đến 3 năm tù"
+    ],
+    "answerIndex": 3,
+    "explanation": "Ít nghiêm trọng: ≤3 năm; Nghiêm trọng: >3–7 năm; Rất nghiêm trọng: >7–15 năm; Đặc biệt nghiêm trọng: >15 năm, chung thân, tử hình.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.7",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-94",
+    "chapter": 7,
+    "number": 94,
+    "section": "L7",
+    "difficulty": "Dễ",
+    "question": "Tội phạm đặc biệt nghiêm trọng có mức cao nhất của khung hình phạt là:",
+    "options": [
+      "≤ 7 năm tù",
+      "≤ 3 năm tù",
+      "Trên 15 năm tù, tù chung thân hoặc tử hình",
+      "≤ 15 năm tù"
+    ],
+    "answerIndex": 2,
+    "explanation": "Khung hình phạt cao nhất trong 4 phân loại tội phạm.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.7",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-95",
+    "chapter": 7,
+    "number": 95,
+    "section": "L7",
+    "difficulty": "Dễ",
+    "question": "Người từ bao nhiêu tuổi trở lên phải chịu trách nhiệm hình sự về MỌI tội phạm?",
+    "options": [
+      "18 tuổi",
+      "14 tuổi",
+      "15 tuổi",
+      "Từ đủ 16 tuổi trở lên"
+    ],
+    "answerIndex": 3,
+    "explanation": "Đủ 16 tuổi chịu TNHS về mọi tội phạm; đủ 14 đến dưới 16 chỉ chịu TNHS một số tội rất/đặc biệt nghiêm trọng do cố ý.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.7",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-96",
+    "chapter": 7,
+    "number": 96,
+    "section": "L7",
+    "difficulty": "Dễ",
+    "question": "Một người chỉ bị coi là có tội khi:",
+    "options": [
+      "Có bản án kết tội của Tòa án đã có hiệu lực pháp luật",
+      "Bị công an bắt tạm giữ",
+      "Bị khởi tố điều tra",
+      "Bị đưa ra xét xử công khai"
+    ],
+    "answerIndex": 0,
+    "explanation": "Nguyên tắc suy đoán vô tội trong Hiến pháp và BLTTHS.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.7",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-97",
+    "chapter": 7,
+    "number": 97,
+    "section": "L7",
+    "difficulty": "Dễ",
+    "question": "Trình tự các giai đoạn giải quyết một vụ án hình sự nói chung là:",
+    "options": [
+      "Khởi kiện → Hòa giải → Phúc thẩm",
+      "Thụ lý → Hòa giải → Xét xử → Thi hành án",
+      "Điều tra → Xét xử → Truy tố → Khởi tố",
+      "Khởi tố → Điều tra → Truy tố → Xét xử → Thi hành án"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cần phân biệt vụ án hình sự có 'Khởi tố, Điều tra, Truy tố', khác với dân sự có 'Khởi kiện, Thụ lý, Hòa giải'.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.7",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-98",
+    "chapter": 7,
+    "number": 98,
+    "section": "L7",
+    "difficulty": "Dễ",
+    "question": "Các cơ quan tiến hành tố tụng hình sự gồm:",
+    "options": [
+      "Chỉ Tòa án và Công an",
+      "Chính phủ và Quốc hội",
+      "Cơ quan điều tra, Viện kiểm sát, Tòa án",
+      "Người làm chứng và người bào chữa"
+    ],
+    "answerIndex": 2,
+    "explanation": "Ba cơ quan tiến hành tố tụng hình sự: CQĐT, VKS, Tòa án.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.7",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-99",
+    "chapter": 7,
+    "number": 99,
+    "section": "L7",
+    "difficulty": "Dễ",
+    "question": "“Bị can” khác “Bị cáo” ở điểm nào?",
+    "options": [
+      "Bị cáo nhẹ hơn bị can",
+      "Hai khái niệm hoàn toàn giống nhau",
+      "Bị can dùng trong vụ án dân sự",
+      "Bị can đã bị khởi tố nhưng chưa có quyết định đưa ra xét xử; Bị cáo đã có quyết định đưa ra xét xử tại Tòa án"
+    ],
+    "answerIndex": 3,
+    "explanation": "Bị tạm giữ → Bị can (sau khi khởi tố bị can) → Bị cáo (sau khi có QĐ đưa vụ án ra xét xử).",
+    "textbookRef": "Ngân hàng PLĐC • Ch.7",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-100",
+    "chapter": 7,
+    "number": 100,
+    "section": "L7",
+    "difficulty": "Trung bình",
+    "question": "Hình phạt cao nhất đối với người từ đủ 14 tuổi đến dưới 16 tuổi phạm tội là:",
+    "options": [
+      "18 năm tù",
+      "Tù chung thân",
+      "12 năm tù",
+      "20 năm tù"
+    ],
+    "answerIndex": 2,
+    "explanation": "Đủ 14 đến dưới 16 tuổi: tối đa 12 năm tù; đủ 16 đến dưới 18 tuổi: tối đa 18 năm tù.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.7",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-101",
+    "chapter": 7,
+    "number": 101,
+    "section": "L7",
+    "difficulty": "Trung bình",
+    "question": "Hình phạt cao nhất đối với người từ đủ 16 tuổi đến dưới 18 tuổi phạm tội là:",
+    "options": [
+      "12 năm tù",
+      "Tử hình",
+      "18 năm tù",
+      "Tù chung thân"
+    ],
+    "answerIndex": 2,
+    "explanation": "Không áp dụng tù chung thân và tử hình cho người chưa thành niên (dưới 18 tuổi).",
+    "textbookRef": "Ngân hàng PLĐC • Ch.7",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-102",
+    "chapter": 7,
+    "number": 102,
+    "section": "L7",
+    "difficulty": "Trung bình",
+    "question": "Theo Bộ luật Hình sự, án treo có thể áp dụng với người bị xử phạt tù không quá bao nhiêu năm?",
+    "options": [
+      "5 năm",
+      "3 năm",
+      "2 năm",
+      "1 năm"
+    ],
+    "answerIndex": 1,
+    "explanation": "Án treo chỉ xem xét cho người bị phạt tù không quá 3 năm có nhân thân tốt và nhiều tình tiết giảm nhẹ.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.7",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-103",
+    "chapter": 7,
+    "number": 103,
+    "section": "L7",
+    "difficulty": "Trung bình",
+    "question": "Thời hạn kháng nghị phúc thẩm vụ án hình sự của VKS cùng cấp và VKS cấp trên trực tiếp lần lượt là:",
+    "options": [
+      "15 ngày và 30 ngày kể từ ngày tuyên án",
+      "10 ngày và 20 ngày",
+      "30 ngày và 45 ngày",
+      "7 ngày và 15 ngày"
+    ],
+    "answerIndex": 0,
+    "explanation": "VKS cùng cấp: 15 ngày; VKS cấp trên trực tiếp: 30 ngày.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.7",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-104",
+    "chapter": 7,
+    "number": 104,
+    "section": "L7",
+    "difficulty": "Khó",
+    "question": "Chế định “Khám xét, thu giữ, tạm giữ, kê biên tài sản” thuộc ngành luật nào?",
+    "options": [
+      "Luật Tố tụng hình sự",
+      "Luật Hình sự",
+      "Luật Dân sự",
+      "Luật Kinh tế"
+    ],
+    "answerIndex": 0,
+    "explanation": "Đây là các biện pháp cưỡng chế, thu thập chứng cứ trong trình tự tố tụng hình sự.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.7",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-105",
+    "chapter": 7,
+    "number": 105,
+    "section": "L7",
+    "difficulty": "Khó",
+    "question": "Trong các hình phạt hình sự, hình phạt nào VỪA có thể là hình phạt chính, VỪA có thể là hình phạt bổ sung?",
+    "options": [
+      "Tử hình",
+      "Tù chung thân",
+      "Cải tạo không giam giữ",
+      "Phạt tiền và Trục xuất"
+    ],
+    "answerIndex": 3,
+    "explanation": "Phạt tiền và Trục xuất có thể được tuyên là hình phạt chính hoặc hình phạt bổ sung.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.7",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-106",
+    "chapter": 8,
+    "number": 106,
+    "section": "L8",
+    "difficulty": "Dễ",
+    "question": "Đối tượng điều chỉnh của Luật Hành chính là:",
+    "options": [
+      "Các quan hệ xã hội mang tính chấp hành và điều hành phát sinh trong hoạt động quản lý nhà nước",
+      "Quan hệ tội phạm và hình phạt",
+      "Quan hệ mua bán tài sản cá nhân",
+      "Quan hệ thừa kế di chúc"
+    ],
+    "answerIndex": 0,
+    "explanation": "Luật Hành chính điều chỉnh các quan hệ chấp hành – điều hành trong quản lý hành chính nhà nước.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.8",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-107",
+    "chapter": 8,
+    "number": 107,
+    "section": "L8",
+    "difficulty": "Dễ",
+    "question": "Trong quan hệ pháp luật hành chính, địa vị pháp lý giữa các bên như thế nào?",
+    "options": [
+      "Không có sự quản lý",
+      "Bất bình đẳng về ý chí (một bên ra lệnh, một bên phục tùng)",
+      "Tự do thỏa thuận mức phạt",
+      "Bình đẳng tuyệt đối"
+    ],
+    "answerIndex": 1,
+    "explanation": "Do đặc trưng quyền uy – phục tùng của hoạt động quản lý nhà nước.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.8",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-108",
+    "chapter": 8,
+    "number": 108,
+    "section": "L8",
+    "difficulty": "Dễ",
+    "question": "Độ tuổi tối thiểu mà cá nhân có thể phải chịu trách nhiệm hành chính là:",
+    "options": [
+      "Từ đủ 18 tuổi",
+      "Từ đủ 16 tuổi",
+      "Từ đủ 14 tuổi",
+      "Từ đủ 12 tuổi"
+    ],
+    "answerIndex": 2,
+    "explanation": "Từ đủ 14 đến dưới 16 tuổi bị xử phạt về vi phạm hành chính do cố ý; từ đủ 16 tuổi về mọi VPHC.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.8",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-109",
+    "chapter": 8,
+    "number": 109,
+    "section": "L8",
+    "difficulty": "Dễ",
+    "question": "Trong xử phạt vi phạm hành chính, “tước quyền sử dụng giấy phép” và “tịch thu tang vật, phương tiện” thường là:",
+    "options": [
+      "Hình phạt hình sự",
+      "Hình thức xử phạt bổ sung",
+      "Chế tài kỷ luật",
+      "Chế tài dân sự"
+    ],
+    "answerIndex": 1,
+    "explanation": "Cảnh cáo, phạt tiền là hình phạt chính phổ biến; tước giấy phép và tịch thu tang vật thường là hình thức bổ sung.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.8",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-110",
+    "chapter": 8,
+    "number": 110,
+    "section": "L8",
+    "difficulty": "Dễ",
+    "question": "Khiếu kiện của công dân đối với quyết định hành chính, hành vi hành chính có thể được giải quyết theo con đường nào?",
+    "options": [
+      "Khiếu nại hành chính tới chính cơ quan hành chính",
+      "Khởi kiện ra Tòa án hành chính",
+      "Cả A và B đều đúng",
+      "Không có quyền khiếu kiện"
+    ],
+    "answerIndex": 2,
+    "explanation": "Công dân có quyền khiếu nại hành chính hoặc khởi kiện trực tiếp ra Tòa án hành chính.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.8",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-111",
+    "chapter": 8,
+    "number": 111,
+    "section": "L8",
+    "difficulty": "Trung bình",
+    "question": "Khởi kiện quyết định hành chính ra Tòa án hành chính có ưu điểm nổi bật hơn khiếu nại hành chính ở điểm nào?",
+    "options": [
+      "Tòa án xét xử độc lập và chỉ tuân theo pháp luật, đảm bảo khách quan hơn",
+      "Áp dụng không có thời hiệu",
+      "Không cần bất kỳ chứng cứ nào",
+      "Được miễn hoàn toàn mọi quy định pháp luật"
+    ],
+    "answerIndex": 0,
+    "explanation": "Cơ quan hành chính vừa là người quản lý vừa giải quyết khiếu nại nên có hạn chế về tính khách quan.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.8",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-112",
+    "chapter": 8,
+    "number": 112,
+    "section": "L8",
+    "difficulty": "Trung bình",
+    "question": "Hành vi nào sau đây là biện pháp khắc phục hậu quả trong xử phạt vi phạm hành chính?",
+    "options": [
+      "Buộc khôi phục lại tình trạng ban đầu hoặc tháo dỡ công trình xây dựng trái phép",
+      "Buộc tiêu hủy vật phẩm gây hại sức khỏe, văn hóa phẩm độc hại",
+      "Buộc thực hiện biện pháp khắc phục ô nhiễm môi trường",
+      "Tất cả đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cả ba đều là các biện pháp khắc phục hậu quả trong pháp luật xử lý vi phạm hành chính.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.8",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-113",
+    "chapter": 8,
+    "number": 113,
+    "section": "L8",
+    "difficulty": "Trung bình",
+    "question": "Khẳng định nào ĐÚNG về việc tịch thu tang vật, phương tiện bị chiếm đoạt khi xử lý vi phạm hành chính?",
+    "options": [
+      "Không bao giờ trả lại cho chủ sở hữu",
+      "Không tịch thu tang vật, phương tiện bị người vi phạm chiếm đoạt trái phép mà trả lại cho chủ sở hữu hợp pháp",
+      "Chỉ tịch thu khi trị giá trên 1 triệu đồng",
+      "Tịch thu trong mọi trường hợp bất kể của ai"
+    ],
+    "answerIndex": 1,
+    "explanation": "Bảo vệ quyền sở hữu hợp pháp của người không có lỗi.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.8",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-114",
+    "chapter": 8,
+    "number": 114,
+    "section": "L8",
+    "difficulty": "Khó",
+    "question": "Điểm phân biệt cơ bản giữa “công chức” và “viên chức” theo pháp luật hiện hành là:",
+    "options": [
+      "Hai khái niệm hoàn toàn giống nhau",
+      "Công chức làm việc trong cơ quan Đảng, Nhà nước, tổ chức CT-XH (mang tính quyền lực công); viên chức làm việc tại đơn vị sự nghiệp công lập (cung ứng dịch vụ công)",
+      "Viên chức không hưởng lương",
+      "Công chức chỉ làm ở cấp xã"
+    ],
+    "answerIndex": 1,
+    "explanation": "Phân biệt rõ theo Luật Cán bộ, công chức và Luật Viên chức.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.8",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  },
+  {
+    "id": "law-bank-115",
+    "chapter": 8,
+    "number": 115,
+    "section": "L8",
+    "difficulty": "Khó",
+    "question": "Nguyên tắc áp dụng hình thức xử phạt hành chính là:",
+    "options": [
+      "Có thể áp dụng cùng lúc nhiều hình thức xử phạt chính",
+      "Hình thức bổ sung luôn áp dụng độc lập không cần hình phạt chính",
+      "Không có nguyên tắc nào",
+      "Mỗi VPHC bị áp dụng một hình thức xử phạt chính; có thể kèm một hoặc nhiều hình thức xử phạt bổ sung (và biện pháp khắc phục hậu quả)"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tương tự nguyên tắc hình sự: 1 hình thức chính, có thể 1 hoặc nhiều hình thức bổ sung.",
+    "textbookRef": "Ngân hàng PLĐC • Ch.8",
+    "deckId": "ngan_hang_chon_loc",
+    "deckLabel": "Ngân hàng chọn lọc",
+    "deck": "bank"
+  }
+]

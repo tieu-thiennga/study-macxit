@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "law-dm2-1",
+    "chapter": 1,
+    "number": 1,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Bản chất Nhà nước gồm hai thuộc tính là:",
+    "options": [
+      "Tính giai cấp và tính xã hội",
+      "Tính giai cấp",
+      "Tính xã hội",
+      "Không có thuộc tính nào"
+    ],
+    "answerIndex": 0,
+    "explanation": "Mọi nhà nước đều mang hai thuộc tính cơ bản gắn bó nhau là tính giai cấp và tính xã hội.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 1",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-2",
+    "chapter": 1,
+    "number": 2,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Tổ chức có quyền lực công đặc biệt:",
+    "options": [
+      "Nhà nước",
+      "Đoàn thanh niên cộng sản Hồ Chí Minh",
+      "Các tổ chức xã hội",
+      "Công ty"
+    ],
+    "answerIndex": 0,
+    "explanation": "Chỉ Nhà nước mới có quyền lực công cộng đặc biệt tách khỏi xã hội và bộ máy cưỡng chế chuyên nghiệp.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 2",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-3",
+    "chapter": 1,
+    "number": 3,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Kiểu Nhà nước do giai cấp thống trị thiểu số trong xã hội lập ra:",
+    "options": [
+      "Chủ nô",
+      "Phong kiến",
+      "Xã hội chủ nghĩa",
+      "Câu a và b đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Các kiểu nhà nước bóc lột (chủ nô, phong kiến, tư sản) đều là sự thống trị của thiểu số đối với đa số.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 3",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-4",
+    "chapter": 1,
+    "number": 4,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Quyền lực Nhà nước tập trung, thống nhất trong các cơ quan quyền lực do dân bầu ra là hình thức chính thể:",
+    "options": [
+      "Cộng hòa dân chủ nhân dân",
+      "Cộng hòa dân chủ tư sản",
+      "Quân chủ lập hiến",
+      "Quân chủ chuyên chế"
+    ],
+    "answerIndex": 0,
+    "explanation": "Cộng hòa dân chủ nhân dân (XHCN) tổ chức quyền lực nhà nước thống nhất thuộc về nhân dân qua Quốc hội và HĐND.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 4",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-5",
+    "chapter": 1,
+    "number": 5,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Cách thức tổ chức quyền lực nhà nước và những phương pháp cơ bản để thực hiện quyền lực nhà nước, đó là:",
+    "options": [
+      "Hình thức cấu trúc nhà nước",
+      "Hình thức nhà nước",
+      "Chế độ chính trị",
+      "Hình thức chính thể"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hình thức nhà nước gồm 3 yếu tố: hình thức chính thể, hình thức cấu trúc và chế độ chính trị.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 5",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-6",
+    "chapter": 2,
+    "number": 6,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Nguyên tắc chính trong tổ chức và hoạt động của Bộ máy Nhà nước Việt Nam:",
+    "options": [
+      "Đảng lãnh đạo",
+      "Tập trung - dân chủ",
+      "Đảm bảo sự tham gia của nhân dân vào việc quản lý nhà nước",
+      "Tất cả đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tất cả đều là những nguyên tắc hiến định cốt lõi của bộ máy Nhà nước CHXHCN Việt Nam.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 6",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-7",
+    "chapter": 1,
+    "number": 7,
+    "section": "L1",
+    "difficulty": "Trung bình",
+    "question": "Trong chính thể Cộng hòa Tổng thống, chính phủ được thành lập do:",
+    "options": [
+      "Thủ tướng",
+      "Quốc Hội",
+      "Tổng thống",
+      "Tòa án"
+    ],
+    "answerIndex": 2,
+    "explanation": "Ở chính thể Cộng hòa Tổng thống, Tổng thống đứng đầu hành pháp và trực tiếp thành lập nội các/chính phủ.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 7",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-8",
+    "chapter": 1,
+    "number": 8,
+    "section": "L1",
+    "difficulty": "Dễ",
+    "question": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là Nhà nước:",
+    "options": [
+      "Có chủ quyền chung, toàn vẹn lãnh thổ",
+      "Có một hệ thống pháp luật áp dụng trên toàn lãnh thổ",
+      "Có hai hệ thống cơ quan Nhà nước",
+      "Câu a và b đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Việt Nam là nhà nước đơn nhất nên có một chủ quyền chung và một hệ thống pháp luật duy nhất trên toàn lãnh thổ.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 8",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-9",
+    "chapter": 2,
+    "number": 9,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Cơ quan quản lý Nhà nước địa phương là:",
+    "options": [
+      "Ủy ban nhân dân các cấp",
+      "Hội đồng nhân dân các cấp",
+      "Tòa án nhân dân cấp tỉnh",
+      "Viện kiểm sát nhân dân cấp tỉnh"
+    ],
+    "answerIndex": 0,
+    "explanation": "UBND là cơ quan chấp hành của HĐND và là cơ quan hành chính (quản lý nhà nước) ở địa phương.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 9",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-10",
+    "chapter": 2,
+    "number": 10,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Cơ quan quản lý nhà nước cao nhất của nước ta là:",
+    "options": [
+      "Quốc hội",
+      "Chủ tịch nước",
+      "Chính phủ",
+      "Tòa án tối cao"
+    ],
+    "answerIndex": 2,
+    "explanation": "Chính phủ là cơ quan hành chính nhà nước cao nhất của nước CHXHCN Việt Nam.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 10",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-11",
+    "chapter": 2,
+    "number": 11,
+    "section": "L2",
+    "difficulty": "Trung bình",
+    "question": "Cơ quan nào sau đây có thẩm quyền xét cho nhập quốc tịch Việt Nam:",
+    "options": [
+      "Chủ tịch nước",
+      "Chủ tịch UBND cấp tỉnh",
+      "Thủ tướng Chính phủ",
+      "Bộ trưởng Bộ ngoại giao"
+    ],
+    "answerIndex": 0,
+    "explanation": "Chủ tịch nước có thẩm quyền quyết định cho nhập, thôi, trở lại hoặc tước quốc tịch Việt Nam.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 11",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-12",
+    "chapter": 2,
+    "number": 12,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Cơ quan quyền lực nhà nước ở địa phương, đó chính là:",
+    "options": [
+      "Ủy ban nhân dân",
+      "Tòa án nhân dân",
+      "Viện Kiểm sát nhân dân",
+      "Hội đồng nhân dân"
+    ],
+    "answerIndex": 3,
+    "explanation": "Hội đồng nhân dân do nhân dân địa phương bầu ra, là cơ quan quyền lực nhà nước ở địa phương.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 12",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-13",
+    "chapter": 2,
+    "number": 13,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Người có quyền đặc xá cho phạm nhân:",
+    "options": [
+      "Thủ tướng",
+      "Chủ tịch nước",
+      "Chủ tịch Quốc hội",
+      "Chánh án"
+    ],
+    "answerIndex": 1,
+    "explanation": "Chủ tịch nước có thẩm quyền quyết định đặc xá (còn Quốc hội quyết định đại xá).",
+    "textbookRef": "Đề thi mẫu 2 • Câu 13",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-14",
+    "chapter": 3,
+    "number": 14,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Theo quan điểm học thuyết Mác-Lênin, pháp luật xuất hiện trong xã hội:",
+    "options": [
+      "Pháp luật xuất hiện trong xã hội cùng lúc với Nhà nước",
+      "Pháp luật xuất hiện trong xã hội trước Nhà nước",
+      "Nhà nước xuất hiện trước pháp luật",
+      "Cả b & c đều đúng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Nhà nước và pháp luật là hai hiện tượng xã hội song hành, cùng ra đời do nguyên nhân kinh tế - giai cấp.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 14",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-15",
+    "chapter": 4,
+    "number": 15,
+    "section": "L4",
+    "difficulty": "Trung bình",
+    "question": "Điều ước quốc tế là hình thức pháp luật của Việt Nam khi:",
+    "options": [
+      "Việt Nam tham gia ký kết (và phê chuẩn theo luật)",
+      "Việt Nam không công nhận",
+      "Điều ước có nhiều quốc gia cùng ký kết",
+      "Điều ước được nhiều quốc gia trên thế giới công nhận"
+    ],
+    "answerIndex": 0,
+    "explanation": "Điều ước quốc tế chỉ có hiệu lực pháp lý đối với Việt Nam khi Nhà nước Việt Nam ký kết, phê chuẩn hoặc gia nhập.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 15",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-16",
+    "chapter": 3,
+    "number": 16,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Pháp luật thể hiện ý chí của:",
+    "options": [
+      "Nhà nước",
+      "Giai cấp thống trị",
+      "Tầng lớp trí thức",
+      "Câu a và b đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pháp luật là ý chí của giai cấp thống trị được đề lên thành luật thông qua Nhà nước.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 16",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-17",
+    "chapter": 3,
+    "number": 17,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Kiểu pháp luật bóc lột cuối cùng trong lịch sử:",
+    "options": [
+      "Phong kiến",
+      "Chủ nô",
+      "Tư sản",
+      "Xã hội chủ nghĩa"
+    ],
+    "answerIndex": 2,
+    "explanation": "3 kiểu pháp luật bóc lột: chủ nô → phong kiến → tư sản; kiểu cuối cùng là tư sản.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 17",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-18",
+    "chapter": 4,
+    "number": 18,
+    "section": "L4",
+    "difficulty": "Dễ",
+    "question": "Quy phạm pháp luật được thể hiện bằng hình thức:",
+    "options": [
+      "Văn bản",
+      "Lời nói",
+      "Hành vi cụ thể",
+      "Câu b và c đúng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tính xác định chặt chẽ về mặt hình thức đòi hỏi QPPL được thể hiện chủ yếu bằng văn bản.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 18",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-19",
+    "chapter": 4,
+    "number": 19,
+    "section": "L4",
+    "difficulty": "Dễ",
+    "question": "Văn bản pháp luật có giá trị hiệu lực pháp lý cao nhất trong hệ thống văn bản pháp luật nước ta:",
+    "options": [
+      "Hiến pháp",
+      "Nghị quyết của Quốc hội",
+      "Lệnh của Chủ tịch nước",
+      "Pháp lệnh"
+    ],
+    "answerIndex": 0,
+    "explanation": "Hiến pháp là đạo luật cơ bản, có hiệu lực pháp lý tối cao trong hệ thống pháp luật Việt Nam.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 19",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-20",
+    "chapter": 3,
+    "number": 20,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Bộ phận nào của quy phạm pháp luật nêu lên hoàn cảnh, điều kiện có thể xảy ra trong cuộc sống mà con người gặp phải và phải xử sự theo quy định pháp luật:",
+    "options": [
+      "Giả định",
+      "Quy định",
+      "Chế tài",
+      "Chế định pháp luật"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giả định xác định thời gian, địa điểm, chủ thể và hoàn cảnh áp dụng QPPL.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 20",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-21",
+    "chapter": 4,
+    "number": 21,
+    "section": "L4",
+    "difficulty": "Trung bình",
+    "question": "Văn bản quy phạm pháp luật nào do Hội đồng Thẩm phán TAND tối cao ban hành:",
+    "options": [
+      "Quyết định",
+      "Chỉ thị",
+      "Thông tư",
+      "Nghị quyết"
+    ],
+    "answerIndex": 3,
+    "explanation": "Hội đồng Thẩm phán TAND tối cao ban hành Nghị quyết hướng dẫn áp dụng thống nhất pháp luật.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 21",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-22",
+    "chapter": 3,
+    "number": 22,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Tổ chức xác lập và ban hành Quy phạm pháp luật là:",
+    "options": [
+      "Nhà nước",
+      "Tôn giáo",
+      "Trường học",
+      "Tất cả đều đúng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Chỉ Nhà nước (hoặc tổ chức được Nhà nước trao quyền) mới có quyền ban hành QPPL.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 22",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-23",
+    "chapter": 3,
+    "number": 23,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Khái niệm không phải là bộ phận của quy phạm pháp luật:",
+    "options": [
+      "Giả định",
+      "Quy định",
+      "Chế tài",
+      "Chế định"
+    ],
+    "answerIndex": 3,
+    "explanation": "QPPL gồm 3 bộ phận: Giả định, Quy định, Chế tài. 'Chế định' là nhóm nhiều QPPL.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 23",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-24",
+    "chapter": 3,
+    "number": 24,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Quan hệ mua bán hàng hóa là quan hệ pháp luật khi chủ thể tham gia gồm:",
+    "options": [
+      "Các cá nhân có năng lực chủ thể",
+      "Công ty với công ty",
+      "Công ty với cá nhân có năng lực chủ thể",
+      "Tất cả đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cả cá nhân lẫn pháp nhân đủ năng lực chủ thể đều có thể là bên mua/bán trong QHPL mua bán.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 24",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-25",
+    "chapter": 3,
+    "number": 25,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Năng lực hành vi của chủ thể được xác định bởi:",
+    "options": [
+      "Khả năng nhận thức của chủ thể",
+      "Khả năng điều chỉnh hành vi của chủ thể",
+      "Khả năng xã hội tác động đến hành vi chủ thể",
+      "Câu a và b đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Năng lực hành vi gắn với độ tuổi và khả năng nhận thức, làm chủ hành vi của chủ thể.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 25",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-26",
+    "chapter": 3,
+    "number": 26,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Sự kiện pháp lý nào sau đây được xem là sự biến pháp lý:",
+    "options": [
+      "Sự qua đời của một người",
+      "Lập di chúc thừa kế",
+      "Đăng ký kết hôn",
+      "Nhận con nuôi"
+    ],
+    "answerIndex": 0,
+    "explanation": "Sự qua đời (tự nhiên) xảy ra không phụ thuộc ý chí con người nên là sự biến pháp lý; các ý còn lại là hành vi pháp lý.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 26",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-27",
+    "chapter": 3,
+    "number": 27,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Khả năng của chủ thể được hưởng các quyền và nghĩa vụ mà pháp luật quy định, đó là:",
+    "options": [
+      "Năng lực chủ thể",
+      "Năng lực pháp luật",
+      "Năng lực hành vi",
+      "Tất cả đều đúng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Năng lực pháp luật là khả năng có (được hưởng) quyền và nghĩa vụ pháp lý do Nhà nước quy định.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 27",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-28",
+    "chapter": 2,
+    "number": 28,
+    "section": "L2",
+    "difficulty": "Dễ",
+    "question": "Độ tuổi để cá nhân thực hiện quyền bầu cử ở Việt Nam là:",
+    "options": [
+      "Từ đủ 16 tuổi trở lên",
+      "Từ đủ 18 tuổi trở lên",
+      "Từ đủ 21 tuổi trở lên",
+      "Từ đủ 23 tuổi trở lên"
+    ],
+    "answerIndex": 1,
+    "explanation": "Công dân đủ 18 tuổi trở lên có quyền bầu cử và đủ 21 tuổi trở lên có quyền ứng cử vào Quốc hội, HĐND.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 28",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-29",
+    "chapter": 3,
+    "number": 29,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Yếu tố nào sau đây không nằm trong thành phần của quan hệ pháp luật:",
+    "options": [
+      "Chủ thể quan hệ pháp luật",
+      "Khách thể quan hệ pháp luật",
+      "Nội dung quan hệ pháp luật",
+      "Sự kiện pháp lý"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cấu thành QHPL gồm 3 yếu tố: Chủ thể, Khách thể, Nội dung. Sự kiện pháp lý là căn cứ làm phát sinh/thay đổi/chấm dứt QHPL.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 29",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-30",
+    "chapter": 6,
+    "number": 30,
+    "section": "L6",
+    "difficulty": "Dễ",
+    "question": "Sự kiện người chết làm phát sinh các quan hệ pháp luật:",
+    "options": [
+      "Thừa kế",
+      "Hôn nhân",
+      "Tặng cho tài sản",
+      "Tất cả đều đúng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Sự kiện người chết làm mở thừa kế (phát sinh QHPL thừa kế) và chấm dứt hôn nhân.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 30",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-31",
+    "chapter": 6,
+    "number": 31,
+    "section": "L6",
+    "difficulty": "Trung bình",
+    "question": "Người không vi phạm pháp luật nhưng bị buộc phải chịu trách nhiệm dân sự thay cho người vi phạm là:",
+    "options": [
+      "Cha, mẹ đối với con (chưa thành niên)",
+      "Vợ đối với chồng",
+      "Chồng đối với vợ",
+      "Con đối với cha, mẹ"
+    ],
+    "answerIndex": 0,
+    "explanation": "Cha mẹ/người giám hộ chịu trách nhiệm bồi thường thay cho thiệt hại do con chưa đủ 15 tuổi gây ra.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 31",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-32",
+    "chapter": 7,
+    "number": 32,
+    "section": "L7",
+    "difficulty": "Dễ",
+    "question": "Trách nhiệm hình sự là trách nhiệm pháp lý do:",
+    "options": [
+      "Tòa án áp dụng đối với chủ thể vi phạm hình sự",
+      "Viện kiểm sát áp dụng",
+      "Công an áp dụng",
+      "Chính phủ áp dụng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Chỉ có Tòa án mới có quyền tuyên bản án kết tội và áp dụng trách nhiệm hình sự.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 32",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-33",
+    "chapter": 6,
+    "number": 33,
+    "section": "L6",
+    "difficulty": "Trung bình",
+    "question": "Chế tài nào sau đây không có biện pháp cảnh cáo:",
+    "options": [
+      "Hình sự",
+      "Hành chính",
+      "Kỷ luật",
+      "Dân sự"
+    ],
+    "answerIndex": 3,
+    "explanation": "Chế tài dân sự chủ yếu mang tính tài sản (bồi thường, phạt vi phạm, buộc thực hiện nghĩa vụ), không có hình thức cảnh cáo.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 33",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-34",
+    "chapter": 7,
+    "number": 34,
+    "section": "L7",
+    "difficulty": "Trung bình",
+    "question": "Chủ thể thực hiện vi phạm hình sự có thể là:",
+    "options": [
+      "Cá nhân có năng lực trách nhiệm hình sự",
+      "Tổ chức là pháp nhân",
+      "Tổ chức không là pháp nhân",
+      "Người tâm thần"
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo đáp án đề gốc (BLHS 1999). Lưu ý cập nhật: BLHS 2015 bổ sung pháp nhân thương mại chịu TNHS ở một số tội danh.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 34",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-35",
+    "chapter": 3,
+    "number": 35,
+    "section": "L3",
+    "difficulty": "Trung bình",
+    "question": "Thời điểm năng lực pháp luật và năng lực hành vi của Pháp nhân được Nhà nước công nhận là:",
+    "options": [
+      "Cùng một thời điểm",
+      "Năng lực pháp luật trước năng lực hành vi",
+      "Năng lực hành vi trước năng lực pháp luật",
+      "Câu a & c đều đúng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Hai năng lực này của pháp nhân xuất hiện đồng thời khi pháp nhân thành lập hợp pháp.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 35",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-36",
+    "chapter": 4,
+    "number": 36,
+    "section": "L4",
+    "difficulty": "Dễ",
+    "question": "Cơ quan được phép ban hành nghị định:",
+    "options": [
+      "Thủ tướng chính phủ",
+      "Quốc hội",
+      "Chính phủ",
+      "Chủ tịch nước"
+    ],
+    "answerIndex": 2,
+    "explanation": "Nghị định là văn bản QPPL do tập thể Chính phủ ban hành.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 36",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-37",
+    "chapter": 4,
+    "number": 37,
+    "section": "L4",
+    "difficulty": "Dễ",
+    "question": "Văn bản quy phạm pháp luật được áp dụng bao nhiêu lần trong thực tiễn đời sống:",
+    "options": [
+      "Một lần",
+      "Hai lần",
+      "Nhiều lần",
+      "Tất cả đều sai"
+    ],
+    "answerIndex": 2,
+    "explanation": "VBQPPL chứa quy tắc xử sự chung, được áp dụng nhiều lần và không hết hiệu lực sau một lần áp dụng.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 37",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-38",
+    "chapter": 3,
+    "number": 38,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Quy phạm pháp luật là những quy tắc xử sự mang tính bắt buộc thể hiện ý chí của:",
+    "options": [
+      "Nhà nước",
+      "Tổ chức xã hội",
+      "Tổ chức chính trị - xã hội",
+      "Tổ chức kinh tế"
+    ],
+    "answerIndex": 0,
+    "explanation": "QPPL luôn thể hiện ý chí của Nhà nước.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 38",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-39",
+    "chapter": 5,
+    "number": 39,
+    "section": "L5",
+    "difficulty": "Dễ",
+    "question": "Căn cứ phân định các ngành luật trong hệ thống pháp luật Việt Nam là:",
+    "options": [
+      "Đối tượng điều chỉnh và phương pháp điều chỉnh",
+      "Căn cứ vào chủ thể các quan hệ xã hội",
+      "Căn cứ lĩnh vực chung hay riêng trong xã hội",
+      "Tất cả đều sai"
+    ],
+    "answerIndex": 0,
+    "explanation": "Hai tiêu chuẩn kinh điển để phân chia ngành luật là đối tượng điều chỉnh và phương pháp điều chỉnh.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 39",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-40",
+    "chapter": 3,
+    "number": 40,
+    "section": "L3",
+    "difficulty": "Dễ",
+    "question": "Quy tắc xử sự do nhà nước ban hành và bảo đảm thực hiện để điều chỉnh các quan hệ xã hội, đó chính là:",
+    "options": [
+      "Quy phạm pháp luật",
+      "Chế định pháp luật",
+      "Ngành luật",
+      "Hệ thống pháp luật"
+    ],
+    "answerIndex": 0,
+    "explanation": "Đây là định nghĩa chuẩn của Quy phạm pháp luật (QPPL).",
+    "textbookRef": "Đề thi mẫu 2 • Câu 40",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-41",
+    "chapter": 5,
+    "number": 41,
+    "section": "L5",
+    "difficulty": "Dễ",
+    "question": "Tổng hợp các quy phạm pháp luật điều chỉnh các lĩnh vực khác nhau của đời sống xã hội, đó chính là:",
+    "options": [
+      "Quy phạm pháp luật",
+      "Ngành luật",
+      "Chế định pháp luật",
+      "Hệ thống pháp luật"
+    ],
+    "answerIndex": 3,
+    "explanation": "Hệ thống pháp luật bao quát toàn bộ các ngành luật điều chỉnh nhiều lĩnh vực đời sống xã hội.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 41",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-42",
+    "chapter": 6,
+    "number": 42,
+    "section": "L6",
+    "difficulty": "Dễ",
+    "question": "Các quan hệ nào sau đây là đối tượng điều chỉnh của luật Dân sự:",
+    "options": [
+      "Quan hệ tài sản phát sinh trong sản xuất, tiêu dùng giữa cá nhân với cá nhân",
+      "Quan hệ liên quan đến danh dự, nhân phẩm",
+      "Quan hệ giữa tác giả với tác phẩm của họ",
+      "Tất cả đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Luật Dân sự điều chỉnh cả quan hệ tài sản và quan hệ nhân thân (danh dự, nhân phẩm, quyền tác giả...).",
+    "textbookRef": "Đề thi mẫu 2 • Câu 42",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-43",
+    "chapter": 6,
+    "number": 43,
+    "section": "L6",
+    "difficulty": "Trung bình",
+    "question": "Quyền sử dụng tài sản hợp pháp được thực hiện bởi:",
+    "options": [
+      "Chủ sở hữu vật",
+      "Người thuê tài sản",
+      "Người chiếm hữu không có căn cứ pháp luật nhưng ngay tình",
+      "Tất cả đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cả chủ sở hữu, người thuê hợp pháp và người chiếm hữu ngay tình trong phạm vi luật định đều có quyền sử dụng.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 43",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-44",
+    "chapter": 6,
+    "number": 44,
+    "section": "L6",
+    "difficulty": "Trung bình",
+    "question": "Thời hiệu khởi kiện về thừa kế là (theo đề mẫu 2 / BLDS 2005):",
+    "options": [
+      "10 năm",
+      "15 năm",
+      "20 năm",
+      "25 năm"
+    ],
+    "answerIndex": 0,
+    "explanation": "Đáp án gốc theo BLDS 2005 là 10 năm. (Lưu ý cập nhật: BLDS 2015 quy định 30 năm đối với bất động sản, 10 năm đối với động sản).",
+    "textbookRef": "Đề thi mẫu 2 • Câu 44",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-45",
+    "chapter": 6,
+    "number": 45,
+    "section": "L6",
+    "difficulty": "Dễ",
+    "question": "Thời điểm mở thừa kế là thời điểm:",
+    "options": [
+      "Lập di chúc",
+      "Hoàn tất việc chôn cất người chết",
+      "Di chúc được chứng thực",
+      "Người để lại di sản thừa kế chết"
+    ],
+    "answerIndex": 3,
+    "explanation": "Thời điểm mở thừa kế là thời điểm người có tài sản chết (hoặc bị Tòa án tuyên bố là đã chết).",
+    "textbookRef": "Đề thi mẫu 2 • Câu 45",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-46",
+    "chapter": 6,
+    "number": 46,
+    "section": "L6",
+    "difficulty": "Dễ",
+    "question": "Thừa kế là chế định quan trọng của ngành luật nào sau đây:",
+    "options": [
+      "Luật Thừa kế",
+      "Luật Đất đai",
+      "Luật Tố tụng dân sự",
+      "Luật Dân sự"
+    ],
+    "answerIndex": 3,
+    "explanation": "Thừa kế là một chế định trọng tâm nằm trong Bộ luật Dân sự (ngành luật Dân sự).",
+    "textbookRef": "Đề thi mẫu 2 • Câu 46",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-47",
+    "chapter": 7,
+    "number": 47,
+    "section": "L7",
+    "difficulty": "Dễ",
+    "question": "Người thực hiện hành vi tội phạm có thể bị Tòa án tuyên phạt:",
+    "options": [
+      "Một hình phạt chính và một hình phạt bổ sung",
+      "Một hình phạt chính và nhiều hình phạt bổ sung",
+      "Hai hình phạt chính và một hình phạt bổ sung",
+      "Câu a & b đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Đối với mỗi tội phạm, người phạm tội chỉ bị áp dụng một hình phạt chính nhưng có thể bị áp dụng một hoặc nhiều hình phạt bổ sung.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 47",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-48",
+    "chapter": 6,
+    "number": 48,
+    "section": "L6",
+    "difficulty": "Dễ",
+    "question": "Trục xuất không phải là chế tài:",
+    "options": [
+      "Hình sự",
+      "Hành chính",
+      "Dân sự",
+      "Tất cả đều sai"
+    ],
+    "answerIndex": 2,
+    "explanation": "Trục xuất có thể là chế tài hình sự hoặc hành chính áp dụng với người nước ngoài, không phải chế tài dân sự.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 48",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-49",
+    "chapter": 7,
+    "number": 49,
+    "section": "L7",
+    "difficulty": "Dễ",
+    "question": "Hình phạt tử hình có thể áp dụng đối với người phạm tội đặc biệt nghiêm trọng là:",
+    "options": [
+      "Phụ nữ đang có thai",
+      "Phụ nữ nuôi con dưới 36 tháng tuổi",
+      "Người chưa thành niên",
+      "Người đủ 18 tuổi"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pháp luật Việt Nam không áp dụng hình phạt tử hình với người dưới 18 tuổi, phụ nữ có thai hoặc đang nuôi con dưới 36 tháng tuổi.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 49",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  },
+  {
+    "id": "law-dm2-50",
+    "chapter": 7,
+    "number": 50,
+    "section": "L7",
+    "difficulty": "Dễ",
+    "question": "Chủ thể có trách nhiệm đấu tranh phòng chống tội phạm:",
+    "options": [
+      "Mọi công dân",
+      "Các cơ quan Nhà nước",
+      "Các tổ chức khác trong xã hội",
+      "Tất cả đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Đấu tranh phòng chống tội phạm là trách nhiệm của toàn xã hội: cơ quan nhà nước, tổ chức và mọi công dân.",
+    "textbookRef": "Đề thi mẫu 2 • Câu 50",
+    "deckId": "de_mau_2",
+    "deckLabel": "Đề thi mẫu số 2",
+    "deck": "dm2"
+  }
+]

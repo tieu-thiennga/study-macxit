@@ -1,0 +1,4302 @@
+[
+  {
+    "id": "oly-1",
+    "chapter": 1,
+    "number": 1,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Tư tưởng xã hội chủ nghĩa là gì?",
+    "options": [
+      "Là một hệ thống những quan niệm phản ánh những nhu cầu, những ước mơ, nguyện vọng của các giai cấp lao động về một xã hội không có áp bức và bóc lột, mọi người đều bình đẳng và có cuộc sống ấm no, hạnh phúc.",
+      "Là những thành tựu của con người đạt được trong quá trình đấu tranh giải phóng giai cấp.",
+      "Là chế độ xã hội không có áp bức bóc lột, mọi người đều bình đẳng tự do.",
+      "Cả a, b, c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo đáp án chuẩn Olympic Bộ GD&ĐT (câu 1: D), cả 3 khía cạnh đều góp phần thể hiện tư tưởng XHCN.",
+    "textbookRef": "Olympic CNXHKH • Câu 1",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-2",
+    "chapter": 1,
+    "number": 2,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Những biểu hiện cơ bản của tư tưởng xã hội chủ nghĩa là gì?",
+    "options": [
+      "Là những ước mơ nguyện vọng về một chế độ xã hội ai cũng có việc làm ai cũng lao động.",
+      "Là quan niệm về một chế độ xã hội mà tư liệu sản xuất đều thuộc về mọi thành viên xã hội.",
+      "Là những tư tưởng về một xã hội, trong đó mọi người đều bình đẳng, có cuộc sống ấm no, tự do, hạnh phúc.",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cả ba ý đều là biểu hiện cơ bản của tư tưởng xã hội chủ nghĩa.",
+    "textbookRef": "Olympic CNXHKH • Câu 2",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-3",
+    "chapter": 1,
+    "number": 3,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Những yếu tố tư tưởng XHCN được xuất hiện từ khi nào?",
+    "options": [
+      "Chế độ tư bản chủ nghĩa ra đời",
+      "Sự xuất hiện chế độ tư hữu, xuất hiện giai cấp thống trị và bóc lột.",
+      "Sự xuất hiện giai cấp công nhân",
+      "Ngay từ thời cộng sản nguyên thuỷ."
+    ],
+    "answerIndex": 1,
+    "explanation": "Tư tưởng XHCN nảy sinh từ khi xã hội xuất hiện chế độ tư hữu, áp bức và bóc lột giai cấp.",
+    "textbookRef": "Olympic CNXHKH • Câu 3",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-4",
+    "chapter": 1,
+    "number": 4,
+    "section": "1.2",
+    "difficulty": "Dễ",
+    "question": "Đối tượng nghiên cứu của chủ nghĩa xã hội khoa học là gì?",
+    "options": [
+      "Là những quy luật và tính quy luật chính trị – xã hội của quá trình phát sinh, hình thành và phát triển hình thái kinh tế - xã hội cộng sản chủ nghĩa.",
+      "Là những quy luật hình thành, phát triển và hoàn thiện của các hình thái kinh tế - xã hội.",
+      "Là những quy luật và tính quy luật chính trị – xã hội của quá trình phát sinh, hình thành và phát triển hình thái kinh tế - xã hội chủ nghĩa xã hội.",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 0,
+    "explanation": "Đối tượng của CNXHKH là các quy luật chính trị - xã hội của quá trình phát sinh, hình thành và phát triển HTKT-XH cộng sản chủ nghĩa.",
+    "textbookRef": "Olympic CNXHKH • Câu 4",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-5",
+    "chapter": 1,
+    "number": 5,
+    "section": "1.2",
+    "difficulty": "Dễ",
+    "question": "Chức năng và nhiệm vụ của chủ nghĩa xã hội khoa học là gì?",
+    "options": [
+      "Là trang bị những tri thức khoa học của chủ nghĩa Mác - Lênin đã phát hiện ra và luận giải về quá trình tất yếu lịch sử dẫn đến hình thành, phát triển hình thái kinh tế - xã hội cộng sản, giải phóng xã hội, giải phóng con người.",
+      "Là giáo dục, trang bị lập trường tư tưởng chính trị của giai cấp công nhân cho đảng cộng sản, giai cấp công nhân và nhân dân lao động.",
+      "Là định hướng về chính trị – xã hội cho mọi hoạt động của giai cấp công nhân, của đảng cộng sản, của nhà nước và của nhân dân lao động trên mọi lĩnh vực.",
+      "Cả a, b và c đều đúng."
+    ],
+    "answerIndex": 3,
+    "explanation": "CNXHKH đồng thời thực hiện cả 3 chức năng nhận thức, giáo dục và định hướng chính trị - xã hội.",
+    "textbookRef": "Olympic CNXHKH • Câu 5",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-6",
+    "chapter": 1,
+    "number": 6,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Ai đã đưa ra quan niệm “CNXH là sự phản kháng và đấu tranh chống sự bóc lột người lao động, một cuộc đấu tranh nhằm hoàn toàn xoá bỏ sự bóc lột”?",
+    "options": [
+      "S.Phuriê",
+      "C.Mác",
+      "Ph.Ănghen",
+      "V.I.Lênin"
+    ],
+    "answerIndex": 3,
+    "explanation": "Đây là quan niệm nổi tiếng của V.I. Lênin về chủ nghĩa xã hội.",
+    "textbookRef": "Olympic CNXHKH • Câu 6",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-7",
+    "chapter": 1,
+    "number": 7,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Ai được coi là người mở đầu các trào lưu xã hội chủ nghĩa và cộng sản chủ nghĩa thời cận đại?",
+    "options": [
+      "Tômađô Campanenla",
+      "Tômát Morơ",
+      "Arítxtốt",
+      "Platôn"
+    ],
+    "answerIndex": 1,
+    "explanation": "Tômát Morơ (1478–1535) là người mở đầu trào lưu CNXH không tưởng thời cận đại.",
+    "textbookRef": "Olympic CNXHKH • Câu 7",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-8",
+    "chapter": 1,
+    "number": 8,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Ai là người viết tác phẩm “Không tưởng” (Utôpi)?",
+    "options": [
+      "Xanh Xi Mông",
+      "Campanenla",
+      "Tômát Morơ",
+      "Uynxtenli"
+    ],
+    "answerIndex": 2,
+    "explanation": "Tác phẩm Utopia (Không tưởng) xuất bản năm 1516 của Tômát Morơ.",
+    "textbookRef": "Olympic CNXHKH • Câu 8",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-9",
+    "chapter": 1,
+    "number": 9,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Ai là người đã đưa ra chủ trương thiết lập nền “Chuyên chính cách mạng của những người lao động”?",
+    "options": [
+      "Tômát Morơ",
+      "Xanh Ximông",
+      "Grắccơ Babớp",
+      "Morenly"
+    ],
+    "answerIndex": 2,
+    "explanation": "Grắccơ Babớp là nhà CNXH không tưởng thế kỷ XVIII đề xuất chuyên chính cách mạng của người lao động.",
+    "textbookRef": "Olympic CNXHKH • Câu 9",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-10",
+    "chapter": 1,
+    "number": 10,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Tư tưởng về “Giang sơn ngàn năm của Chúa” xuất hiện ở thời đại nào?",
+    "options": [
+      "Cộng sản nguyên thuỷ",
+      "Thời cổ đại",
+      "Thời cận đại",
+      "Thời phục hưng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo bảng đáp án Olympic Bộ GD&ĐT: B (Thời cổ đại).",
+    "textbookRef": "Olympic CNXHKH • Câu 10",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-11",
+    "chapter": 1,
+    "number": 11,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Tác phẩm “Thành phố mặt trời” là của tác giả nào?",
+    "options": [
+      "Giêrắcdơ Uyxntenli",
+      "Tômađô Campanenla",
+      "Giăng Mêliê",
+      "Sáclơ Phuriê"
+    ],
+    "answerIndex": 1,
+    "explanation": "Tômađô Campanenla là tác giả kiệt tác 'Thành phố Mặt Trời'.",
+    "textbookRef": "Olympic CNXHKH • Câu 11",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-12",
+    "chapter": 1,
+    "number": 12,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Ai đã viết tác phẩm “Những di chúc của tôi”?",
+    "options": [
+      "Tômát Morơ",
+      "Giăng Mêliê",
+      "Grắccơ Babớp",
+      "Morenly"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giăng Mêliê (nhà tư tưởng Pháp thế kỷ XVII–XVIII) là tác giả 'Những di chúc của tôi'.",
+    "textbookRef": "Olympic CNXHKH • Câu 12",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-13",
+    "chapter": 1,
+    "number": 13,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Ai là người đã nêu ra “Tuyên ngôn của những người bình dân”?",
+    "options": [
+      "Tômát Morơ",
+      "Xanh Ximông",
+      "Grắccơ Babớp",
+      "Morenly"
+    ],
+    "answerIndex": 2,
+    "explanation": "Grắccơ Babớp là người đề xướng 'Tuyên ngôn của những người bình dân'.",
+    "textbookRef": "Olympic CNXHKH • Câu 13",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-14",
+    "chapter": 1,
+    "number": 14,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Ai là người đặt vấn đề đấu tranh cho chủ nghĩa xã hội với tính cách là một phong trào thực tiễn (Phong trào hiện thực)?",
+    "options": [
+      "Tômát Morơ",
+      "Xanh Ximông",
+      "Grắccơ Babớp",
+      "Morenly"
+    ],
+    "answerIndex": 2,
+    "explanation": "Grắccơ Babớp khởi xướng phong trào 'những người bình đẳng' mang tính thực tiễn.",
+    "textbookRef": "Olympic CNXHKH • Câu 14",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-15",
+    "chapter": 1,
+    "number": 15,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Những nhà tư tưởng tiêu biểu của chủ nghĩa xã hội không tưởng phê phán đầu thế kỷ XIX?",
+    "options": [
+      "Grắccơ Babớp, Xanh Ximông, Sáclơ Phuriê",
+      "Xanh Ximông, Sáclơ Phuriê, G. Mably",
+      "Xanh Ximông, Sáclơ Phuriê, Rôbớt Ôoen",
+      "Xanh Ximông, Giăng Mêliê, Rôbớt Ôoen"
+    ],
+    "answerIndex": 2,
+    "explanation": "Ba đại biểu lớn nhất của CNXH không tưởng phê phán đầu thế kỷ XIX: Xanh Ximông, Phuriê và Ôoen.",
+    "textbookRef": "Olympic CNXHKH • Câu 15",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-16",
+    "chapter": 1,
+    "number": 16,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Nhà tư tưởng xã hội chủ nghĩa không tưởng nào đã nói đến vấn đề giai cấp và xung đột giai cấp?",
+    "options": [
+      "Xanh Ximông",
+      "Sáclơ Phuriê",
+      "Rôbớt Ôoen",
+      "Grắccơ Babớp"
+    ],
+    "answerIndex": 0,
+    "explanation": "Xanh Ximông đã nhận thấy xung đột giữa các giai cấp trong xã hội.",
+    "textbookRef": "Olympic CNXHKH • Câu 16",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-17",
+    "chapter": 1,
+    "number": 17,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Nhà tư tưởng xã hội chủ nghĩa nào đã tố cáo quá trình tích luỹ tư bản chủ nghĩa bằng hình ảnh “cừu ăn thịt người”?",
+    "options": [
+      "Tômát Morơ",
+      "Sáclơ Phuriê",
+      "Rôbớt Ôoen",
+      "Grắccơ Babớp"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tômát Morơ dùng hình ảnh 'cừu ăn thịt người' phê phán phong trào rào đất cướp ruộng ở Anh.",
+    "textbookRef": "Olympic CNXHKH • Câu 17",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-18",
+    "chapter": 1,
+    "number": 18,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Ai là người nêu ra luận điểm: Trong nền kinh tế tư bản chủ nghĩa, “sự nghèo khổ được sinh ra từ chính sự thừa thãi”?",
+    "options": [
+      "Xanh Ximông",
+      "Sáclơ Phuriê",
+      "Rôbớt Ôoen",
+      "Tômát Morơ"
+    ],
+    "answerIndex": 1,
+    "explanation": "Sáclơ Phuriê đã phát hiện mâu thuẫn nghịch lý của CNTB: nghèo khổ sinh ra từ chính sự thừa thãi.",
+    "textbookRef": "Olympic CNXHKH • Câu 18",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-19",
+    "chapter": 1,
+    "number": 19,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Nhà tư tưởng xã hội chủ nghĩa nào đã chia lịch sử phát triển của nhân loại thành các giai đoạn: mông muội, dã man, gia trưởng và văn minh?",
+    "options": [
+      "Xanh Ximông",
+      "Sáclơ Phuriê",
+      "Grắccơ Babớp",
+      "Tômát Morơ"
+    ],
+    "answerIndex": 1,
+    "explanation": "Sáclơ Phuriê phân chia lịch sử nhân loại theo 4 giai đoạn trên.",
+    "textbookRef": "Olympic CNXHKH • Câu 19",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-20",
+    "chapter": 1,
+    "number": 20,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Ai đã nêu ra tư tưởng: trình độ giải phóng xã hội được đo bằng trình độ giải phóng phụ nữ?",
+    "options": [
+      "Xanh Ximông",
+      "Sáclơ Phuriê",
+      "Grắccơ Babớp",
+      "Rôbớt Ôoen"
+    ],
+    "answerIndex": 1,
+    "explanation": "Luận điểm tiến bộ nổi tiếng của Sáclơ Phuriê về bình đẳng giới.",
+    "textbookRef": "Olympic CNXHKH • Câu 20",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-21",
+    "chapter": 1,
+    "number": 21,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Người mơ ước xây dựng thành phố mặt trời, mà trong đó không có nạn thất nghiệp, không có kẻ lười biếng, ai cũng lao động. Ông là ai?",
+    "options": [
+      "Giê-rắc Uynxteli",
+      "Grắc Babơp",
+      "Tômađô Cămpanela",
+      "Tô mát Mo rơ"
+    ],
+    "answerIndex": 2,
+    "explanation": "Tômađô Campanenla trong tác phẩm 'Thành phố Mặt Trời'.",
+    "textbookRef": "Olympic CNXHKH • Câu 21",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-22",
+    "chapter": 1,
+    "number": 22,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Nhà tư tưởng xã hội chủ nghĩa nào đã tiến hành thực nghiệm xã hội cộng sản trong lòng xã hội tư bản?",
+    "options": [
+      "Xanh Ximông",
+      "Sáclơ Phuriê",
+      "Grắccơ Babớp",
+      "Rôbớt Ôoen"
+    ],
+    "answerIndex": 3,
+    "explanation": "Rôbớt Ôoen đã bỏ tài sản thử nghiệm mô hình cộng xã ở Anh và Mỹ (New Harmony).",
+    "textbookRef": "Olympic CNXHKH • Câu 22",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-23",
+    "chapter": 1,
+    "number": 23,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Nhà tư tưởng xã hội chủ nghĩa nào đã bị phá sản trong khi thực nghiệm tư tưởng cộng sản chủ nghĩa của mình?",
+    "options": [
+      "Xanh Ximông",
+      "Sáclơ Phuriê",
+      "Rôbớt Ôoen",
+      "Tômát Morơ"
+    ],
+    "answerIndex": 2,
+    "explanation": "Thực nghiệm cộng xã tại Mỹ của Rôbớt Ôoen thất bại và khiến ông phá sản.",
+    "textbookRef": "Olympic CNXHKH • Câu 23",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-24",
+    "chapter": 1,
+    "number": 24,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Những đại biểu tiêu biểu cho chủ nghĩa xã hội không tưởng phê phán thế kỷ XIX ở Pháp và Anh?",
+    "options": [
+      "Xanh xi mông",
+      "Phuriê",
+      "Rô Bớc Ô Oen",
+      "Cả a, b, c."
+    ],
+    "answerIndex": 3,
+    "explanation": "Xanh Ximông, Phuriê (Pháp) và Rôbớt Ôoen (Anh) là 3 đại biểu tiêu biểu nhất.",
+    "textbookRef": "Olympic CNXHKH • Câu 24",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-25",
+    "chapter": 1,
+    "number": 25,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Chọn những tác giả nào đúng với tác phẩm của họ?",
+    "options": [
+      "Tômát Morơ: Tác phẩm Thành phố mặt trời",
+      "Tômađô Campanenla: Tác phẩm Không tưởng (Utopie)",
+      "Grắccơ Babớp: Tuyên ngôn của những người bình dân",
+      "Cả ba đều sai."
+    ],
+    "answerIndex": 2,
+    "explanation": "A và B bị đảo ngược tác giả; C đúng: Babớp với 'Tuyên ngôn của những người bình dân'.",
+    "textbookRef": "Olympic CNXHKH • Câu 25",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-26",
+    "chapter": 1,
+    "number": 26,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Những hạn chế cơ bản của các nhà tư tưởng xã hội chủ nghĩa trước Mác là gì?",
+    "options": [
+      "Chưa thấy được bản chất bóc lột và quá trình phát sinh phát triển và diệt vong tất yếu của chủ nghĩa tư bản.",
+      "Không dùng bạo lực cách mạng để xoá bỏ chế độ tư bản chủ nghĩa.",
+      "Không phát hiện được lực lượng xã hội tiên phong có thể thực hiện cuộc chuyển biến cách mạng từ chủ nghĩa tư bản lên chủ nghĩa xã hội và cộng sản chủ nghĩa.",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cả ba đều là hạn chế lịch sử kinh điển của CNXH không tưởng trước Mác.",
+    "textbookRef": "Olympic CNXHKH • Câu 26",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-27",
+    "chapter": 1,
+    "number": 27,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Nguyên nhân chủ yếu của những hạn chế của chủ nghĩa xã hội không tưởng là?",
+    "options": [
+      "Do trình độ nhận thức của những nhà tư tưởng.",
+      "Do khoa học chưa phát triển.",
+      "Do những điều kiện lịch sử khách quan quy định.",
+      "Cả a, b, c."
+    ],
+    "answerIndex": 2,
+    "explanation": "Nguyên nhân chủ yếu bắt nguồn từ điều kiện kinh tế - xã hội, lịch sử khách quan đương thời chưa chín muồi.",
+    "textbookRef": "Olympic CNXHKH • Câu 27",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-28",
+    "chapter": 1,
+    "number": 28,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "C. Mác sinh ngày tháng năm nào?",
+    "options": [
+      "14.3.1918",
+      "5.5.1820",
+      "5.5.1818",
+      "22.4.1818"
+    ],
+    "answerIndex": 2,
+    "explanation": "C. Mác sinh ngày 05/05/1818 tại Trier (Đức).",
+    "textbookRef": "Olympic CNXHKH • Câu 28",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-29",
+    "chapter": 1,
+    "number": 29,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "C. Mác mất ngày tháng năm nào?",
+    "options": [
+      "14.3.1883",
+      "14.3.1881",
+      "5.8.1883",
+      "21.1.1883"
+    ],
+    "answerIndex": 0,
+    "explanation": "C. Mác qua đời ngày 14/03/1883 tại London (Anh).",
+    "textbookRef": "Olympic CNXHKH • Câu 29",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-30",
+    "chapter": 1,
+    "number": 30,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Ph. Ăngghen sinh ngày tháng năm nào?",
+    "options": [
+      "25.11.1818",
+      "28.11.1820",
+      "5.5.1820",
+      "22.4.1820"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ph. Ăngghen sinh ngày 28/11/1820.",
+    "textbookRef": "Olympic CNXHKH • Câu 30",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-31",
+    "chapter": 1,
+    "number": 31,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Ph. Ăngghen mất ngày tháng năm nào?",
+    "options": [
+      "14.3.1888",
+      "5.8.1895",
+      "28.11.1895",
+      "21.1.1895"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ph. Ăngghen qua đời ngày 05/08/1895.",
+    "textbookRef": "Olympic CNXHKH • Câu 31",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-32",
+    "chapter": 1,
+    "number": 32,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Ai là người được Ph.Ăngghen nhận xét là “có tầm mắt rộng thiên tài”?",
+    "options": [
+      "Phuriê",
+      "Ôoen",
+      "G. Babớp",
+      "Xanh Ximông"
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo bảng đáp án Olympic Bộ GD&ĐT: A (Phuriê).",
+    "textbookRef": "Olympic CNXHKH • Câu 32",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-33",
+    "chapter": 1,
+    "number": 33,
+    "section": "1.1",
+    "difficulty": "Khó",
+    "question": "Ai là người được Ph.Ăngghen đánh giá là “nắm phép biện chứng một cách cũng tài tình như Hêghen là người đương thời với ông”?",
+    "options": [
+      "Mê li ê",
+      "Xanh Ximông",
+      "Phuriê",
+      "Ôoen"
+    ],
+    "answerIndex": 2,
+    "explanation": "Ph. Ăngghen đánh giá cao tư duy biện chứng của Sáclơ Phuriê.",
+    "textbookRef": "Olympic CNXHKH • Câu 33",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-34",
+    "chapter": 1,
+    "number": 34,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Ai là người được Ph.Ăngghen nhận xét “Mọi phong trào xã hội, mọi thành tựu thực sự đã diễn ra ở Anh vì lợi ích của công nhân đều gắn với tên tuổi của ông”?",
+    "options": [
+      "G. Uynxtlenli",
+      "Xanh Ximông",
+      "Các Mác",
+      "Ôoen"
+    ],
+    "answerIndex": 3,
+    "explanation": "Nhận xét nổi tiếng của Ph. Ăngghen về Rôbớt Ôoen ở nước Anh.",
+    "textbookRef": "Olympic CNXHKH • Câu 34",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-35",
+    "chapter": 1,
+    "number": 35,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Ai là người nêu ra quan điểm: “Dân vi quý, xã tắc thứ chi, quân vi khinh” (Dân là trọng hơn cả, xã tắc đứng đằng sau, vua còn nhẹ hơn)?",
+    "options": [
+      "Khổng Tử",
+      "Mạnh Tử",
+      "Hàn Phi Tử",
+      "Tuân tử"
+    ],
+    "answerIndex": 1,
+    "explanation": "Đây là tư tưởng dân bản nổi tiếng của Mạnh Tử.",
+    "textbookRef": "Olympic CNXHKH • Câu 35",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-36",
+    "chapter": 1,
+    "number": 36,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Ai trong số những người sau đây được Các Mác coi là nhà tư tưởng vĩ đại nhất thời cổ đại?",
+    "options": [
+      "Đêmôcrit",
+      "Êpiquyarơ",
+      "Aristôt",
+      "Platôn"
+    ],
+    "answerIndex": 2,
+    "explanation": "C. Mác đánh giá Aristôt là nhà tư tưởng vĩ đại nhất thời cổ đại.",
+    "textbookRef": "Olympic CNXHKH • Câu 36",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-37",
+    "chapter": 1,
+    "number": 37,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Nội dung cơ bản nhất mà nhờ đó chủ nghĩa xã hội từ không tưởng trở thành khoa học?",
+    "options": [
+      "Lên án mạnh mẽ chủ nghĩa tư bản.",
+      "Phản ánh đúng khát vọng của nhân dân lao động bị áp bức.",
+      "Phát hiện ra giai cấp công nhân là lực lượng xã hội có thể thủ tiêu CNTB, xây dựng CNXH.",
+      "Chỉ ra sự cần thiết phải thay thế chủ nghĩa tư bản bằng chủ nghĩa xã hội."
+    ],
+    "answerIndex": 2,
+    "explanation": "Phát hiện sứ mệnh lịch sử của giai cấp công nhân là bước ngoặt đưa CNXH từ không tưởng thành khoa học.",
+    "textbookRef": "Olympic CNXHKH • Câu 37",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-38",
+    "chapter": 1,
+    "number": 38,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Những điều kiện và tiền đề khách quan nào dẫn đến sự ra đời của chủ nghĩa xã hội khoa học:",
+    "options": [
+      "Sự ra đời và phát triển của nền đại công nghiệp tư bản chủ nghĩa",
+      "Sự trưởng thành của giai cấp công nhân công nghiệp",
+      "Những thành tựu khoa học tự nhiên và tư tưởng lí luận đầu thế kỉ 19",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Gồm đủ điều kiện kinh tế - xã hội, khoa học tự nhiên và tiền đề tư tưởng lý luận.",
+    "textbookRef": "Olympic CNXHKH • Câu 38",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-39",
+    "chapter": 1,
+    "number": 39,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Tiền đề nào là nguồn gốc lý luận trực tiếp của chủ nghĩa xã hội khoa học?",
+    "options": [
+      "Triết học cổ điển Đức",
+      "Kinh tế chính trị học cổ điển Anh",
+      "Chủ nghĩa xã hội không tưởng – phê phán",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Ba nguồn gốc lý luận trực tiếp của chủ nghĩa Mác nói chung và CNXHKH nói riêng.",
+    "textbookRef": "Olympic CNXHKH • Câu 39",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-40",
+    "chapter": 1,
+    "number": 40,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Ph. Ăngghen đã đánh giá: “Hai phát hiện vĩ đại này đã đưa chủ nghĩa xã hội trở thành một khoa học”. Hai phát kiến đó là gì?",
+    "options": [
+      "Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử",
+      "Sứ mệnh lịch sử của giai cấp công nhân – Học thuyết giá trị thặng dư",
+      "Học thuyết giá trị thặng dư – Chủ nghĩa duy vật lịch sử",
+      "Sứ mệnh lịch sử của giai cấp công nhân – Chủ nghĩa duy vật lịch sử"
+    ],
+    "answerIndex": 2,
+    "explanation": "Hai phát kiến vĩ đại của C. Mác: Chủ nghĩa duy vật lịch sử và Học thuyết giá trị thặng dư.",
+    "textbookRef": "Olympic CNXHKH • Câu 40",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-41",
+    "chapter": 1,
+    "number": 41,
+    "section": "1.2",
+    "difficulty": "Trung bình",
+    "question": "Vì sao chủ nghĩa xã hội khoa học theo nghĩa rộng là chủ nghĩa Mác - Lênin?",
+    "options": [
+      "Vì chủ nghĩa xã hội khoa học đã phác thảo ra mô hình chủ nghĩa xã hội và chủ nghĩa cộng sản.",
+      "Vì chủ nghĩa xã hội khoa học đã luận chứng về sứ mệnh lịch sử của giai cấp công nhân hiện đại.",
+      "Vì chủ nghĩa xã hội khoa học dựa vào triết học, kinh tế chính trị để lý giải tính tất yếu lịch sử của Cách mạng xã hội chủ nghĩa và Hình thái kinh tế – xã hội cộng sản chủ nghĩa gắn liền với vai trò lãnh đạo của giai cấp công nhân.",
+      "Cả a, b và c."
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo nghĩa rộng, CNXHKH tổng hợp triết học, KTCT để luận giải toàn diện tất yếu HTKT-XH CSCN.",
+    "textbookRef": "Olympic CNXHKH • Câu 41",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-42",
+    "chapter": 1,
+    "number": 42,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Tác phẩm “Phê phán cương lĩnh Gôta” là của ai?",
+    "options": [
+      "C.Mác",
+      "Ph.Ănghen",
+      "C.Mác và Ph.Ănghen",
+      "V.I.Lênin"
+    ],
+    "answerIndex": 0,
+    "explanation": "C. Mác viết 'Phê phán Cương lĩnh Gôta' năm 1875.",
+    "textbookRef": "Olympic CNXHKH • Câu 42",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-43",
+    "chapter": 1,
+    "number": 43,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Tác phẩm nào được Lênin đánh giá là “tác phẩm chủ yếu và cơ bản trình bày chủ nghĩa xã hội khoa học”?",
+    "options": [
+      "Chống Đuyrinh",
+      "Tư bản",
+      "Hệ tư tưởng Đức",
+      "Phê phán cương lĩnh Gôta"
+    ],
+    "answerIndex": 1,
+    "explanation": "Bộ Tư bản là tác phẩm chủ yếu và cơ bản trình bày CNXHKH theo đánh giá của V.I. Lênin.",
+    "textbookRef": "Olympic CNXHKH • Câu 43",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-44",
+    "chapter": 1,
+    "number": 44,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Câu nói: “Thực hiện sự nghiệp giải phóng thế giới ấy - đó là sứ mệnh lịch sử của giai cấp vô sản hiện đại” là của ai?",
+    "options": [
+      "Các Mác",
+      "Ph. Ăngghen",
+      "Lênin",
+      "Hồ Chí Minh"
+    ],
+    "answerIndex": 1,
+    "explanation": "Đây là luận điểm của Ph. Ăngghen trong tác phẩm Chống Đuyrinh.",
+    "textbookRef": "Olympic CNXHKH • Câu 44",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-45",
+    "chapter": 3,
+    "number": 45,
+    "section": "3.1",
+    "difficulty": "Khó",
+    "question": "Lý thuyết phân kỳ hình thái kinh tế - xã hội cộng sản chủ nghĩa lần đầu tiên được đề cập trong tác phẩm nào?",
+    "options": [
+      "Tuyên ngôn của Đảng cộng sản.",
+      "Nội chiến ở Pháp.",
+      "Bộ tư bản.",
+      "Phê phán Cương lĩnh Gôta."
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo bảng đáp án Olympic Bộ GD&ĐT: A (Tuyên ngôn của Đảng Cộng sản). (Phát triển đầy đủ sau đó trong Phê phán Cương lĩnh Gôta).",
+    "textbookRef": "Olympic CNXHKH • Câu 45",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-46",
+    "chapter": 1,
+    "number": 46,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Quốc tế cộng sản là tên gọi khác của:",
+    "options": [
+      "Quốc tế I",
+      "Quốc tế II",
+      "Quốc tế III",
+      "Hội liên hiệp công nhân quốc tế"
+    ],
+    "answerIndex": 2,
+    "explanation": "Quốc tế III (thành lập năm 1919 do V.I. Lênin sáng lập) còn gọi là Quốc tế Cộng sản.",
+    "textbookRef": "Olympic CNXHKH • Câu 46",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-47",
+    "chapter": 1,
+    "number": 47,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Tác phẩm đầu tiên mà Các Mác và Ăngghen viết chung là tác phẩm nào?",
+    "options": [
+      "Hệ tư tưởng Đức.",
+      "Tuyên ngôn Đảng Cộng sản.",
+      "Gia đình thần thánh.",
+      "Tình cảnh giai cấp công nhân Anh."
+    ],
+    "answerIndex": 2,
+    "explanation": "'Gia đình thần thánh' (1844) là tác phẩm viết chung đầu tiên của C. Mác và Ph. Ăngghen.",
+    "textbookRef": "Olympic CNXHKH • Câu 47",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-48",
+    "chapter": 1,
+    "number": 48,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Tác phẩm nào đánh dấu sự ra đời của chủ nghĩa xã hội khoa học?",
+    "options": [
+      "Hệ tư tưởng Đức",
+      "Tình cảnh giai cấp lao động ở Anh",
+      "Tuyên ngôn của Đảng cộng sản",
+      "Những nguyên lý của chủ nghĩa cộng sản"
+    ],
+    "answerIndex": 2,
+    "explanation": "Tuyên ngôn của Đảng Cộng sản (2/1848) đánh dấu sự ra đời chính thức của CNXHKH.",
+    "textbookRef": "Olympic CNXHKH • Câu 48",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-49",
+    "chapter": 1,
+    "number": 49,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Lần đầu tiên Ph.Ăngghen nói chủ nghĩa Mác cấu thành bởi ba bộ phận trong tác phẩm nào?",
+    "options": [
+      "Sự phát triển của chủ nghĩa xã hội từ không tưởng đến khoa học",
+      "Tình cảnh giai cấp công nhân Anh",
+      "Tuyên ngôn của Đảng cộng sản",
+      "Chống Đuyrinh"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tác phẩm 'Chống Đuyrinh' chia rõ 3 bộ phận cấu thành chủ nghĩa Mác.",
+    "textbookRef": "Olympic CNXHKH • Câu 49",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-50",
+    "chapter": 1,
+    "number": 50,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Phát hiện nào sau đây của C. Mác và Ph. Ăngghen?",
+    "options": [
+      "Chủ nghĩa duy vật lịch sử",
+      "Học thuyết giá trị thặng dư",
+      "Sứ mệnh lịch sử của giai cấp công nhân",
+      "Cả a, b, c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Ba phát kiến vĩ đại của C. Mác và Ph. Ăngghen.",
+    "textbookRef": "Olympic CNXHKH • Câu 50",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-51",
+    "chapter": 2,
+    "number": 51,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Phạm trù nào được coi là cơ bản nhất, là xuất phát điểm của chủ nghĩa xã hội khoa học?",
+    "options": [
+      "Giai cấp công nhân",
+      "Sứ mệnh lịch sử của giai cấp công nhân",
+      "Chuyên chính vô sản",
+      "Xã hội chủ nghĩa"
+    ],
+    "answerIndex": 1,
+    "explanation": "Sứ mệnh lịch sử của giai cấp công nhân là phạm trù trung tâm, xuất phát điểm của CNXHKH.",
+    "textbookRef": "Olympic CNXHKH • Câu 51",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-52",
+    "chapter": 3,
+    "number": 52,
+    "section": "3.1",
+    "difficulty": "Trung bình",
+    "question": "Câu “Sự phát triển tự do của mọi người là điều kiện cho sự phát triển tự do của tất cả mọi người” là của ai?",
+    "options": [
+      "C.Mác",
+      "Ph.Ăngghen",
+      "C.Mác và Ph.Ăngghen",
+      "V.I. Lênin"
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo bảng đáp án Olympic Bộ GD&ĐT: A (C.Mác).",
+    "textbookRef": "Olympic CNXHKH • Câu 52",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-53",
+    "chapter": 2,
+    "number": 53,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "C. Mác và Ph. Ăngghen đã dựa vào những phát kiến nào để xây dựng luận chứng về sứ mệnh lịch sử của giai cấp công nhân?",
+    "options": [
+      "Chủ nghĩa xã hội không tưởng – phê phán",
+      "Chủ nghĩa duy vật lịch sử và Học thuyết giá trị thặng dư",
+      "Triết học cổ điển Đức và Kinh tế chính trị học cổ điển Anh.",
+      "Cả ba đều đúng"
+    ],
+    "answerIndex": 1,
+    "explanation": "CNDV lịch sử và Học thuyết giá trị thặng dư là nền tảng luận chứng sứ mệnh lịch sử của GCCN.",
+    "textbookRef": "Olympic CNXHKH • Câu 53",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-54",
+    "chapter": 1,
+    "number": 54,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Chủ nghĩa duy vật lịch sử và Học thuyết giá trị thặng dư đã được C. Mác phát triển và trình bày một cách có hệ thống trong tác phẩm nào?",
+    "options": [
+      "Hệ tư tưởng Đức",
+      "Tình cảnh của giai cấp lao động ở Anh",
+      "Bộ Tư bản",
+      "Những nguyên lý của chủ nghĩa cộng sản"
+    ],
+    "answerIndex": 2,
+    "explanation": "Bộ Tư bản trình bày có hệ thống cả CNDVLS và học thuyết giá trị thặng dư.",
+    "textbookRef": "Olympic CNXHKH • Câu 54",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-55",
+    "chapter": 1,
+    "number": 55,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "V.I. Lênin sinh ngày tháng năm nào?",
+    "options": [
+      "5.5.1870",
+      "22.4.1870",
+      "18.3.1870",
+      "28.11.1870"
+    ],
+    "answerIndex": 1,
+    "explanation": "V.I. Lênin sinh ngày 22/04/1870.",
+    "textbookRef": "Olympic CNXHKH • Câu 55",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-56",
+    "chapter": 1,
+    "number": 56,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "V.I. Lênin mất ngày tháng năm nào?",
+    "options": [
+      "22.4.1924",
+      "21.1.1924",
+      "21.1.1922",
+      "28.1.1924"
+    ],
+    "answerIndex": 1,
+    "explanation": "V.I. Lênin qua đời ngày 21/01/1924.",
+    "textbookRef": "Olympic CNXHKH • Câu 56",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-57",
+    "chapter": 1,
+    "number": 57,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Ai là người đầu tiên đưa chủ nghĩa xã hội từ khoa học thành thực tiễn sinh động?",
+    "options": [
+      "C.Mác",
+      "Ph.Ăngghen",
+      "V.I. Lênin",
+      "Hồ Chí Minh"
+    ],
+    "answerIndex": 2,
+    "explanation": "V.I. Lênin lãnh đạo Cách mạng Tháng Mười Nga 1917 biến CNXH thành hiện thực.",
+    "textbookRef": "Olympic CNXHKH • Câu 57",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-58",
+    "chapter": 1,
+    "number": 58,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Từ khi ra đời (1848) đến nay, Chủ nghĩa xã hội khoa học phát triển qua mấy giai đoạn chủ yếu?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ba giai đoạn: Mác–Ăngghen; Lênin; và thời kỳ sau Lênin đến nay.",
+    "textbookRef": "Olympic CNXHKH • Câu 58",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-59",
+    "chapter": 4,
+    "number": 59,
+    "section": "4.2",
+    "difficulty": "Dễ",
+    "question": "Nhà nước xã hội chủ nghĩa đầu tiên được thành lập ở đâu?",
+    "options": [
+      "Công xã Pari",
+      "Nga",
+      "Ba Lan",
+      "Trung Quốc"
+    ],
+    "answerIndex": 1,
+    "explanation": "Nhà nước Xô viết ở Nga (1917) là nhà nước XHCN đầu tiên trên thế giới.",
+    "textbookRef": "Olympic CNXHKH • Câu 59",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-60",
+    "chapter": 4,
+    "number": 60,
+    "section": "4.2",
+    "difficulty": "Khó",
+    "question": "Khái niệm chuyên chính vô sản được Các Mác dùng lần đầu tiên trong tác phẩm nào?",
+    "options": [
+      "Đấu tranh giai cấp ở Pháp",
+      "Góp phần phê phán triết học pháp quyền của Hêghen",
+      "Phê phán cương lĩnh Gô-ta",
+      "Tuyên ngôn của Đảng cộng sản."
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo bảng đáp án Olympic Bộ GD&ĐT: D (Tuyên ngôn của Đảng Cộng sản).",
+    "textbookRef": "Olympic CNXHKH • Câu 60",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-61",
+    "chapter": 5,
+    "number": 61,
+    "section": "5.1",
+    "difficulty": "Trung bình",
+    "question": "Định nghĩa về giai cấp được Lênin trình bày lần đầu tiên trong tác phẩm nào?",
+    "options": [
+      "Một bước tiến, hai bước lùi.",
+      "Làm gì?",
+      "Sáng kiến vĩ đại.",
+      "Những nhiệm vụ trước mắt của chính quyền Xô viết"
+    ],
+    "answerIndex": 2,
+    "explanation": "Định nghĩa giai cấp kinh điển nằm trong tác phẩm 'Sáng kiến vĩ đại' (1919).",
+    "textbookRef": "Olympic CNXHKH • Câu 61",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-62",
+    "chapter": 2,
+    "number": 62,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Tìm ra định nghĩa đúng nhất về giai cấp công nhân:",
+    "options": [
+      "Là giai cấp bị thống trị.",
+      "Là giai cấp lao động trong nền sản xuất công nghiệp có trình độ kỹ thuật và công nghệ hiện đại của xã hội.",
+      "Là giai cấp đông đảo trong dân cư.",
+      "Là giai cấp bị áp bức bóc lột nặng nề nhất"
+    ],
+    "answerIndex": 1,
+    "explanation": "Đặc trưng phương thức lao động cốt lõi của GCCN là lao động trong nền sản xuất công nghiệp hiện đại.",
+    "textbookRef": "Olympic CNXHKH • Câu 62",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-63",
+    "chapter": 3,
+    "number": 63,
+    "section": "3.1",
+    "difficulty": "Trung bình",
+    "question": "Điều kiện để một cuộc cách mạng dân chủ tư sản kiểu mới có thể chuyển biến thành cách mạng vô sản:",
+    "options": [
+      "Có sự lãnh đạo của Đảng của giai cấp công nhân.",
+      "Chính quyền dân chủ nhân dân được củng cố, chuẩn bị những điều kiện thực hiện chuyên chính vô sản.",
+      "Liên minh công nông được giữ vững và phát triển.",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cả ba điều kiện đều bảo đảm chuyển tiếp cách mạng thành công.",
+    "textbookRef": "Olympic CNXHKH • Câu 63",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-64",
+    "chapter": 3,
+    "number": 64,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Cấu trúc cơ bản của một hình thái kinh tế – xã hội là:",
+    "options": [
+      "Lực lượng sản xuất và quan hệ sản xuất",
+      "Lực lượng sản xuất, quan hệ sản xuất và kiến trúc thượng tầng.",
+      "Cơ sở kinh tế và thể chế nhà nước.",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 1,
+    "explanation": "HTKT-XH gồm 3 yếu tố: LLSX, QHSX (cơ sở hạ tầng) và Kiến trúc thượng tầng.",
+    "textbookRef": "Olympic CNXHKH • Câu 64",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-65",
+    "chapter": 5,
+    "number": 65,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Cơ cấu xã hội nào có vai trò quan trọng nhất?",
+    "options": [
+      "Cơ cấu nghề nghiệp",
+      "Cơ cấu dân cư",
+      "Cơ cấu dân tộc",
+      "Cơ cấu giai cấp"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cơ cấu xã hội - giai cấp có vai trò quan trọng và chi phối các cơ cấu khác.",
+    "textbookRef": "Olympic CNXHKH • Câu 65",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-66",
+    "chapter": 6,
+    "number": 66,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Khái niệm nào sau đây dùng để chỉ một cộng đồng người ổn định được hình thành trong lịch sử trong một lãnh thổ nhất định, có chung mối liên hệ về kinh tế, ngôn ngữ và một nền văn hoá?",
+    "options": [
+      "Bộ lạc",
+      "Dân tộc",
+      "Quốc gia",
+      "Bộ tộc"
+    ],
+    "answerIndex": 1,
+    "explanation": "Định nghĩa cơ bản của khái niệm dân tộc.",
+    "textbookRef": "Olympic CNXHKH • Câu 66",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-67",
+    "chapter": 5,
+    "number": 67,
+    "section": "5.2",
+    "difficulty": "Trung bình",
+    "question": "Vì sao giai cấp nông dân không thể lãnh đạo được cuộc cách mạng xã hội chủ nghĩa?",
+    "options": [
+      "Họ đông nhưng không mạnh.",
+      "Họ không có chính đảng.",
+      "Họ không đại diện cho phương thức sản xuất tiên tiến.",
+      "Cả a và b."
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo bảng đáp án Olympic Bộ GD&ĐT: D (Cả a và b).",
+    "textbookRef": "Olympic CNXHKH • Câu 67",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-68",
+    "chapter": 2,
+    "number": 68,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Đặc trưng nào trong số các đặc trưng sau được coi là đặc trưng cơ bản nhất của giai cấp công nhân nói chung?",
+    "options": [
+      "Không có tư liệu sản xuất, phải bán sức lao động.",
+      "Họ lao động trong nền công nghiệp có trình độ công nghệ và kỹ thuật hiện đại.",
+      "Bị giai cấp tư sản bóc lột.",
+      "Cả ba đều sai"
+    ],
+    "answerIndex": 1,
+    "explanation": "Đây là đặc trưng cơ bản nhất gắn với phương thức lao động của giai cấp công nhân.",
+    "textbookRef": "Olympic CNXHKH • Câu 68",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-69",
+    "chapter": 1,
+    "number": 69,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Ai là tác giả của câu nói: “Chủ nghĩa xã hội hay là chết”?",
+    "options": [
+      "V.I. Lênin",
+      "Phiđen Castrô",
+      "Hồ Chí Minh",
+      "Đặng Tiểu Bình"
+    ],
+    "answerIndex": 1,
+    "explanation": "Khẩu hiệu nổi tiếng của lãnh tụ Cuba Fidel Castro.",
+    "textbookRef": "Olympic CNXHKH • Câu 69",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-70",
+    "chapter": 3,
+    "number": 70,
+    "section": "3.1",
+    "difficulty": "Trung bình",
+    "question": "Câu nói “Chủ nghĩa đế quốc là sự chuẩn bị vật chất đầy đủ nhất cho cách mạng vô sản” là của:",
+    "options": [
+      "Các Mác",
+      "Ăngghen",
+      "V.I Lênin",
+      "Hồ Chí Minh"
+    ],
+    "answerIndex": 2,
+    "explanation": "Luận điểm kinh điển của V.I. Lênin về chủ nghĩa đế quốc.",
+    "textbookRef": "Olympic CNXHKH • Câu 70",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-71",
+    "chapter": 1,
+    "number": 71,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Tác phẩm nào được Lênin coi là cuốn bách khoa toàn thư thực sự của chủ nghĩa cộng sản?",
+    "options": [
+      "Sự khốn cùng của triết học",
+      "Chống Đuy rinh",
+      "Đấu tranh giai cấp ở Pháp",
+      "Tuyên ngôn của Đảng cộng sản"
+    ],
+    "answerIndex": 1,
+    "explanation": "V.I. Lênin đánh giá 'Chống Đuyrinh' của Ph. Ăngghen là cuốn bách khoa toàn thư của chủ nghĩa Mác.",
+    "textbookRef": "Olympic CNXHKH • Câu 71",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-72",
+    "chapter": 1,
+    "number": 72,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Phát hiện ra sự phân chia xã hội thành giai cấp và đấu tranh giai cấp là công lao của:",
+    "options": [
+      "Các Mác",
+      "Ph.Ăngghen",
+      "V.I. Lênin",
+      "Các nhà sử học tư sản trước Mác"
+    ],
+    "answerIndex": 3,
+    "explanation": "Chính C. Mác đã khẳng định các nhà sử học tư sản trước ông đã mô tả đấu tranh giai cấp.",
+    "textbookRef": "Olympic CNXHKH • Câu 72",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-73",
+    "chapter": 2,
+    "number": 73,
+    "section": "2.1",
+    "difficulty": "Trung bình",
+    "question": "Câu nói: “Điểm chủ yếu trong học thuyết của Mác là ở chỗ nó làm sáng tỏ vai trò lịch sử của giai cấp vô sản là người xây dựng chủ nghĩa xã hội” là của ai?",
+    "options": [
+      "Ph. Ăngghen.",
+      "V.I. Lênin",
+      "Hồ Chí Minh",
+      "Stalin."
+    ],
+    "answerIndex": 1,
+    "explanation": "Luận điểm nổi tiếng của V.I. Lênin.",
+    "textbookRef": "Olympic CNXHKH • Câu 73",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-74",
+    "chapter": 3,
+    "number": 74,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Cách mạng xã hội chủ nghĩa là quá trình cải biến một cách toàn diện trên tất cả các lĩnh vực của đời sống xã hội từ kinh tế, chính trị, văn hoá, tư tưởng, v.v. để xây dựng thành công chủ nghĩa xã hội và cuối cùng là chủ nghĩa cộng sản.",
+    "options": [
+      "Đúng",
+      "Chưa hoàn toàn đúng",
+      "Sai",
+      "Có ý sai"
+    ],
+    "answerIndex": 0,
+    "explanation": "Đúng — đây là khái niệm cách mạng XHCN theo nghĩa rộng.",
+    "textbookRef": "Olympic CNXHKH • Câu 74",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-75",
+    "chapter": 3,
+    "number": 75,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Nguyên nhân sâu xa của cách mạng xã hội chủ nghĩa là:",
+    "options": [
+      "Mâu thuẫn giữa Lực lượng sản xuất và quan hệ sản xuất",
+      "Do sự phát triển của lực lượng sản xuất",
+      "Do sự phát triển của giai cấp công nhân",
+      "Giai cấp tư sản đã trở thành giai cấp phản động"
+    ],
+    "answerIndex": 0,
+    "explanation": "Mâu thuẫn LLSX xã hội hóa ngày càng cao với QHSX chiếm hữu tư nhân TBCN là nguyên nhân sâu xa.",
+    "textbookRef": "Olympic CNXHKH • Câu 75",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-76",
+    "chapter": 3,
+    "number": 76,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Tiến trình của cách mạng xã hội chủ nghĩa có mấy giai đoạn?",
+    "options": [
+      "Một",
+      "Hai",
+      "Ba",
+      "Bốn"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hai giai đoạn: (1) giành chính quyền và (2) cải tạo xã hội cũ, xây dựng xã hội mới.",
+    "textbookRef": "Olympic CNXHKH • Câu 76",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-77",
+    "chapter": 2,
+    "number": 77,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Điều kiện chủ quan có vai trò quyết định nhất của cuộc cách mạng xã hội chủ nghĩa:",
+    "options": [
+      "Mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất tư bản chủ nghĩa.",
+      "Mâu thuẫn giữa giai cấp công nhân và giai cấp tư sản.",
+      "Sự trưởng thành của giai cấp công nhân, đặc biệt khi nó đã có đảng tiên phong lãnh đạo.",
+      "Giai cấp công nhân liên minh được với giai cấp nông dân."
+    ],
+    "answerIndex": 2,
+    "explanation": "Đảng Cộng sản lãnh đạo là nhân tố chủ quan quyết định thắng lợi.",
+    "textbookRef": "Olympic CNXHKH • Câu 77",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-78",
+    "chapter": 4,
+    "number": 78,
+    "section": "4.2",
+    "difficulty": "Dễ",
+    "question": "Công xã Pari ra đời vào ngày tháng năm nào?",
+    "options": [
+      "22.6.1848",
+      "18.3.1871",
+      "4.9.1870",
+      "28.5.1871"
+    ],
+    "answerIndex": 1,
+    "explanation": "Công xã Pari thành lập ngày 18/03/1871 (tồn tại 72 ngày đến 28/05/1871).",
+    "textbookRef": "Olympic CNXHKH • Câu 78",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-79",
+    "chapter": 5,
+    "number": 79,
+    "section": "5.2",
+    "difficulty": "Dễ",
+    "question": "Động lực của cuộc cách mạng xã hội chủ nghĩa:",
+    "options": [
+      "Giai cấp tư sản, giai cấp công nhân, giai cấp nông dân.",
+      "Giai cấp công nhân, giai cấp nông dân, tầng lớp trí thức.",
+      "Giai cấp nông dân, giai cấp công nhân, tiểu tư sản.",
+      "Giai cấp công nhân, tầng lớp trí thức, giai cấp nông dân, tiểu tư sản."
+    ],
+    "answerIndex": 1,
+    "explanation": "Khối liên minh công nhân – nông dân – trí thức là động lực chủ yếu.",
+    "textbookRef": "Olympic CNXHKH • Câu 79",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-80",
+    "chapter": 3,
+    "number": 80,
+    "section": "3.1",
+    "difficulty": "Trung bình",
+    "question": "Ai là người đầu tiên đưa ra khái niệm cách mạng dân chủ tư sản kiểu mới?",
+    "options": [
+      "C. Mác",
+      "Ph.Ăngghen",
+      "C.Mác và Ph.Ăngghen",
+      "V. I. Lênin"
+    ],
+    "answerIndex": 3,
+    "explanation": "V.I. Lênin đề xuất lý luận cách mạng dân chủ tư sản kiểu mới do giai cấp vô sản lãnh đạo.",
+    "textbookRef": "Olympic CNXHKH • Câu 80",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-81",
+    "chapter": 3,
+    "number": 81,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Cách mạng dân chủ tư sản kiểu mới do giai cấp, tầng lớp nào lãnh đạo?",
+    "options": [
+      "Giai cấp tư sản",
+      "Giai cấp công nhân",
+      "Tầng lớp trí thức",
+      "Giai cấp nông dân"
+    ],
+    "answerIndex": 1,
+    "explanation": "Khác với kiểu cũ (tư sản lãnh đạo), kiểu mới do giai cấp công nhân lãnh đạo.",
+    "textbookRef": "Olympic CNXHKH • Câu 81",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-82",
+    "chapter": 3,
+    "number": 82,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Cách mạng dân chủ tư sản do giai cấp, tầng lớp nào lãnh đạo?",
+    "options": [
+      "Giai cấp công nhân",
+      "Giai cấp tư sản",
+      "Giai cấp công nhân và giai cấp tư sản",
+      "Giai cấp công nhân và giai cấp nông dân"
+    ],
+    "answerIndex": 1,
+    "explanation": "Cách mạng dân chủ tư sản cổ điển do giai cấp tư sản lãnh đạo.",
+    "textbookRef": "Olympic CNXHKH • Câu 82",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-83",
+    "chapter": 3,
+    "number": 83,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Điều kiện để thực hiện sự chuyển biến từ cách mạng dân chủ tư sản kiểu mới lên cách mạng xã hội chủ nghĩa là gì?",
+    "options": [
+      "Đảng cộng sản giữ vững vai trò lãnh đạo",
+      "Liên minh công nông được củng cố và tăng cường",
+      "Chính quyền của công nhân và nông dân được thiết lập chuyển lên làm nhiệm vụ của CCVS.",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cả ba điều kiện bảo đảm chuyển biến cách mạng liên tục.",
+    "textbookRef": "Olympic CNXHKH • Câu 83",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-84",
+    "chapter": 3,
+    "number": 84,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Cách mạng xã hội chủ nghĩa do giai cấp, tầng lớp nào lãnh đạo?",
+    "options": [
+      "Giai cấp công nhân, giai cấp nông dân",
+      "Giai cấp công nhân, giai cấp nông dân, tầng lớp trí thức",
+      "Giai cấp công nhân",
+      "Giai cấp công nhân, giai cấp tư sản, giai cấp nông dân"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giai cấp công nhân là giai cấp duy nhất lãnh đạo cách mạng XHCN.",
+    "textbookRef": "Olympic CNXHKH • Câu 84",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-85",
+    "chapter": 3,
+    "number": 85,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Mục tiêu của giai đoạn thứ nhất của cách mạng xã hội chủ nghĩa là gì?",
+    "options": [
+      "Giải phóng con người, giải phóng xã hội",
+      "Giành chính quyền về tay giai cấp công nhân và nhân dân lao động",
+      "Xóa bỏ bóc lột đem lại đời sống ấm no cho nhân dân",
+      "Cả ba đều đúng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giai đoạn thứ nhất tập trung giành chính quyền về tay giai cấp công nhân và nhân dân lao động.",
+    "textbookRef": "Olympic CNXHKH • Câu 85",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-86",
+    "chapter": 3,
+    "number": 86,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Mục tiêu cuối cùng của giai cấp công nhân, của cuộc cách mạng xã hội chủ nghĩa là?",
+    "options": [
+      "Giành chính quyền",
+      "Giải phóng con người, giải phóng xã hội",
+      "Đánh đổ chủ nghĩa tư bản",
+      "Cả a, b và c."
+    ],
+    "answerIndex": 1,
+    "explanation": "Mục tiêu cao nhất và cuối cùng là giải phóng con người, giải phóng xã hội.",
+    "textbookRef": "Olympic CNXHKH • Câu 86",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-87",
+    "chapter": 3,
+    "number": 87,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Mục tiêu cuối cùng của cách mạng xã hội chủ nghĩa là gì?",
+    "options": [
+      "Xoá bỏ chế độ tư hữu",
+      "Giải phóng con người, giải phóng xã hội",
+      "Giành chính quyền về tay giai cấp công nhân",
+      "Xoá bỏ chế độ tư bản chủ nghĩa"
+    ],
+    "answerIndex": 1,
+    "explanation": "Xóa bỏ tư hữu hay giành chính quyền là phương tiện/bước đi; giải phóng con người là mục tiêu cuối cùng.",
+    "textbookRef": "Olympic CNXHKH • Câu 87",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-88",
+    "chapter": 3,
+    "number": 88,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Cách mạng xã hội chủ nghĩa lần đầu tiên nổ ra và thắng lợi ở đâu?",
+    "options": [
+      "Pháp",
+      "Việt Nam",
+      "Nga",
+      "Trung Quốc"
+    ],
+    "answerIndex": 2,
+    "explanation": "Cách mạng Tháng Mười Nga năm 1917.",
+    "textbookRef": "Olympic CNXHKH • Câu 88",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-89",
+    "chapter": 3,
+    "number": 89,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Cách mạng dân chủ tư sản kiểu cũ và cách mạng dân chủ tư sản kiểu mới khác nhau ở điểm nào?",
+    "options": [
+      "Đối tượng của cách mạng.",
+      "Lực lượng tham gia.",
+      "Lực lượng lãnh đạo.",
+      "Cả a, b, c"
+    ],
+    "answerIndex": 2,
+    "explanation": "Điểm khác biệt mấu chốt là lực lượng lãnh đạo (giai cấp tư sản vs giai cấp công nhân).",
+    "textbookRef": "Olympic CNXHKH • Câu 89",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-90",
+    "chapter": 3,
+    "number": 90,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Động lực cơ bản, chủ yếu của cách mạng xã hội chủ nghĩa là?",
+    "options": [
+      "Giai cấp nông dân.",
+      "Giai cấp công nhân",
+      "Giai cấp tư sản.",
+      "Cả a,b,c"
+    ],
+    "answerIndex": 1,
+    "explanation": "Giai cấp công nhân là động lực cơ bản, chủ yếu của cách mạng XHCN.",
+    "textbookRef": "Olympic CNXHKH • Câu 90",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-91",
+    "chapter": 4,
+    "number": 91,
+    "section": "4.2",
+    "difficulty": "Dễ",
+    "question": "Hình thức đầu tiên của chuyên chính vô sản là?",
+    "options": [
+      "Công xã Pari",
+      "Nhà nước Xô viết",
+      "Nhà nước dân chủ nhân dân",
+      "Nhà nước xã hội chủ nghĩa"
+    ],
+    "answerIndex": 0,
+    "explanation": "Công xã Pari (1871) là hình thái nhà nước chuyên chính vô sản đầu tiên trong lịch sử.",
+    "textbookRef": "Olympic CNXHKH • Câu 91",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-92",
+    "chapter": 5,
+    "number": 92,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Giai cấp nào không có hệ tư tưởng riêng?",
+    "options": [
+      "Giai cấp tư sản.",
+      "Giai cấp vô sản",
+      "Giai cấp nông dân",
+      "Giai cấp phong kiến"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giai cấp nông dân không có hệ tư tưởng độc lập riêng biệt.",
+    "textbookRef": "Olympic CNXHKH • Câu 92",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-93",
+    "chapter": 5,
+    "number": 93,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Trí thức được quan niệm là:",
+    "options": [
+      "Một giai cấp",
+      "Một tầng lớp",
+      "Cả a,b đều sai",
+      "Cả a, b đều đúng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Trí thức là một tầng lớp xã hội đặc biệt, không phải một giai cấp.",
+    "textbookRef": "Olympic CNXHKH • Câu 93",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-94",
+    "chapter": 6,
+    "number": 94,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Tôn giáo hình thành là do:",
+    "options": [
+      "Trình độ nhận thức.",
+      "Trong xã hội có áp bức bóc lột.",
+      "Do tâm lý, tình cảm.",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Ba nguồn gốc của tôn giáo: tự nhiên - kinh tế - xã hội, nhận thức và tâm lý.",
+    "textbookRef": "Olympic CNXHKH • Câu 94",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-95",
+    "chapter": 1,
+    "number": 95,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Dùng tiêu chí nào để phân loại các tư tưởng xã hội chủ nghĩa?",
+    "options": [
+      "Theo lịch đại",
+      "Theo trình độ phát triển tư tưởng",
+      "Kết hợp tính lịch đại với trình độ phát triển",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 2,
+    "explanation": "Phân loại khoa học phải kết hợp cả lịch đại và trình độ phát triển tư tưởng.",
+    "textbookRef": "Olympic CNXHKH • Câu 95",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-96",
+    "chapter": 1,
+    "number": 96,
+    "section": "1.1",
+    "difficulty": "Trung bình",
+    "question": "Ai đã nhận xét: “ý nghĩa của chủ nghĩa không tưởng phê phán và của chủ nghĩa cộng sản không tưởng phê phán là tỉ lệ nghịch với thời gian”?",
+    "options": [
+      "C.Mác",
+      "Ph.Ăngghen",
+      "C.Mác và Ph.Ăngghen",
+      "V.I. Lênin"
+    ],
+    "answerIndex": 2,
+    "explanation": "Nhận xét trong 'Tuyên ngôn của Đảng Cộng sản' (C. Mác và Ph. Ăngghen).",
+    "textbookRef": "Olympic CNXHKH • Câu 96",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-97",
+    "chapter": 3,
+    "number": 97,
+    "section": "3.2",
+    "difficulty": "Trung bình",
+    "question": "Khi phân tích về thời kỳ quá độ lên chủ nghĩa xã hội, ai là người đầu tiên đặt vấn đề phải học tập các kinh nghiệm tổ chức, quản lý kinh tế của chủ nghĩa tư bản để cải tạo nền kinh tế tiểu nông lạc hậu?",
+    "options": [
+      "C.Mác",
+      "V.I. Lênin",
+      "Stalin",
+      "Hồ Chí Minh"
+    ],
+    "answerIndex": 1,
+    "explanation": "V.I. Lênin nhấn mạnh điều này khi triển khai Chính sách Kinh tế Mới (NEP).",
+    "textbookRef": "Olympic CNXHKH • Câu 97",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-98",
+    "chapter": 3,
+    "number": 98,
+    "section": "3.3",
+    "difficulty": "Dễ",
+    "question": "Ai là người đưa ra tư tưởng độc lập dân tộc gắn liền với chủ nghĩa xã hội?",
+    "options": [
+      "V.I. Lênin",
+      "Hồ Chí Minh",
+      "Đặng Tiểu Bình",
+      "Phạm Văn Đồng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Độc lập dân tộc gắn liền với CNXH là sợi chỉ đỏ xuyên suốt tư tưởng Hồ Chí Minh.",
+    "textbookRef": "Olympic CNXHKH • Câu 98",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-99",
+    "chapter": 3,
+    "number": 99,
+    "section": "3.2",
+    "difficulty": "Trung bình",
+    "question": "Câu “Giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là một thời kì cải biến cách mạng từ xã hội nọ sang xã hội kia. Thích ứng với thời kỳ ấy là một thời kì quá độ chính trị, và nhà nước của thời kì ấy không thể là cái gì khác hơn là nền chuyên chính cách mạng của giai cấp vô sản” là của ai?",
+    "options": [
+      "C.Mác",
+      "Ph.Ăngghen",
+      "C.Mác và Ph.Ăngghen",
+      "V.I.Lênin"
+    ],
+    "answerIndex": 0,
+    "explanation": "Trích tác phẩm 'Phê phán Cương lĩnh Gôta' (1875) của C. Mác.",
+    "textbookRef": "Olympic CNXHKH • Câu 99",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-100",
+    "chapter": 3,
+    "number": 100,
+    "section": "3.2",
+    "difficulty": "Dễ",
+    "question": "Có mấy hình thức quá độ lên chủ nghĩa xã hội?",
+    "options": [
+      "Hai",
+      "Ba",
+      "Bốn",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 0,
+    "explanation": "Hai hình thức: quá độ trực tiếp (từ nước TBCN phát triển) và quá độ gián tiếp (từ nước chưa qua TBCN).",
+    "textbookRef": "Olympic CNXHKH • Câu 100",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-101",
+    "chapter": 3,
+    "number": 101,
+    "section": "3.3",
+    "difficulty": "Dễ",
+    "question": "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là bỏ qua yếu tố nào của chủ nghĩa tư bản?",
+    "options": [
+      "Bỏ qua nhà nước của giai cấp tư sản.",
+      "Bỏ qua cơ sở kinh tế của chủ nghĩa tư bản.",
+      "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư tưởng tư bản chủ nghĩa.",
+      "Bỏ qua chế độ áp bức bóc lột của giai cấp tư sản"
+    ],
+    "answerIndex": 2,
+    "explanation": "Quan điểm Đại hội IX của Đảng Cộng sản Việt Nam.",
+    "textbookRef": "Olympic CNXHKH • Câu 101",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-102",
+    "chapter": 3,
+    "number": 102,
+    "section": "3.2",
+    "difficulty": "Khó",
+    "question": "Điền từ thiếu vào ô trống: “bước quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội kẻ thù chủ yếu của chúng ta là giai cấp …, những tập quán thói quen của giai cấp ấy” (V.I. Lênin).",
+    "options": [
+      "Phong kiến",
+      "Nông dân",
+      "Tiểu tư sản",
+      "Tư sản"
+    ],
+    "answerIndex": 2,
+    "explanation": "V.I. Lênin cảnh báo sức ì của tập quán, thói quen tiểu tư sản trong thời kỳ quá độ.",
+    "textbookRef": "Olympic CNXHKH • Câu 102",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-103",
+    "chapter": 3,
+    "number": 103,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Hình thái kinh tế - xã hội cộng sản chủ nghĩa bắt đầu và kết thúc khi nào?",
+    "options": [
+      "Từ khi Đảng cộng sản ra đời và xây dựng xong chủ nghĩa xã hội.",
+      "Bắt đầu từ thời kỳ quá độ cho đến khi xây dựng xong giai đoạn cao của xã hội cộng sản.",
+      "Bắt đầu từ giai đoạn cao của xã hội cộng sản và kết thúc ở giai đoạn cao của xã hội cộng sản.",
+      "Cả ba đều không đúng."
+    ],
+    "answerIndex": 1,
+    "explanation": "Bắt đầu từ thời kỳ quá độ (khi giành chính quyền) cho tới khi hoàn thành giai đoạn cao của xã hội CSCN.",
+    "textbookRef": "Olympic CNXHKH • Câu 103",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-104",
+    "chapter": 1,
+    "number": 104,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Câu “Tôi coi sự phát triển của những hình thái kinh tế xã hội là một quá trình lịch sử tự nhiên” là của ai?",
+    "options": [
+      "C.Mác",
+      "Ph.Ăngghen",
+      "C.Mác và Ph.Ăngghen",
+      "V.I.Lênin"
+    ],
+    "answerIndex": 0,
+    "explanation": "Trích Lời tựa lần xuất bản thứ nhất Bộ Tư bản (C. Mác).",
+    "textbookRef": "Olympic CNXHKH • Câu 104",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-105",
+    "chapter": 7,
+    "number": 105,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Hôn nhân tiến bộ dựa trên cơ sở nào?",
+    "options": [
+      "Tình yêu",
+      "Tự nguyện",
+      "Hôn nhân 1 vợ một chồng",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Hôn nhân tiến bộ xuất phát từ tình yêu, tự nguyện, một vợ một chồng và được pháp luật bảo đảm.",
+    "textbookRef": "Olympic CNXHKH • Câu 105",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-106",
+    "chapter": 6,
+    "number": 106,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Hiện nay tôn giáo nào ở Việt Nam có số lượng tín đồ đông nhất?",
+    "options": [
+      "Phật giáo",
+      "Công giáo",
+      "Tin lành",
+      "Hồi giáo"
+    ],
+    "answerIndex": 0,
+    "explanation": "Phật giáo có số lượng tín đồ đông nhất tại Việt Nam.",
+    "textbookRef": "Olympic CNXHKH • Câu 106",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-107",
+    "chapter": 6,
+    "number": 107,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Chủ nghĩa xã hội nghiên cứu vấn đề tín ngưỡng, tôn giáo dưới góc độ nào?",
+    "options": [
+      "Góc độ chính trị-xã hội.",
+      "Hình thái ý thức xã hội.",
+      "Tâm lý-xã hội.",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Nghiên cứu tôn giáo toàn diện trên cả 3 góc độ.",
+    "textbookRef": "Olympic CNXHKH • Câu 107",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-108",
+    "chapter": 3,
+    "number": 108,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Sự thay đổi căn bản, toàn diện và triệt để một hình thái kinh tế – xã hội này bằng một hình thái kinh tế – xã hội khác là:",
+    "options": [
+      "Đột biến xã hội.",
+      "Cách mạng xã hội",
+      "Cải cách xã hội",
+      "Tiến bộ xã hội"
+    ],
+    "answerIndex": 1,
+    "explanation": "Đây là định nghĩa của cách mạng xã hội.",
+    "textbookRef": "Olympic CNXHKH • Câu 108",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-109",
+    "chapter": 3,
+    "number": 109,
+    "section": "3.3",
+    "difficulty": "Dễ",
+    "question": "Thời kỳ quá độ lên chủ nghĩa xã hội ở trên phạm vi cả nước ta bắt đầu từ khi nào?",
+    "options": [
+      "1945",
+      "1954",
+      "1975",
+      "1930"
+    ],
+    "answerIndex": 2,
+    "explanation": "Năm 1975 đất nước thống nhất, cả nước cùng bước vào thời kỳ quá độ lên CNXH.",
+    "textbookRef": "Olympic CNXHKH • Câu 109",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-110",
+    "chapter": 3,
+    "number": 110,
+    "section": "3.3",
+    "difficulty": "Dễ",
+    "question": "Xã hội xã hội chủ nghĩa mà nhân dân ta xây dựng có mấy đặc trưng? (theo Cương lĩnh 1991)",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answerIndex": 1,
+    "explanation": "Đáp án Olympic: B (6 đặc trưng theo Cương lĩnh 1991). Lưu ý: Cương lĩnh 2011 (bổ sung, phát triển) nêu 8 đặc trưng.",
+    "textbookRef": "Olympic CNXHKH • Câu 110",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-111",
+    "chapter": 3,
+    "number": 111,
+    "section": "3.3",
+    "difficulty": "Dễ",
+    "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội được Đảng ta nêu ra ở Đại hội nào?",
+    "options": [
+      "Đại hội IV",
+      "Đại hội VI",
+      "Đại hội VII",
+      "Đại hội VIII"
+    ],
+    "answerIndex": 2,
+    "explanation": "Đại hội VII (năm 1991) thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH.",
+    "textbookRef": "Olympic CNXHKH • Câu 111",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-112",
+    "chapter": 3,
+    "number": 112,
+    "section": "3.3",
+    "difficulty": "Trung bình",
+    "question": "Trong Văn kiện Đại hội IX, Đảng ta xác định phải tiếp thu và kế thừa những gì của chủ nghĩa tư bản trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam?",
+    "options": [
+      "Tiếp thu, kế thừa những thành tựu mà nhân loại đã đạt được dưới chế độ tư bản chủ nghĩa, đặc biệt về khoa học và công nghệ, để phát triển nhanh lực lượng sản xuất, xây dựng nền kinh tế hiện đại.",
+      "Tiếp thu, kế thừa mô hình quản lý kinh tế - xã hội và thành tựu khoa học công nghệ.",
+      "Tiếp thu, kế thừa những giá trị kinh tế, chính trị, văn hoá - xã hội và pháp luật trong chủ nghĩa tư bản.",
+      "Cả ba đều sai"
+    ],
+    "answerIndex": 0,
+    "explanation": "Trích nguyên văn Văn kiện Đại hội IX của Đảng Cộng sản Việt Nam.",
+    "textbookRef": "Olympic CNXHKH • Câu 112",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-113",
+    "chapter": 3,
+    "number": 113,
+    "section": "3.3",
+    "difficulty": "Dễ",
+    "question": "“Thời kì phát triển mới - đẩy mạnh công nghiệp hoá, hiện đại hoá đất nước” được Đảng ta nêu ra ở Đại hội nào?",
+    "options": [
+      "Đại hội VI",
+      "Đại hội VII",
+      "Đại hội VIII",
+      "Đại hội IX"
+    ],
+    "answerIndex": 2,
+    "explanation": "Đại hội VIII (1996) đánh dấu bước chuyển sang thời kỳ đẩy mạnh CNH, HĐH đất nước.",
+    "textbookRef": "Olympic CNXHKH • Câu 113",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-114",
+    "chapter": 2,
+    "number": 114,
+    "section": "2.3",
+    "difficulty": "Trung bình",
+    "question": "Tìm ý đúng cho luận điểm sau: “Cùng với sự phát triển của khoa học và công nghệ ngày càng hiện đại, giai cấp công nhân:",
+    "options": [
+      "Giảm về số lượng và nâng cao về chất lượng.",
+      "Tăng về số lượng và nâng cao về chất lượng.",
+      "Giảm về số lượng và có trình độ sản xuất ngày càng cao.",
+      "Cả a, b và c."
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo đáp án chuẩn Olympic Bộ GD&ĐT: A (giảm về số lượng lao động giản đơn tương đối và nâng cao về chất lượng).",
+    "textbookRef": "Olympic CNXHKH • Câu 114",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-115",
+    "chapter": 2,
+    "number": 115,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Xét về phương thức lao động, phương thức sản xuất, giai cấp công nhân mang thuộc tính cơ bản nào?",
+    "options": [
+      "Có số lượng đông nhất trong dân cư.",
+      "Là giai cấp tạo ra của cải vật chất làm giàu cho xã hội.",
+      "Là giai cấp trực tiếp vận hành máy móc có tính chất công nghiệp ngày càng hiện đại.",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 2,
+    "explanation": "Thuộc tính cốt lõi về phương thức lao động là trực tiếp vận hành công cụ công nghiệp hiện đại.",
+    "textbookRef": "Olympic CNXHKH • Câu 115",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-116",
+    "chapter": 2,
+    "number": 116,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Xét trong quan hệ sản xuất tư bản chủ nghĩa, giai cấp công nhân là:",
+    "options": [
+      "Giai cấp nghèo khổ nhất",
+      "Giai cấp không có tư liệu sản xuất, đi làm thuê cho nhà tư bản, bị nhà tư bản bóc lột giá trị thặng dư",
+      "Giai cấp có số lượng đông trong dân cư",
+      "Cả a, b và c đều đúng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Địa vị kinh tế - xã hội đặc trưng trong QHSX TBCN.",
+    "textbookRef": "Olympic CNXHKH • Câu 116",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-117",
+    "chapter": 2,
+    "number": 117,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Nội dung sứ mệnh lịch sử của giai cấp công nhân là:",
+    "options": [
+      "Xoá bỏ chế độ tư bản chủ nghĩa, xoá bỏ chế độ người bóc lột người",
+      "Giải phóng giai cấp công nhân, nhân dân lao động và toàn thể nhân loại khỏi mọi sự áp bức, bóc lột, nghèo nàn lạc hậu.",
+      "Xây dựng xã hội cộng sản chủ nghĩa văn minh",
+      "Cả a, b và c đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Gồm đủ các nội dung giải phóng và xây dựng xã hội mới.",
+    "textbookRef": "Olympic CNXHKH • Câu 117",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-118",
+    "chapter": 3,
+    "number": 118,
+    "section": "3.1",
+    "difficulty": "Khó",
+    "question": "Chọn từ thích hợp điền vào ô trống: “đối với chúng ta, chủ nghĩa cộng sản không phải là một … (1) cần phải sáng tạo ra, không phải là một … (2) mà hiện thực phải khuôn theo. Chúng ta gọi chủ nghĩa cộng sản là một phong trào … (3) nó xoá bỏ trạng thái hiện nay” (C.Mác: Hệ tư tưởng Đức).",
+    "options": [
+      "Lý tưởng (1), trạng thái (2), hiện thực (3)",
+      "Trạng thái (1), lý tưởng (2), hiện thực (3)",
+      "Trạng thái (1), hiện thực (2), lý tưởng (3)",
+      "Hiện thực (1), lý tưởng (2), trạng thái (3)"
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo bảng đáp án Olympic Bộ GD&ĐT: A (Lý tưởng - trạng thái - hiện thực).",
+    "textbookRef": "Olympic CNXHKH • Câu 118",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-119",
+    "chapter": 2,
+    "number": 119,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Sứ mệnh lịch sử của giai cấp công nhân do các yếu tố khách quan nào quy định?",
+    "options": [
+      "Địa vị kinh tế - xã hội và đặc điểm chính trị - xã hội",
+      "Là con đẻ của nền đại công nghiệp",
+      "Do sự phát triển của lực lượng sản xuất hiện đại",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 0,
+    "explanation": "Hai điều kiện khách quan quy định sứ mệnh lịch sử GCCN: địa vị KT-XH và đặc điểm CT-XH.",
+    "textbookRef": "Olympic CNXHKH • Câu 119",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-120",
+    "chapter": 2,
+    "number": 120,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Giai cấp công nhân là giai cấp triệt để cách mạng bởi vì:",
+    "options": [
+      "Xoá bỏ chủ nghĩa tư bản và xây dựng chủ nghĩa xã hội",
+      "Là giai cấp không có tư liệu sản xuất",
+      "Là giai cấp cùng khổ nhất trong xã hội",
+      "Là giai cấp thực hiện xoá bỏ mọi chế độ tư hữu"
+    ],
+    "answerIndex": 3,
+    "explanation": "GCCN hướng tới xóa bỏ triệt để mọi chế độ tư hữu về TLSX chủ yếu — nguồn gốc áp bức bóc lột.",
+    "textbookRef": "Olympic CNXHKH • Câu 120",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-121",
+    "chapter": 2,
+    "number": 121,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Theo Lênin, quy luật hình thành và phát triển Đảng cộng sản của giai cấp công nhân là:",
+    "options": [
+      "Chủ nghĩa Mác kết hợp với phong trào công nhân",
+      "Chủ nghĩa Mác – Lênin kết hợp với Phong trào công nhân",
+      "Chủ nghĩa Mác – Lênin kết hợp với phong trào công nhân và Phong trào yêu nước",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 0,
+    "explanation": "Quy luật chung theo V.I. Lênin: Chủ nghĩa Mác + Phong trào công nhân (riêng ở Việt Nam có thêm phong trào yêu nước).",
+    "textbookRef": "Olympic CNXHKH • Câu 121",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-122",
+    "chapter": 4,
+    "number": 122,
+    "section": "4.2",
+    "difficulty": "Khó",
+    "question": "Nước cộng hoà dân chủ nhân dân đầu tiên ra đời ở châu Á là nước nào?",
+    "options": [
+      "Việt Nam",
+      "Trung Quốc",
+      "Triều Tiên",
+      "Mông Cổ"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cộng hòa Nhân dân Mông Cổ (1924) là nhà nước CHDCND đầu tiên ở châu Á.",
+    "textbookRef": "Olympic CNXHKH • Câu 122",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-123",
+    "chapter": 4,
+    "number": 123,
+    "section": "4.2",
+    "difficulty": "Dễ",
+    "question": "Liên bang CH XHCN Xô-viết (Liên Xô) được thành lập năm nào?",
+    "options": [
+      "1917",
+      "1918",
+      "1922",
+      "1924"
+    ],
+    "answerIndex": 2,
+    "explanation": "Liên Xô (USSR) chính thức thành lập ngày 30/12/1922.",
+    "textbookRef": "Olympic CNXHKH • Câu 123",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-124",
+    "chapter": 2,
+    "number": 124,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Điền từ còn thiếu vào chỗ trống: Giai cấp công nhân là cơ sở ... của Đảng cộng sản, là nguồn bổ sung lực lượng của Đảng cộng sản.",
+    "options": [
+      "Chính trị - xã hội",
+      "Giai cấp",
+      "Xã hội - giai cấp",
+      "Chính trị"
+    ],
+    "answerIndex": 2,
+    "explanation": "Giai cấp công nhân là cơ sở xã hội - giai cấp của Đảng Cộng sản.",
+    "textbookRef": "Olympic CNXHKH • Câu 124",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-125",
+    "chapter": 2,
+    "number": 125,
+    "section": "2.2",
+    "difficulty": "Dễ",
+    "question": "Điền từ còn thiếu vào chỗ trống: Đảng cộng sản Việt Nam ra đời là sản phẩm của sự kết hợp chủ nghĩa Mác - Lênin, với phong trào công nhân và ... ở nước ta vào những năm cuối thập kỷ của thế kỷ XX.",
+    "options": [
+      "Chủ nghĩa yêu nước",
+      "Phong trào yêu nước",
+      "Truyền thống yêu nước",
+      "Truyền thống dân tộc"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ba yếu tố ra đời ĐCSVN theo Hồ Chí Minh: CN Mác-Lênin + phong trào công nhân + phong trào yêu nước.",
+    "textbookRef": "Olympic CNXHKH • Câu 125",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-126",
+    "chapter": 2,
+    "number": 126,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Điền từ còn thiếu vào chỗ trống: Đảng cộng sản là ... chiến đấu, là bộ tham mưu của giai cấp công nhân, là biểu hiện tập trung lợi ích, nguyện vọng, phẩm chất, trí tuệ của giai cấp công nhân và của dân tộc.",
+    "options": [
+      "Đội tiên phong",
+      "Lực lượng",
+      "Cơ sở",
+      "Cơ quan chỉ huy"
+    ],
+    "answerIndex": 0,
+    "explanation": "Đảng Cộng sản là đội tiên phong chiến đấu của giai cấp công nhân.",
+    "textbookRef": "Olympic CNXHKH • Câu 126",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-127",
+    "chapter": 2,
+    "number": 127,
+    "section": "2.2",
+    "difficulty": "Dễ",
+    "question": "Quy luật hình thành và phát triển của Đảng cộng sản Việt Nam:",
+    "options": [
+      "Chủ nghĩa Mác, tư tưởng Hồ Chí Minh và phong trào công nhân",
+      "Chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh và phong trào công nhân",
+      "Chủ nghĩa Mác - Lênin, phong trào công nhân, phong trào yêu nước",
+      "Chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh, phong trào công nhân và phong trào yêu nước."
+    ],
+    "answerIndex": 2,
+    "explanation": "Ba yếu tố kinh điển hình thành Đảng Cộng sản Việt Nam.",
+    "textbookRef": "Olympic CNXHKH • Câu 127",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-128",
+    "chapter": 3,
+    "number": 128,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Cách mạng xã hội chủ nghĩa theo nghĩa rộng là:",
+    "options": [
+      "Là một cuộc cách mạng chính trị được kết thúc bằng việc giai cấp công nhân cùng với nhân dân lao động giành được chính quyền, thiết lập nhà nước chuyên chính vô sản.",
+      "Là một cuộc cách mạng có nội dung chủ yếu về mặt kinh tế dưới sự lãnh đạo của giai cấp công nhân để xây dựng chủ nghĩa xã hội và chủ nghĩa cộng sản.",
+      "Là quá trình cải biến một cách toàn diện trên tất cả các lĩnh vực của đời sống xã hội từ kinh tế, chính trị, văn hoá, tư tưởng, v.v. để xây dựng chủ nghĩa xã hội và cuối cùng là chủ nghĩa cộng sản.",
+      "Là cuộc cách mạng của giai cấp công nhân cùng với nhân dân lao động đánh đổ sự thống trị của giai cấp tư sản và lật đổ chủ nghĩa tư bản."
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo nghĩa rộng, cách mạng XHCN là toàn bộ quá trình cải biến toàn diện các lĩnh vực đời sống xã hội.",
+    "textbookRef": "Olympic CNXHKH • Câu 128",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-129",
+    "chapter": 3,
+    "number": 129,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Cách mạng xã hội chủ nghĩa theo nghĩa hẹp là gì?",
+    "options": [
+      "Là một cuộc cách mạng chính trị được kết thúc bằng việc giai cấp công nhân cùng với nhân dân lao động giành được chính quyền, thiết lập nhà nước chuyên chính vô sản.",
+      "Là một cuộc cách mạng có nội dung chủ yếu về mặt kinh tế dưới sự lãnh đạo của giai cấp công nhân để xây dựng chủ nghĩa xã hội và chủ nghĩa cộng sản.",
+      "Là quá trình cải biến một cách toàn diện trên tất cả các lĩnh vực của đời sống xã hội từ kinh tế, chính trị, văn hoá, tư tưởng, v.v. để xây dựng chủ nghĩa xã hội và cuối cùng là chủ nghĩa cộng sản.",
+      "Là cuộc cách mạng của giai cấp công nhân cùng với nhân dân lao động đánh đổ sự thống trị của giai cấp tư sản và lật đổ chủ nghĩa tư bản."
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo nghĩa hẹp, là cuộc cách mạng chính trị giành chính quyền.",
+    "textbookRef": "Olympic CNXHKH • Câu 129",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-130",
+    "chapter": 3,
+    "number": 130,
+    "section": "3.3",
+    "difficulty": "Trung bình",
+    "question": "Chủ tịch Hồ Chí Minh đã nêu ra con đường phát triển của cách mạng Việt Nam trong Chánh cương vắn tắt của Đảng ta là:",
+    "options": [
+      "“Làm cách mạng dân tộc dân chủ nhân dân để đi thẳng tới chế độ cộng sản chủ nghĩa”.",
+      "“Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản”.",
+      "“Làm thổ địa cách mạng và tư sản dân quyền cách mạng để đi tới xã hội cộng sản”.",
+      "“Làm tư sản dân quyền và thổ địa cách mạng để đi thẳng tới xã hội xã hội chủ nghĩa và cộng sản chủ nghĩa”."
+    ],
+    "answerIndex": 1,
+    "explanation": "Nguyên văn trong Chánh cương vắn tắt do Nguyễn Ái Quốc soạn thảo tháng 2/1930.",
+    "textbookRef": "Olympic CNXHKH • Câu 130",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-131",
+    "chapter": 3,
+    "number": 131,
+    "section": "3.3",
+    "difficulty": "Dễ",
+    "question": "Tại sao cho rằng con đường cách mạng Việt Nam là quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là một tất yếu?",
+    "options": [
+      "Đảng cộng sản Việt Nam đã có đường lối đúng đắn",
+      "Do sự phát triển của lực lượng sản xuất",
+      "Vì nó phù hợp với đặc điểm của đất nước và xu thế phát triển của thời đại",
+      "Vì nó đáp ứng được nguyện vọng và mong ước của nhân dân ta"
+    ],
+    "answerIndex": 2,
+    "explanation": "Phù hợp với đặc điểm lịch sử Việt Nam và xu thế thời đại quá độ lên CNXH.",
+    "textbookRef": "Olympic CNXHKH • Câu 131",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-132",
+    "chapter": 3,
+    "number": 132,
+    "section": "3.1",
+    "difficulty": "Trung bình",
+    "question": "Cơ sở để xác định thời đại và phân chia thời đại là gì?",
+    "options": [
+      "Hình thái kinh tế - xã hội và vị trí của một giai cấp đứng ở vị trí trung tâm",
+      "Vị trí của một giai cấp đứng ở vị trí trung tâm",
+      "Sự phát triển của lực lượng sản xuất và một quan hệ sản xuất phù hợp",
+      "Cách mạng xã hội chủ nghĩa do giai cấp công nhân lãnh đạo thành công"
+    ],
+    "answerIndex": 0,
+    "explanation": "Phương pháp luận Mác-Lênin lấy HTKT-XH và giai cấp đứng ở vị trí trung tâm làm căn cứ.",
+    "textbookRef": "Olympic CNXHKH • Câu 132",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-133",
+    "chapter": 3,
+    "number": 133,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Thời đại ngày nay tồn tại mấy mâu thuẫn cơ bản?",
+    "options": [
+      "Hai",
+      "Ba",
+      "Bốn",
+      "Năm"
+    ],
+    "answerIndex": 2,
+    "explanation": "Bốn mâu thuẫn cơ bản của thời đại ngày nay (CNXH–CNTB, tư bản–lao động, thuộc địa/phụ thuộc–đế quốc, giữa các nước TB).",
+    "textbookRef": "Olympic CNXHKH • Câu 133",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-134",
+    "chapter": 3,
+    "number": 134,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Mâu thuẫn cơ bản nổi bật của thời đại hiện nay là:",
+    "options": [
+      "Mâu thuẫn giữa chủ nghĩa xã hội và chủ nghĩa tư bản",
+      "Giai cấp tư sản và giai cấp công nhân",
+      "Các dân tộc thuộc địa và phụ thuộc với Chủ nghĩa đế quốc",
+      "Mâu thuẫn giữa các nước tư bản chủ nghĩa"
+    ],
+    "answerIndex": 0,
+    "explanation": "Mâu thuẫn giữa CNXH và CNTB là mâu thuẫn cơ bản nổi bật xuyên suốt thời đại.",
+    "textbookRef": "Olympic CNXHKH • Câu 134",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-135",
+    "chapter": 3,
+    "number": 135,
+    "section": "3.1",
+    "difficulty": "Trung bình",
+    "question": "Theo Lênin, nội dung của thời đại hiện nay là gì?",
+    "options": [
+      "Xoá bỏ chủ nghĩa tư bản và xây dựng chủ nghĩa xã hội.",
+      "Xoá bỏ giai cấp tư sản và chế độ tư bản chủ nghĩa, thiết lập những cơ sở của xã hội mới là xã hội chủ nghĩa và cộng sản chủ nghĩa.",
+      "Thiết lập những cơ sở của xã hội mới là xã hội xã hội chủ nghĩa và cộng sản chủ nghĩa.",
+      "Xác lập địa vị thống trị của giai cấp công nhân và nhân dân lao động."
+    ],
+    "answerIndex": 1,
+    "explanation": "Nội dung cốt lõi theo V.I. Lênin gồm cả mặt xóa bỏ cái cũ và thiết lập cơ sở xã hội mới.",
+    "textbookRef": "Olympic CNXHKH • Câu 135",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-136",
+    "chapter": 3,
+    "number": 136,
+    "section": "3.1",
+    "difficulty": "Trung bình",
+    "question": "Thời đại hiện nay có mấy giai đoạn chính?",
+    "options": [
+      "Ba",
+      "Bốn",
+      "Năm",
+      "Sáu"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo bảng đáp án Olympic Bộ GD&ĐT: B (Bốn).",
+    "textbookRef": "Olympic CNXHKH • Câu 136",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-137",
+    "chapter": 3,
+    "number": 137,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Ai là người đưa ra lí thuyết “Ba làn sóng” hay “Ba nền văn minh”?",
+    "options": [
+      "Sáclơ - phuriê",
+      "C.Mác",
+      "Alvin - Toffơlơ",
+      "Nich xon"
+    ],
+    "answerIndex": 2,
+    "explanation": "Alvin Toffler — tác giả thuyết Ba làn sóng (nông nghiệp, công nghiệp, thông tin/tri thức).",
+    "textbookRef": "Olympic CNXHKH • Câu 137",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-138",
+    "chapter": 3,
+    "number": 138,
+    "section": "3.1",
+    "difficulty": "Trung bình",
+    "question": "Tính chất của thời đại ngày nay là:",
+    "options": [
+      "Thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội trên phạm vi toàn thế giới.",
+      "Thời kỳ xây dựng những tiền đề kinh tế, chính trị, văn hoá, xã hội cho chủ nghĩa xã hội",
+      "Diễn ra cuộc đấu tranh gay go, quyết liệt giữa chủ nghĩa xã hội và chủ nghĩa tư bản trên phạm vi toàn thế giới.",
+      "Giai cấp công nhân và nhân dân lao động tiến hành đấu tranh giành chính quyền đi lên xây dựng chủ nghĩa xã hội."
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo đáp án chuẩn Olympic: C (tính chất đấu tranh gay go, quyết liệt trên phạm vi toàn thế giới).",
+    "textbookRef": "Olympic CNXHKH • Câu 138",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-139",
+    "chapter": 3,
+    "number": 139,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Nguyên nhân nào dẫn đến sự sụp đổ của CNXH ở Liên Xô và Đông Âu:",
+    "options": [
+      "Quan niệm và vận dụng không đúng đắn về CNXH",
+      "Những sai lầm của Đảng và của những người lãnh đạo cấp cao nhất Đảng Cộng sản Liên Xô.",
+      "Sự chống phá của chủ nghĩa đế quốc và các thế lực thù địch bằng “Diễn biến hoà bình”.",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Gồm cả nguyên nhân chủ quan (nhận thức, đường lối lãnh đạo) và khách quan (chống phá từ bên ngoài).",
+    "textbookRef": "Olympic CNXHKH • Câu 139",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-140",
+    "chapter": 3,
+    "number": 140,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Sự sụp đổ của chế độ chủ nghĩa xã hội ở Liên Xô và Đông Âu đã làm cho:",
+    "options": [
+      "Tính chất và nội dung của thời đại hiện nay có thay đổi.",
+      "Tính chất và nội dung của thời đại hiện nay không thay đổi.",
+      "Tính chất của thời đại hiện nay có thay đổi.",
+      "Nội dung của thời đại hiện nay có thay đổi."
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo nhận định của Đảng ta, sự sụp đổ ở Liên Xô và Đông Âu không làm thay đổi tính chất, nội dung của thời đại.",
+    "textbookRef": "Olympic CNXHKH • Câu 140",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-141",
+    "chapter": 3,
+    "number": 141,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Trong những mâu thuẫn cơ bản của thời đại hiện nay, mâu thuẫn nào là nổi bật, xuyên suốt thời đại mang tính toàn cầu?",
+    "options": [
+      "Mâu thuẫn giữa chủ nghĩa xã hội và chủ nghĩa tư bản.",
+      "Mâu thuẫn giữa tư bản và lao động.",
+      "Mâu thuẫn giữa các dân tộc thuộc địa và phụ thuộc với chủ nghĩa đế quốc.",
+      "Mâu thuẫn giữa các nước tư bản với nhau."
+    ],
+    "answerIndex": 0,
+    "explanation": "Mâu thuẫn giữa CNXH và CNTB xuyên suốt thời đại quá độ.",
+    "textbookRef": "Olympic CNXHKH • Câu 141",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-142",
+    "chapter": 3,
+    "number": 142,
+    "section": "3.3",
+    "difficulty": "Trung bình",
+    "question": "Công nghiệp hoá là:",
+    "options": [
+      "Quy luật bắt buộc đối với mọi quốc gia quá độ lên CNXH",
+      "Không phải là quy luật bắt buộc đối với mọi quốc gia quá độ lên CNXH.",
+      "Quy luật bắt buộc đối với các quốc gia TBCN khi quá độ lên CNXH.",
+      "Cả a và c."
+    ],
+    "answerIndex": 1,
+    "explanation": "Các nước TBCN đã trải qua CNH trước khi quá độ nên không bắt buộc tiến hành lại CNH từ đầu.",
+    "textbookRef": "Olympic CNXHKH • Câu 142",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-143",
+    "chapter": 6,
+    "number": 143,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Quan hệ giữa lợi ích dân tộc với lợi ích của giai cấp công nhân dưới chủ nghĩa xã hội:",
+    "options": [
+      "Là mâu thuẫn",
+      "Là thống nhất",
+      "Là thống nhất về căn bản",
+      "Đồng nhất với nhau"
+    ],
+    "answerIndex": 2,
+    "explanation": "Hai lợi ích thống nhất về căn bản vì GCCN đại diện cho lợi ích tiến bộ của cả dân tộc.",
+    "textbookRef": "Olympic CNXHKH • Câu 143",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-144",
+    "chapter": 3,
+    "number": 144,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Chọn một câu trả lời đúng nhất về TBCN hiện đại:",
+    "options": [
+      "TBCN hiện đại là một giai đoạn phát triển mới của chủ nghĩa tư bản",
+      "TBCN hiện đại đã khắc phục được mâu thuẫn cơ bản vốn có của nó",
+      "TBCN hiện đại không khác gì TBCN trước đây",
+      "Cả a, b và c đều sai"
+    ],
+    "answerIndex": 0,
+    "explanation": "TBCN hiện đại có điều chỉnh thích nghi nhưng chưa thể khắc phục mâu thuẫn cơ bản vốn có.",
+    "textbookRef": "Olympic CNXHKH • Câu 144",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-145",
+    "chapter": 4,
+    "number": 145,
+    "section": "4.1",
+    "difficulty": "Dễ",
+    "question": "Dân chủ là gì?",
+    "options": [
+      "Là quyền lực thuộc về nhân dân",
+      "Là quyền của con người",
+      "Là quyền tự do của mỗi người",
+      "Là trật tự xã hội"
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo gốc từ Hy Lạp Demoskratos, dân chủ nghĩa là quyền lực thuộc về nhân dân.",
+    "textbookRef": "Olympic CNXHKH • Câu 145",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-146",
+    "chapter": 4,
+    "number": 146,
+    "section": "4.1",
+    "difficulty": "Dễ",
+    "question": "Phạm trù dân chủ xuất hiện khi nào?",
+    "options": [
+      "Ngay từ khi có xã hội loài người.",
+      "Khi có nhà nước vô sản.",
+      "Khi có nhà nước",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 2,
+    "explanation": "Với tư cách chế độ chính trị, dân chủ ra đời khi xuất hiện giai cấp và nhà nước.",
+    "textbookRef": "Olympic CNXHKH • Câu 146",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-147",
+    "chapter": 4,
+    "number": 147,
+    "section": "4.1",
+    "difficulty": "Dễ",
+    "question": "Dân chủ được xem xét dưới góc độ nào?",
+    "options": [
+      "Phạm trù chính trị",
+      "Phạm trù lịch sử",
+      "Phạm trù văn hoá",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Dân chủ đồng thời mang tính chính trị, lịch sử và văn hóa.",
+    "textbookRef": "Olympic CNXHKH • Câu 147",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-148",
+    "chapter": 4,
+    "number": 148,
+    "section": "4.1",
+    "difficulty": "Dễ",
+    "question": "So với các nền dân chủ trước đây, dân chủ xã hội chủ nghĩa có điểm khác biệt cơ bản nào?",
+    "options": [
+      "Không còn mang tính giai cấp.",
+      "Là nền dân chủ phi lịch sử.",
+      "Là nền dân chủ thuần tuý.",
+      "Là nền dân chủ rộng rãi cho giai cấp công nhân và nhân dân lao động."
+    ],
+    "answerIndex": 3,
+    "explanation": "Dân chủ XHCN là nền dân chủ cho đại đa số nhân dân lao động.",
+    "textbookRef": "Olympic CNXHKH • Câu 148",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-149",
+    "chapter": 4,
+    "number": 149,
+    "section": "4.3",
+    "difficulty": "Dễ",
+    "question": "Điền từ còn thiếu vào chỗ trống: “Nước ta là nước dân chủ, nghĩa là nước nhà do nhân dân làm chủ. Nhân dân có quyền lợi làm chủ, thì phải có … làm tròn bổn phận công dân” (Hồ Chí Minh).",
+    "options": [
+      "Trách nhiệm",
+      "Nghĩa vụ",
+      "Trình độ để",
+      "Khả năng để"
+    ],
+    "answerIndex": 1,
+    "explanation": "Quyền lợi làm chủ luôn gắn liền với nghĩa vụ công dân (Chủ tịch Hồ Chí Minh).",
+    "textbookRef": "Olympic CNXHKH • Câu 149",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-150",
+    "chapter": 4,
+    "number": 150,
+    "section": "4.1",
+    "difficulty": "Trung bình",
+    "question": "Điền vào ô trống từ còn thiếu: “Quyền không bao giờ có thể ở một mức độ cao hơn chế độ … và sự phát triển văn hoá của xã hội do chế độ … đó quyết định” (Mác: Phê phán Cương lĩnh Gôta).",
+    "options": [
+      "Chính trị",
+      "Xã hội",
+      "Kinh tế",
+      "Nhà nước"
+    ],
+    "answerIndex": 2,
+    "explanation": "Trích 'Phê phán Cương lĩnh Gôta' nhấn mạnh vai trò quyết định của chế độ kinh tế.",
+    "textbookRef": "Olympic CNXHKH • Câu 150",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-151",
+    "chapter": 4,
+    "number": 151,
+    "section": "4.3",
+    "difficulty": "Dễ",
+    "question": "Câu “Thực hành dân chủ là cái chìa khoá vạn năng có thể giải quyết mọi khó khăn” là của ai?",
+    "options": [
+      "V.I. Lênin",
+      "Mao Trạch Đông",
+      "Hồ Chí Minh",
+      "Lê Duẩn"
+    ],
+    "answerIndex": 2,
+    "explanation": "Câu nói nổi tiếng của Chủ tịch Hồ Chí Minh.",
+    "textbookRef": "Olympic CNXHKH • Câu 151",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-152",
+    "chapter": 4,
+    "number": 152,
+    "section": "4.1",
+    "difficulty": "Trung bình",
+    "question": "Bản chất chính trị của nền dân chủ xã hội chủ nghĩa thể hiện như thế nào?",
+    "options": [
+      "Là sự lãnh đạo của giai cấp công nhân thông qua đảng của nó đối với toàn xã hội, để thực hiện quyền lực và lợi ích của toàn thể nhân dân lao động, trong đó có giai cấp công nhân.",
+      "Là thực hiện quyền lực của giai cấp công nhân và nhân dân lao động đối với toàn xã hội.",
+      "Là sự lãnh đạo của giai cấp công nhân thông qua chính đảng của nó để cải tạo xã hội cũ và xây dựng xã hội mới.",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo đáp án chuẩn Olympic Bộ GD&ĐT: A.",
+    "textbookRef": "Olympic CNXHKH • Câu 152",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-153",
+    "chapter": 4,
+    "number": 153,
+    "section": "4.3",
+    "difficulty": "Dễ",
+    "question": "Khái niệm “Hệ thống chính trị xã hội chủ nghĩa” do tổ chức nào sau đây nêu ra?",
+    "options": [
+      "Đảng Cộng sản Liên Xô",
+      "Đảng Cộng sản Trung Quốc",
+      "Đảng Cộng sản Việt Nam",
+      "Quốc tế cộng sản (Quốc tế III)"
+    ],
+    "answerIndex": 2,
+    "explanation": "Đảng Cộng sản Việt Nam chính thức sử dụng từ Hội nghị TW6 khóa VI (3/1989).",
+    "textbookRef": "Olympic CNXHKH • Câu 153",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-154",
+    "chapter": 4,
+    "number": 154,
+    "section": "4.3",
+    "difficulty": "Dễ",
+    "question": "Theo Đảng ta cấu trúc cơ bản của hệ thống chính trị xã hội chủ nghĩa bao gồm:",
+    "options": [
+      "Đảng cộng sản, nhà nước xã hội chủ nghĩa",
+      "Đảng cộng sản Việt Nam, nhà nước xã hội chủ nghĩa, các tổ chức xã hội chính trị.",
+      "Đảng cộng sản, nhà nước xã hội chủ nghĩa, hệ thống pháp luật",
+      "Cả ba đều đúng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ba trụ cột: Đảng Cộng sản, Nhà nước XHCN và MTTQ/các tổ chức chính trị - xã hội.",
+    "textbookRef": "Olympic CNXHKH • Câu 154",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-155",
+    "chapter": 4,
+    "number": 155,
+    "section": "4.3",
+    "difficulty": "Trung bình",
+    "question": "Về bản chất “Hệ thống chính trị xã hội chủ nghĩa” và “hệ thống chuyên chính vô sản” là thống nhất?",
+    "options": [
+      "Đúng",
+      "Sai",
+      "Không liên quan",
+      "Chỉ giống một phần"
+    ],
+    "answerIndex": 0,
+    "explanation": "Đúng — theo đáp án gốc Olympic (chỉ gồm 2 lựa chọn Đúng/Sai; bổ sung 2 phương án nhiễu cho chuẩn 4 lựa chọn).",
+    "textbookRef": "Olympic CNXHKH • Câu 155",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-156",
+    "chapter": 4,
+    "number": 156,
+    "section": "4.3",
+    "difficulty": "Dễ",
+    "question": "Đổi mới hệ thống chính trị ở nước ta hiện nay là:",
+    "options": [
+      "Đổi mới mục tiêu, con đường xã hội chủ nghĩa",
+      "Đổi mới nội dung, phương thức hoạt động, tổ chức cán bộ và quan hệ giữa các tổ chức trong hệ thống chính trị",
+      "Thay đổi hệ thống tư duy lý luận",
+      "Đổi mới tư duy"
+    ],
+    "answerIndex": 1,
+    "explanation": "Không đổi mới mục tiêu CNXH mà đổi mới nội dung, phương thức hoạt động, tổ chức và cơ chế.",
+    "textbookRef": "Olympic CNXHKH • Câu 156",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-157",
+    "chapter": 4,
+    "number": 157,
+    "section": "4.2",
+    "difficulty": "Dễ",
+    "question": "Điền từ còn thiếu vào chỗ trống: Nhà nước xã hội chủ nghĩa vừa có bản chất giai cấp công nhân, vừa có tính nhân dân rộng rãi và tính ... sâu sắc.",
+    "options": [
+      "Giai cấp",
+      "Nhân đạo",
+      "Dân tộc",
+      "Cộng đồng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Ba tính chất của Nhà nước XHCN Việt Nam: giai cấp công nhân, nhân dân rộng rãi, dân tộc sâu sắc.",
+    "textbookRef": "Olympic CNXHKH • Câu 157",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-158",
+    "chapter": 4,
+    "number": 158,
+    "section": "4.3",
+    "difficulty": "Dễ",
+    "question": "Tổ chức nào đóng vai trò trụ cột trong hệ thống chính trị ở nước ta hiện nay?",
+    "options": [
+      "Đảng cộng sản Việt Nam",
+      "Nhà nước xã hội chủ nghĩa",
+      "Mặt trận Tổ quốc",
+      "Các đoàn thể nhân dân"
+    ],
+    "answerIndex": 1,
+    "explanation": "Đảng lãnh đạo, Nhà nước là trụ cột quản lý, MTTQ và đoàn thể làm nòng cốt phát huy quyền làm chủ.",
+    "textbookRef": "Olympic CNXHKH • Câu 158",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-159",
+    "chapter": 4,
+    "number": 159,
+    "section": "4.2",
+    "difficulty": "Dễ",
+    "question": "Bản chất của nhà nước xã hội chủ nghĩa là gì?",
+    "options": [
+      "Mang bản chất của giai cấp công nhân.",
+      "Mang bản chất của đa số nhân dân lao động.",
+      "Mang bản chất của giai cấp công nhân, tính nhân dân rộng rãi và tính dân tộc sâu sắc.",
+      "Vừa mang bản chất của giai cấp công nhân, vừa mang bản chất của nhân dân lao động và tính dân tộc sâu sắc."
+    ],
+    "answerIndex": 2,
+    "explanation": "Cần phân biệt: chỉ mang BẢN CHẤT của GCCN, có TÍNH nhân dân rộng rãi và TÍNH dân tộc sâu sắc.",
+    "textbookRef": "Olympic CNXHKH • Câu 159",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-160",
+    "chapter": 4,
+    "number": 160,
+    "section": "4.3",
+    "difficulty": "Dễ",
+    "question": "Nhà nước pháp quyền xã hội chủ nghĩa quản lý mọi mặt của đời sống xã hội chủ yếu bằng gì?",
+    "options": [
+      "Đường lối, chính sách",
+      "Hiến pháp, pháp luật",
+      "Tuyên truyền, giáo dục.",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 1,
+    "explanation": "Đặc trưng của nhà nước pháp quyền là thượng tôn Hiến pháp và pháp luật.",
+    "textbookRef": "Olympic CNXHKH • Câu 160",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-161",
+    "chapter": 4,
+    "number": 161,
+    "section": "4.3",
+    "difficulty": "Dễ",
+    "question": "Hệ thống chính trị ở Việt Nam hiện nay ra đời từ khi nào?",
+    "options": [
+      "1930",
+      "1945",
+      "1954",
+      "1975"
+    ],
+    "answerIndex": 1,
+    "explanation": "Sau Cách mạng Tháng Tám 1945 khai sinh nước Việt Nam Dân chủ Cộng hòa.",
+    "textbookRef": "Olympic CNXHKH • Câu 161",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-162",
+    "chapter": 3,
+    "number": 162,
+    "section": "3.3",
+    "difficulty": "Dễ",
+    "question": "Những đặc trưng cơ bản của chủ nghĩa xã hội mà nhân dân ta đang xây dựng hiện nay được thông qua tại:",
+    "options": [
+      "Đại hội VI",
+      "Đại hội VII",
+      "Đại hội VIII",
+      "Đại hội IX"
+    ],
+    "answerIndex": 1,
+    "explanation": "Đại hội VII (1991) thông qua Cương lĩnh xác định các đặc trưng cơ bản (bổ sung ở Đại hội XI).",
+    "textbookRef": "Olympic CNXHKH • Câu 162",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-163",
+    "chapter": 2,
+    "number": 163,
+    "section": "2.3",
+    "difficulty": "Khó",
+    "question": "Câu “Giữ vững và tăng cường bản chất giai cấp công nhân của Đảng. Đây là nhiệm vụ có ý nghĩa quan trọng hàng đầu đối với Đảng ta” được ghi ở Văn kiện Đại hội nào của Đảng?",
+    "options": [
+      "Đại hội VI",
+      "Đại hội VII",
+      "Đại hội VIII",
+      "Đại hội IX"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo bảng đáp án Olympic Bộ GD&ĐT: C (Đại hội VIII).",
+    "textbookRef": "Olympic CNXHKH • Câu 163",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-164",
+    "chapter": 4,
+    "number": 164,
+    "section": "4.2",
+    "difficulty": "Trung bình",
+    "question": "Khái niệm “Chuyên chính của giai cấp công nhân” được sử dụng lần đầu tiên trong tác phẩm nào?",
+    "options": [
+      "Hệ tư tưởng Đức",
+      "Những nguyên lý của CNCS",
+      "Tuyên ngôn của Đảng cộng sản",
+      "Nội chiến ở Pháp"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo đáp án gốc Olympic Bộ GD&ĐT: C (Tuyên ngôn của Đảng Cộng sản).",
+    "textbookRef": "Olympic CNXHKH • Câu 164",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-165",
+    "chapter": 5,
+    "number": 165,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Trong xã hội có giai cấp, cơ cấu nào có vị trí quyết định nhất, chi phối các loại hình cơ cấu xã hội khác?",
+    "options": [
+      "Cơ cấu xã hội - nghề nghiệp",
+      "Cơ cấu xã hội - dân số",
+      "Cơ cấu xã hội - giai cấp",
+      "Cơ cấu xã hội - dân tộc"
+    ],
+    "answerIndex": 2,
+    "explanation": "Cơ cấu xã hội - giai cấp giữ vị trí trung tâm chi phối.",
+    "textbookRef": "Olympic CNXHKH • Câu 165",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-166",
+    "chapter": 5,
+    "number": 166,
+    "section": "5.1",
+    "difficulty": "Dễ",
+    "question": "Sự biến đổi của cơ cấu xã hội – giai cấp gắn liền và được quy định bởi sự biến động của cơ cấu nào?",
+    "options": [
+      "Cơ cấu xã hội - dân số",
+      "Cơ cấu xã hội - kinh tế",
+      "Cơ cấu xã hội - dân tộc",
+      "Cơ cấu xã hội - dân cư"
+    ],
+    "answerIndex": 1,
+    "explanation": "Cơ cấu xã hội - kinh tế quyết định sự biến đổi cơ cấu giai cấp.",
+    "textbookRef": "Olympic CNXHKH • Câu 166",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-167",
+    "chapter": 5,
+    "number": 167,
+    "section": "5.2",
+    "difficulty": "Dễ",
+    "question": "Trong quá trình xây dựng chủ nghĩa xã hội, liên minh giữa giai cấp công nhân, giai cấp nông dân và tầng lớp trí thức dưới góc độ nào giữ vai trò quyết định?",
+    "options": [
+      "Chính trị",
+      "Kinh tế",
+      "Văn hoá",
+      "Tư tưởng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Liên minh kinh tế giữ vai trò quyết định nhất.",
+    "textbookRef": "Olympic CNXHKH • Câu 167",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-168",
+    "chapter": 5,
+    "number": 168,
+    "section": "5.2",
+    "difficulty": "Dễ",
+    "question": "Yếu tố nào quyết định sự liên minh giữa giai cấp công nhân, giai cấp nông dân và tầng lớp trí thức?",
+    "options": [
+      "Do giai cấp công nhân mong muốn",
+      "Do có cùng một kẻ thù là giai cấp tư sản",
+      "Do có những lợi ích cơ bản thống nhất với nhau",
+      "Do mục tiêu về chính trị của giai cấp công nhân"
+    ],
+    "answerIndex": 2,
+    "explanation": "Thống nhất lợi ích cơ bản là động lực khách quan của khối liên minh.",
+    "textbookRef": "Olympic CNXHKH • Câu 168",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-169",
+    "chapter": 5,
+    "number": 169,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Xu hướng phát triển cơ cấu xã hội – giai cấp ở Việt Nam trong thời kỳ quá độ mang tính đa dạng và thống nhất chủ yếu do yếu tố nào quyết định?",
+    "options": [
+      "Do trình độ phát triển không đồng đều",
+      "Do nền kinh tế nhiều thành phần",
+      "Do sự mong muốn của giai cấp công nhân",
+      "Cả ba đều đúng."
+    ],
+    "answerIndex": 1,
+    "explanation": "Nền kinh tế nhiều thành phần quy định tính đa dạng của cơ cấu giai cấp.",
+    "textbookRef": "Olympic CNXHKH • Câu 169",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-170",
+    "chapter": 5,
+    "number": 170,
+    "section": "5.2",
+    "difficulty": "Dễ",
+    "question": "Nội dung nào quan trọng nhất trong các nội dung Liên minh công - nông - trí thức?",
+    "options": [
+      "Chính trị",
+      "Kinh tế",
+      "Tư tưởng",
+      "Văn hoá - xã hội"
+    ],
+    "answerIndex": 1,
+    "explanation": "Nội dung kinh tế là cơ bản và quan trọng nhất.",
+    "textbookRef": "Olympic CNXHKH • Câu 170",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-171",
+    "chapter": 5,
+    "number": 171,
+    "section": "5.2",
+    "difficulty": "Dễ",
+    "question": "Liên minh giữa giai cấp công nhân với giai cấp nông dân và tầng lớp trí thức là do:",
+    "options": [
+      "Do mong muốn của công nhân.",
+      "Yêu cầu của nông dân",
+      "Yêu cầu của trí thức",
+      "Do đòi hỏi khách quan của cả công nhân, nông dân và trí thức."
+    ],
+    "answerIndex": 3,
+    "explanation": "Đó là tất yếu khách quan xuất phát từ lợi ích của cả ba lực lượng.",
+    "textbookRef": "Olympic CNXHKH • Câu 171",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-172",
+    "chapter": 5,
+    "number": 172,
+    "section": "5.2",
+    "difficulty": "Dễ",
+    "question": "Câu “Vô sản tất cả các nước và các dân tộc bị áp bức, đoàn kết lại” là của ai?",
+    "options": [
+      "C.Mác",
+      "C.Mác & Ph.Ăngghen",
+      "V.I Lênin",
+      "Hồ Chí Minh"
+    ],
+    "answerIndex": 2,
+    "explanation": "V.I. Lênin phát triển khẩu hiệu quốc tế vô sản.",
+    "textbookRef": "Olympic CNXHKH • Câu 172",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-173",
+    "chapter": 6,
+    "number": 173,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Nội dung cương lĩnh dân tộc của chủ nghĩa Mác - Lênin là:",
+    "options": [
+      "Các dân tộc hoàn toàn bình đẳng, các dân tộc được quyền tự quyết, liên hiệp công nhân tất cả các dân tộc lại.",
+      "Các dân tộc đoàn kết, bình đẳng và liên hiệp công nhân tất cả các dân tộc lại.",
+      "Các dân tộc có quyền tự quyết, các dân tộc có quyền bình đẳng, liên hiệp công nhân tất cả các dân tộc lại.",
+      "Các dân tộc hoàn toàn bình đẳng, tự quyết và liên hiệp công nhân các nước."
+    ],
+    "answerIndex": 0,
+    "explanation": "Ba nội dung chuẩn Cương lĩnh dân tộc của V.I. Lênin.",
+    "textbookRef": "Olympic CNXHKH • Câu 173",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-174",
+    "chapter": 6,
+    "number": 174,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Tác phẩm “Về quyền dân tộc tự quyết” là của ai?",
+    "options": [
+      "C.Mác",
+      "C.Mác & Ph.Ăngghen",
+      "V.I Lênin",
+      "Stalin"
+    ],
+    "answerIndex": 2,
+    "explanation": "Tác phẩm nổi tiếng của V.I. Lênin viết năm 1914.",
+    "textbookRef": "Olympic CNXHKH • Câu 174",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-175",
+    "chapter": 6,
+    "number": 175,
+    "section": "6.3",
+    "difficulty": "Dễ",
+    "question": "Các thế lực thù địch sử dụng chiến lược “diễn biến hoà bình” chống phá sự nghiệp xây dựng Tổ quốc XHCN của nhân dân ta trên phương diện nào?",
+    "options": [
+      "Kinh tế, chính trị - xã hội",
+      "Văn hoá, tư tưởng",
+      "Đạo đức, lối sống...",
+      "Cả a, b và c đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Chống phá toàn diện trên tất cả các lĩnh vực.",
+    "textbookRef": "Olympic CNXHKH • Câu 175",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-176",
+    "chapter": 6,
+    "number": 176,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Điền từ còn thiếu vào chỗ trống: Quyền dân tộc tự quyết là quyền làm chủ của mỗi dân tộc đối với vận mệnh dân tộc mình, quyền tự quyết định chế độ chính trị – xã hội và ... phát triển của dân tộc mình.",
+    "options": [
+      "Cách thức",
+      "Con đường",
+      "Mục tiêu",
+      "Hình thức"
+    ],
+    "answerIndex": 1,
+    "explanation": "Cụm từ chuẩn: 'chế độ chính trị - xã hội và con đường phát triển'.",
+    "textbookRef": "Olympic CNXHKH • Câu 176",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-177",
+    "chapter": 6,
+    "number": 177,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Điền từ còn thiếu vào chỗ trống: Lênin viết: “Với sự giúp đỡ của giai cấp vô sản các nước tiên tiến, các nước lạc hậu có thể tiến tới chế độ Xô viết, và qua những giai đoạn phát triển nhất định, tiến tới chủ nghĩa cộng sản, không phải trải qua ... phát triển tư bản chủ nghĩa”.",
+    "options": [
+      "Chế độ",
+      "Giai đoạn",
+      "Quá trình",
+      "Hình thức"
+    ],
+    "answerIndex": 1,
+    "explanation": "Trích nguyên văn luận điểm của V.I. Lênin: 'giai đoạn phát triển TBCN'.",
+    "textbookRef": "Olympic CNXHKH • Câu 177",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-178",
+    "chapter": 6,
+    "number": 178,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Trong các nội dung của quyền dân tộc tự quyết thì nội dung nào được coi là cơ bản nhất, tiên quyết nhất?",
+    "options": [
+      "Tự quyết về chính trị",
+      "Tự quyết về kinh tế",
+      "Tự quyết về văn hoá",
+      "Tự quyết về lãnh thổ"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tự quyết về chính trị (quyền tách ra hoặc liên hiệp tự nguyện) là cơ bản, tiên quyết nhất.",
+    "textbookRef": "Olympic CNXHKH • Câu 178",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-179",
+    "chapter": 6,
+    "number": 179,
+    "section": "6.1",
+    "difficulty": "Dễ",
+    "question": "Trong một quốc gia đa tộc người thì vấn đề gì cần giải quyết được coi là có ý nghĩa cơ bản nhất để thực hiện quyền bình đẳng giữa các dân tộc?",
+    "options": [
+      "Ban hành hệ thống hiến pháp và pháp luật về quyền bình đẳng giữa các dân tộc",
+      "Chống tư tưởng phân biệt chủng tộc, kì thị và chia rẽ dân tộc",
+      "Nâng cao trình độ dân trí, văn hoá cho đồng bào",
+      "Xoá bỏ dần sự chênh lệch về mọi mặt giữa các dân tộc do lịch sử để lại"
+    ],
+    "answerIndex": 3,
+    "explanation": "Xóa bỏ chênh lệch phát triển thực tế là điều kiện để quyền bình đẳng được thực thi thực chất.",
+    "textbookRef": "Olympic CNXHKH • Câu 179",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-180",
+    "chapter": 6,
+    "number": 180,
+    "section": "6.3",
+    "difficulty": "Dễ",
+    "question": "Nước ta có bao nhiêu dân tộc cùng nhau chung sống?",
+    "options": [
+      "49",
+      "52",
+      "54",
+      "56"
+    ],
+    "answerIndex": 2,
+    "explanation": "Việt Nam có 54 dân tộc anh em cùng chung sống.",
+    "textbookRef": "Olympic CNXHKH • Câu 180",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-181",
+    "chapter": 6,
+    "number": 181,
+    "section": "6.3",
+    "difficulty": "Dễ",
+    "question": "Hiện nay (theo đề gốc) các dân tộc thiểu số ở nước ta có dân số chiếm tỉ lệ bao nhiêu phần trăm số dân cả nước?",
+    "options": [
+      "15%",
+      "13,5%",
+      "13%",
+      "17%"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo đáp án đề gốc Olympic: C (13%). (Lưu ý cập nhật: Tổng điều tra 2019 khoảng 14,7%).",
+    "textbookRef": "Olympic CNXHKH • Câu 181",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-182",
+    "chapter": 6,
+    "number": 182,
+    "section": "6.3",
+    "difficulty": "Trung bình",
+    "question": "Đặc trưng nổi bật trong quan hệ giữa các dân tộc ở nước ta là:",
+    "options": [
+      "Là sự phân bố đan xen nhau, không một dân tộc nào có lãnh thổ riêng.",
+      "Là sự cố kết dân tộc, hoà hợp dân tộc trong một cộng đồng thống nhất.",
+      "Là có sự chênh lệch về trình độ phát triển kinh tế - xã hội giữa các dân tộc.",
+      "Là các dân tộc có bản sắc văn hoá riêng, đa dạng, phong phú."
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo bảng đáp án Olympic Bộ GD&ĐT: B (cố kết, hòa hợp trong cộng đồng thống nhất).",
+    "textbookRef": "Olympic CNXHKH • Câu 182",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-183",
+    "chapter": 6,
+    "number": 183,
+    "section": "6.3",
+    "difficulty": "Khó",
+    "question": "Nghị quyết “Về phát huy sức mạnh đại đoàn kết dân tộc vì dân giàu nước mạnh, xã hội công bằng, dân chủ, văn minh” được đề cập đến ở Hội nghị Trung ương nào?",
+    "options": [
+      "Hội nghị Trung ương II khoá VII",
+      "Hội nghị Trung ương V khoá VIII.",
+      "Hội nghị Trung ương VI khoá VIII.",
+      "Hội nghị Trung ương VII khoá IX."
+    ],
+    "answerIndex": 3,
+    "explanation": "Nghị quyết 23-NQ/TW tại Hội nghị TW 7 khóa IX (2003).",
+    "textbookRef": "Olympic CNXHKH • Câu 183",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-184",
+    "chapter": 6,
+    "number": 184,
+    "section": "6.3",
+    "difficulty": "Trung bình",
+    "question": "Để tăng cường, củng cố khối đại đoàn kết dân tộc ở nước ta hiện nay thì chính sách cụ thể nào của Đảng và Nhà nước ta được coi là vấn đề cực kỳ quan trọng?",
+    "options": [
+      "Tôn trọng lợi ích, truyền thống, văn hoá của các dân tộc.",
+      "Phát huy truyền thống đoàn kết giữa các dân tộc.",
+      "Phát triển kinh tế hàng hoá ở các vùng dân tộc thiểu số.",
+      "Tăng cường bồi dưỡng, đào tạo đội ngũ cán bộ là người dân tộc thiểu số."
+    ],
+    "answerIndex": 2,
+    "explanation": "Phát triển kinh tế hàng hóa vùng đồng bào DTTS tạo nền tảng vật chất thu hẹp khoảng cách phát triển.",
+    "textbookRef": "Olympic CNXHKH • Câu 184",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-185",
+    "chapter": 6,
+    "number": 185,
+    "section": "6.3",
+    "difficulty": "Trung bình",
+    "question": "Trong Văn kiện Đại hội đại biểu toàn quốc lần thứ IX, Đảng Cộng sản Việt Nam đã nêu rõ:",
+    "options": [
+      "Vấn đề dân tộc có vai trò quan trọng đối với sự nghiệp phát triển kinh tế - xã hội ở nước ta hiện nay.",
+      "Vấn đề dân tộc và đoàn kết các dân tộc luôn có vị trí chiến lược trong sự nghiệp cách mạng.",
+      "Vấn đề dân tộc và đoàn kết các dân tộc có vị trí quyết định đến sự sống còn của dân tộc ta hiện nay.",
+      "Vấn đề dân tộc và tăng cường khối đại đoàn kết toàn dân tộc là vấn đề chiến lược của Việt Nam hiện nay."
+    ],
+    "answerIndex": 1,
+    "explanation": "Trích Văn kiện Đại hội IX: 'luôn có vị trí chiến lược trong sự nghiệp cách mạng'.",
+    "textbookRef": "Olympic CNXHKH • Câu 185",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-186",
+    "chapter": 6,
+    "number": 186,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Bản chất của tôn giáo là gì?",
+    "options": [
+      "Là sự phản ánh hiện thực khách quan và tồn tại xã hội.",
+      "Là sự phản ánh thế giới quan của con người đối với xã hội.",
+      "Là một hình thái ý thức xã hội nó phản ánh một cách hoang đường hư ảo cái hiện thực khách quan vào đầu óc con người. Tôn giáo thể hiện sự bất lực của con người trước tự nhiên và xã hội.",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 2,
+    "explanation": "Định nghĩa bản chất tôn giáo theo chủ nghĩa Mác - Lênin.",
+    "textbookRef": "Olympic CNXHKH • Câu 186",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-187",
+    "chapter": 6,
+    "number": 187,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Cơ sở tồn tại của tôn giáo là gì?",
+    "options": [
+      "Nhận thức của con người đối với thế giới khách quan",
+      "Niềm tin của con người",
+      "Sự tưởng tượng của con người",
+      "Tồn tại xã hội"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tôn giáo là hình thái ý thức xã hội nên cơ sở tồn tại xét đến cùng là tồn tại xã hội.",
+    "textbookRef": "Olympic CNXHKH • Câu 187",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-188",
+    "chapter": 6,
+    "number": 188,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Câu “Tôn giáo là thuốc phiện của nhân dân” là của ai?",
+    "options": [
+      "Hêghen",
+      "Phoi ơ bắc",
+      "C.Mác",
+      "V.I. Lênin"
+    ],
+    "answerIndex": 2,
+    "explanation": "Trích 'Góp phần phê phán triết học pháp quyền của Hêghen — Lời nói đầu' của C. Mác.",
+    "textbookRef": "Olympic CNXHKH • Câu 188",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-189",
+    "chapter": 6,
+    "number": 189,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Nguồn gốc kinh tế - xã hội của tôn giáo là:",
+    "options": [
+      "Trình độ phát triển lực lượng sản xuất",
+      "Do sự bần cùng về kinh tế, áp bức về chính trị của con người",
+      "Do sự thất vọng, bất lực của con người trước những bất công xã hội",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Gồm đủ cả 3 yếu tố thuộc nguồn gốc tự nhiên, kinh tế - xã hội.",
+    "textbookRef": "Olympic CNXHKH • Câu 189",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-190",
+    "chapter": 6,
+    "number": 190,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Tôn giáo là một phạm trù lịch sử bởi vì:",
+    "options": [
+      "Là sản phẩm của con người.",
+      "Là do điều kiện kinh tế - xã hội sinh ra.",
+      "Tôn giáo ra đời, tồn tại và biến đổi trong một giai đoạn lịch sử nhất định của loài người.",
+      "Tôn giáo sẽ tồn tại và phát triển cùng với sự phát triển của lịch sử nhân loại."
+    ],
+    "answerIndex": 2,
+    "explanation": "Tôn giáo có quá trình nảy sinh, tồn tại, biến đổi gắn với những điều kiện lịch sử nhất định.",
+    "textbookRef": "Olympic CNXHKH • Câu 190",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-191",
+    "chapter": 6,
+    "number": 191,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Khi nào thì tôn giáo mang tính chính trị?",
+    "options": [
+      "Phản ánh nguyện vọng của nhân dân.",
+      "Khi các cuộc chiến tranh tôn giáo nổ ra.",
+      "Khi các giai cấp thống trị đã lợi dụng và sử dụng tôn giáo để phục vụ lợi ích của mình.",
+      "Cả a, b và c."
+    ],
+    "answerIndex": 2,
+    "explanation": "Tính chính trị chỉ xuất hiện khi xã hội có giai cấp và giai cấp thống trị lợi dụng tôn giáo.",
+    "textbookRef": "Olympic CNXHKH • Câu 191",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-192",
+    "chapter": 6,
+    "number": 192,
+    "section": "6.3",
+    "difficulty": "Trung bình",
+    "question": "Số lượng tôn giáo lớn và số lượng tín đồ của các tôn giáo đó ở nước ta (theo tài liệu Olympic cũ) có khoảng bao nhiêu?",
+    "options": [
+      "6 tôn giáo với khoảng 30 triệu tín đồ",
+      "6 tôn giáo với khoảng 20 triệu tín đồ",
+      "5 tôn giáo với khoảng 15 triệu tín đồ",
+      "Cả a, b và c đều sai"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo đáp án đề gốc Olympic: B (6 tôn giáo lớn, ~20 triệu tín đồ). (Lưu ý giáo trình mới 2019–2021 cập nhật 13–16 tôn giáo được công nhận).",
+    "textbookRef": "Olympic CNXHKH • Câu 192",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-193",
+    "chapter": 6,
+    "number": 193,
+    "section": "6.3",
+    "difficulty": "Dễ",
+    "question": "Điền từ còn thiếu vào chỗ trống: Tôn trọng, bảo đảm quyền tự do ... và không ... của nhân dân.",
+    "options": [
+      "Tôn giáo",
+      "Tín ngưỡng",
+      "Tín ngưỡng - tôn giáo",
+      "Tôn giáo - tín ngưỡng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo bảng đáp án Olympic Bộ GD&ĐT: B (tín ngưỡng).",
+    "textbookRef": "Olympic CNXHKH • Câu 193",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-194",
+    "chapter": 6,
+    "number": 194,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Điền từ còn thiếu vào chỗ trống: Tôn giáo là một hình thái ý thức – xã hội phản ánh một cách hoang đường, hư ảo ... khách quan. Qua sự phản ánh của tôn giáo, những sức mạnh tự phát trong tự nhiên và xã hội đều trở thành thần bí.",
+    "options": [
+      "Thực tiễn",
+      "Hiện thực",
+      "Điều kiện",
+      "Cuộc sống"
+    ],
+    "answerIndex": 1,
+    "explanation": "Cụm từ kinh điển của Ph. Ăngghen: 'hiện thực khách quan'.",
+    "textbookRef": "Olympic CNXHKH • Câu 194",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-195",
+    "chapter": 6,
+    "number": 195,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Giữa chủ nghĩa Mác - Lênin và hệ tư tưởng tôn giáo khác nhau ở điểm nào?",
+    "options": [
+      "Khác nhau về thế giới quan",
+      "Khác nhau về nhân sinh quan",
+      "Khác nhau ở con đường mưu cầu hạnh phúc cho nhân dân",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Khác nhau trên cả 3 bình diện thế giới quan, nhân sinh quan và con đường giải phóng.",
+    "textbookRef": "Olympic CNXHKH • Câu 195",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-196",
+    "chapter": 6,
+    "number": 196,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Về phương diện thế giới quan thì thế giới quan duy vật mácxít và thế giới quan tôn giáo là đối lập nhau.",
+    "options": [
+      "Đúng",
+      "Sai",
+      "Tùy từng tôn giáo",
+      "Chỉ khác nhau về hình thức"
+    ],
+    "answerIndex": 0,
+    "explanation": "Đúng — thế giới quan duy vật biện chứng và duy tâm tôn giáo đối lập nhau về bản chất (câu gốc dạng Đúng/Sai).",
+    "textbookRef": "Olympic CNXHKH • Câu 196",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-197",
+    "chapter": 7,
+    "number": 197,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Quan hệ nào được coi là quan hệ cơ bản nhất trong gia đình?",
+    "options": [
+      "Quan hệ hôn nhân",
+      "Quan hệ hôn nhân và huyết thống",
+      "Quan hệ quần tụ trong một không gian sinh tồn",
+      "Quan hệ nuôi dưỡng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hôn nhân và huyết thống là hai mối quan hệ cơ bản, nền tảng tạo nên gia đình.",
+    "textbookRef": "Olympic CNXHKH • Câu 197",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-198",
+    "chapter": 7,
+    "number": 198,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Tác phẩm “Nguồn gốc của gia đình, của chế độ tư hữu và của Nhà nước” là của ai?",
+    "options": [
+      "C.Mác",
+      "C.Mác & Ph.Ăngghen",
+      "Ph.Ăngghen",
+      "V.I. Lênin"
+    ],
+    "answerIndex": 2,
+    "explanation": "Tác phẩm nổi tiếng năm 1884 của Ph. Ăngghen.",
+    "textbookRef": "Olympic CNXHKH • Câu 198",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-199",
+    "chapter": 7,
+    "number": 199,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Chức năng nào được coi là chức năng cơ bản và riêng có của gia đình?",
+    "options": [
+      "Tái sản xuất ra con người",
+      "Tổ chức đời sống gia đình",
+      "Giáo dục gia đình",
+      "Thoả mãn tâm sinh lý."
+    ],
+    "answerIndex": 0,
+    "explanation": "Chỉ gia đình mới đảm nhận chức năng đặc thù tái sản xuất ra con người.",
+    "textbookRef": "Olympic CNXHKH • Câu 199",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-200",
+    "chapter": 7,
+    "number": 200,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Điều kiện và tiền đề kinh tế - xã hội để xây dựng gia đình trong chủ nghĩa xã hội là gì?",
+    "options": [
+      "Xoá bỏ chế độ tư hữu, xác lập chế độ công hữu về tư liệu sản xuất.",
+      "Phát triển kinh tế - xã hội",
+      "Nhà nước xã hội chủ nghĩa ban hành và thực hiện luật Hôn nhân và nâng cao trình độ văn hoá và dân trí cho mọi người dân",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Gồm đủ cơ sở kinh tế, chính trị - xã hội, pháp luật và văn hóa.",
+    "textbookRef": "Olympic CNXHKH • Câu 200",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-201",
+    "chapter": 7,
+    "number": 201,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Hôn nhân tự nguyện, tiến bộ là hôn nhân được xây dựng chủ yếu dựa trên cơ sở nào?",
+    "options": [
+      "Quyền tự do kết hôn và ly hôn",
+      "Tình yêu chân chính",
+      "Tình cảm nam – nữ.",
+      "Kinh tế - xã hội xã hội chủ nghĩa"
+    ],
+    "answerIndex": 1,
+    "explanation": "Tình yêu chân chính là cơ sở sâu xa nhất của hôn nhân tự nguyện, tiến bộ.",
+    "textbookRef": "Olympic CNXHKH • Câu 201",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-202",
+    "chapter": 7,
+    "number": 202,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Nội dung cơ bản và trực tiếp để xây dựng gia đình ở Việt Nam hiện nay là gì?",
+    "options": [
+      "Phát triển kinh tế - xã hội",
+      "Nâng cao trình độ dân trí cho nhân dân lao động",
+      "Xây dựng gia đình no ấm, bình đẳng, tiến bộ và hạnh phúc",
+      "Giải phóng người phụ nữ"
+    ],
+    "answerIndex": 2,
+    "explanation": "Chuẩn mực gia đình Việt Nam mới: No ấm, bình đẳng, tiến bộ, hạnh phúc.",
+    "textbookRef": "Olympic CNXHKH • Câu 202",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-203",
+    "chapter": 7,
+    "number": 203,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Chủ nghĩa Mác - Lênin quan niệm về con người như thế nào?",
+    "options": [
+      "Là thực thể tự nhiên",
+      "Là thực thể xã hội",
+      "Là chủ thể cải tạo hoàn cảnh",
+      "Cả a, b, và c."
+    ],
+    "answerIndex": 3,
+    "explanation": "Con người vừa là thực thể sinh học (tự nhiên), vừa là thực thể xã hội và chủ thể sáng tạo.",
+    "textbookRef": "Olympic CNXHKH • Câu 203",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-204",
+    "chapter": 7,
+    "number": 204,
+    "section": "7.1",
+    "difficulty": "Trung bình",
+    "question": "Câu “Nhưng bản chất con người không phải là những cái gì trừu tượng, cố hữu của cá nhân riêng biệt, trong tính hiện thực của nó, bản chất con người là tổng hoà những quan hệ xã hội” trong tác phẩm nào?",
+    "options": [
+      "Gia đình thần thánh",
+      "Hệ tư tưởng Đức",
+      "Luận cương về Phoi ơ bắc",
+      "Tuyên ngôn của Đảng Cộng sản"
+    ],
+    "answerIndex": 2,
+    "explanation": "Luận cương số 6 trong 'Luận cương về Phoi-ơ-bắc' (1845) của C. Mác.",
+    "textbookRef": "Olympic CNXHKH • Câu 204",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-205",
+    "chapter": 7,
+    "number": 205,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Con người phát triển và hoàn thiện mình chủ yếu dựa trên yếu tố nào?",
+    "options": [
+      "Phát triển kinh tế - xã hội",
+      "Lao động sản xuất",
+      "Đấu tranh giai cấp",
+      "Cả ba đều sai"
+    ],
+    "answerIndex": 1,
+    "explanation": "Lao động sản xuất là hoạt động cơ bản nhất giúp con người hoàn thiện mình.",
+    "textbookRef": "Olympic CNXHKH • Câu 205",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-206",
+    "chapter": 3,
+    "number": 206,
+    "section": "3.2",
+    "difficulty": "Dễ",
+    "question": "Con người xã hội chủ nghĩa bao gồm những con người từ xã hội nào?",
+    "options": [
+      "Từ xã hội tư bản",
+      "Trong xã hội xã hội chủ nghĩa",
+      "Cả trong xã hội tư bản chủ nghĩa và xã hội xã hội chủ nghĩa",
+      "Từ xã hội cũ để lại và sinh ra trong xã hội mới"
+    ],
+    "answerIndex": 3,
+    "explanation": "Bao gồm cả thế hệ từ xã hội cũ bước sang và thế hệ sinh ra, trưởng thành trong xã hội mới.",
+    "textbookRef": "Olympic CNXHKH • Câu 206",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-207",
+    "chapter": 7,
+    "number": 207,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Khi nói tới nguồn lực con người là nói tới cái gì?",
+    "options": [
+      "Là chủ thể hoạt động sáng tạo tham gia cải tạo tự nhiên, làm biến đổi xã hội",
+      "Là nói tới số lượng",
+      "Là nói tới chất lượng",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Nguồn lực con người tổng hợp cả chủ thể sáng tạo, số lượng và chất lượng.",
+    "textbookRef": "Olympic CNXHKH • Câu 207",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-208",
+    "chapter": 7,
+    "number": 208,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Để phát huy nguồn lực con người ở Việt Nam hiện nay cần phải thực hiện những phương hướng nào?",
+    "options": [
+      "Đẩy mạnh sự nghiệp công nghiệp hoá, hiện đại hoá, phát triển nền kinh tế đất nước.",
+      "Xây dựng và từng bước hoàn chỉnh một hệ thống chính sách xã hội phù hợp.",
+      "Từng bước xây dựng và không ngừng hoàn thiện cơ chế quản lý của chế độ xã hội chủ nghĩa.",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cả ba phương hướng đồng bộ để phát huy tối đa nguồn lực con người.",
+    "textbookRef": "Olympic CNXHKH • Câu 208",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-209",
+    "chapter": 3,
+    "number": 209,
+    "section": "3.2",
+    "difficulty": "Trung bình",
+    "question": "Điền từ còn thiếu vào chỗ trống: Cách mạng tư tưởng và văn hoá là cần thiết và tất yếu để thay đổi ... tinh thần, làm cho ... tinh thần của xã hội phù hợp với phương thức sản xuất mới xét về mặt kinh tế đã hình thành.",
+    "options": [
+      "Đời sống - đời sống",
+      "Phương thức sản xuất – phương thức sản xuất",
+      "Văn hoá - văn hoá",
+      "Đời sống văn hoá - đời sống văn hoá"
+    ],
+    "answerIndex": 1,
+    "explanation": "Cụm từ đúng theo giáo trình: 'phương thức sản xuất tinh thần'.",
+    "textbookRef": "Olympic CNXHKH • Câu 209",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-210",
+    "chapter": 3,
+    "number": 210,
+    "section": "3.2",
+    "difficulty": "Dễ",
+    "question": "Tính tất yếu của cách mạng xã hội chủ nghĩa trên lĩnh vực tư tưởng và văn hoá là gì?",
+    "options": [
+      "Xuất phát từ cuộc đấu tranh giai cấp trên lĩnh vực tư tưởng và văn hoá trong thời đại ngày nay.",
+      "Xuất phát từ sự đòi hỏi thay đổi phương thức sản xuất tinh thần.",
+      "Xuất phát từ yêu cầu: văn hoá là mục tiêu và động lực của quá trình xây dựng chủ nghĩa xã hội.",
+      "Cả a, b và c"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cả ba lý do tạo nên tính tất yếu của cách mạng tư tưởng - văn hóa.",
+    "textbookRef": "Olympic CNXHKH • Câu 210",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-211",
+    "chapter": 7,
+    "number": 211,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Yếu tố nào có tác động trực tiếp để phát huy nguồn lực con người?",
+    "options": [
+      "Phát triển kinh tế - xã hội",
+      "Giáo dục chủ nghĩa Mác - Lênin",
+      "Giáo dục về đạo đức, lối sống",
+      "Giải quyết việc làm"
+    ],
+    "answerIndex": 0,
+    "explanation": "Phát triển kinh tế - xã hội tác động trực tiếp đến nâng cao và phát huy nguồn lực con người.",
+    "textbookRef": "Olympic CNXHKH • Câu 211",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-212",
+    "chapter": 1,
+    "number": 212,
+    "section": "1.1",
+    "difficulty": "Dễ",
+    "question": "Câu “Những tư tưởng thống trị của một thời đại bao giờ cũng chỉ là tư tưởng của giai cấp thống trị” của ai?",
+    "options": [
+      "C.Mác",
+      "Ph.Ăngghen",
+      "C.Mác & Ph.Ăngghen",
+      "V.I Lênin."
+    ],
+    "answerIndex": 2,
+    "explanation": "Trích 'Tuyên ngôn của Đảng Cộng sản' (C. Mác & Ph. Ăngghen).",
+    "textbookRef": "Olympic CNXHKH • Câu 212",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-213",
+    "chapter": 2,
+    "number": 213,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Điền từ vào ô trống: “Lực lượng sản xuất hàng đầu của nhân loại là ..., là người lao động” (V.I.Lênin).",
+    "options": [
+      "Khoa học kỹ thuật",
+      "Nền đại công nghiệp",
+      "Công nhân",
+      "Trí thức"
+    ],
+    "answerIndex": 2,
+    "explanation": "Luận điểm kinh điển của V.I. Lênin khẳng định vị trí của công nhân và người lao động.",
+    "textbookRef": "Olympic CNXHKH • Câu 213",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-214",
+    "chapter": 3,
+    "number": 214,
+    "section": "3.3",
+    "difficulty": "Khó",
+    "question": "“Muốn xây dựng CNXH, trước hết cần có những con người XHCN” được Bác nói ở đâu?",
+    "options": [
+      "Đại hội Đại biểu toàn quốc lần thứ 2 của Đảng 1951.",
+      "Đại hội Đại biểu toàn quốc lần thứ 3 của Đảng 1960.",
+      "Hội nghị bồi dưỡng lãnh đạo các cấp toàn miền Bắc tháng 3.1961.",
+      "Bác nói chuyện tại Đại hội công đoàn toàn quốc lần thứ II ngày 9.3.1961."
+    ],
+    "answerIndex": 2,
+    "explanation": "Bác Hồ căn dặn tại Hội nghị bồi dưỡng cán bộ lãnh đạo các cấp toàn miền Bắc tháng 3/1961.",
+    "textbookRef": "Olympic CNXHKH • Câu 214",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  },
+  {
+    "id": "oly-215",
+    "chapter": 7,
+    "number": 215,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Tìm phương án đúng cho câu “Hiền tài là nguyên khí của quốc gia, nguyên khí thịnh thì thế nước mạnh, nguyên khí suy thì thế nước hèn và càng xuống thấp”.",
+    "options": [
+      "Nguyễn Trãi",
+      "Nguyễn Huệ",
+      "Lời ghi trên bia ở Văn miếu Quốc Tử Giám",
+      "Hồ Chí Minh"
+    ],
+    "answerIndex": 2,
+    "explanation": "Câu danh ngôn khắc trên bia Tiến sĩ năm 1484 (do Thân Nhân Trung soạn) tại Văn Miếu - Quốc Tử Giám.",
+    "textbookRef": "Olympic CNXHKH • Câu 215",
+    "deckId": "olympic_bo_gd",
+    "deckLabel": "Olympic Bộ GD&ĐT",
+    "source": "olympic"
+  }
+]

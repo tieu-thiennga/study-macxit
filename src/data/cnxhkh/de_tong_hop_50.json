@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "th50-1",
+    "chapter": 3,
+    "number": 1,
+    "section": "3.1",
+    "difficulty": "Trung bình",
+    "question": "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam có nghĩa là:",
+    "options": [
+      "Bỏ qua những thành tựu và hạn chế của chủ nghĩa tư bản.",
+      "Bỏ qua việc phát triển sản xuất hàng hóa, xác lập nền kinh tế kế hoạch hóa, tập trung.",
+      "Bỏ qua sự phát triển của nền đại công nghiệp tiến thẳng lên kinh tế tri thức.",
+      "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa."
+    ],
+    "answerIndex": 3,
+    "explanation": "Đại hội IX xác định bỏ qua chế độ TBCN là bỏ qua việc xác lập vị trí thống trị của QHSX và KTTT TBCN, nhưng tiếp thu, kế thừa thành tựu nhân loại đạt được dưới CNTB.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 1",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-2",
+    "chapter": 2,
+    "number": 2,
+    "section": "2.2",
+    "difficulty": "Dễ",
+    "question": "Giai cấp công nhân Việt Nam ra đời khi nào?",
+    "options": [
+      "Khi chế độ phong kiến ở Việt Nam bị xóa bỏ năm 1945.",
+      "Trong cuộc kháng chiến chống Mỹ cứu nước.",
+      "Gắn với cuộc khai thác thuộc địa của thực dân Pháp cuối thế kỷ XIX đầu thế kỷ XX ở Việt Nam.",
+      "Trong công cuộc đổi mới của Việt Nam sau chiến tranh."
+    ],
+    "answerIndex": 2,
+    "explanation": "Giai cấp công nhân Việt Nam ra đời gắn liền với các cuộc khai thác thuộc địa của thực dân Pháp cuối thế kỷ XIX, đầu thế kỷ XX.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 2",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-3",
+    "chapter": 6,
+    "number": 3,
+    "section": "6.3",
+    "difficulty": "Dễ",
+    "question": "Một trong những đặc điểm cơ bản của dân tộc Việt Nam là:",
+    "options": [
+      "Mỗi dân tộc đều có khu vực lãnh thổ riêng.",
+      "Mỗi dân tộc đều có chế độ chính trị riêng.",
+      "Mỗi dân tộc đều có nhà nước riêng.",
+      "Mỗi dân tộc có bản sắc văn hóa riêng, góp phần tạo nên sự phong phú, đa dạng của nền văn hóa Việt Nam thống nhất."
+    ],
+    "answerIndex": 3,
+    "explanation": "Các dân tộc VN cư trú xen kẽ, không có lãnh thổ riêng biệt, mỗi dân tộc đều có bản sắc văn hóa riêng tạo nên nền văn hóa thống nhất trong đa dạng.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 3",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-4",
+    "chapter": 4,
+    "number": 4,
+    "section": "4.2",
+    "difficulty": "Dễ",
+    "question": "Nhà nước xã hội chủ nghĩa ra đời khi:",
+    "options": [
+      "Giai cấp công nhân đấu tranh chống lại nhà nước của giai cấp bị bóc lột.",
+      "Giai cấp nông dân đấu tranh phản đối tình trạng áp bức bóc lột của giai cấp địa chủ.",
+      "Giai cấp công nhân lật đổ nhà nước của giai cấp bóc lột, giành được chính quyền.",
+      "Giai cấp công nhân đấu tranh đòi tăng lương, giảm giờ làm, cải thiện điều kiện lao động."
+    ],
+    "answerIndex": 2,
+    "explanation": "Nhà nước XHCN là thành quả của cách mạng XHCN khi giai cấp công nhân giành được chính quyền.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 4",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-5",
+    "chapter": 5,
+    "number": 5,
+    "section": "5.1",
+    "difficulty": "Trung bình",
+    "question": "Yếu tố quy định sự đa dạng và phức tạp của cơ cấu xã hội - giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội là:",
+    "options": [
+      "Đời sống văn hóa tinh thần.",
+      "Tình hình kinh tế, chính trị thế giới.",
+      "Cơ cấu kinh tế.",
+      "Mối quan hệ giữa các cộng đồng xã hội."
+    ],
+    "answerIndex": 2,
+    "explanation": "Sự biến đổi cơ cấu xã hội - giai cấp gắn liền và bị quy định bởi cơ cấu kinh tế nhiều thành phần trong thời kỳ quá độ.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 5",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-6",
+    "chapter": 7,
+    "number": 6,
+    "section": "7.1",
+    "difficulty": "Dễ",
+    "question": "Cơ sở hình thành gia đình là dựa trên:",
+    "options": [
+      "Quan hệ hôn nhân và quan hệ dòng tộc.",
+      "Quan hệ nam nữ và quan hệ huyết thống.",
+      "Quan hệ hôn nhân và quan hệ huyết thống.",
+      "Quan hệ cá nhân và quan hệ xã hội."
+    ],
+    "answerIndex": 2,
+    "explanation": "Hai mối quan hệ cơ bản hình thành nên gia đình là quan hệ hôn nhân và quan hệ huyết thống.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 6",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-7",
+    "chapter": 3,
+    "number": 7,
+    "section": "3.2",
+    "difficulty": "Trung bình",
+    "question": "Đặc điểm của thời kỳ quá độ lên chủ nghĩa xã hội trên lĩnh vực tư tưởng - văn hóa là:",
+    "options": [
+      "Tồn tại nhiều hệ tư tưởng khác nhau, chủ yếu là tư tưởng vô sản và tư tưởng tư sản.",
+      "Tồn tại một thành phần kinh tế.",
+      "Tồn tại tàn dư của chế độ cũ.",
+      "Tồn tại một hình thức sở hữu."
+    ],
+    "answerIndex": 0,
+    "explanation": "Trên lĩnh vực tư tưởng - văn hóa thời kỳ quá độ còn tồn tại nhiều hệ tư tưởng khác nhau, chủ yếu là tư tưởng vô sản và tư tưởng tư sản.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 7",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-8",
+    "chapter": 4,
+    "number": 8,
+    "section": "4.2",
+    "difficulty": "Trung bình",
+    "question": "Căn cứ vào lĩnh vực tác động của quyền lực nhà nước, chức năng của nhà nước được chia thành:",
+    "options": [
+      "Chức năng đối nội và chức năng đối ngoại.",
+      "Chức năng giai cấp và chức năng xã hội.",
+      "Chức năng chính trị, kinh tế, văn hóa, xã hội.",
+      "Chức năng quản lý và chức năng điều hành."
+    ],
+    "answerIndex": 0,
+    "explanation": "Lưu ý đề gốc gạch chân A (đối nội & đối ngoại). Theo giáo trình chuẩn, căn cứ vào phạm vi tác động mới chia thành đối nội/đối ngoại, còn theo lĩnh vực là chính trị, kinh tế, văn hóa, xã hội.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 8 (đáp án gốc: A)",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-9",
+    "chapter": 5,
+    "number": 9,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Trong cơ cấu xã hội - giai cấp ở Việt Nam hiện nay, đội ngũ doanh nhân là:",
+    "options": [
+      "Sản phẩm của cách mạng giải phóng dân tộc ở Việt Nam.",
+      "Lực lượng khởi xướng đấu tranh giai cấp ở Việt Nam.",
+      "Sản phẩm của thời kỳ đổi mới ở Việt Nam.",
+      "Lực lượng khởi xướng cải cách ruộng đất ở Việt Nam."
+    ],
+    "answerIndex": 2,
+    "explanation": "Đội ngũ doanh nhân là tầng lớp xã hội đặc biệt được Đảng ta chủ trương xây dựng thành đội ngũ vững mạnh, là sản phẩm của thời kỳ đổi mới.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 9",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-10",
+    "chapter": 2,
+    "number": 10,
+    "section": "2.3",
+    "difficulty": "Dễ",
+    "question": "Một trong những đặc điểm của giai cấp công nhân Việt Nam là:",
+    "options": [
+      "Đa dạng về cơ cấu nghề nghiệp, có mặt trong mọi thành phần kinh tế.",
+      "Đa dạng về cơ cấu nghề nghiệp, chỉ có mặt trong thành phần kinh tế tư nhân.",
+      "Tăng nhanh về số lượng, giảm dần về chất lượng.",
+      "Tăng nhanh về chất lượng, giảm dần về số lượng."
+    ],
+    "answerIndex": 0,
+    "explanation": "Giai cấp công nhân Việt Nam hiện nay đa dạng về cơ cấu nghề nghiệp và có mặt trong mọi thành phần kinh tế.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 10",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-11",
+    "chapter": 6,
+    "number": 11,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Hai xu hướng khách quan của sự phát triển quan hệ dân tộc là:",
+    "options": [
+      "Xu hướng đối đầu với nhau để khẳng định vị thế nước lớn.",
+      "Xu hướng tách ra để hình thành cộng đồng dân tộc độc lập và liên hiệp lại với nhau.",
+      "Xu hướng liên hiệp lại với nhau và cùng nhau phát triển kinh tế.",
+      "Xu hướng tách ra để hình thành cộng đồng dân tộc độc lập và toàn cầu hóa."
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo V.I. Lênin, có hai xu hướng khách quan: tách ra hình thành cộng đồng dân tộc độc lập và các dân tộc liên hiệp lại với nhau.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 11",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-12",
+    "chapter": 2,
+    "number": 12,
+    "section": "2.1",
+    "difficulty": "Trung bình",
+    "question": "Một trong những đặc điểm về sứ mệnh lịch sử của giai cấp công nhân là:",
+    "options": [
+      "Thay thế hình thức bóc lột này bằng hình thức bóc lột khác.",
+      "Sự nghiệp cách mạng của riêng giai cấp công nhân.",
+      "Xóa bỏ triệt để chế độ tư hữu về tư liệu sản xuất gây ra áp bức bóc lột.",
+      "Nhằm mục tiêu cao nhất là giành quyền lực."
+    ],
+    "answerIndex": 2,
+    "explanation": "Sứ mệnh lịch sử của GCCN không phải thay thế chế độ tư hữu này bằng tư hữu khác mà là xóa bỏ triệt để chế độ tư hữu tư bản chủ nghĩa về TLSX.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 12",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-13",
+    "chapter": 4,
+    "number": 13,
+    "section": "4.3",
+    "difficulty": "Dễ",
+    "question": "Trong Nhà nước xã hội chủ nghĩa (Việt Nam), cơ quan duy nhất nào có quyền lập pháp?",
+    "options": [
+      "Quốc hội.",
+      "Mặt trận Tổ quốc.",
+      "Đảng Cộng sản Việt Nam.",
+      "Chính phủ."
+    ],
+    "answerIndex": 0,
+    "explanation": "Quốc hội là cơ quan quyền lực nhà nước cao nhất, cơ quan duy nhất có quyền lập hiến và lập pháp.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 13",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-14",
+    "chapter": 7,
+    "number": 14,
+    "section": "7.2",
+    "difficulty": "Dễ",
+    "question": "Chế độ hôn nhân tiến bộ trong thời kỳ quá độ lên chủ nghĩa xã hội dựa trên cơ sở:",
+    "options": [
+      "Hôn nhân được đảm bảo về pháp lý.",
+      "Hôn nhân tự nguyện.",
+      "Hôn nhân một vợ một chồng, vợ chồng bình đẳng.",
+      "Cả A, B, C."
+    ],
+    "answerIndex": 3,
+    "explanation": "Hôn nhân tiến bộ bao gồm: tự nguyện, một vợ một chồng vợ chồng bình đẳng, và được đảm bảo về pháp lý.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 14",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-15",
+    "chapter": 3,
+    "number": 15,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Chỉ ra luận điểm không chính xác:",
+    "options": [
+      "Chủ nghĩa xã hội đảm bảo bình đẳng, đoàn kết giữa các dân tộc và có quan hệ hữu nghị và hợp tác.",
+      "Chủ nghĩa xã hội có nhà nước mang bản chất của giai cấp tư sản.",
+      "Chủ nghĩa xã hội và chủ nghĩa tư bản khác nhau về chất.",
+      "Thời kỳ quá độ lên chủ nghĩa xã hội còn tồn tại nhiều tư tưởng - văn hóa cũ và mới đan xen, đấu tranh lẫn nhau."
+    ],
+    "answerIndex": 1,
+    "explanation": "Nhà nước XHCN mang bản chất của giai cấp công nhân, không phải giai cấp tư sản.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 15",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-16",
+    "chapter": 5,
+    "number": 16,
+    "section": "5.3",
+    "difficulty": "Dễ",
+    "question": "Theo quan điểm Đại hội XII của Đảng, nền tảng của khối đại đoàn kết dân tộc là:",
+    "options": [
+      "Liên minh giai cấp công nhân với giai cấp nông dân và đội ngũ doanh nhân.",
+      "Liên minh giai cấp công nhân với giai cấp nông dân và giai cấp tiểu tư sản.",
+      "Liên minh giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức.",
+      "Liên minh giai cấp công nhân với giai cấp tư sản và tầng lớp thợ thủ công."
+    ],
+    "answerIndex": 2,
+    "explanation": "Liên minh công nhân – nông dân – trí thức là nền tảng của khối đại đoàn kết toàn dân tộc.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 16",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-17",
+    "chapter": 5,
+    "number": 17,
+    "section": "5.1",
+    "difficulty": "Trung bình",
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, cơ cấu xã hội - giai cấp thường xuyên biến đổi mang tính quy luật nào?",
+    "options": [
+      "Đấu tranh với nhau.",
+      "Tồn tại biệt lập.",
+      "Liên minh với nhau.",
+      "Vừa đấu tranh, vừa liên minh với nhau."
+    ],
+    "answerIndex": 3,
+    "explanation": "Quy luật biến đổi là các giai tầng vừa đấu tranh, vừa liên minh, dẫn đến sự xích lại gần nhau.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 17",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-18",
+    "chapter": 2,
+    "number": 18,
+    "section": "2.3",
+    "difficulty": "Dễ",
+    "question": "Một trong những biến đổi và khác biệt của giai cấp công nhân hiện đại là:",
+    "options": [
+      "Xu hướng “hội nhập hóa” gia tăng.",
+      "Xu hướng “bần cùng hóa” gia tăng.",
+      "Xu hướng “tách biệt hóa” tăng nhanh.",
+      "Xu hướng “trí tuệ hóa” tăng nhanh."
+    ],
+    "answerIndex": 3,
+    "explanation": "Giai cấp công nhân hiện đại có xu hướng 'trí tuệ hóa' (tri thức hóa) ngày càng tăng nhanh.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 18",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-19",
+    "chapter": 4,
+    "number": 19,
+    "section": "4.3",
+    "difficulty": "Dễ",
+    "question": "Một trong những đặc điểm của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam là:",
+    "options": [
+      "Được tổ chức và hoạt động trên cơ sở tự do cá nhân.",
+      "Quyền lực Nhà nước là không thống nhất.",
+      "Nhà nước của dân, do dân, vì dân.",
+      "Chế độ sở hữu tư nhân về tư liệu sản xuất."
+    ],
+    "answerIndex": 2,
+    "explanation": "Đặc trưng đầu tiên của Nhà nước pháp quyền XHCN Việt Nam là nhà nước của dân, do dân, vì dân.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 19",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-20",
+    "chapter": 4,
+    "number": 20,
+    "section": "4.1",
+    "difficulty": "Dễ",
+    "question": "Bản chất kinh tế của dân chủ xã hội chủ nghĩa là:",
+    "options": [
+      "Chế độ công hữu về tư liệu sản xuất chủ yếu.",
+      "Nền kinh tế chậm phát triển.",
+      "Chế độ tư hữu về tư liệu sản xuất.",
+      "Nền sản xuất đại công nghiệp."
+    ],
+    "answerIndex": 0,
+    "explanation": "Dân chủ XHCN dựa trên chế độ sở hữu xã hội (công hữu) về những tư liệu sản xuất chủ yếu.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 20",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-21",
+    "chapter": 2,
+    "number": 21,
+    "section": "2.2",
+    "difficulty": "Dễ",
+    "question": "Một trong những đặc điểm của giai cấp công nhân Việt Nam là:",
+    "options": [
+      "Ra đời trước giai cấp tư sản dân tộc.",
+      "Ra đời trước giai cấp tư sản vào đầu thế kỷ XIX, trực tiếp đối kháng với địa chủ, phong kiến.",
+      "Giai cấp có trình độ, làm chủ khoa học công nghệ gắn với Cách mạng công nghiệp 4.0.",
+      "Đa số xuất thân từ trí thức, có trình độ học vấn cao."
+    ],
+    "answerIndex": 0,
+    "explanation": "GCCN Việt Nam ra đời trước giai cấp tư sản dân tộc vào đầu thế kỷ XX (trong cuộc khai thác thuộc địa của Pháp).",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 21",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-22",
+    "chapter": 4,
+    "number": 22,
+    "section": "4.2",
+    "difficulty": "Dễ",
+    "question": "Nhà nước xã hội chủ nghĩa có cơ sở kinh tế dựa trên chế độ:",
+    "options": [
+      "Sở hữu tư nhân về tư liệu sản xuất chủ yếu.",
+      "Sở hữu hỗn hợp về tư liệu sản xuất.",
+      "Công hữu về tư liệu sản xuất chủ yếu.",
+      "Sở hữu tập thể về tư liệu sản xuất."
+    ],
+    "answerIndex": 2,
+    "explanation": "Cơ sở kinh tế của nhà nước XHCN là chế độ sở hữu xã hội (công hữu) về tư liệu sản xuất chủ yếu.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 22",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-23",
+    "chapter": 7,
+    "number": 23,
+    "section": "7.2",
+    "difficulty": "Trung bình",
+    "question": "Yếu tố quyết định nhất đến sự ra đời gia đình một vợ một chồng:",
+    "options": [
+      "Chế độ công hữu về của cải.",
+      "Chế độ tư hữu về tư liệu sản xuất.",
+      "Nhu cầu phát triển của sản xuất tự cấp, tự túc.",
+      "Chế độ hôn nhân tiến bộ."
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo Ph. Ăngghen, sự xuất hiện chế độ tư hữu về TLSX làm nảy sinh nhu cầu xác định quyền thừa kế tài sản, dẫn tới gia đình một vợ một chồng.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 23",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-24",
+    "chapter": 2,
+    "number": 24,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Địa vị xã hội của giai cấp công nhân trong xã hội tư bản chủ nghĩa là:",
+    "options": [
+      "Giai cấp không có tư liệu sản xuất và không bị bóc lột giá trị thặng dư.",
+      "Giai cấp có tư liệu sản xuất và không phải bán sức lao động cho nhà tư bản.",
+      "Giai cấp không có sở hữu tư liệu sản xuất chủ yếu của xã hội, phải bán sức lao động cho nhà tư bản và bị nhà tư bản bóc lột giá trị thặng dư.",
+      "Giai cấp có lợi ích cơ bản thống nhất với lợi ích của giai cấp tư sản."
+    ],
+    "answerIndex": 2,
+    "explanation": "Về phương diện chính trị - xã hội (QHSX TBCN), GCCN không có TLSX chủ yếu, phải bán sức lao động và bị bóc lột giá trị thặng dư.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 24",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-25",
+    "chapter": 3,
+    "number": 25,
+    "section": "3.2",
+    "difficulty": "Dễ",
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội tồn tại đan xen những yếu tố của chủ nghĩa xã hội với xã hội cũ diễn ra trên:",
+    "options": [
+      "Lĩnh vực kinh tế.",
+      "Lĩnh vực chính trị.",
+      "Lĩnh vực văn hóa - tư tưởng và xã hội.",
+      "Cả A, B, C."
+    ],
+    "answerIndex": 3,
+    "explanation": "Sự đan xen giữa cái cũ và cái mới trong thời kỳ quá độ diễn ra trên mọi lĩnh vực: kinh tế, chính trị, văn hóa - tư tưởng và xã hội.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 25",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-26",
+    "chapter": 4,
+    "number": 26,
+    "section": "4.2",
+    "difficulty": "Dễ",
+    "question": "Nhà nước xã hội chủ nghĩa là thành quả của:",
+    "options": [
+      "Cách mạng giải phóng dân tộc.",
+      "Cách mạng tư sản.",
+      "Cách mạng xã hội chủ nghĩa.",
+      "Cách mạng dân chủ tư sản."
+    ],
+    "answerIndex": 2,
+    "explanation": "Nhà nước XHCN ra đời là kết quả trực tiếp của cuộc cách mạng xã hội chủ nghĩa.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 26",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-27",
+    "chapter": 5,
+    "number": 27,
+    "section": "5.1",
+    "difficulty": "Trung bình",
+    "question": "Điền vào chỗ trống (...) để hoàn thiện luận điểm sau: “Đấu tranh giai cấp và liên minh giai cấp là ... của quan hệ giai cấp trong một chế độ xã hội nhất định”.",
+    "options": [
+      "hai mặt.",
+      "hai giai đoạn.",
+      "nguyên nhân.",
+      "nội dung cơ bản."
+    ],
+    "answerIndex": 0,
+    "explanation": "Trong xã hội có giai cấp, đấu tranh giai cấp và liên minh giai cấp là hai mặt của quan hệ giai cấp.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 27",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-28",
+    "chapter": 6,
+    "number": 28,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Một trong những tính chất của tôn giáo là:",
+    "options": [
+      "Tính chính trị của tôn giáo.",
+      "Tính văn hóa của tôn giáo.",
+      "Tính toàn cầu của tôn giáo.",
+      "Tính đa dạng của tôn giáo."
+    ],
+    "answerIndex": 0,
+    "explanation": "Tôn giáo có 3 tính chất: tính lịch sử, tính quần chúng và tính chính trị.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 28",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-29",
+    "chapter": 7,
+    "number": 29,
+    "section": "7.2",
+    "difficulty": "Trung bình",
+    "question": "Cơ sở kinh tế - xã hội để xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội:",
+    "options": [
+      "Sự phát triển của khoa học kỹ thuật và công nghệ.",
+      "Sự phát triển của cơ sở hạ tầng và kiến trúc thượng tầng xã hội chủ nghĩa.",
+      "Sự phát triển của tư duy, nhận thức các thành viên trong gia đình.",
+      "Sự phát triển của lực lượng sản xuất và quan hệ sản xuất mới xã hội chủ nghĩa."
+    ],
+    "answerIndex": 3,
+    "explanation": "Cơ sở kinh tế - xã hội cốt lõi là sự phát triển của lực lượng sản xuất và tương ứng là quan hệ sản xuất mới xã hội chủ nghĩa (cốt lõi là chế độ công hữu TLSX).",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 29",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-30",
+    "chapter": 5,
+    "number": 30,
+    "section": "5.1",
+    "difficulty": "Trung bình",
+    "question": "Nguyên nhân sâu xa của cuộc đấu tranh giữa các giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội là:",
+    "options": [
+      "Mâu thuẫn giữa các giai cấp.",
+      "Mâu thuẫn giữa các hệ tư tưởng chính trị.",
+      "Mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất.",
+      "Mâu thuẫn giữa phát triển kinh tế với phát triển văn hóa."
+    ],
+    "answerIndex": 2,
+    "explanation": "Mọi cuộc đấu tranh giai cấp trong lịch sử xét đến cùng đều bắt nguồn từ mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 30",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-31",
+    "chapter": 4,
+    "number": 31,
+    "section": "4.1",
+    "difficulty": "Dễ",
+    "question": "Cơ sở kinh tế của dân chủ tư sản là:",
+    "options": [
+      "Nền kinh tế chậm phát triển.",
+      "Chế độ công hữu về tư liệu sản xuất chủ yếu.",
+      "Nền sản xuất nông nghiệp.",
+      "Chế độ tư hữu về các tư liệu sản xuất."
+    ],
+    "answerIndex": 3,
+    "explanation": "Dân chủ tư sản được xây dựng trên nền tảng chế độ tư hữu về tư liệu sản xuất.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 31",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-32",
+    "chapter": 2,
+    "number": 32,
+    "section": "2.3",
+    "difficulty": "Trung bình",
+    "question": "Giai cấp công nhân ở các nước tư bản chủ nghĩa và các nước xã hội chủ nghĩa có sự khác nhau về:",
+    "options": [
+      "Quan hệ sở hữu đối với tư liệu sản xuất của xã hội.",
+      "Nguồn gốc của của cải vật chất của xã hội.",
+      "Nguồn gốc xuất thân của giai cấp công nhân.",
+      "Quan hệ sở hữu đối với giá trị thặng dư của xã hội."
+    ],
+    "answerIndex": 0,
+    "explanation": "Điểm khác biệt căn bản là ở nước XHCN, GCCN đã làm chủ tư liệu sản xuất chủ yếu thông qua chế độ công hữu.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 32",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-33",
+    "chapter": 2,
+    "number": 33,
+    "section": "2.3",
+    "difficulty": "Dễ",
+    "question": "Cơ cấu nghề nghiệp của giai cấp công nhân Việt Nam hiện nay có đặc điểm:",
+    "options": [
+      "Đa dạng về cơ cấu nghề nghiệp, chỉ xuất hiện trong thành phần kinh tế tư nhân.",
+      "Tập trung chủ yếu trong thành phần kinh tế tập thể.",
+      "Tập trung chủ yếu trong thành phần kinh tế tư nhân.",
+      "Đa dạng về cơ cấu nghề nghiệp, có mặt trong mọi thành phần kinh tế."
+    ],
+    "answerIndex": 3,
+    "explanation": "GCCN Việt Nam hiện nay có mặt trong mọi thành phần kinh tế với cơ cấu nghề nghiệp ngày càng đa dạng.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 33",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-34",
+    "chapter": 4,
+    "number": 34,
+    "section": "4.2",
+    "difficulty": "Dễ",
+    "question": "Căn cứ vào tính chất của quyền lực nhà nước, chức năng của nhà nước được chia thành:",
+    "options": [
+      "Chức năng đối nội và chức năng đối ngoại.",
+      "Chức năng chính trị, kinh tế, văn hóa, xã hội.",
+      "Chức năng quản lý và chức năng điều hành.",
+      "Chức năng giai cấp và chức năng xã hội."
+    ],
+    "answerIndex": 3,
+    "explanation": "Căn cứ vào tính chất của quyền lực nhà nước, chia thành chức năng giai cấp (trấn áp) và chức năng xã hội (tổ chức và xây dựng).",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 34",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-35",
+    "chapter": 3,
+    "number": 35,
+    "section": "3.1",
+    "difficulty": "Dễ",
+    "question": "Một trong những đặc trưng cơ bản của chủ nghĩa xã hội là:",
+    "options": [
+      "Xã hội do giai cấp nông dân làm chủ.",
+      "Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu.",
+      "Xã hội do giai cấp công nhân và đội ngũ trí thức làm chủ.",
+      "Xã hội do giai cấp công nhân làm chủ."
+    ],
+    "answerIndex": 1,
+    "explanation": "Một trong 6 đặc trưng cơ bản của CNXH là có nền kinh tế phát triển cao dựa trên LLSX hiện đại và chế độ công hữu về TLSX chủ yếu.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 35",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-36",
+    "chapter": 6,
+    "number": 36,
+    "section": "6.1",
+    "difficulty": "Trung bình",
+    "question": "Nội dung quan trọng nhất trong Cương lĩnh dân tộc của chủ nghĩa Mác - Lênin là:",
+    "options": [
+      "Liên hiệp nông dân tất cả các nước.",
+      "Liên hiệp công nhân tất cả các dân tộc.",
+      "Các dân tộc hoàn toàn bình đẳng.",
+      "Các dân tộc được quyền tự quyết."
+    ],
+    "answerIndex": 1,
+    "explanation": "Liên hiệp công nhân tất cả các dân tộc là nội dung chủ yếu và là giải pháp quan trọng để liên kết các nội dung của Cương lĩnh dân tộc thành chỉnh thể.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 36",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-37",
+    "chapter": 3,
+    "number": 37,
+    "section": "3.3",
+    "difficulty": "Dễ",
+    "question": "Một trong những mục tiêu xây dựng chủ nghĩa xã hội ở Việt Nam là:",
+    "options": [
+      "Xóa bỏ hết nông nghiệp để phát triển công nghiệp.",
+      "Đa nguyên chính trị.",
+      "Duy trì nền kinh tế tập trung bao cấp.",
+      "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh."
+    ],
+    "answerIndex": 3,
+    "explanation": "Cương lĩnh 2011 xác định đặc trưng tổng quát là: Dân giàu, nước mạnh, dân chủ, công bằng, văn minh.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 37",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-38",
+    "chapter": 5,
+    "number": 38,
+    "section": "5.2",
+    "difficulty": "Dễ",
+    "question": "Giai cấp công nhân, giai cấp nông dân và các tầng lớp lao động liên minh với nhau trong thời kỳ quá độ lên chủ nghĩa xã hội vì:",
+    "options": [
+      "Có sự khác nhau về lợi ích và mục đích.",
+      "Đều có sự quản lý của Nhà nước.",
+      "Đều có trình độ tri thức cao.",
+      "Có sự thống nhất về lợi ích và mục đích."
+    ],
+    "answerIndex": 3,
+    "explanation": "Họ đều là những người lao động, có những lợi ích cơ bản thống nhất với nhau.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 38",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-39",
+    "chapter": 5,
+    "number": 39,
+    "section": "5.1",
+    "difficulty": "Trung bình",
+    "question": "Điền vào chỗ trống (...) để hoàn thiện luận điểm sau: “Cơ cấu xã hội là những ... người cùng toàn bộ những mối quan hệ xã hội do sự tác động lẫn nhau của các ... ấy tạo nên”.",
+    "options": [
+      "nhóm - nhóm.",
+      "tập thể - tập thể.",
+      "cộng đồng - cộng đồng.",
+      "tổ chức - tổ chức."
+    ],
+    "answerIndex": 2,
+    "explanation": "Khái niệm chuẩn trong giáo trình: Cơ cấu xã hội là những cộng đồng người cùng toàn bộ những mối quan hệ xã hội do sự tác động lẫn nhau của các cộng đồng ấy tạo nên.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 39",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-40",
+    "chapter": 6,
+    "number": 40,
+    "section": "6.2",
+    "difficulty": "Dễ",
+    "question": "Một trong những đặc điểm của tôn giáo ở Việt Nam là:",
+    "options": [
+      "Không có quan hệ với các tổ chức, cá nhân tôn giáo ở nước ngoài.",
+      "Tín đồ tôn giáo phần lớn là những người có địa vị trong xã hội.",
+      "Một quốc gia có nhiều tôn giáo.",
+      "Thường diễn ra xung đột, mâu thuẫn nhau."
+    ],
+    "answerIndex": 2,
+    "explanation": "Việt Nam là một quốc gia có nhiều tôn giáo, sống đan xen hòa bình, không có chiến tranh tôn giáo.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 40",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-41",
+    "chapter": 7,
+    "number": 41,
+    "section": "7.3",
+    "difficulty": "Dễ",
+    "question": "Một trong những biến đổi của gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội là:",
+    "options": [
+      "Quy mô gia đình đang có xu hướng mở rộng, số thành viên trong gia đình tăng lên.",
+      "Quy mô gia đình đang có xu hướng thu nhỏ hơn so với trước kia, số thành viên trong gia đình ít đi.",
+      "Quy mô gia đình đang có xu hướng thu nhỏ hơn so với trước kia, số thành viên trong gia đình tăng lên.",
+      "Quy mô gia đình vẫn giữ nguyên."
+    ],
+    "answerIndex": 1,
+    "explanation": "Lưu ý: Bản PDF gốc gạch chân nhầm phương án C (mâu thuẫn giữa 'thu nhỏ' và 'tăng lên'). Đáp án đúng theo giáo trình là B: quy mô thu nhỏ, số thành viên ít đi.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 41 (đính chính lỗi in)",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-42",
+    "chapter": 4,
+    "number": 42,
+    "section": "4.1",
+    "difficulty": "Trung bình",
+    "question": "Dân chủ với tư cách một chế độ chính trị, gắn với điều kiện nào?",
+    "options": [
+      "Xã hội có giai cấp.",
+      "Xã hội có nhà nước.",
+      "Xã hội có giai cấp và nhà nước.",
+      "Xã hội có sản xuất hàng hóa."
+    ],
+    "answerIndex": 2,
+    "explanation": "Với tư cách là một chế độ chính trị (một hình thái nhà nước), dân chủ chỉ ra đời khi xã hội có giai cấp và nhà nước.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 42",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-43",
+    "chapter": 3,
+    "number": 43,
+    "section": "3.3",
+    "difficulty": "Dễ",
+    "question": "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam có nghĩa là (lặp nhấn mạnh trong đề):",
+    "options": [
+      "Bỏ qua những thành tựu và hạn chế của chủ nghĩa tư bản.",
+      "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa.",
+      "Bỏ qua việc phát triển sản xuất hàng hóa, xác lập nền kinh tế kế hoạch hóa, tập trung.",
+      "Bỏ qua sự phát triển của nền đại công nghiệp tiến thẳng lên kinh tế tri thức."
+    ],
+    "answerIndex": 1,
+    "explanation": "Bỏ qua vị trí thống trị của QHSX và KTTT TBCN, không bỏ qua thành tựu KHCN và sản xuất hàng hóa.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 43",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-44",
+    "chapter": 4,
+    "number": 44,
+    "section": "4.1",
+    "difficulty": "Dễ",
+    "question": "Dân chủ chủ nô mang bản chất của:",
+    "options": [
+      "Giai cấp chủ nô.",
+      "Giai cấp nô lệ.",
+      "Giai cấp nông dân.",
+      "Mọi giai cấp, tầng lớp xã hội."
+    ],
+    "answerIndex": 0,
+    "explanation": "Trong xã hội chiếm hữu nô lệ, chỉ chủ nô và công dân tự do mới có quyền dân chủ.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 44",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-45",
+    "chapter": 5,
+    "number": 45,
+    "section": "5.3",
+    "difficulty": "Trung bình",
+    "question": "Liên minh giai cấp, tầng lớp trên lĩnh vực kinh tế trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam nhằm:",
+    "options": [
+      "Thỏa mãn nhu cầu, lợi ích của giai cấp công nhân.",
+      "Thỏa mãn nhu cầu, lợi ích kinh tế của các giai cấp, tầng lớp trong xã hội.",
+      "Thỏa mãn nhu cầu, lợi ích của giai cấp nông dân.",
+      "Thỏa mãn nhu cầu, lợi ích của giai cấp công nhân và trí thức."
+    ],
+    "answerIndex": 1,
+    "explanation": "Nội dung kinh tế của liên minh nhằm kết hợp đúng đắn lợi ích kinh tế của tất cả các giai cấp, tầng lớp và toàn xã hội.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 45",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-46",
+    "chapter": 2,
+    "number": 46,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Giai cấp công nhân có sứ mệnh lịch sử:",
+    "options": [
+      "Xóa bỏ mọi sự áp bức bóc lột, tiến tới xây dựng xã hội tư bản chủ nghĩa.",
+      "Đẩy mạnh phát triển kinh tế, duy trì quyền lực thống trị về tay mình.",
+      "Lãnh đạo nhân dân lao động xóa bỏ chế độ chiếm hữu nô lệ, xây dựng chế độ phong kiến.",
+      "Lãnh đạo cuộc đấu tranh của nhân dân lao động xóa bỏ chế độ tư bản chủ nghĩa, xóa bỏ mọi chế độ áp bức bóc lột và xây dựng thành công chủ nghĩa xã hội và chủ nghĩa cộng sản trên phạm vi toàn thế giới."
+    ],
+    "answerIndex": 3,
+    "explanation": "Nội dung tổng quát của sứ mệnh lịch sử GCCN trên phạm vi thế giới.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 46",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-47",
+    "chapter": 2,
+    "number": 47,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Chọn cụm từ dưới đây để hoàn thành luận điểm của C.Mác và Ph.Ăngghen: “Trong tất cả các giai cấp hiện đang đối lập với giai cấp tư sản thì chỉ có ... là giai cấp thực sự cách mạng”.",
+    "options": [
+      "tầng lớp trí thức.",
+      "giai cấp nông dân.",
+      "giai cấp vô sản.",
+      "giai cấp tư sản."
+    ],
+    "answerIndex": 2,
+    "explanation": "Trích Tuyên ngôn của Đảng Cộng sản (C.Mác và Ph.Ăngghen).",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 47",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-48",
+    "chapter": 2,
+    "number": 48,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Sự ra đời và phát triển của giai cấp công nhân hiện đại gắn liền với sự ra đời và phát triển của:",
+    "options": [
+      "Sản xuất thủ công.",
+      "Công trường thủ công.",
+      "Nền đại công nghiệp tư bản.",
+      "Nền nông nghiệp hiện đại."
+    ],
+    "answerIndex": 2,
+    "explanation": "GCCN là sản phẩm của bản thân nền đại công nghiệp tư bản chủ nghĩa.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 48",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-49",
+    "chapter": 4,
+    "number": 49,
+    "section": "4.1",
+    "difficulty": "Trung bình",
+    "question": "Chọn cụm từ dưới đây để hoàn thành luận điểm: “Giai cấp vô sản không thể hoàn thành cuộc ... nếu họ không được chuẩn bị để tiến tới cuộc cách mạng đó thông qua cuộc đấu tranh cho dân chủ”.",
+    "options": [
+      "cách mạng xã hội chủ nghĩa.",
+      "cách mạng tư sản.",
+      "cách mạng cải cách ruộng đất.",
+      "cách mạng công nghiệp."
+    ],
+    "answerIndex": 0,
+    "explanation": "Luận điểm của V.I. Lênin khẳng định vai trò tiền đề của đấu tranh dân chủ đối với cách mạng XHCN.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 49",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  },
+  {
+    "id": "th50-50",
+    "chapter": 2,
+    "number": 50,
+    "section": "2.1",
+    "difficulty": "Dễ",
+    "question": "Nhân tố chủ quan nào có ý nghĩa quyết định đến việc thực hiện thắng lợi sứ mệnh lịch sử của giai cấp công nhân?",
+    "options": [
+      "Vai trò của giai cấp nông dân.",
+      "Vai trò của Đảng Cộng sản.",
+      "Vai trò của giai cấp tư sản.",
+      "Vai trò quản lý của Nhà nước."
+    ],
+    "answerIndex": 1,
+    "explanation": "Đảng Cộng sản là nhân tố chủ quan quan trọng nhất quyết định thắng lợi của sứ mệnh lịch sử giai cấp công nhân.",
+    "textbookRef": "Đề tổng hợp CNXHKH • Câu 50",
+    "deckId": "de_tong_hop_50",
+    "deckLabel": "Đề tổng hợp 50 câu",
+    "source": "tonghop50"
+  }
+]

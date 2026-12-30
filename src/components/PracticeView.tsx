@@ -1,80 +1,65 @@
-import React, { useEffect, useMemo, useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { AnimatePresence, motion } from 'framer-motion';
 import {
   Bookmark,
-  BookmarkCheck,
   BookOpen,
+  Check,
   ChevronLeft,
   ChevronRight,
-  Search,
-  CheckCircle2,
-  XCircle,
-  Grid,
-  Filter,
+  List,
   RotateCcw,
-  Send,
-  CornerDownLeft,
+  X,
 } from 'lucide-react';
-import {
-  DIFFICULTIES,
-  Difficulty,
-  LAW_DECK_LABELS,
-  LETTERS,
-  LawDeck,
-  Question,
-  SUBJECTS,
-  StudyState,
-  SubjectId,
-} from '../types';
-import { DifficultyBadge } from './GlassUI';
+import { LETTERS, Question, StudyState } from '../types';
+import { LoadedSubjectData } from '../lib/questionLoader';
+import { SwanMascot, SwanProgressTrack } from './SwanMascot';
 
 export function PracticeView({
-  subject,
-  questions,
+  subjectData,
   state,
+  reduceMotion = false,
   onSelectAnswer,
   onToggleBookmark,
   onUpdateFilter,
   onOpenTheory,
 }: {
-  subject: SubjectId;
-  questions: Question[];
+  subjectData: LoadedSubjectData;
   state: StudyState;
+  reduceMotion?: boolean;
   onSelectAnswer: (q: Question, selectedIndex: number) => void;
   onToggleBookmark: (qid: string) => void;
   onUpdateFilter: (patch: Partial<StudyState['lastVisited']>) => void;
   onOpenTheory: (sectionCode: string) => void;
 }) {
-  const meta = SUBJECTS[subject];
+  const { questions, decks, chapters, id: subject } = subjectData;
   const isLaw = subject === 'pldc';
-  const { chapter, section, difficulty, mode, questionId, deck = 'all' } = state.lastVisited;
-  const [search, setSearch] = useState('');
-  const [showMobileGrid, setShowMobileGrid] = useState(false);
+  const { chapter, mode, questionId } = state.lastVisited;
 
-  // Local pending selection (NOT revealed until Submit!)
+  const [selectedDeckId, setSelectedDeckId] = useState<string>('all');
+  const [showSheet, setShowSheet] = useState(false);
   const [pendingIndex, setPendingIndex] = useState<number | null>(null);
-  // Allow user to click "Làm lại câu này" on an already-answered question
   const [retryMode, setRetryMode] = useState(false);
 
+  // Horizontal touch swipe tracking
+  const touchStartRef = useRef<{ x: number; y: number } | null>(null);
+
+  useEffect(() => {
+    setSelectedDeckId('all');
+    setShowSheet(false);
+  }, [subject]);
+
   const filtered = useMemo(() => {
-    const kw = search.trim().toLowerCase();
     return questions.filter((q) => {
       if (chapter !== 'all' && q.chapter !== chapter) return false;
-      if (section !== 'all' && q.section !== section) return false;
-      if (isLaw && deck !== 'all' && q.deck !== deck) return false;
-      if (difficulty !== 'all' && q.difficulty !== difficulty) return false;
+      if (selectedDeckId !== 'all' && q.deckId !== selectedDeckId) return false;
       if (mode === 'review_wrong') {
         const att = state.answers[q.id];
         if (!att || att.isCorrect) return false;
       }
       if (mode === 'bookmarks' && !state.bookmarks.includes(q.id)) return false;
-      if (kw) {
-        const hay = `${q.question} ${q.options.join(' ')} ${q.explanation}`.toLowerCase();
-        if (!hay.includes(kw)) return false;
-      }
       return true;
     });
-  }, [questions, chapter, section, isLaw, deck, difficulty, mode, search, state.answers, state.bookmarks]);
+  }, [questions, chapter, selectedDeckId, mode, state.answers, state.bookmarks]);
 
   const currentIdx = useMemo(() => {
     if (filtered.length === 0) return -1;
@@ -87,7 +72,12 @@ export function PracticeView({
   const isRevealed = Boolean(attempt) && !retryMode;
   const isBookmarked = currentQ ? state.bookmarks.includes(currentQ.id) : false;
 
-  // Reset pending choice whenever navigating to a different question
+  const doneInFilter = useMemo(
+    () => filtered.filter((q) => state.answers[q.id]).length,
+    [filtered, state.answers]
+  );
+  const progressPct = filtered.length > 0 ? (doneInFilter / filtered.length) * 100 : 0;
+
   useEffect(() => {
     setPendingIndex(null);
     setRetryMode(false);
@@ -96,10 +86,10 @@ export function PracticeView({
   const goTo = (idx: number) => {
     if (idx < 0 || idx >= filtered.length) return;
     onUpdateFilter({ questionId: filtered[idx].id });
-    setShowMobileGrid(false);
+    setShowSheet(false);
   };
 
-  const handleSubmit = () => {
+  const handleCheck = () => {
     if (!currentQ || isRevealed || pendingIndex === null) return;
     setRetryMode(false);
     onSelectAnswer(currentQ, pendingIndex);
@@ -110,25 +100,32 @@ export function PracticeView({
     setRetryMode(true);
   };
 
-  const handlePickOption = (oi: number) => {
-    if (isRevealed) return; // Require clicking "Làm lại" to change a submitted answer
-    setPendingIndex(oi);
+  // Horizontal touch swipe to navigate prev/next question
+  const handleTouchStart = (e: React.TouchEvent) => {
+    if (e.touches.length !== 1) return;
+    touchStartRef.current = { x: e.touches[0].clientX, y: e.touches[0].clientY };
   };
 
-  // Full keyboard control:
-  // ↑ / ↓: cycle options A-D (before submit)
-  // Enter: submit selected option OR go to next question (after submit)
-  // ← / →: previous / next question
-  // 1-4: select option directly
-  // B: toggle bookmark
+  const handleTouchEnd = (e: React.TouchEvent) => {
+    if (!touchStartRef.current || e.changedTouches.length !== 1) return;
+    const dx = e.changedTouches[0].clientX - touchStartRef.current.x;
+    const dy = e.changedTouches[0].clientY - touchStartRef.current.y;
+    touchStartRef.current = null;
+    if (Math.abs(dx) >= 60 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+      if (dx < 0 && currentIdx < filtered.length - 1) goTo(currentIdx + 1);
+      else if (dx > 0 && currentIdx > 0) goTo(currentIdx - 1);
+    }
+  };
+
+  // Optional desktop keyboard shortcuts (mobile never depends on them)
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (!currentQ) return;
+      if (!currentQ || showSheet) return;
       const tag = (e.target as HTMLElement)?.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
       const k = e.key.toLowerCase();
-
       const maxOpts = currentQ.options.length;
+
       if (k === 'arrowdown') {
         e.preventDefault();
         if (!isRevealed) {
@@ -170,507 +167,479 @@ export function PracticeView({
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [currentQ, currentIdx, isRevealed, pendingIndex, filtered.length]);
+  }, [currentQ, currentIdx, isRevealed, pendingIndex, filtered.length, showSheet, onSelectAnswer, onToggleBookmark]);
 
-  const availableSections = useMemo(() => {
-    if (chapter === 'all' || isLaw) return [];
-    return meta.chapterInfo[chapter]?.sections || [];
-  }, [chapter, isLaw, meta]);
+  const canOpenTheory = (q: Question) =>
+    isLaw ? /^L[1-8]$/.test(q.section) : /^\d+\.\d+$/.test(q.section) && Number(q.section[0]) >= 5;
 
   return (
-    <div className="space-y-4 pb-36 lg:pb-8">
-      {/* Filter Bar */}
-      <div className="glass-card p-4 space-y-3">
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="inline-flex items-center gap-1.5 text-xs font-bold text-secondary mr-1">
-            <Filter className="w-3.5 h-3.5 text-ch-6" />
-            Bộ lọc:
-          </span>
-
-          <button
-            onClick={() => onUpdateFilter({ chapter: 'all', section: 'all' })}
-            className={`px-3 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer ${
-              chapter === 'all'
-                ? 'glass-btn-primary'
-                : 'glass-pill text-secondary hover:text-primary'
-            }`}
-          >
-            Tất cả chương
-          </button>
-          {meta.chapters.map((ch) => (
-            <button
-              key={ch}
-              onClick={() => onUpdateFilter({ chapter: ch, section: 'all' })}
-              className={`px-3 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer ${
-                chapter === ch
-                  ? 'glass-btn-primary'
-                  : 'glass-pill text-secondary hover:text-primary'
-              }`}
-            >
-              {isLaw ? `Ch.${ch}` : `Chương ${ch}`}
-            </button>
+    <div className="max-w-[720px] mx-auto pt-1 pb-[136px] md:pb-12">
+      {/* Compact mobile-first filter bar */}
+      <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 pb-4">
+        <select
+          aria-label="Lọc theo chương"
+          value={chapter === 'all' ? 'all' : String(chapter)}
+          onChange={(e) => {
+            const v = e.target.value;
+            onUpdateFilter({ chapter: v === 'all' ? 'all' : Number(v), section: 'all' });
+          }}
+          className="studio-input min-h-[48px] px-3 py-2 cursor-pointer leading-normal"
+        >
+          <option value="all">Tất cả chương</option>
+          {chapters.map((c) => (
+            <option key={c} value={String(c)}>
+              Chương {c}
+            </option>
           ))}
+        </select>
 
-          {isLaw && (
-            <select
-              value={deck}
-              onChange={(e) => onUpdateFilter({ deck: e.target.value as LawDeck | 'all' })}
-              className="glass-input rounded-full px-3 py-1.5 text-xs font-medium cursor-pointer"
-            >
-              <option value="all" className="text-slate-900">Tất cả bộ đề</option>
-              {(['dm1', 'dm2', 's40', 'bank'] as LawDeck[]).map((dk) => (
-                <option key={dk} value={dk} className="text-slate-900">
-                  {LAW_DECK_LABELS[dk].short}
-                </option>
-              ))}
-            </select>
-          )}
+        <select
+          aria-label="Lọc theo bộ đề"
+          value={selectedDeckId}
+          onChange={(e) => setSelectedDeckId(e.target.value)}
+          className="studio-input min-h-[48px] px-3 py-2 cursor-pointer leading-normal"
+        >
+          <option value="all">Tất cả bộ đề</option>
+          {decks.map((d) => (
+            <option key={d.id} value={d.id}>
+              {d.label} ({d.count})
+            </option>
+          ))}
+        </select>
 
-          {availableSections.length > 0 && (
-            <select
-              value={section}
-              onChange={(e) => onUpdateFilter({ section: e.target.value })}
-              className="glass-input rounded-full px-3 py-1.5 text-xs font-medium cursor-pointer"
-            >
-              <option value="all" className="text-slate-900">Tất cả mục</option>
-              {availableSections.map((s) => (
-                <option key={s.code} value={s.code} className="text-slate-900">
-                  {s.label}
-                </option>
-              ))}
-            </select>
-          )}
+        <button
+          type="button"
+          onClick={() => onUpdateFilter({ mode: mode === 'review_wrong' ? 'practice' : 'review_wrong' })}
+          className={`min-h-[48px] px-3.5 rounded-[12px] border text-[16px] font-medium cursor-pointer transition whitespace-nowrap ${
+            mode === 'review_wrong'
+              ? 'bg-[var(--err-bg)] border-[var(--err)] text-[var(--err-text)] font-semibold'
+              : 'bg-[var(--bg-paper-solid)] border-[var(--rule-strong)] text-secondary'
+          }`}
+        >
+          Ôn câu sai
+        </button>
 
-          <select
-            value={difficulty}
-            onChange={(e) => onUpdateFilter({ difficulty: e.target.value as Difficulty | 'all' })}
-            className="glass-input rounded-full px-3 py-1.5 text-xs font-medium cursor-pointer"
-          >
-            <option value="all" className="text-slate-900">Mọi độ khó</option>
-            {DIFFICULTIES.map((d) => (
-              <option key={d} value={d} className="text-slate-900">{d}</option>
-            ))}
-          </select>
-
-          <div className="flex flex-wrap gap-1.5 ml-auto">
-            {([
-              ['practice', 'Tất cả'],
-              ['review_wrong', 'Câu sai'],
-              ['bookmarks', 'Đã lưu'],
-            ] as const).map(([m, label]) => (
-              <button
-                key={m}
-                onClick={() => onUpdateFilter({ mode: m })}
-                className={`px-3 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer whitespace-nowrap ${
-                  mode === m
-                    ? 'chip-warn border'
-                    : 'glass-pill text-secondary hover:text-primary'
-                }`}
-              >
-                {label}
-              </button>
-            ))}
-          </div>
-        </div>
-
-        <div className="flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center">
-          <div className="relative flex-1">
-            <Search className="w-4 h-4 text-muted absolute left-3.5 top-1/2 -translate-y-1/2" />
-            <input
-              type="text"
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-              placeholder={
-                isLaw
-                  ? 'Tìm kiếm từ khóa (VD: pháp nhân, đại xá, thừa kế, Quốc hội, hành chính...)'
-                  : 'Tìm kiếm từ khóa (VD: bài đơn ca ai điếu, 54 dân tộc, 31,4%...)'
-              }
-              className="glass-input w-full rounded-full pl-10 pr-4 py-2 text-xs sm:text-sm"
-            />
-          </div>
-          <div className="flex items-center justify-between sm:justify-end gap-2 text-xs text-secondary px-1">
-            <span>
-              Hiển thị <strong className="text-primary">{filtered.length}</strong> câu
-            </span>
-            {(chapter !== 'all' || section !== 'all' || deck !== 'all' || difficulty !== 'all' || mode !== 'practice' || search) && (
-              <button
-                onClick={() => {
-                  setSearch('');
-                  onUpdateFilter({ chapter: 'all', section: 'all', deck: 'all', difficulty: 'all', mode: 'practice' });
-                }}
-                className="text-ch-6 hover:underline font-semibold flex items-center gap-1 cursor-pointer"
-              >
-                <RotateCcw className="w-3 h-3" /> Đặt lại
-              </button>
-            )}
-            <button
-              onClick={() => setShowMobileGrid(true)}
-              className="lg:hidden glass-pill rounded-full px-3 py-1.5 font-semibold text-primary flex items-center gap-1.5 cursor-pointer"
-            >
-              <Grid className="w-3.5 h-3.5 text-ch-6" />
-              Danh sách
-            </button>
-          </div>
-        </div>
+        <button
+          type="button"
+          onClick={() => onUpdateFilter({ mode: mode === 'bookmarks' ? 'practice' : 'bookmarks' })}
+          className={`min-h-[48px] px-3.5 rounded-[12px] border text-[16px] font-medium cursor-pointer transition whitespace-nowrap ${
+            mode === 'bookmarks'
+              ? 'bg-[var(--beak-soft)] border-[var(--beak)] text-[var(--beak-text)] font-semibold'
+              : 'bg-[var(--bg-paper-solid)] border-[var(--rule-strong)] text-secondary'
+          }`}
+        >
+          Đã lưu
+        </button>
       </div>
 
+      {/* Swimming Swan Progress + open bottom-sheet button */}
+      {filtered.length > 0 && (
+        <div className="flex items-center gap-3 mb-4">
+          <div className="flex-1 min-w-0">
+            <SwanProgressTrack
+              percent={progressPct}
+              label={`Câu ${currentIdx + 1} / ${filtered.length}`}
+              reduceMotion={reduceMotion}
+            />
+          </div>
+          <button
+            type="button"
+            onClick={() => setShowSheet(true)}
+            aria-label="Mở bảng số câu"
+            className="min-h-[48px] min-w-[48px] px-3 rounded-[12px] bg-[var(--bg-paper-solid)] border border-[var(--rule-strong)] text-primary inline-flex items-center justify-center gap-1.5 cursor-pointer shrink-0"
+          >
+            <List className="w-5 h-5" />
+            <span className="hidden sm:inline text-[15px] font-medium">Bảng câu</span>
+          </button>
+        </div>
+      )}
+
+      {/* Empty state */}
       {!currentQ ? (
-        <div className="glass-card p-10 text-center">
-          <p className="text-base font-bold text-primary">Không có câu hỏi nào khớp bộ lọc</p>
-          <p className="text-sm text-secondary mt-1.5">
+        <div className="studio-card py-12 px-5 text-center flex flex-col items-center">
+          <SwanMascot mood="empty" size={88} title="Thiên nga đang nghỉ ngơi" />
+          <h2 className="font-display text-2xl font-semibold text-primary mt-4">
             {mode === 'review_wrong'
-              ? 'Tuyệt vời! Bạn chưa có câu sai nào trong phạm vi này.'
+              ? 'Chưa có câu sai nào'
               : mode === 'bookmarks'
-              ? 'Bạn chưa đánh dấu câu hỏi nào. Nhấn biểu tượng Bookmark khi làm bài để lưu lại.'
-              : 'Hãy thử bỏ bớt bộ lọc hoặc đổi từ khóa tìm kiếm.'}
+              ? 'Chưa có câu đã lưu'
+              : 'Không tìm thấy câu phù hợp'}
+          </h2>
+          <p className="text-[16px] text-secondary mt-2 max-w-sm leading-relaxed">
+            {mode === 'review_wrong'
+              ? 'Mặt hồ rất êm. Bạn có thể chuyển lại luyện tất cả câu hỏi.'
+              : mode === 'bookmarks'
+              ? 'Chạm nút Lưu câu khi làm bài để cất lại những câu khó.'
+              : 'Hãy thử chọn lại chương hoặc bộ đề khác.'}
           </p>
+          <button
+            type="button"
+            onClick={() => {
+              setSelectedDeckId('all');
+              onUpdateFilter({ chapter: 'all', section: 'all', deck: 'all', mode: 'practice' });
+            }}
+            className="mt-6 btn-terracotta px-6 text-[16px] cursor-pointer"
+          >
+            Xem tất cả câu hỏi
+          </button>
         </div>
       ) : (
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
-          {/* Question Workspace */}
-          <div className="lg:col-span-8 space-y-4">
-            <AnimatePresence mode="wait">
-              <motion.div
-                key={currentQ.id}
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -8 }}
-                transition={{ duration: 0.22 }}
-                className="glass-card glass-specular p-5 sm:p-7"
+        <motion.article
+          key={currentQ.id}
+          initial={reduceMotion ? false : { opacity: 0.4, x: 10 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: reduceMotion ? 0 : 0.2 }}
+          onTouchStart={handleTouchStart}
+          onTouchEnd={handleTouchEnd}
+          className="studio-card p-5 sm:p-7"
+        >
+          {/* Meta row */}
+          <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[var(--rule)]">
+            <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[15px] text-secondary">
+              <span className="font-semibold text-primary">Chương {currentQ.chapter}</span>
+              <span aria-hidden="true" className="text-muted">·</span>
+              <span>{currentQ.deckLabel || currentQ.textbookRef || 'Đề ôn'}</span>
+            </div>
+
+            <div className="flex items-center gap-2">
+              {canOpenTheory(currentQ) && (
+                <button
+                  type="button"
+                  onClick={() => onOpenTheory(currentQ.section)}
+                  aria-label="Mở lý thuyết"
+                  className="min-w-[44px] min-h-[44px] px-2.5 text-[15px] text-[var(--accent)] font-medium inline-flex items-center justify-center gap-1 cursor-pointer"
+                >
+                  <BookOpen className="w-4 h-4" />
+                  <span className="hidden sm:inline">Lý thuyết</span>
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={() => onToggleBookmark(currentQ.id)}
+                className={`min-h-[44px] px-3 rounded-[10px] border text-[15px] inline-flex items-center gap-1.5 cursor-pointer transition ${
+                  isBookmarked
+                    ? 'bg-[var(--beak-soft)] border-[var(--beak)] text-[var(--beak-text)] font-semibold'
+                    : 'bg-transparent border-[var(--rule-strong)] text-secondary'
+                }`}
               >
-                {/* Meta header */}
-                <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
-                  <div className="flex flex-wrap items-center gap-2">
-                    <span
-                      className={`text-xs font-bold px-3 py-1 rounded-full border chip-info text-ch-${currentQ.chapter}`}
-                    >
-                      Ch.{currentQ.chapter} • Câu {currentQ.number}
-                    </span>
-                    <span className="text-xs font-medium px-2.5 py-1 rounded-full glass-pill text-secondary">
-                      {isLaw && currentQ.deck
-                        ? LAW_DECK_LABELS[currentQ.deck].short
-                        : `Mục ${currentQ.section}`}
-                    </span>
-                    <DifficultyBadge difficulty={currentQ.difficulty} />
-                  </div>
-
-                  <div className="flex items-center gap-2">
-                    <button
-                      onClick={() => onOpenTheory(currentQ.section)}
-                      className="glass-pill rounded-full px-3 py-1.5 text-xs font-semibold text-ch-6 flex items-center gap-1.5 cursor-pointer"
-                      title="Xem lý thuyết giáo trình"
-                    >
-                      <BookOpen className="w-3.5 h-3.5" />
-                      <span className="hidden sm:inline">Lý thuyết</span>
-                    </button>
-                    <button
-                      onClick={() => onToggleBookmark(currentQ.id)}
-                      className={`glass-pill rounded-full p-2 cursor-pointer ${
-                        isBookmarked ? 'chip-warn border' : 'text-secondary'
-                      }`}
-                      title="Đánh dấu câu hỏi (Phím B)"
-                    >
-                      {isBookmarked ? <BookmarkCheck className="w-4 h-4" /> : <Bookmark className="w-4 h-4" />}
-                    </button>
-                  </div>
-                </div>
-
-                {/* Stem */}
-                <h3 className="text-base sm:text-lg font-bold text-primary leading-relaxed mb-5">
-                  {currentQ.question}
-                </h3>
-
-                {/* Options */}
-                <div className="space-y-2.5">
-                  {currentQ.options.map((opt, oi) => {
-                    const isCorrect = currentQ.answerIndex === oi;
-                    const isPending = !isRevealed && pendingIndex === oi;
-                    const isSubmittedPick = isRevealed && attempt?.selectedIndex === oi;
-
-                    let cls = 'glass-pill text-primary border border-transparent hover:border-[#d9a399]/60';
-                    let badgeCls = 'surface-pearl text-primary border border-white/60';
-
-                    if (isRevealed) {
-                      if (isCorrect) {
-                        cls = 'chip-ok border-2 shadow-sm';
-                        badgeCls = 'bg-[#2f947e] text-white border-transparent';
-                      } else if (isSubmittedPick && !isCorrect) {
-                        cls = 'chip-err border-2';
-                        badgeCls = 'bg-[#c94b6b] text-white border-transparent';
-                      } else {
-                        cls = 'bg-white/30 border border-white/25 text-secondary opacity-70';
-                      }
-                    } else if (isPending) {
-                      cls = 'option-selected text-primary';
-                      badgeCls = 'option-selected-badge';
-                    }
-
-                    return (
-                      <button
-                        key={oi}
-                        type="button"
-                        onClick={() => handlePickOption(oi)}
-                        disabled={isRevealed}
-                        className={`w-full text-left rounded-2xl p-3.5 sm:p-4 flex items-start gap-3 transition-all ${
-                          isRevealed ? 'cursor-default' : 'cursor-pointer'
-                        } ${cls}`}
-                      >
-                        <span
-                          className={`w-7 h-7 rounded-xl border text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5 ${badgeCls}`}
-                        >
-                          {LETTERS[oi]}
-                        </span>
-                        <span className="text-sm sm:text-[15px] leading-relaxed flex-1 font-medium">
-                          {opt}
-                        </span>
-                        {!isRevealed && isPending && (
-                          <span className="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold chip-warn border shrink-0 mt-0.5">
-                            Đã chọn
-                          </span>
-                        )}
-                        {isRevealed && isCorrect && (
-                          <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
-                        )}
-                        {isRevealed && isSubmittedPick && !isCorrect && (
-                          <XCircle className="w-5 h-5 text-rose-400 shrink-0 mt-0.5" />
-                        )}
-                      </button>
-                    );
-                  })}
-                </div>
-
-                {/* Primary Action Row: Submit (before reveal) OR Retry + Next (after reveal) */}
-                <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
-                  {!isRevealed ? (
-                    <div className="flex flex-wrap items-center gap-3 w-full">
-                      <button
-                        type="button"
-                        onClick={handleSubmit}
-                        disabled={pendingIndex === null}
-                        className="glass-btn-primary rounded-2xl px-6 py-3 text-sm font-bold flex items-center justify-center gap-2 cursor-pointer flex-1 sm:flex-none"
-                      >
-                        <Send className="w-4 h-4" />
-                        Xác nhận đáp án (Submit)
-                        <span className="hidden sm:inline-flex items-center gap-0.5 text-[11px] opacity-85 ml-1 px-1.5 py-0.5 rounded-md bg-white/20">
-                          <CornerDownLeft className="w-3 h-3" /> Enter
-                        </span>
-                      </button>
-                      <span className="text-xs text-muted">
-                        {pendingIndex === null
-                          ? 'Dùng ↑ / ↓ hoặc nhấp chuột để chọn 1 phương án'
-                          : `Đang chọn ${LETTERS[pendingIndex]} — nhấn Enter hoặc Submit để chấm`}
-                      </span>
-                    </div>
-                  ) : (
-                    <div className="flex flex-wrap items-center gap-2.5 w-full justify-between">
-                      <button
-                        type="button"
-                        onClick={handleRetry}
-                        className="glass-pill rounded-2xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-secondary hover:text-primary flex items-center gap-1.5 cursor-pointer"
-                      >
-                        <RotateCcw className="w-3.5 h-3.5" />
-                        Làm lại câu này
-                      </button>
-
-                      <button
-                        type="button"
-                        onClick={() => goTo(currentIdx + 1)}
-                        disabled={currentIdx >= filtered.length - 1}
-                        className="glass-btn-primary rounded-2xl px-6 py-3 text-sm font-bold flex items-center gap-2 cursor-pointer"
-                      >
-                        Câu tiếp theo
-                        <ChevronRight className="w-4 h-4" />
-                        <span className="hidden sm:inline-flex items-center gap-0.5 text-[11px] opacity-85 px-1.5 py-0.5 rounded-md bg-white/20">
-                          <CornerDownLeft className="w-3 h-3" /> Enter
-                        </span>
-                      </button>
-                    </div>
-                  )}
-                </div>
-
-                {/* Explanation (only shown AFTER Submit!) */}
-                <AnimatePresence>
-                  {isRevealed && attempt && (
-                    <motion.div
-                      initial={{ opacity: 0, height: 0 }}
-                      animate={{ opacity: 1, height: 'auto' }}
-                      exit={{ opacity: 0, height: 0 }}
-                      className="overflow-hidden"
-                    >
-                      <div
-                        className={`mt-5 rounded-2xl p-4 border ${
-                          attempt.isCorrect ? 'chip-ok' : 'chip-err'
-                        }`}
-                      >
-                        <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
-                          <span className="text-xs font-extrabold uppercase tracking-wider">
-                            {attempt.isCorrect
-                              ? `Chính xác! Đáp án đúng: ${LETTERS[currentQ.answerIndex]}`
-                              : `Chưa chính xác • Đáp án đúng là ${LETTERS[currentQ.answerIndex]}`}
-                          </span>
-                          <span className="text-[11px] font-bold opacity-90">
-                            {currentQ.textbookRef}
-                          </span>
-                        </div>
-                        <p className="text-sm text-primary leading-relaxed">
-                          {currentQ.explanation}
-                        </p>
-                        <button
-                          onClick={() => onOpenTheory(currentQ.section)}
-                          className="mt-2.5 text-xs font-bold text-ch-6 hover:underline inline-flex items-center gap-1 cursor-pointer"
-                        >
-                          <BookOpen className="w-3.5 h-3.5" />
-                          Mở thẻ lý thuyết {isLaw ? `Chương ${currentQ.chapter}` : `Mục ${currentQ.section}`}
-                        </button>
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-
-                {/* Navigation row (desktop) */}
-                <div className="hidden sm:flex items-center justify-between gap-3 mt-6 pt-4 border-t divider-soft">
-                  <button
-                    onClick={() => goTo(currentIdx - 1)}
-                    disabled={currentIdx <= 0}
-                    className="glass-pill rounded-2xl px-4 py-2 text-xs font-semibold text-primary flex items-center gap-1 disabled:opacity-40 cursor-pointer"
-                  >
-                    <ChevronLeft className="w-4 h-4" /> Câu trước
-                  </button>
-                  <div className="text-[11px] text-muted text-center">
-                    <kbd className="px-1.5 py-0.5 rounded bg-white/40 border divider-soft font-semibold text-primary">↑/↓</kbd> chọn đáp án •{' '}
-                    <kbd className="px-1.5 py-0.5 rounded bg-white/40 border divider-soft font-semibold text-primary">Enter</kbd> xác nhận / tiếp •{' '}
-                    <kbd className="px-1.5 py-0.5 rounded bg-white/40 border divider-soft font-semibold text-primary">←/→</kbd> đổi câu •{' '}
-                    <kbd className="px-1.5 py-0.5 rounded bg-white/40 border divider-soft font-semibold text-primary">B</kbd> lưu
-                  </div>
-                  <button
-                    onClick={() => goTo(currentIdx + 1)}
-                    disabled={currentIdx >= filtered.length - 1}
-                    className="glass-pill rounded-2xl px-4 py-2 text-xs font-semibold text-primary flex items-center gap-1 disabled:opacity-40 cursor-pointer"
-                  >
-                    Câu tiếp <ChevronRight className="w-4 h-4" />
-                  </button>
-                </div>
-              </motion.div>
-            </AnimatePresence>
+                <Bookmark
+                  className="w-4 h-4"
+                  fill={isBookmarked ? 'var(--beak)' : 'none'}
+                  color={isBookmarked ? 'var(--beak)' : 'currentColor'}
+                />
+                <span>{isBookmarked ? 'Đã lưu' : 'Lưu câu'}</span>
+              </button>
+            </div>
           </div>
 
-          {/* Question Grid Sidebar (Desktop) */}
-          <aside className="hidden lg:block lg:col-span-4 glass-card p-4 sticky top-24 max-h-[calc(100vh-120px)] overflow-y-auto">
-            <div className="flex items-center justify-between mb-3">
-              <h4 className="text-sm font-bold text-primary flex items-center gap-1.5">
-                <Grid className="w-4 h-4 text-ch-6" />
-                Bảng câu hỏi ({filtered.length})
-              </h4>
-              <div className="flex items-center gap-2 text-[10px] text-muted">
-                <span className="inline-flex items-center gap-1"><i className="w-2 h-2 rounded-full bg-[#4ea390]" />Đúng</span>
-                <span className="inline-flex items-center gap-1"><i className="w-2 h-2 rounded-full bg-[#d86c88]" />Sai</span>
-                <span className="inline-flex items-center gap-1"><i className="w-2 h-2 rounded-full bg-[#e0936d]" />Lưu</span>
+          {/* Question stem — 18px legible text */}
+          <h2 className="text-[18px] sm:text-[19px] font-medium text-primary leading-[1.65] mt-5 mb-5">
+            {currentQ.question}
+          </h2>
+
+          {/* Large >= 52px option tiles, >= 16px text */}
+          <div className="space-y-3" role="radiogroup" aria-label="Các phương án trả lời">
+            {currentQ.options.map((opt, oi) => {
+              const isCorrect = currentQ.answerIndex === oi;
+              const isPending = !isRevealed && pendingIndex === oi;
+              const isSubmittedPick = isRevealed && attempt?.selectedIndex === oi;
+
+              let tileCls = 'option-tile';
+              let keyCls = 'option-key';
+
+              if (isRevealed) {
+                if (isCorrect) {
+                  tileCls = 'option-tile-correct';
+                  keyCls = 'option-key-correct';
+                } else if (isSubmittedPick && !isCorrect) {
+                  tileCls = 'option-tile-wrong';
+                  keyCls = 'option-key-wrong';
+                } else {
+                  tileCls = 'option-tile-muted';
+                }
+              } else if (isPending) {
+                tileCls = 'option-tile-selected';
+                keyCls = 'option-key-selected';
+              }
+
+              return (
+                <button
+                  key={oi}
+                  type="button"
+                  role="radio"
+                  aria-checked={isRevealed ? isSubmittedPick : isPending}
+                  disabled={isRevealed}
+                  onClick={() => !isRevealed && setPendingIndex(oi)}
+                  className={`w-full px-4 py-3.5 text-left flex items-start gap-3.5 ${
+                    isRevealed ? 'cursor-default' : 'cursor-pointer'
+                  } ${tileCls}`}
+                >
+                  <span
+                    className={`w-8 h-8 rounded-[9px] border text-[15px] font-semibold flex items-center justify-center shrink-0 mt-0.5 ${keyCls}`}
+                  >
+                    {LETTERS[oi]}
+                  </span>
+                  <span className="text-[16px] leading-[1.58] flex-1">{opt}</span>
+
+                  {isRevealed && isCorrect && (
+                    <span
+                      className="inline-flex items-center gap-1 text-[15px] font-semibold shrink-0 mt-1"
+                      style={{ color: 'var(--ok-text)' }}
+                    >
+                      <Check className="w-5 h-5 stroke-[2.5]" />
+                      <span className="hidden sm:inline">Đúng</span>
+                    </span>
+                  )}
+                  {isRevealed && isSubmittedPick && !isCorrect && (
+                    <span
+                      className="inline-flex items-center gap-1 text-[15px] font-semibold shrink-0 mt-1"
+                      style={{ color: 'var(--err-text)' }}
+                    >
+                      <X className="w-5 h-5 stroke-[2.5]" />
+                      <span className="hidden sm:inline">Sai</span>
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Feedback + verbatim existing explanation + Swan reaction (never covers question!) */}
+          {isRevealed && attempt && (
+            <div
+              role="status"
+              className={`mt-5 p-4 sm:p-5 rounded-[14px] border flex items-start gap-3.5 ${
+                attempt.isCorrect
+                  ? 'bg-[var(--ok-bg)] border-[var(--ok-border)]'
+                  : 'bg-[var(--err-bg)] border-[var(--err-border)]'
+              }`}
+            >
+              <div className="shrink-0">
+                <SwanMascot
+                  mood={attempt.isCorrect ? 'happy' : 'encourage'}
+                  size={52}
+                  title={attempt.isCorrect ? 'Thiên nga vỗ cánh' : 'Thiên nga nghiêng đầu động viên'}
+                />
+              </div>
+              <div className="min-w-0 flex-1 space-y-1.5">
+                <div
+                  className="text-[16px] font-semibold flex items-center gap-1.5"
+                  style={{ color: attempt.isCorrect ? 'var(--ok-text)' : 'var(--err-text)' }}
+                >
+                  <span>{attempt.isCorrect ? '✓' : '✕'}</span>
+                  <span>
+                    {attempt.isCorrect
+                      ? `Chính xác — đáp án ${LETTERS[currentQ.answerIndex]}.`
+                      : `Chưa đúng — đáp án là ${LETTERS[currentQ.answerIndex]}.`}
+                  </span>
+                </div>
+                {currentQ.explanation && (
+                  <p className="text-[16px] text-primary leading-[1.6]">{currentQ.explanation}</p>
+                )}
+                {currentQ.textbookRef && (
+                  <p className="text-sm text-muted">{currentQ.textbookRef}</p>
+                )}
               </div>
             </div>
-            <div className="grid grid-cols-6 gap-1.5">
-              {filtered.map((q, idx) => {
-                const att = state.answers[q.id];
-                const bm = state.bookmarks.includes(q.id);
-                const isCur = idx === currentIdx;
-                let cls = 'surface-pearl border divider-soft text-secondary hover:opacity-90';
-                if (att?.isCorrect) cls = 'chip-ok border';
-                else if (att && !att.isCorrect) cls = 'chip-err border';
-                if (isCur) cls += ' ring-2 ring-active-q text-primary font-extrabold';
-                return (
-                  <button
-                    key={q.id}
-                    onClick={() => goTo(idx)}
-                    className={`relative h-9 rounded-xl text-xs font-semibold transition cursor-pointer ${cls}`}
-                    title={
-                      isLaw && q.deck
-                        ? `${LAW_DECK_LABELS[q.deck].short} • Câu ${q.number} (Ch.${q.chapter} • ${q.difficulty})`
-                        : `Ch.${q.chapter} Câu ${q.number} (${q.difficulty})`
-                    }
-                  >
-                    {isLaw && deck === 'all' ? idx + 1 : q.number}
-                    {bm && <span className="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-[#e0936d]" />}
-                  </button>
-                );
-              })}
-            </div>
-          </aside>
+          )}
 
-          {/* Mobile sticky bottom navigation bar */}
-          <div className="sm:hidden fixed bottom-[76px] left-3 right-3 z-30 glass-nav-mobile rounded-2xl p-2 flex items-center justify-between gap-2">
+          {/* Desktop action row (mobile uses fixed thumb bar at bottom) */}
+          <div className="hidden md:flex items-center justify-between gap-3 mt-6 pt-5 border-t border-[var(--rule)]">
+            <div className="flex items-center gap-2.5">
+              {!isRevealed ? (
+                <button
+                  type="button"
+                  onClick={handleCheck}
+                  disabled={pendingIndex === null}
+                  className="btn-terracotta px-8 text-[16px] cursor-pointer"
+                >
+                  Kiểm tra
+                </button>
+              ) : (
+                <>
+                  <button
+                    type="button"
+                    onClick={() => goTo(currentIdx + 1)}
+                    disabled={currentIdx >= filtered.length - 1}
+                    className="btn-terracotta px-7 text-[16px] inline-flex items-center gap-1.5 cursor-pointer"
+                  >
+                    Câu tiếp
+                    <ChevronRight className="w-4 h-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={handleRetry}
+                    className="btn-cream px-5 text-[16px] inline-flex items-center gap-1.5 cursor-pointer"
+                  >
+                    <RotateCcw className="w-4 h-4" />
+                    Làm lại
+                  </button>
+                </>
+              )}
+            </div>
+
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => goTo(currentIdx - 1)}
+                disabled={currentIdx <= 0}
+                className="btn-cream px-4 text-[16px] inline-flex items-center gap-1 cursor-pointer"
+              >
+                <ChevronLeft className="w-4 h-4" />
+                Trước
+              </button>
+              {!isRevealed && (
+                <button
+                  type="button"
+                  onClick={() => goTo(currentIdx + 1)}
+                  disabled={currentIdx >= filtered.length - 1}
+                  className="btn-cream px-4 text-[16px] inline-flex items-center gap-1 cursor-pointer"
+                >
+                  Sau
+                  <ChevronRight className="w-4 h-4" />
+                </button>
+              )}
+            </div>
+          </div>
+
+          <p className="md:hidden text-center text-sm text-muted mt-4">
+            Vuốt trái / phải để chuyển câu
+          </p>
+        </motion.article>
+      )}
+
+      {/* Mobile Fixed Bottom Thumb Action Bar (safe-area aware, hides bottom nav during practice!) */}
+      {currentQ && (
+        <div
+          className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-[var(--bg-paper-solid)] border-t border-[var(--rule-strong)] px-3 pt-2.5 pb-safe"
+          style={{ boxShadow: '0 -6px 20px rgba(84, 58, 44, 0.08)' }}
+        >
+          <div className="flex items-center gap-2 max-w-[720px] mx-auto">
             <button
+              type="button"
               onClick={() => goTo(currentIdx - 1)}
               disabled={currentIdx <= 0}
-              className="glass-pill rounded-xl px-3 py-2 text-xs font-bold text-primary flex items-center gap-1 disabled:opacity-40"
+              aria-label="Câu trước"
+              className="btn-cream min-w-[48px] px-3 inline-flex items-center justify-center shrink-0 cursor-pointer"
             >
-              <ChevronLeft className="w-4 h-4" /> Trước
+              <ChevronLeft className="w-5 h-5" />
             </button>
-            <button
-              onClick={() => setShowMobileGrid(true)}
-              className="text-xs font-bold text-primary px-3 py-1.5 rounded-xl surface-lilac"
-            >
-              {currentIdx + 1} / {filtered.length}
-            </button>
-            {!isRevealed && pendingIndex !== null ? (
+
+            {!isRevealed ? (
               <button
-                onClick={handleSubmit}
-                className="glass-btn-primary rounded-xl px-3.5 py-2 text-xs font-bold flex items-center gap-1"
+                type="button"
+                onClick={handleCheck}
+                disabled={pendingIndex === null}
+                className="btn-terracotta flex-1 text-[16px] px-4 cursor-pointer"
               >
-                <Send className="w-3.5 h-3.5" /> Submit
+                Kiểm tra
               </button>
             ) : (
+              <>
+                <button
+                  type="button"
+                  onClick={handleRetry}
+                  aria-label="Làm lại câu này"
+                  className="btn-cream min-w-[48px] px-3 inline-flex items-center justify-center shrink-0 cursor-pointer"
+                >
+                  <RotateCcw className="w-5 h-5" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => goTo(currentIdx + 1)}
+                  disabled={currentIdx >= filtered.length - 1}
+                  className="btn-terracotta flex-1 text-[16px] px-4 inline-flex items-center justify-center gap-1.5 cursor-pointer"
+                >
+                  Câu tiếp
+                  <ChevronRight className="w-5 h-5" />
+                </button>
+              </>
+            )}
+
+            {!isRevealed && (
               <button
+                type="button"
                 onClick={() => goTo(currentIdx + 1)}
                 disabled={currentIdx >= filtered.length - 1}
-                className="glass-btn-primary rounded-xl px-3.5 py-2 text-xs font-bold flex items-center gap-1 disabled:opacity-40"
+                aria-label="Bỏ qua sang câu tiếp"
+                className="btn-cream min-w-[48px] px-3 inline-flex items-center justify-center shrink-0 cursor-pointer"
               >
-                Tiếp <ChevronRight className="w-4 h-4" />
+                <ChevronRight className="w-5 h-5" />
               </button>
             )}
           </div>
         </div>
       )}
 
-      {/* Mobile Grid Modal */}
+      {/* Bottom Sheet Question Number Grid */}
       <AnimatePresence>
-        {showMobileGrid && (
+        {showSheet && (
           <motion.div
-            className="fixed inset-0 z-50 flex items-end justify-center lg:hidden"
+            className="fixed inset-0 z-50 flex items-end justify-center"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
           >
-            <div className="absolute inset-0 bg-[#2d2440]/35 backdrop-blur-sm" onClick={() => setShowMobileGrid(false)} />
+            <div
+              className="absolute inset-0 bg-[#1F1916]/40"
+              onClick={() => setShowSheet(false)}
+            />
             <motion.div
               initial={{ y: '100%' }}
               animate={{ y: 0 }}
               exit={{ y: '100%' }}
               transition={{ type: 'spring', damping: 28, stiffness: 300 }}
-              className="relative z-10 w-full max-h-[75vh] glass-card-strong rounded-b-none rounded-t-[28px] p-5 overflow-y-auto"
+              className="relative z-10 w-full max-w-[720px] max-h-[75vh] bg-[var(--bg-paper-solid)] rounded-t-[24px] border-t border-[var(--rule)] p-5 pb-safe flex flex-col"
             >
-              <div className="flex items-center justify-between mb-3">
-                <h4 className="text-sm font-bold text-primary">Chọn nhanh câu hỏi ({filtered.length})</h4>
+              <div className="w-10 h-1 rounded-full bg-[var(--rule-strong)] mx-auto mb-3 shrink-0" />
+              <div className="flex items-center justify-between mb-3 shrink-0">
+                <h3 className="font-display text-xl font-semibold text-primary">
+                  Bảng số câu ({filtered.length})
+                </h3>
                 <button
-                  onClick={() => setShowMobileGrid(false)}
-                  className="glass-pill rounded-full px-3 py-1 text-xs font-semibold text-secondary"
+                  type="button"
+                  onClick={() => setShowSheet(false)}
+                  aria-label="Đóng bảng số câu"
+                  className="min-w-[48px] min-h-[48px] flex items-center justify-center text-secondary cursor-pointer"
                 >
-                  Đóng
+                  <X className="w-5 h-5" />
                 </button>
               </div>
-              <div className="grid grid-cols-6 gap-2">
+              <div className="flex items-center gap-4 text-xs text-muted mb-3 shrink-0">
+                <span className="inline-flex items-center gap-1.5">
+                  <i className="w-2.5 h-2.5 rounded-full bg-[var(--ok)]" /> Đúng
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <i className="w-2.5 h-2.5 rounded-full bg-[var(--err)]" /> Sai
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <i className="w-2.5 h-2.5 rounded-full bg-[var(--beak)]" /> Đã lưu
+                </span>
+              </div>
+              <div className="grid grid-cols-5 sm:grid-cols-8 gap-2 overflow-y-auto pr-1 pb-2">
                 {filtered.map((q, idx) => {
                   const att = state.answers[q.id];
+                  const bm = state.bookmarks.includes(q.id);
                   const isCur = idx === currentIdx;
-                  let cls = 'surface-pearl border divider-soft text-secondary';
-                  if (att?.isCorrect) cls = 'chip-ok border';
-                  else if (att && !att.isCorrect) cls = 'chip-err border';
-                  if (isCur) cls += ' ring-2 ring-active-q text-primary font-extrabold';
+                  let tileCls = 'bg-[var(--bg-subtle)] border-[var(--rule)] text-primary';
+                  if (att?.isCorrect) tileCls = 'bg-[var(--ok-bg)] border-[var(--ok-border)] text-[var(--ok-text)]';
+                  else if (att && !att.isCorrect) tileCls = 'bg-[var(--err-bg)] border-[var(--err-border)] text-[var(--err-text)]';
                   return (
                     <button
                       key={q.id}
+                      type="button"
                       onClick={() => goTo(idx)}
-                      className={`h-10 rounded-xl text-xs font-bold ${cls}`}
+                      className={`relative min-h-[48px] rounded-[10px] border text-[16px] font-medium tabular-nums cursor-pointer ${tileCls} ${
+                        isCur ? 'ring-2 ring-[var(--accent)] font-bold' : ''
+                      }`}
                     >
-                      {isLaw && deck === 'all' ? idx + 1 : q.number}
+                      {idx + 1}
+                      {bm && (
+                        <span
+                          className="absolute top-1 right-1 w-2 h-2 rounded-full"
+                          style={{ backgroundColor: 'var(--beak)' }}
+                        />
+                      )}
                     </button>
                   );
                 })}
