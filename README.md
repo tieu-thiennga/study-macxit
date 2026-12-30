@@ -1,4 +1,4 @@
-# Study Studio 2.0 — Nền tảng ôn tập CNXHKH & Pháp luật Đại cương
+# Study Studio 3.0 — Nền tảng ôn tập CNXHKH & Pháp luật Đại cương
 
 ![Version](https://img.shields.io/badge/version-2.0.0-8d6ec9?style=flat-square)
 ![React](https://img.shields.io/badge/React-19.0-61dafb?style=flat-square&logo=react&logoColor=white)
