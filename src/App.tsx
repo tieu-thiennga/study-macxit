@@ -470,13 +470,13 @@ export default function App() {
       />
       <div aria-hidden="true" className="sunset-backdrop-scrim" />
 
-      {/* Outer spacing framing the 28px Warm Glass shell on desktop */}
-      <div className="relative z-10 min-h-screen lg:p-4 flex flex-col">
-        <div className="warm-shell flex-1 flex w-full max-w-[1440px] mx-auto lg:p-3.5 lg:gap-4 min-h-screen lg:min-h-[calc(100vh-32px)]">
+      {/* Full-viewport 28px Warm Glass shell on desktop (no cramped max-width gutters) */}
+      <div className="relative z-10 min-h-screen lg:p-2.5 flex flex-col">
+        <div className="warm-shell flex-1 flex w-full lg:p-3 lg:gap-4 min-h-screen lg:min-h-[calc(100vh-20px)]">
           {/* ================= DESKTOP COLLAPSIBLE ROSEWOOD SIDEBAR (#B9705F) ================= */}
           <aside
             aria-label="Menu chính"
-            className={`hidden lg:flex flex-col justify-between sticky top-7 h-[calc(100vh-64px)] p-3.5 rosewood-sidebar shrink-0 transition-[width] duration-300 ease-out z-30 ${
+            className={`hidden lg:flex flex-col justify-between sticky top-5 h-[calc(100vh-44px)] p-3.5 rosewood-sidebar shrink-0 transition-[width] duration-300 ease-out z-30 ${
               sidebarOpen ? 'w-[244px]' : 'w-[80px]'
             }`}
           >
@@ -672,10 +672,53 @@ export default function App() {
 
             {/* Main View Container */}
             <main
-              className={`flex-1 w-full max-w-[1160px] mx-auto px-3.5 sm:px-5 lg:px-4 pt-4 lg:pt-3 ${
+              className={`flex-1 w-full px-3.5 sm:px-5 lg:px-3 xl:px-5 pt-4 lg:pt-3 ${
                 hideMobileBottomNav ? 'pb-6' : 'pb-24 lg:pb-6'
               }`}
             >
+              {/* Quick 2-subject switcher (always visible on Luyện tập, Thi thử chooser, Lý thuyết, Lịch sử; hidden during active exam) */}
+              {activeTab !== 'hub' &&
+                activeTab !== 'home' &&
+                !(activeTab === 'exam' && isTakingExam) && (
+                  <div
+                    role="tablist"
+                    aria-label="Chọn môn học"
+                    className={`mb-3.5 p-1 rounded-full warm-card-opaque grid grid-cols-2 gap-1 ${
+                      activeTab === 'practice' || activeTab === 'exam'
+                        ? 'max-w-[720px] mx-auto'
+                        : 'max-w-md'
+                    }`}
+                  >
+                    {(['cnxh', 'pldc'] as SubjectId[]).map((sid) => {
+                      const data = SUBJECT_DATA_MAP[sid];
+                      const active = subject === sid;
+                      return (
+                        <button
+                          key={sid}
+                          role="tab"
+                          aria-selected={active}
+                          type="button"
+                          onClick={() => setSubject(sid)}
+                          className={`min-h-[48px] px-3 rounded-full text-[16px] font-semibold cursor-pointer transition flex items-center justify-center gap-1.5 whitespace-nowrap ${
+                            active
+                              ? 'bg-[var(--coral)] text-white shadow-sm'
+                              : 'text-secondary hover:text-primary'
+                          }`}
+                        >
+                          <span>{data.shortName}</span>
+                          <span
+                            className={`text-[13px] font-medium tabular-nums ${
+                              active ? 'text-white/85' : 'text-muted'
+                            }`}
+                          >
+                            ({data.questions.length})
+                          </span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                )}
+
               <AnimatePresence mode="wait">
                 <motion.div
                   key={`${activeTab}-${subject}`}

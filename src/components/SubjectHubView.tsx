@@ -316,7 +316,7 @@ export function SubjectHubView({
             <p className="text-[15px] text-secondary mt-0.5 leading-snug">
               {today.fullDate}
               {' · '}
-              <span className={totalWrong > 0 ? 'font-semibold text-[var(--coral-deep)]' : 'text-secondary'}>
+              <span className={totalWrong > 0 ? 'font-semibold text-[var(--coral-text)]' : 'text-secondary'}>
                 {totalWrong > 0 ? `${totalWrong} câu cần ôn` : 'Chưa có câu sai'}
               </span>
             </p>
@@ -493,7 +493,9 @@ export function SubjectHubView({
             <RollingNumber value={totalDone} reduceMotion={reduceMotion} />
           </div>
           <MiniSparkline values={answeredSeries} stroke="var(--ok)" />
-          <div className="text-[13px] text-muted tabular-nums">Trên {totalAll} câu</div>
+          <div className="text-[13px] text-muted tabular-nums">
+            Trên {totalAll.toLocaleString('vi-VN')} câu
+          </div>
         </motion.div>
 
         <motion.div {...stagger(0.19)} className="warm-card p-4 sm:p-5 flex flex-col justify-between gap-2.5">
