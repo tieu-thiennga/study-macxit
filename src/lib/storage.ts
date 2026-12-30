@@ -7,6 +7,7 @@ const CNXH_STATE_PREFIX = 'cnxhkh_lg_state_v1_'; // Preserve existing user progr
 const PLDC_STATE_PREFIX = 'pldc_state_v1_';
 const THEME_KEY = 'cnxhkh_pastel_theme_v2';
 const REDUCE_MOTION_KEY = 'study_reduce_motion_v1';
+const DAILY_GOAL_KEY = 'study_daily_goal_v1';
 
 export function todayISO(): string {
   const d = new Date();
@@ -60,6 +61,20 @@ export function getSavedReduceMotion(): boolean {
 export function saveReduceMotion(enabled: boolean): void {
   try {
     localStorage.setItem(REDUCE_MOTION_KEY, enabled ? 'true' : 'false');
+  } catch { /* ignore */ }
+}
+
+export function getSavedDailyGoal(): number {
+  try {
+    const v = Number(localStorage.getItem(DAILY_GOAL_KEY));
+    if (Number.isFinite(v) && v >= 5 && v <= 500) return Math.round(v);
+  } catch { /* ignore */ }
+  return 20;
+}
+
+export function saveDailyGoal(goal: number): void {
+  try {
+    localStorage.setItem(DAILY_GOAL_KEY, String(Math.max(5, Math.min(500, Math.round(goal)))));
   } catch { /* ignore */ }
 }
 

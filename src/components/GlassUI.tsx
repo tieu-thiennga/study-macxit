@@ -104,6 +104,8 @@ export function ModalShell({
             onClick={onClose}
           />
           <motion.div
+            role="dialog"
+            aria-modal="true"
             className={`relative z-10 w-full ${maxWidth} glass-card-strong glass-specular p-6 md:p-7 max-h-[90vh] overflow-y-auto`}
             initial={{ opacity: 0, scale: 0.93, y: 18 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
