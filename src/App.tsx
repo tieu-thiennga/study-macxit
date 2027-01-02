@@ -839,7 +839,11 @@ export default function App() {
               <motion.div
                 key={`${activeTab}-${subject === 'cnxh' || activeTab === 'practice' || activeTab === 'exam' || activeTab === 'theory' || activeTab === 'lecture' ? subject : 'all'}`}
                 initial={reduceMotion ? false : { opacity: 0, y: 10, filter: 'blur(4px)' }}
-                animate={{ opacity: 1, y: 0, filter: 'blur(0px)', transitionEnd: { filter: 'none', transform: 'none' } }}
+                animate={
+                  reduceMotion
+                    ? { opacity: 1 }
+                    : { opacity: 1, y: 0, filter: 'blur(0px)', transitionEnd: { filter: 'none', transform: 'none' } }
+                }
                 exit={reduceMotion ? undefined : { opacity: 0, filter: 'blur(4px)' }}
                 transition={{ duration: reduceMotion ? 0 : 0.22, ease: [0.22, 1, 0.36, 1] }}
               >

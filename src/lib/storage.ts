@@ -53,9 +53,11 @@ export function saveTheme(theme: 'dark' | 'light'): void {
 
 export function getSavedReduceMotion(): boolean {
   try {
-    return localStorage.getItem(REDUCE_MOTION_KEY) === 'true';
+    const saved = localStorage.getItem(REDUCE_MOTION_KEY);
+    if (saved === 'false') return false;
   } catch { /* ignore */ }
-  return false;
+  // Default ON (animations & heavy blur OFF) so Study lab runs smoothly without lag on all devices
+  return true;
 }
 
 export function saveReduceMotion(enabled: boolean): void {

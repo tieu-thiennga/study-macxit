@@ -491,6 +491,57 @@ button, a { touch-action: manipulation; -webkit-tap-highlight-color: transparent
   animation: none !important;
 }
 
+/* Full zero-lag mode when motion is off: disable heavy backdrop-blur & continuous transitions */
+[data-reduce-motion="true"] .lab-card,
+[data-reduce-motion="true"] .warm-card,
+[data-reduce-motion="true"] .studio-card,
+[data-reduce-motion="true"] .glass-card,
+[data-reduce-motion="true"] .lab-card-opaque,
+[data-reduce-motion="true"] .warm-card-opaque,
+[data-reduce-motion="true"] .glass-card-strong,
+[data-reduce-motion="true"] .lab-sidebar,
+[data-reduce-motion="true"] .backdrop-blur-md,
+[data-reduce-motion="true"] .backdrop-blur-xl {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+[data-reduce-motion="true"] .lab-card,
+[data-reduce-motion="true"] .warm-card,
+[data-reduce-motion="true"] .studio-card,
+[data-reduce-motion="true"] .glass-card {
+  background-color: rgba(255, 255, 255, 0.88);
+}
+
+[data-reduce-motion="true"][data-scene="night"] .lab-card,
+[data-reduce-motion="true"][data-scene="night"] .warm-card,
+[data-reduce-motion="true"][data-scene="night"] .studio-card,
+[data-reduce-motion="true"][data-scene="night"] .glass-card {
+  background-color: rgba(24, 31, 68, 0.90);
+}
+
+[data-reduce-motion="true"] .lab-sidebar {
+  background: linear-gradient(175deg, rgba(255, 229, 218, 0.94) 0%, rgba(232, 246, 241, 0.94) 52%, rgba(216, 236, 252, 0.94) 100%);
+}
+
+[data-reduce-motion="true"][data-scene="night"] .lab-sidebar {
+  background: linear-gradient(175deg, rgba(34, 44, 92, 0.94) 0%, rgba(26, 34, 72, 0.94) 55%, rgba(24, 40, 78, 0.94) 100%);
+}
+
+[data-reduce-motion="true"] .scene-transition,
+[data-reduce-motion="true"] .lab-card-interactive,
+[data-reduce-motion="true"] .polaroid-card,
+[data-reduce-motion="true"] svg *,
+[data-reduce-motion="true"] body,
+[data-reduce-motion="true"] html {
+  transition: none !important;
+}
+
+[data-reduce-motion="true"] .lab-card-interactive:hover,
+[data-reduce-motion="true"] .polaroid-card:hover {
+  transform: none !important;
+}
+
 /* Mobile performance: reduce blur & decorative animation so 360px phones scroll silky smooth */
 @media (max-width: 1023px) {
   .lab-card,

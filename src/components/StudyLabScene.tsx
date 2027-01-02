@@ -267,16 +267,20 @@ export function StudyLabScene({
       aria-hidden="true"
       className="fixed inset-0 z-0 pointer-events-none overflow-hidden select-none"
     >
-      {/* Full-viewport layered SVG landscape */}
+      {/* Full-viewport layered SVG landscape (zero blur/filter when reduceMotion is on) */}
       <svg
         viewBox="0 0 1440 760"
         preserveAspectRatio="xMidYMid slice"
         className="w-full h-full scene-transition"
-        style={{
-          filter: isBlurred ? 'blur(12px) saturate(1.04)' : 'none',
-          transform: isBlurred ? 'scale(1.05)' : 'scale(1.01)',
-          transition: 'filter 0.45s ease, transform 0.45s ease',
-        }}
+        style={
+          isStatic
+            ? undefined
+            : {
+                filter: isBlurred ? 'blur(12px) saturate(1.04)' : 'none',
+                transform: isBlurred ? 'scale(1.05)' : 'scale(1.01)',
+                transition: 'filter 0.45s ease, transform 0.45s ease',
+              }
+        }
       >
         <defs>
           <linearGradient id="sl-sky" x1="0" y1="0" x2="0" y2="1">
@@ -312,9 +316,11 @@ export function StudyLabScene({
             <stop offset="100%" stopColor="#E6EEFF" stopOpacity="0" />
           </radialGradient>
 
-          <filter id="sl-paper-shadow" x="-5%" y="-5%" width="110%" height="120%">
-            <feDropShadow dx="0" dy="-2" stdDeviation="4" floodColor="#1E2750" floodOpacity="0.12" />
-          </filter>
+          {!isStatic && (
+            <filter id="sl-paper-shadow" x="-5%" y="-5%" width="110%" height="120%">
+              <feDropShadow dx="0" dy="-2" stdDeviation="4" floodColor="#1E2750" floodOpacity="0.12" />
+            </filter>
+          )}
         </defs>
 
         {/* Layer 1: Sky */}
@@ -368,8 +374,8 @@ export function StudyLabScene({
 
         {/* Layer 3: Far lavender mountains with snow caps */}
         <g
-          filter="url(#sl-paper-shadow)"
-          style={{ transform: tx(10), transition: 'transform 0.25s ease-out' }}
+          filter={isStatic ? undefined : 'url(#sl-paper-shadow)'}
+          style={isStatic ? undefined : { transform: tx(10), transition: 'transform 0.25s ease-out' }}
         >
           <polygon points="-40,420 210,210 420,420" fill={p.mtnFar} className="scene-transition" />
           <polygon points="210,210 420,420 240,420" fill={p.mtnFarShade} className="scene-transition" />
@@ -386,8 +392,8 @@ export function StudyLabScene({
 
         {/* Layer 4: Mid purple mountains */}
         <g
-          filter="url(#sl-paper-shadow)"
-          style={{ transform: tx(16), transition: 'transform 0.25s ease-out' }}
+          filter={isStatic ? undefined : 'url(#sl-paper-shadow)'}
+          style={isStatic ? undefined : { transform: tx(16), transition: 'transform 0.25s ease-out' }}
         >
           <polygon points="-60,430 140,268 340,430" fill={p.mtnMid} className="scene-transition" />
           <polygon points="140,268 340,430 175,430" fill={p.mtnMidShade} className="scene-transition" />
@@ -531,7 +537,7 @@ export function StudyLabScene({
         )}
 
         {/* Layer 9: Foreground lake reeds on left and right edges */}
-        <g style={{ transform: tx(26), transition: 'transform 0.25s ease-out' }} opacity="0.88">
+        <g style={isStatic ? undefined : { transform: tx(26), transition: 'transform 0.25s ease-out' }} opacity="0.88">
           <path d="M20,560 Q14,475 4,420" stroke={p.reed} strokeWidth="5" strokeLinecap="round" fill="none" className="scene-transition" />
           <path d="M48,560 Q58,480 74,432" stroke={p.reed} strokeWidth="4" strokeLinecap="round" fill="none" className="scene-transition" />
           <path d="M76,560 Q70,492 60,456" stroke={p.reed} strokeWidth="3.5" strokeLinecap="round" fill="none" className="scene-transition" />
@@ -542,6 +548,17 @@ export function StudyLabScene({
           <ellipse cx="1408" cy="422" rx="4.5" ry="12" fill="#6F5143" />
         </g>
       </svg>
+
+      {/* Lightweight flat veil instead of expensive blur(12px) when motion/effects are off */}
+      {isStatic && isBlurred && (
+        <div
+          className="fixed inset-0 pointer-events-none"
+          style={{
+            backgroundColor:
+              scene === 'night' ? 'rgba(21, 28, 62, 0.56)' : 'rgba(243, 233, 230, 0.56)',
+          }}
+        />
+      )}
     </div>
   );
 }
