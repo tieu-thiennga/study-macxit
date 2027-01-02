@@ -513,7 +513,7 @@
       "Cấp Huyện"
     ],
     "answerIndex": 1,
-    "explanation": "Các cơ quan chuyên môn thuộc UBND cấp tỉnh gọi là Sở (cấp huyện gọi là Phòng).",
+    "explanation": "Các cơ quan chuyên môn thuộc UBND cấp tỉnh gọi là Sở. (Lưu ý: từ 01/07/2025 theo NQ 203/2025/QH15 và Luật Tổ chức CQĐP 72/2025/QH15, Việt Nam vận hành mô hình chính quyền địa phương 2 cấp tỉnh – xã, kết thúc hoạt động cấp huyện.)",
     "textbookRef": "Ngân hàng PLĐC • Ch.2",
     "deckId": "ngan_hang_chon_loc",
     "deckLabel": "Ngân hàng chọn lọc",
@@ -1633,7 +1633,7 @@
       "UBND có thẩm quyền (nơi bên nam hoặc bên nữ cư trú)"
     ],
     "answerIndex": 3,
-    "explanation": "Đăng ký kết hôn tại UBND cấp xã (hoặc huyện nếu có yếu tố nước ngoài) mới có giá trị pháp lý.",
+    "explanation": "Việc đăng ký kết hôn tại UBND cấp xã nơi một trong hai bên nam, nữ cư trú mới có giá trị pháp lý. (Cập nhật từ 01/07/2025 theo mô hình chính quyền địa phương 2 cấp: cả đăng ký kết hôn trong nước và có yếu tố nước ngoài đều do UBND cấp xã thực hiện, không còn UBND cấp huyện.)",
     "textbookRef": "Ngân hàng PLĐC • Ch.6",
     "deckId": "ngan_hang_chon_loc",
     "deckLabel": "Ngân hàng chọn lọc",

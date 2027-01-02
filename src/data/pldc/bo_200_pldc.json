@@ -1761,7 +1761,7 @@
       "Quyết định"
     ],
     "answerIndex": 2,
-    "explanation": "Chính phủ ban hành Nghị định (và theo Luật BHVBQPPL 2025 số 64/2025/QH15, Chính phủ còn ban hành Nghị quyết quy phạm pháp luật; theo Luật 2015 có thêm Nghị quyết liên tịch với UBTWMTTQVN).",
+    "explanation": "Theo Điều 4 Luật Ban hành VBQPPL số 64/2025/QH15 (sửa đổi bởi Luật 87/2025/QH15, hiệu lực 01/07/2025), VBQPPL của Chính phủ gồm Nghị định, Nghị quyết của Chính phủ và Nghị quyết liên tịch với Đoàn Chủ tịch Ủy ban Trung ương MTTQ Việt Nam.",
     "textbookRef": "Bộ đề 200 câu PLĐC • Câu 96",
     "deckId": "bo_200_pldc",
     "deckLabel": "Bộ đề 200 câu PLĐC"
@@ -1856,7 +1856,7 @@
       "Cả A, B, C đều đúng"
     ],
     "answerIndex": 3,
-    "explanation": "Quốc hội, UBTVQH, HĐND các cấp và Chính phủ đều ban hành Nghị quyết (lưu ý: theo Luật BHVBQPPL 2015, Chính phủ chỉ ban hành NQ liên tịch với MTTQ; Luật BHVBQPPL 2025 đã khôi phục Nghị quyết của Chính phủ là VBQPPL).",
+    "explanation": "Theo Điều 4 Luật Ban hành VBQPPL số 64/2025/QH15 (sửa đổi bởi Luật 87/2025/QH15), Quốc hội, Ủy ban Thường vụ Quốc hội, Chính phủ và Hội đồng nhân dân (cấp tỉnh, cấp xã) đều có thẩm quyền ban hành Nghị quyết là VBQPPL.",
     "textbookRef": "Bộ đề 200 câu PLĐC • Câu 101",
     "deckId": "bo_200_pldc",
     "deckLabel": "Bộ đề 200 câu PLĐC"
@@ -1909,11 +1909,11 @@
     "options": [
       "Quyết định; Nghị quyết; Chỉ thị",
       "Quyết định; Chỉ thị; Lệnh",
-      "Quyết định; Chỉ thị; Thông tư",
+      "Thông tư",
       "Quyết định; Nghị quyết; Thông tư"
     ],
     "answerIndex": 2,
-    "explanation": "Theo Luật BHVBQPPL 1996 (đề gốc), Bộ trưởng ban hành Quyết định, Chỉ thị, Thông tư. Cập nhật hiện hành: từ Luật BHVBQPPL 2008, 2015 đến Luật 64/2025/QH15, Bộ trưởng chỉ ban hành Thông tư với tư cách VBQPPL.",
+    "explanation": "Cập nhật theo Luật Ban hành VBQPPL hiện hành (từ Luật 2008, 2015 đến Điều 4 Luật 64/2025/QH15, sửa đổi bởi Luật 87/2025/QH15): Bộ trưởng chỉ ban hành Thông tư với tư cách VBQPPL (trước đây theo Luật 1996 là Quyết định, Chỉ thị, Thông tư).",
     "textbookRef": "Bộ đề 200 câu PLĐC • Câu 104",
     "deckId": "bo_200_pldc",
     "deckLabel": "Bộ đề 200 câu PLĐC"
@@ -2973,11 +2973,11 @@
     "options": [
       "Hiến pháp 1946 – Hiến pháp 1954 – Hiến pháp 1980 – Hiến pháp 1992",
       "Hiến pháp 1945 – Hiến pháp 1959 – Hiến pháp 1980 – Hiến pháp 1992",
-      "Hiến pháp 1946 – Hiến pháp 1959 – Hiến pháp 1980 – Hiến pháp 1992",
+      "Hiến pháp 1946 – Hiến pháp 1959 – Hiến pháp 1980 – Hiến pháp 1992 – Hiến pháp 2013",
       "Hiến pháp 1946 – Hiến pháp 1954 – Hiến pháp 1980 – Hiến pháp 2001"
     ],
     "answerIndex": 2,
-    "explanation": "Theo câu hỏi gốc (trước năm 2013), 4 bản Hiến pháp là 1946, 1959, 1980, 1992 (sửa đổi 2001). Cập nhật: hiện nay Việt Nam đã có 5 bản Hiến pháp, mới nhất là Hiến pháp năm 2013.",
+    "explanation": "Cập nhật hiện hành: Việt Nam đã có 5 bản Hiến pháp gồm 1946, 1959, 1980, 1992 (sửa đổi 2001) và Hiến pháp năm 2013 (được sửa đổi, bổ sung một số điều năm 2025 theo Nghị quyết 203/2025/QH15).",
     "textbookRef": "Bộ đề 200 câu PLĐC • Câu 161",
     "deckId": "bo_200_pldc",
     "deckLabel": "Bộ đề 200 câu PLĐC"
@@ -2993,10 +2993,10 @@
       "Năm 1980",
       "Năm 1959",
       "Năm 1992",
-      "Năm 2001"
+      "Năm 2013"
     ],
-    "answerIndex": 2,
-    "explanation": "Theo thời điểm ra đề cũ (trước 2013), đáp án là Hiến pháp năm 1992 (sửa đổi, bổ sung năm 2001). Cập nhật hiện hành: Hiến pháp năm 2013 (thông qua ngày 28/11/2013, hiệu lực 01/01/2014).",
+    "answerIndex": 3,
+    "explanation": "Cập nhật hiện hành: Hiến pháp đang có hiệu lực là Hiến pháp năm 2013 (thông qua ngày 28/11/2013, hiệu lực từ 01/01/2014; đã được sửa đổi, bổ sung năm 2025 theo Nghị quyết 203/2025/QH15, hiệu lực 16/06/2025). (Đề cũ trước năm 2013 chọn Hiến pháp 1992.)",
     "textbookRef": "Bộ đề 200 câu PLĐC • Câu 162",
     "deckId": "bo_200_pldc",
     "deckLabel": "Bộ đề 200 câu PLĐC"
@@ -3144,11 +3144,11 @@
     "options": [
       "Chỉ có thể là tổ chức",
       "Chỉ có thể là cá nhân",
-      "Có thể là tổ chức và cũng có thể là cá nhân",
+      "Có thể là cá nhân và cũng có thể là pháp nhân thương mại",
       "Chỉ có thể là công dân Việt Nam"
     ],
-    "answerIndex": 1,
-    "explanation": "Theo Bộ luật Hình sự 1999 (bối cảnh đề gốc), chủ thể tội phạm chỉ là cá nhân. Cập nhật: BLHS 2015 (sửa đổi 2017) bổ sung pháp nhân thương mại chịu TNHS đối với các tội tại Điều 76.",
+    "answerIndex": 2,
+    "explanation": "Cập nhật theo Bộ luật Hình sự 2015 (Điều 2, 74–89; sửa đổi 2017 và Luật 86/2025/QH15): chủ thể của tội phạm bao gồm cả cá nhân và pháp nhân thương mại đối với các tội danh quy định tại Điều 76 (trước đây theo BLHS 1999 chỉ có cá nhân).",
     "textbookRef": "Bộ đề 200 câu PLĐC • Câu 170",
     "deckId": "bo_200_pldc",
     "deckLabel": "Bộ đề 200 câu PLĐC"
@@ -3161,13 +3161,13 @@
     "difficulty": "Trung bình",
     "question": "Theo Bộ luật Hình sự Việt Nam 1999, tội phạm được chia thành các loại:",
     "options": [
-      "Tội ít nghiêm trọng; tội nghiêm trọng; tội rất nghiêm trọng",
+      "Tội ít nghiêm trọng; tội nghiêm trọng; tội rất nghiêm trọng; tội đặc biệt nghiêm trọng",
       "Tội ít nghiêm trọng và tội nghiêm trọng",
       "Tội ít nghiêm trọng và tội rất nghiêm trọng",
       "Tội không nghiêm trọng và tội đặc biệt nghiêm trọng"
     ],
     "answerIndex": 0,
-    "explanation": "Theo Điều 8 BLHS 1999 (và Điều 9 BLHS 2015), tội phạm chia thành 4 loại: ít nghiêm trọng, nghiêm trọng, rất nghiêm trọng và đặc biệt nghiêm trọng (phương án A của đề gốc bị thiếu loại thứ 4).",
+    "explanation": "Theo Điều 8 BLHS 1999 và Điều 9 BLHS 2015 (kể cả sau sửa đổi 2025), tội phạm chia thành 4 loại: ít nghiêm trọng, nghiêm trọng, rất nghiêm trọng và đặc biệt nghiêm trọng (đã bổ sung loại thứ 4 bị thiếu ở đề gốc).",
     "textbookRef": "Bộ đề 200 câu PLĐC • Câu 171",
     "deckId": "bo_200_pldc",
     "deckLabel": "Bộ đề 200 câu PLĐC"
@@ -3373,10 +3373,10 @@
       "Năm 1995, có hiệu lực từ 1/7/1996",
       "Năm 2005, có hiệu lực từ 1/7/2006",
       "Năm 2005, có hiệu lực từ 1/1/2006",
-      "Năm 1995, được sửa đổi bổ sung năm 2005"
+      "Năm 2015, có hiệu lực từ 1/1/2017"
     ],
-    "answerIndex": 2,
-    "explanation": "Tại thời điểm đề gốc, Bộ luật Dân sự 2005 có hiệu lực từ 01/01/2006. Cập nhật hiện hành: Bộ luật Dân sự 2015 (ban hành 24/11/2015, hiệu lực từ 01/01/2017).",
+    "answerIndex": 3,
+    "explanation": "Cập nhật hiện hành: Bộ luật Dân sự đang có hiệu lực là Bộ luật Dân sự năm 2015 (ban hành ngày 24/11/2015, có hiệu lực thi hành từ ngày 01/01/2017). (Đề gốc trước năm 2017 chọn BLDS 2005.)",
     "textbookRef": "Bộ đề 200 câu PLĐC • Câu 182",
     "deckId": "bo_200_pldc",
     "deckLabel": "Bộ đề 200 câu PLĐC"
@@ -3485,12 +3485,12 @@
     "question": "Diện những người thừa kế theo pháp luật bao gồm:",
     "options": [
       "Những người có tên trong nội dung của di chúc",
-      "Những người theo thứ tự hàng thừa kế được quy định tại Điều 676 Bộ luật Dân sự",
+      "Những người theo thứ tự hàng thừa kế được quy định tại Điều 651 Bộ luật Dân sự 2015",
       "Vợ, chồng, cha, mẹ, các con, người giám hộ của người để lại di sản",
       "Những người có quan hệ huyết thống trong phạm vi ba đời với người để lại di sản"
     ],
     "answerIndex": 1,
-    "explanation": "Diện thừa kế theo pháp luật gồm 3 hàng thừa kế theo thứ tự tại Điều 676 BLDS 2005 (cập nhật hiện hành: tương ứng Điều 651 Bộ luật Dân sự 2015).",
+    "explanation": "Cập nhật theo Bộ luật Dân sự 2015: diện thừa kế theo pháp luật gồm 3 hàng thừa kế theo thứ tự quy định tại Điều 651 (trước đây là Điều 676 BLDS 2005).",
     "textbookRef": "Bộ đề 200 câu PLĐC • Câu 188",
     "deckId": "bo_200_pldc",
     "deckLabel": "Bộ đề 200 câu PLĐC"

@@ -353,7 +353,7 @@
       "Câu a và b đúng"
     ],
     "answerIndex": 3,
-    "explanation": "Theo đáp án đề gốc (giáo trình truyền thống trước khi áp dụng án lệ hạn chế từ 2015), tiền lệ pháp và học lý không phải hình thức chủ yếu ở VN.",
+    "explanation": "Theo đáp án đề gốc (giáo trình truyền thống trước khi áp dụng án lệ từ năm 2015), tiền lệ pháp và học lý không phải hình thức chủ yếu ở Việt Nam. Cập nhật: hiện nay BLDS 2015 (Điều 5, 6) và Nghị quyết 04/2019/NQ-HĐTP đã thừa nhận tập quán pháp và án lệ (tiền lệ pháp) làm nguồn bổ trợ khi pháp luật chưa quy định.",
     "textbookRef": "Đề thi mẫu 1 • Câu 18",
     "deckId": "de_mau_1",
     "deckLabel": "Đề thi mẫu số 1",
@@ -608,12 +608,12 @@
     "question": "Chủ thể thực hiện vi phạm hình sự có thể là:",
     "options": [
       "Cá nhân có năng lực trách nhiệm hình sự",
-      "Tổ chức là pháp nhân",
+      "Pháp nhân thương mại",
       "Tổ chức không là pháp nhân",
-      "Người tâm thần"
+      "Cả cá nhân có năng lực TNHS và pháp nhân thương mại"
     ],
-    "answerIndex": 0,
-    "explanation": "Theo đáp án đề gốc (BLHS 1999), chỉ cá nhân có năng lực TNHS. (Lưu ý: BLHS 2015 bổ sung thêm pháp nhân thương mại chịu TNHS đối với một số tội danh).",
+    "answerIndex": 3,
+    "explanation": "Cập nhật theo Bộ luật Hình sự 2015 (Điều 2, 74–89; sửa đổi 2017 và Luật 86/2025/QH15): chủ thể chịu trách nhiệm hình sự gồm cả cá nhân có năng lực TNHS và pháp nhân thương mại phạm các tội danh quy định tại Điều 76 (trước đây theo BLHS 1999 chỉ có cá nhân).",
     "textbookRef": "Đề thi mẫu 1 • Câu 31",
     "deckId": "de_mau_1",
     "deckLabel": "Đề thi mẫu số 1",
@@ -693,7 +693,7 @@
       "Câu a và b đúng"
     ],
     "answerIndex": 3,
-    "explanation": "Theo đáp án gốc đề mẫu 1 (giáo trình truyền thống), tiền lệ pháp và học lý được xếp là không áp dụng.",
+    "explanation": "Theo đáp án đề gốc (giáo trình truyền thống trước 2015), tiền lệ pháp và học lý được xếp là không áp dụng. Cập nhật: hiện nay BLDS 2015 và Nghị quyết 04/2019/NQ-HĐTP đã thừa nhận tập quán pháp và án lệ (tiền lệ pháp) làm nguồn bổ trợ.",
     "textbookRef": "Đề thi mẫu 1 • Câu 35",
     "deckId": "de_mau_1",
     "deckLabel": "Đề thi mẫu số 1",
@@ -973,7 +973,7 @@
       "Tước quyền sử dụng giấy phép"
     ],
     "answerIndex": 0,
-    "explanation": "Theo đáp án đề gốc, cảnh cáo và phạt tiền là 2 hình thức xử phạt chính phổ biến (Luật XLVPHC 2012 bổ sung thêm một số hình thức chính khác tùy trường hợp).",
+    "explanation": "Theo Điều 21 Luật Xử lý vi phạm hành chính (sửa đổi năm 2020 và Luật số 88/2025/QH15, hiệu lực 01/07/2025), cảnh cáo và phạt tiền là 2 hình thức chỉ được áp dụng là hình thức xử phạt chính; các hình thức còn lại (tước giấy phép/đình chỉ hoạt động có thời hạn, tịch thu tang vật/phương tiện, trục xuất) có thể là chính hoặc bổ sung tùy trường hợp.",
     "textbookRef": "Đề thi mẫu 1 • Câu 49",
     "deckId": "de_mau_1",
     "deckLabel": "Đề thi mẫu số 1",

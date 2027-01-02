@@ -668,12 +668,12 @@
     "question": "Chủ thể thực hiện vi phạm hình sự có thể là:",
     "options": [
       "Cá nhân có năng lực trách nhiệm hình sự",
-      "Tổ chức là pháp nhân",
+      "Pháp nhân thương mại",
       "Tổ chức không là pháp nhân",
-      "Người tâm thần"
+      "Cả cá nhân có năng lực TNHS và pháp nhân thương mại"
     ],
-    "answerIndex": 0,
-    "explanation": "Theo đáp án đề gốc (BLHS 1999). Lưu ý cập nhật: BLHS 2015 bổ sung pháp nhân thương mại chịu TNHS ở một số tội danh.",
+    "answerIndex": 3,
+    "explanation": "Cập nhật theo Bộ luật Hình sự 2015 (Điều 2, 74–89; sửa đổi 2017 và Luật 86/2025/QH15): chủ thể chịu trách nhiệm hình sự bao gồm cả cá nhân có năng lực TNHS và pháp nhân thương mại (trước đây theo BLHS 1999 chỉ có cá nhân).",
     "textbookRef": "Đề thi mẫu 2 • Câu 34",
     "deckId": "de_mau_2",
     "deckLabel": "Đề thi mẫu số 2",
@@ -865,15 +865,15 @@
     "number": 44,
     "section": "L6",
     "difficulty": "Trung bình",
-    "question": "Thời hiệu khởi kiện về thừa kế là (theo đề mẫu 2 / BLDS 2005):",
+    "question": "Thời hiệu khởi kiện yêu cầu chia di sản thừa kế là:",
     "options": [
-      "10 năm",
-      "15 năm",
-      "20 năm",
-      "25 năm"
+      "30 năm đối với bất động sản, 10 năm đối với động sản",
+      "10 năm đối với mọi loại di sản",
+      "15 năm đối với mọi loại di sản",
+      "20 năm đối với mọi loại di sản"
     ],
     "answerIndex": 0,
-    "explanation": "Đáp án gốc theo BLDS 2005 là 10 năm. (Lưu ý cập nhật: BLDS 2015 quy định 30 năm đối với bất động sản, 10 năm đối với động sản).",
+    "explanation": "Cập nhật theo Điều 623 Bộ luật Dân sự 2015: thời hiệu để người thừa kế yêu cầu chia di sản là 30 năm đối với bất động sản, 10 năm đối với động sản kể từ thời điểm mở thừa kế (đáp án cũ theo BLDS 2005 là 10 năm đối với mọi loại di sản).",
     "textbookRef": "Đề thi mẫu 2 • Câu 44",
     "deckId": "de_mau_2",
     "deckLabel": "Đề thi mẫu số 2",

@@ -48,10 +48,10 @@
       "Thành phố Huế",
       "Thành phố Cần Thơ",
       "Thành phố Đà Nẵng",
-      "Thành phố Hải Phòng"
+      "Không có thành phố nào (cả Huế, Cần Thơ, Đà Nẵng, Hải Phòng đều là TP trực thuộc TW)"
     ],
-    "answerIndex": 0,
-    "explanation": "Trong bối cảnh bộ đề cũ (trước 2025), cả nước có 5 thành phố trực thuộc TW (Hà Nội, TP.HCM, Hải Phòng, Đà Nẵng, Cần Thơ) nên Huế chưa phải. Cập nhật hiện hành: từ 01/01/2025 theo Nghị quyết 175/2024/QH15, Huế trở thành TP trực thuộc TW thứ 6.",
+    "answerIndex": 3,
+    "explanation": "Cập nhật hiện hành: từ ngày 01/01/2025 theo Nghị quyết 175/2024/QH15, Thành phố Huế chính thức trở thành thành phố trực thuộc trung ương thứ 6 (cùng Hà Nội, TP.HCM, Hải Phòng, Đà Nẵng, Cần Thơ). Vì vậy cả 4 thành phố nêu trong đề gốc đều là TP trực thuộc TW.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 3",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -102,13 +102,13 @@
     "difficulty": "Dễ",
     "question": "Số lượng tỉnh, thành phố trực thuộc trung ương hiện nay của nước CHXHCN Việt Nam là:",
     "options": [
-      "62",
-      "63",
-      "64",
-      "65"
+      "32",
+      "34",
+      "36",
+      "63"
     ],
     "answerIndex": 1,
-    "explanation": "Trong bối cảnh bộ đề cũ (từ năm 2008 đến trước 01/07/2025), Việt Nam có 63 tỉnh, thành phố trực thuộc TW (sửa lỗi VnDoc tô đỏ 62). Cập nhật hiện hành: từ 01/07/2025 theo Nghị quyết 202/2025/QH15, cả nước còn 34 đơn vị hành chính cấp tỉnh (28 tỉnh và 6 TP trực thuộc TW).",
+    "explanation": "Cập nhật hiện hành: từ ngày 01/07/2025 theo Nghị quyết 202/2025/QH15 về sắp xếp đơn vị hành chính cấp tỉnh, cả nước có 34 đơn vị hành chính cấp tỉnh (28 tỉnh và 6 thành phố trực thuộc trung ương). (Trước ngày 01/07/2025 là 63 tỉnh, thành phố.)",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 6",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -577,13 +577,13 @@
     "difficulty": "Trung bình",
     "question": "Số cơ quan trực thuộc chính phủ của bộ máy Nhà nước CHXHCN Việt Nam hiện nay:",
     "options": [
-      "8 cơ quan trực thuộc chính phủ",
-      "9 cơ quan trực thuộc chính phủ",
-      "10 cơ quan trực thuộc chính phủ",
-      "11 cơ quan trực thuộc chính phủ"
+      "0 cơ quan thuộc Chính phủ",
+      "5 cơ quan thuộc Chính phủ",
+      "8 cơ quan thuộc Chính phủ",
+      "3 cơ quan thuộc Chính phủ"
     ],
     "answerIndex": 0,
-    "explanation": "Trong cơ cấu Chính phủ khóa XII–XV (bối cảnh bộ đề cũ trước 2025) có 8 cơ quan thuộc Chính phủ. Cập nhật hiện hành: từ 01/3/2025 sau sắp xếp tinh gọn bộ máy, số cơ quan thuộc Chính phủ giảm còn 5 cơ quan.",
+    "explanation": "Cập nhật hiện hành: trước ngày 01/03/2025 có 8 cơ quan thuộc Chính phủ; từ 01/03/2025 tinh gọn còn 5 cơ quan (TTXVN, VOV, VTV, Viện Hàn lâm KHXH VN, Viện Hàn lâm KH&CN VN). Từ ngày 01/04/2026 theo Nghị quyết 73/NQ-CP và 74/NQ-CP ngày 31/03/2026, cả 5 cơ quan này đã chuyển sang thành đơn vị sự nghiệp trực thuộc Ban Chấp hành Trung ương Đảng nên không còn cơ quan thuộc Chính phủ theo mô hình cũ.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 31",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -716,7 +716,7 @@
       "Cả A và B đều sai"
     ],
     "answerIndex": 3,
-    "explanation": "Trung tâm hành chính của tỉnh có thể đặt ở thành phố thuộc tỉnh (không nhất thiết là thị xã), và trung tâm hành chính của huyện không phải lúc nào cũng là mọi thị trấn (một huyện có thể có nhiều thị trấn hoặc đặt ở xã).",
+    "explanation": "Cả A và B đều sai vì không phải mọi thị xã đều là trung tâm hành chính của tỉnh và không phải mọi thị trấn đều là trung tâm hành chính của huyện. (Lưu ý cập nhật: từ 01/07/2025 theo NQ 203/2025/QH15 và Luật 72/2025/QH15, cấp huyện cùng các đơn vị thị xã, thị trấn đã kết thúc hoạt động theo mô hình chính quyền địa phương 2 cấp.)",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 38",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -770,10 +770,10 @@
       "Có vợ là người Việt Nam",
       "Có sở hữu nhà tại Việt Nam",
       "Có con là người Việt Nam",
-      "Có thẻ thường trú tại Việt Nam"
+      "Đáp ứng điều kiện đầu tư và có giấy tờ pháp lý theo quy định (không bắt buộc thẻ thường trú)"
     ],
     "answerIndex": 3,
-    "explanation": "Theo đáp án ngân hàng đề PLĐC cũ, người nước ngoài được thành lập doanh nghiệp khi có thẻ thường trú tại Việt Nam. Cập nhật hiện hành (Luật Doanh nghiệp 2020 & Luật Đầu tư 2020): nhà đầu tư nước ngoài không bắt buộc phải có thẻ thường trú nhưng phải đáp ứng điều kiện đầu tư và giấy tờ pháp lý theo quy định.",
+    "explanation": "Cập nhật theo Luật Doanh nghiệp 2020 (sửa đổi bởi Luật 76/2025/QH15) và Luật Đầu tư 2020: nhà đầu tư nước ngoài được thành lập doanh nghiệp tại Việt Nam khi đáp ứng điều kiện đầu tư và có giấy tờ pháp lý hợp lệ, không bắt buộc phải có thẻ thường trú như quy định cũ.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 43",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -1153,7 +1153,7 @@
       "Cả A, B và C đều đúng"
     ],
     "answerIndex": 0,
-    "explanation": "Theo quy định về thẩm quyền xét xử sơ thẩm vụ án hình sự, tội phạm có khung hình phạt từ 15 năm tù trở xuống thuộc TAND cấp huyện (lưu ý: đề gốc ghi nhầm Điều 271 BLHS 1999; quy định đúng ở Điều 170 BLTTHS 2003, nay là Điều 268 BLTTHS 2015, trừ một số tội đặc biệt).",
+    "explanation": "Theo quy định cũ nêu trong đề (lưu ý đề gốc ghi nhầm Điều 271 BLHS 1999; quy định đúng ở Điều 170 BLTTHS 2003 và Điều 268 BLTTHS 2015 trước sửa đổi), TAND cấp huyện xét xử sơ thẩm tội phạm có khung hình phạt đến 15 năm tù. Cập nhật hiện hành (Luật 99/2025/QH15 sửa đổi BLTTHS, hiệu lực 01/07/2025): TAND khu vực (thay cấp huyện) xét xử sơ thẩm tội phạm có mức cao nhất khung hình phạt đến 20 năm tù (trừ vụ án thuộc thẩm quyền cấp tỉnh).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 65",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -1191,7 +1191,7 @@
       "Pháp lệnh, nghị quyết, nghị định"
     ],
     "answerIndex": 2,
-    "explanation": "Ủy ban Thường vụ Quốc hội có thẩm quyền ban hành pháp lệnh và nghị quyết (theo Điều 4 Luật Ban hành VBQPPL 2015, hiện hành còn có nghị quyết liên tịch với Đoàn Chủ tịch UBTƯ MTTQ Việt Nam).",
+    "explanation": "Theo Điều 4 Luật Ban hành VBQPPL số 64/2025/QH15 (sửa đổi bởi Luật 87/2025/QH15, hiệu lực 01/07/2025), Ủy ban Thường vụ Quốc hội ban hành Pháp lệnh, Nghị quyết và Nghị quyết liên tịch với Đoàn Chủ tịch UBTƯ MTTQ Việt Nam (cũng như với Chính phủ và Đoàn Chủ tịch UBTƯ MTTQ Việt Nam).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 67",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -1224,12 +1224,12 @@
     "question": "UBND và chủ tịch UBND các cấp có quyền ban hành những loại VBPL nào:",
     "options": [
       "Nghị định, quyết định",
-      "Quyết định, chỉ thị",
+      "Quyết định",
       "Quyết định, chỉ thị, thông tư",
       "Nghị định, nghị quyết, quyết định, chỉ thị"
     ],
     "answerIndex": 1,
-    "explanation": "Trong bối cảnh Luật Ban hành VBQPPL cũ, UBND và Chủ tịch UBND ban hành quyết định và chỉ thị. Lưu ý cập nhật: theo Luật Ban hành VBQPPL 2015, VBQPPL của UBND các cấp chỉ còn hình thức Quyết định (Chỉ thị là văn bản hành chính).",
+    "explanation": "Cập nhật theo Điều 4 Luật Ban hành VBQPPL số 64/2025/QH15 (sửa đổi bởi Luật 87/2025/QH15, hiệu lực 01/07/2025): VBQPPL của UBND (cấp tỉnh, cấp xã) và Chủ tịch UBND cấp tỉnh là Quyết định (Chỉ thị không còn là VBQPPL như thời Luật 1996/2008; Chủ tịch UBND cấp xã không ban hành VBQPPL).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 69",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -1679,13 +1679,13 @@
     "difficulty": "Trung bình",
     "question": "Toà án có thẩm quyền xét xử sơ thẩm:",
     "options": [
-      "Toà án nhân dân cấp huyện xét xử theo thẩm quyền do luật định",
-      "Toà án nhân dân cấp tỉnh xét xử theo thẩm quyền do luật định",
-      "Các toà chuyên trách thuộc toà án nhân dân tối cao xét xử theo thẩm quyền do luật định.",
-      "Cả A, B và C đều đúng"
+      "Tòa án nhân dân khu vực xét xử theo thẩm quyền do luật định",
+      "Tòa án nhân dân cấp tỉnh xét xử theo thẩm quyền do luật định",
+      "Tòa án nhân dân tối cao xét xử sơ thẩm theo thẩm quyền do luật định",
+      "Cả A và B đều đúng"
     ],
     "answerIndex": 3,
-    "explanation": "Trong bối cảnh Luật Tổ chức TAND 1992, cả TAND cấp huyện, cấp tỉnh và các tòa chuyên trách thuộc TANDTC đều có thẩm quyền sơ thẩm. Cập nhật hiện hành (Luật Tổ chức TAND 2014 & 2024): TANDTC chỉ xét xử giám đốc thẩm, tái thẩm; sơ thẩm thuộc TAND cấp huyện và cấp tỉnh.",
+    "explanation": "Cập nhật theo Luật Tổ chức TAND sửa đổi 2025 (Luật 81/2025/QH15, hiệu lực 01/07/2025) cùng Luật 85/2025/QH15 và Luật 99/2025/QH15: hệ thống TAND có 3 cấp (TAND tối cao, TAND cấp tỉnh, TAND khu vực). Thẩm quyền xét xử sơ thẩm thuộc TAND khu vực và TAND cấp tỉnh; TAND tối cao không xét xử sơ thẩm.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 93",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -1894,7 +1894,7 @@
       "Tước quyền sử dụng giấy phép và tịch thu tang vật, phương tiện vi phạm"
     ],
     "answerIndex": 3,
-    "explanation": "Theo Điều 21 Luật Xử lý vi phạm hành chính 2012 (sửa đổi 2020), tước quyền sử dụng giấy phép và tịch thu tang vật, phương tiện vi phạm có thể là hình thức xử phạt bổ sung; còn cảnh cáo và phạt tiền chỉ là hình thức xử phạt chính.",
+    "explanation": "Theo Điều 21 Luật Xử lý vi phạm hành chính (sửa đổi năm 2020 và Luật số 88/2025/QH15, hiệu lực 01/07/2025), tước quyền sử dụng giấy phép và tịch thu tang vật, phương tiện vi phạm có thể là hình thức xử phạt bổ sung (hoặc chính tùy hành vi); cảnh cáo và phạt tiền chỉ là hình thức xử phạt chính.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 104",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -1966,11 +1966,11 @@
     "options": [
       "2 cấp: cấp TW; cấp địa phương.",
       "4 cấp: cấp TW; cấp tỉnh; cấp huyện; cấp xã.",
-      "3 cấp: cấp tỉnh; cấp huyện và cấp xã.",
+      "3 cấp: cấp TW; cấp tỉnh và cấp xã (chính quyền địa phương 2 cấp).",
       "5 cấp: cấp TW; cấp tỉnh; cấp huyện; cấp xã; cấp thôn."
     ],
-    "answerIndex": 1,
-    "explanation": "Theo Hiến pháp 1992 và Hiến pháp 2013 (trước 01/07/2025), bộ máy hành chính nhà nước gồm 4 cấp: Trung ương, tỉnh, huyện, xã. Cập nhật hiện hành: từ 01/07/2025, Việt Nam vận hành mô hình chính quyền địa phương 2 cấp (cấp tỉnh và cấp xã), bỏ cấp huyện.",
+    "answerIndex": 2,
+    "explanation": "Cập nhật hiện hành: từ ngày 01/07/2025 theo Nghị quyết 203/2025/QH15 sửa đổi Hiến pháp 2013 và Luật Tổ chức chính quyền địa phương số 72/2025/QH15, Việt Nam kết thúc hoạt động cấp huyện và vận hành mô hình chính quyền địa phương 2 cấp (cấp tỉnh và cấp xã), nên bộ máy hành chính nhà nước gồm 3 cấp: Trung ương, tỉnh và xã. (Trước 01/07/2025 là 4 cấp.)",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 108",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -1989,7 +1989,7 @@
       "Buôn, làng, thôn, phum, sóc, bản, mường, ấp."
     ],
     "answerIndex": 2,
-    "explanation": "Theo Hiến pháp 1992 (và Hiến pháp 2013), cấp chính quyền cơ sở là cấp xã, gồm xã, phường và thị trấn (thôn, buôn, ấp là tổ chức tự quản của cộng đồng dân cư).",
+    "explanation": "Theo Hiến pháp 1992 (và Hiến pháp 2013 trước 2025), cấp chính quyền cơ sở là cấp xã gồm xã, phường và thị trấn. Cập nhật hiện hành: theo Luật Tổ chức chính quyền địa phương số 72/2025/QH15 (hiệu lực 2025), đơn vị hành chính cấp xã gồm: xã, phường và đặc khu trực thuộc cấp tỉnh (không còn thị trấn).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 109",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -2007,8 +2007,8 @@
       "6 thành phố trực thuộc trung ương",
       "7 thành phố trực thuộc trung ương"
     ],
-    "answerIndex": 1,
-    "explanation": "Trong bối cảnh bộ đề cũ (trước 2025), cả nước có 5 thành phố trực thuộc TW (Hà Nội, TP.HCM, Hải Phòng, Đà Nẵng, Cần Thơ). Cập nhật hiện hành: từ 01/01/2025 theo Nghị quyết 175/2024/QH15, Huế trở thành TP trực thuộc TW thứ 6.",
+    "answerIndex": 2,
+    "explanation": "Cập nhật hiện hành: từ ngày 01/01/2025 theo Nghị quyết 175/2024/QH15, Thành phố Huế trở thành thành phố trực thuộc trung ương thứ 6; Nghị quyết 202/2025/QH15 (hiệu lực 01/07/2025) giữ nguyên 6 thành phố trực thuộc trung ương: Hà Nội, TP.HCM, Hải Phòng, Đà Nẵng, Cần Thơ và Huế. (Trước năm 2025 là 5 thành phố.)",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 110",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -2021,13 +2021,13 @@
     "difficulty": "Dễ",
     "question": "Số lượng các tỉnh hiện nay của Nhà nước CHXHCN Việt Nam là:",
     "options": [
-      "55",
-      "56",
+      "28",
+      "34",
       "57",
       "58"
     ],
-    "answerIndex": 3,
-    "explanation": "Trong bối cảnh bộ đề cũ (63 đơn vị cấp tỉnh gồm 5 TP trực thuộc TW), Việt Nam có 58 tỉnh. Cập nhật hiện hành: từ 01/01/2025 còn 57 tỉnh; từ 01/07/2025 theo NQ 202/2025/QH15 còn 28 tỉnh và 6 TP trực thuộc TW (tổng 34 đơn vị).",
+    "answerIndex": 0,
+    "explanation": "Cập nhật hiện hành: từ ngày 01/07/2025 theo Nghị quyết 202/2025/QH15 về sắp xếp đơn vị hành chính cấp tỉnh, cả nước có 28 tỉnh và 6 thành phố trực thuộc trung ương (tổng cộng 34 đơn vị cấp tỉnh). (Trước năm 2025 là 58 tỉnh; giai đoạn 01/01–30/06/2025 là 57 tỉnh.)",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 111",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -2344,13 +2344,13 @@
     "difficulty": "Dễ",
     "question": "Bộ máy quản lý hành chính của Nhà nước CHXHCN Việt Nam hiện nay có bao nhiêu bộ:",
     "options": [
+      "14 Bộ",
       "16 Bộ",
       "17 Bộ",
-      "18 Bộ",
-      "19 Bộ"
+      "18 Bộ"
     ],
-    "answerIndex": 2,
-    "explanation": "Trong cơ cấu Chính phủ khóa XII–XV (bối cảnh bộ đề cũ trước 01/3/2025) có 18 Bộ và 4 cơ quan ngang Bộ. Cập nhật hiện hành: từ 01/3/2025 theo Nghị quyết 176/2025/QH15, Chính phủ tinh gọn còn 14 Bộ và 3 cơ quan ngang Bộ.",
+    "answerIndex": 0,
+    "explanation": "Cập nhật hiện hành: từ ngày 01/03/2025 theo Nghị quyết 176/2025/QH15 (và giữ ổn định ở nhiệm kỳ Quốc hội khóa XVI năm 2026), cơ cấu tổ chức của Chính phủ gồm 14 Bộ và 3 cơ quan ngang Bộ (tổng cộng 17 đầu mối). (Trước ngày 01/03/2025 là 18 Bộ và 4 cơ quan ngang Bộ.)",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 128",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -2496,13 +2496,13 @@
     "difficulty": "Dễ",
     "question": "Ban chấp hành trung ương ĐCS Việt Nam hiện tại là Ban chấp hành khóa mấy:",
     "options": [
-      "Khóa 10",
       "Khóa 11",
       "Khóa 12",
-      "Khóa 13"
+      "Khóa 13",
+      "Khóa 14"
     ],
     "answerIndex": 3,
-    "explanation": "Trong các lựa chọn của ngân hàng câu hỏi cũ, chọn Khóa XIII (nhiệm kỳ 2021–2026). Lưu ý cập nhật: tại Đại hội XIV (tháng 1/2026), Đảng đã bầu Ban Chấp hành Trung ương khóa XIV.",
+    "explanation": "Cập nhật hiện hành: tại Đại hội đại biểu toàn quốc lần thứ XIV (tháng 01/2026), Đảng Cộng sản Việt Nam đã bầu Ban Chấp hành Trung ương khóa XIV. (Trước năm 2026 là khóa XIII.)",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 137",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -2653,8 +2653,8 @@
       "Tất cả những ngành nghề đã đăng ký kinh doanh với nhà nước.",
       "Cả A, B và C đều đúng"
     ],
-    "answerIndex": 2,
-    "explanation": "Một doanh nghiệp cụ thể đã thành lập chỉ được phép hoạt động kinh doanh trong phạm vi các ngành, nghề đã đăng ký kinh doanh với cơ quan nhà nước (khác với quyền tự do kinh doanh nói chung là những ngành, nghề pháp luật không cấm). Lưu ý Luật Doanh nghiệp 2020 không ghi ngành nghề trên Giấy chứng nhận ĐKDN nhưng doanh nghiệp vẫn phải đăng ký mã ngành nghề với cơ quan ĐKKD.",
+    "answerIndex": 0,
+    "explanation": "Cập nhật theo Điều 7 Luật Doanh nghiệp 2020 (tiếp tục kế thừa trong Luật sửa đổi số 76/2025/QH15, hiệu lực 01/07/2025): doanh nghiệp có quyền tự do kinh doanh ngành, nghề mà luật không cấm (việc thông báo mã ngành khi thay đổi với cơ quan đăng ký kinh doanh là thủ tục quản lý/thống kê, không phải xin phép).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 146",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -2976,8 +2976,8 @@
       "VBPL, tập quán pháp và tiền lệ pháp",
       "Cả A, B và C đều đúng"
     ],
-    "answerIndex": 1,
-    "explanation": "Theo giáo trình cũ (trước năm 2015), hệ thống pháp luật Việt Nam thừa nhận văn bản pháp luật và tập quán pháp. Lưu ý cập nhật: theo BLDS 2015 và Nghị quyết 04/2019/NQ-HĐTP (kế thừa NQ 03/2015), Việt Nam đã chính thức áp dụng thêm án lệ (tiền lệ pháp).",
+    "answerIndex": 2,
+    "explanation": "Cập nhật hiện hành: ngoài văn bản pháp luật (VBQPPL) là nguồn chủ yếu, pháp luật Việt Nam đã chính thức công nhận tập quán pháp (Điều 5 BLDS 2015) và án lệ/tiền lệ pháp (Nghị quyết 04/2019/NQ-HĐTP, kế thừa NQ 03/2015) làm nguồn bổ trợ khi pháp luật không quy định.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 163",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -3107,10 +3107,10 @@
       "Nghị định, quyết định",
       "Nghị định, quyết định, chỉ thị",
       "Quyết định, chỉ thị, thông tư",
-      "Quyết định, chỉ thị"
+      "Quyết định"
     ],
     "answerIndex": 3,
-    "explanation": "Theo Luật Ban hành VBQPPL 1996/2008, Thủ tướng Chính phủ ban hành Quyết định và Chỉ thị (Nghị định là của tập thể Chính phủ). Lưu ý cập nhật: theo Luật Ban hành VBQPPL 2015/2025, VBQPPL của Thủ tướng Chính phủ chỉ là Quyết định.",
+    "explanation": "Cập nhật theo Điều 4 Luật Ban hành VBQPPL số 64/2025/QH15 (sửa đổi bởi Luật 87/2025/QH15, hiệu lực 01/07/2025): VBQPPL thuộc thẩm quyền ban hành của Thủ tướng Chính phủ chỉ là Quyết định (Chỉ thị là văn bản chỉ đạo hành chính, không còn là VBQPPL như thời Luật 1996/2008).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 170",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -3145,10 +3145,10 @@
       "Nghị định, quyết định",
       "Nghị định, quyết định, thông tư",
       "Nghị định, quyết định, thông tư, chỉ thị",
-      "Quyết định, thông tư, chỉ thị"
+      "Thông tư"
     ],
     "answerIndex": 3,
-    "explanation": "Theo Luật Ban hành VBQPPL 1996/2008, Bộ trưởng có quyền ban hành Quyết định, Chỉ thị và Thông tư (Nghị định là của Chính phủ). Lưu ý cập nhật: theo Luật Ban hành VBQPPL 2015/2025, VBQPPL của Bộ trưởng chỉ là Thông tư.",
+    "explanation": "Cập nhật theo Điều 4 Luật Ban hành VBQPPL số 64/2025/QH15 (sửa đổi bởi Luật 87/2025/QH15, hiệu lực 01/07/2025): VBQPPL thuộc thẩm quyền ban hành của Bộ trưởng, Thủ trưởng cơ quan ngang Bộ chỉ là Thông tư (trước đây theo Luật 1996 gồm Quyết định, Chỉ thị, Thông tư).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 172",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -4056,11 +4056,11 @@
     "options": [
       "Bộ bưu chính viễn thông",
       "Bộ nông nghiệp",
-      "Bộ tài nguyên và môi trường",
+      "Bộ Nông nghiệp và Môi trường",
       "Cả A, B và C đều đúng"
     ],
     "answerIndex": 2,
-    "explanation": "Trong các tên gọi giai đoạn 2007–2024, chỉ Bộ Tài nguyên và Môi trường là tên chính thức (Bộ Bưu chính, Viễn thông đổi thành Bộ TT&TT từ 2007; tên đúng là Bộ NN&PTNT). Lưu ý cập nhật: từ năm 2025, Bộ TN&MT và Bộ NN&PTNT đã hợp nhất thành Bộ Nông nghiệp và Môi trường.",
+    "explanation": "Cập nhật theo Nghị quyết 176/2025/QH15 (hoạt động từ 01/03/2025, giữ ổn định ở Quốc hội khóa XVI): Bộ Tài nguyên và Môi trường đã hợp nhất với Bộ Nông nghiệp và Phát triển nông thôn thành Bộ Nông nghiệp và Môi trường.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 221",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -4111,13 +4111,13 @@
     "difficulty": "Dễ",
     "question": "Ở Nhà nước CHXHCN Việt Nam, hiện tại là Quốc hội khóa:",
     "options": [
-      "Khóa 10",
-      "Khóa 11",
-      "Khóa 12",
-      "Khóa 13"
+      "Khóa 13",
+      "Khóa 14",
+      "Khóa 15",
+      "Khóa 16"
     ],
     "answerIndex": 3,
-    "explanation": "Trong các lựa chọn của đề cũ, chọn Khóa XIII (nhiệm kỳ 2011–2016). Lưu ý cập nhật: các khóa tiếp theo là Khóa XIV (2016–2021), Khóa XV (2021–2026) và từ tháng 3/2026 là Quốc hội khóa XVI.",
+    "explanation": "Cập nhật hiện hành: từ kỳ họp thứ nhất năm 2026 (nhiệm kỳ 2026–2031), Quốc hội nước CHXHCN Việt Nam là Quốc hội khóa XVI. (Các khóa trước: Khóa XIII 2011–2016, Khóa XIV 2016–2021, Khóa XV 2021–2026.)",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 225",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -4212,7 +4212,7 @@
       "Cả A, B và C đều đúng"
     ],
     "answerIndex": 1,
-    "explanation": "Sở là cơ quan chuyên môn thuộc UBND cấp tỉnh (ở cấp huyện là Phòng, ở cấp xã là Ban/công chức chuyên môn).",
+    "explanation": "Sở là cơ quan chuyên môn thuộc UBND cấp tỉnh. (Lưu ý: từ 01/07/2025 theo mô hình chính quyền địa phương 2 cấp tỉnh – xã, không còn cấp huyện.)",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 230",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -4246,11 +4246,11 @@
     "options": [
       "Tòa hình sự, tòa dân sự, tòa hành chính, tòa lao động.",
       "Tòa hình sự, tòa dân sự, tòa hành chính, tòa lao động, tòa kinh tế.",
-      "Tòa hình sự, tòa dân sự, tòa hành chính, tòa lao động, tòa kinh tế, tòa hôn nhân gia đình.",
+      "Tòa hình sự, tòa dân sự, tòa hành chính, tòa lao động, tòa kinh tế, tòa gia đình và người chưa thành niên.",
       "Tòa hình sự, tòa dân sự, tòa hành chính, tòa lao động, tòa kinh tế, hôn nhân gia đình, tòa hiến pháp"
     ],
-    "answerIndex": 1,
-    "explanation": "Theo Luật Tổ chức TAND 2002 (giai đoạn của ngân hàng câu hỏi), TAND cấp tỉnh có 5 tòa chuyên trách: Hình sự, Dân sự, Kinh tế, Lao động, Hành chính. Lưu ý cập nhật: Luật Tổ chức TAND 2014 bổ sung thêm Tòa Gia đình và người chưa thành niên (6 tòa).",
+    "answerIndex": 2,
+    "explanation": "Cập nhật từ Luật Tổ chức TAND 2014 đến Luật 2024 và Luật 81/2025/QH15 (hiệu lực 01/07/2025): các tòa chuyên trách truyền thống gồm Hình sự, Dân sự, Hành chính, Lao động, Kinh tế và Gia đình và người chưa thành niên (tùy quy mô án theo Thông tư 08/2025/TT-TANDTC; một số TAND khu vực lớn còn tổ chức thêm Tòa Phá sản, Tòa Sở hữu trí tuệ).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 232",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -4687,7 +4687,7 @@
       "Tội phạm ít nghiêm trọng, tội phạm nghiêm trọng, tội phạm rất nghiêm trọng và tội phạm đặc biệt nghiêm trọng"
     ],
     "answerIndex": 2,
-    "explanation": "TAND cấp huyện có thẩm quyền xét xử sơ thẩm tội phạm ít nghiêm trọng, nghiêm trọng và rất nghiêm trọng (trừ một số tội đặc biệt). Lưu ý đề ghi nhầm điều luật: nội dung này nằm tại Khoản 1 Điều 170 BLTTHS 2003 (nay là Điều 268 BLTTHS 2015), còn Điều 271 BLHS 1999 quy định tội vi phạm xuất bản.",
+    "explanation": "Theo quy định cũ nêu trong đề (lưu ý đề gốc ghi nhầm Điều 271 BLHS 1999; quy định đúng ở Điều 170 BLTTHS 2003 và Điều 268 BLTTHS 2015 trước sửa đổi), TAND cấp huyện xét xử sơ thẩm tội ít nghiêm trọng, nghiêm trọng và rất nghiêm trọng. Cập nhật hiện hành (Luật 99/2025/QH15 sửa đổi BLTTHS, hiệu lực 01/07/2025): TAND khu vực (thay cấp huyện) xét xử sơ thẩm cả tội phạm đặc biệt nghiêm trọng có mức cao nhất khung hình phạt đến 20 năm tù.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 255",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -4725,7 +4725,7 @@
       "Nghị quyết, nghị định, quyết định"
     ],
     "answerIndex": 2,
-    "explanation": "Theo Hiến pháp 1992 và Luật Ban hành VBQPPL 1996/2008, Chính phủ ban hành Nghị quyết và Nghị định (Quyết định là thẩm quyền của Thủ tướng Chính phủ). Lưu ý cập nhật: theo Luật BHVBQPPL 2015/2025, VBQPPL của Chính phủ gồm Nghị định và nghị quyết liên tịch.",
+    "explanation": "Theo Điều 4 Luật Ban hành VBQPPL số 64/2025/QH15 (sửa đổi bởi Luật 87/2025/QH15, hiệu lực 01/07/2025), Chính phủ ban hành Nghị định, Nghị quyết của Chính phủ (đã khôi phục là VBQPPL) và Nghị quyết liên tịch với Đoàn Chủ tịch UBTƯ MTTQ Việt Nam; Quyết định là thẩm quyền riêng của Thủ tướng Chính phủ.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 257",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -5424,11 +5424,11 @@
     "options": [
       "Tỉnh, thành phố trực thuộc trung ương",
       "Huyện, quận, thị xã, thành phố trực thuộc tỉnh",
-      "Xã, phường, thị trấn",
-      "Buôn, làng, bản, phum, sóc, thôn, mường, ấp"
+      "Buôn, làng, bản, phum, sóc, thôn, mường, ấp",
+      "Cả B và C đều đúng"
     ],
     "answerIndex": 3,
-    "explanation": "Buôn, làng, bản, thôn, ấp... chỉ là tổ chức tự quản của cộng đồng dân cư, không phải cấp chính quyền địa phương (lưu ý: từ 01/07/2025 Việt Nam chuyển sang mô hình chính quyền địa phương 2 cấp: tỉnh và xã).",
+    "explanation": "Cập nhật hiện hành: từ ngày 01/07/2025 theo Nghị quyết 203/2025/QH15 và Luật Tổ chức chính quyền địa phương số 72/2025/QH15, Việt Nam vận hành mô hình chính quyền địa phương 2 cấp (cấp tỉnh và cấp xã gồm xã, phường, đặc khu). Do đó cả cấp huyện (B) và thôn, bản, ấp... (C, tổ chức tự quản) đều KHÔNG phải cấp chính quyền địa phương.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 297",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -5615,10 +5615,10 @@
       "Bộ đại học và trung học chuyên nghiệp",
       "Bộ đầu tư",
       "Bộ thống kê",
-      "Bộ tài nguyên và môi trường"
+      "Bộ Nông nghiệp và Môi trường"
     ],
     "answerIndex": 3,
-    "explanation": "Theo đáp án gốc của bộ đề cũ là Bộ Tài nguyên và Môi trường. Lưu ý cập nhật: từ 01/03/2025, Bộ này đã hợp nhất với Bộ NN&PTNT thành Bộ Nông nghiệp và Môi trường (Nghị định 35/2025/NĐ-CP).",
+    "explanation": "Cập nhật theo Nghị quyết 176/2025/QH15 (hoạt động từ 01/03/2025, giữ ổn định ở Quốc hội khóa XVI): Bộ Tài nguyên và Môi trường đã hợp nhất với Bộ Nông nghiệp và Phát triển nông thôn thành Bộ Nông nghiệp và Môi trường.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 308",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -5745,13 +5745,13 @@
     "difficulty": "Trung bình",
     "question": "Theo quy định của pháp luật lao động Việt Nam, một năm có mấy ngày nghỉ lễ:",
     "options": [
-      "7 ngày",
-      "8 ngày",
-      "9 ngày",
-      "10 ngày"
+      "10 ngày",
+      "11 ngày",
+      "12 ngày",
+      "13 ngày"
     ],
     "answerIndex": 3,
-    "explanation": "Theo Bộ luật Lao động 2012 (Điều 115) là 10 ngày nghỉ lễ, tết (BLLĐ 1994 cũ là 8 ngày, sửa đổi 2007 là 9 ngày). Lưu ý cập nhật: theo Điều 112 BLLĐ 2019 hiện hành, người lao động được nghỉ 11 ngày (tăng 1 ngày dịp Quốc khánh 2/9).",
+    "explanation": "Cập nhật hiện hành: theo Bộ luật Lao động 2019 (Điều 112) là 11 ngày nghỉ lễ, Tết hưởng nguyên lương. Theo Luật số 52/2026/QH16 (thông qua ngày 21/11/2026, có hiệu lực từ 01/03/2027), bổ sung thêm 2 ngày nghỉ lễ là Ngày Tổ quốc tri ân và Ngày Thương binh, liệt sĩ (27/7) và Ngày Văn hóa Việt Nam (24/11), nâng tổng số lên 13 ngày/năm. (Đề cũ theo BLLĐ 2012 là 10 ngày.)",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 316",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -5846,7 +5846,7 @@
       "5 cấp"
     ],
     "answerIndex": 1,
-    "explanation": "Theo Hiến pháp 1992 và Luật Tổ chức TAND 1992/2002, TAND gồm 3 cấp: tối cao, cấp tỉnh và cấp huyện (ngoài ra có TAQS). Lưu ý: Hiến pháp 2013/Luật 2014 là 4 cấp (thêm TAND cấp cao), và Luật TCTAND sửa đổi 2025 quay lại mô hình 3 cấp (tối cao, cấp tỉnh, khu vực).",
+    "explanation": "Theo Hiến pháp 1992 và Luật Tổ chức TAND 1992/2002, TAND gồm 3 cấp (tối cao, cấp tỉnh, cấp huyện). Giai đoạn Hiến pháp 2013/Luật 2014 tăng lên 4 cấp (thêm TAND cấp cao). Cập nhật hiện hành (Luật số 81/2025/QH15, hiệu lực 01/07/2025): hệ thống TAND quay lại mô hình 3 cấp gồm TAND tối cao, TAND cấp tỉnh và TAND khu vực (ngoài ra có TAQS và Tòa án chuyên biệt tại Trung tâm tài chính quốc tế).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 321",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -5884,7 +5884,7 @@
       "7 tòa chuyên trách"
     ],
     "answerIndex": 2,
-    "explanation": "Theo Luật Tổ chức TAND 2014 có 6 tòa chuyên trách: Hình sự, Dân sự, Hành chính, Kinh tế, Lao động, và Gia đình và người chưa thành niên (Luật 2002 cũ có 5 tòa chuyên trách; thực tế tổ chức linh hoạt theo từng cấp tòa và khối lượng án).",
+    "explanation": "Theo Luật Tổ chức TAND 2014, có 6 tòa chuyên trách (Hình sự, Dân sự, Hành chính, Kinh tế, Lao động, Gia đình và người chưa thành niên). Cập nhật theo Luật số 81/2025/QH15 và Thông tư 08/2025/TT-TANDTC: TAND cấp tỉnh tổ chức từ 3 đến 6 tòa chuyên trách tùy số lượng án thụ lý; một số TAND khu vực lớn có thể thành lập thêm Tòa Phá sản, Tòa Sở hữu trí tuệ.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 323",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -6225,8 +6225,8 @@
       "Tiền lệ pháp",
       "Cả A, B và C đều đúng"
     ],
-    "answerIndex": 0,
-    "explanation": "Theo giáo trình PLĐC truyền thống, nguồn chủ yếu và chính thức của pháp luật Việt Nam là VBQPPL. Lưu ý cập nhật: BLDS 2015 cho phép áp dụng bổ trợ tập quán và án lệ khi pháp luật không quy định.",
+    "answerIndex": 3,
+    "explanation": "Cập nhật hiện hành: ngoài văn bản pháp luật (VBQPPL) là nguồn chủ yếu, pháp luật Việt Nam đã công nhận tập quán pháp (Điều 5 BLDS 2015) và án lệ/tiền lệ pháp (Nghị quyết 04/2019/NQ-HĐTP) làm nguồn bổ trợ khi pháp luật chưa quy định.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 342",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -6416,7 +6416,7 @@
       "Cả A, B và C đều đúng"
     ],
     "answerIndex": 2,
-    "explanation": "Theo Hiến pháp 2013 và Luật Ban hành VBQPPL 2015 (sửa đổi 2020), Quốc hội ban hành Hiến pháp, bộ luật, luật và nghị quyết; pháp lệnh do Ủy ban Thường vụ Quốc hội ban hành.",
+    "explanation": "Theo Hiến pháp 2013 và Điều 4 Luật Ban hành VBQPPL số 64/2025/QH15 (sửa đổi bởi Luật 87/2025/QH15), Quốc hội ban hành Hiến pháp, bộ luật, luật và nghị quyết; pháp lệnh do Ủy ban Thường vụ Quốc hội ban hành.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 357",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -6434,8 +6434,8 @@
       "Nguồn của pháp luật nói chung là: VBQPPL; tập quán pháp; và tiền lệ pháp. Chỉ có VBQPPL và tiền lệ pháp là nguồn của pháp luật Việt Nam.",
       "Cả A, B và C đều sai"
     ],
-    "answerIndex": 0,
-    "explanation": "Theo giáo trình PLĐC cũ, chỉ VBQPPL là nguồn chính thức của pháp luật Việt Nam. Lưu ý cập nhật: theo BLDS 2015 (Điều 5, 6) và nghị quyết của Hội đồng Thẩm phán TANDTC, Việt Nam đã công nhận tập quán và án lệ làm nguồn bổ trợ.",
+    "answerIndex": 3,
+    "explanation": "Cập nhật hiện hành: cả A, B, C đều sai vì bên cạnh VBQPPL là nguồn chủ yếu, hệ thống pháp luật Việt Nam đã công nhận cả tập quán pháp (Điều 5 BLDS 2015) và án lệ/tiền lệ pháp (Nghị quyết 04/2019/NQ-HĐTP) làm nguồn bổ trợ. (Đề gốc cũ chọn A.)",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 358",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -6473,7 +6473,7 @@
       "Cả A và B đều sai"
     ],
     "answerIndex": 2,
-    "explanation": "Cả hai biện pháp nêu trên đều thuộc nhóm biện pháp khắc phục hậu quả đối với vi phạm hành chính (Pháp lệnh XLVPHC 2002 và Điều 28 Luật XLVPHC 2012, sửa đổi 2020).",
+    "explanation": "Cả hai biện pháp nêu trên đều thuộc nhóm biện pháp khắc phục hậu quả đối với vi phạm hành chính (Điều 28 Luật XLVPHC 2012, sửa đổi năm 2020 và Luật số 88/2025/QH15).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 360",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -6491,8 +6491,8 @@
       "Cả A và B đều đúng",
       "Cả A và B đều sai"
     ],
-    "answerIndex": 2,
-    "explanation": "Theo quy định xử lý VPHC cũ (Pháp lệnh trước năm 2012 và các nghị định thời kỳ đó) bao gồm cả hai biện pháp trên. Lưu ý cập nhật: Luật XLVPHC 2012 (sửa đổi 2020) không còn quy định mức 1.000.000 đồng là biện pháp khắc phục hậu quả; việc bồi thường thiệt hại giải quyết theo thỏa thuận hoặc tố tụng dân sự.",
+    "answerIndex": 0,
+    "explanation": "Cập nhật theo Luật Xử lý vi phạm hành chính (từ Luật 2012, sửa đổi 2020 đến Luật số 88/2025/QH15): buộc tiêu hủy vật phẩm gây hại là biện pháp khắc phục hậu quả hợp pháp; còn mức 'buộc bồi thường thiệt hại đến 1.000.000 đồng' (theo Pháp lệnh 2002 cũ) đã bị bãi bỏ, bồi thường thiệt hại được giải quyết theo thỏa thuận hoặc pháp luật dân sự.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 361",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -6834,7 +6834,7 @@
       "5 cấp"
     ],
     "answerIndex": 1,
-    "explanation": "Theo Hiến pháp 1992 (và Hiến pháp 2013 gốc), HĐND được lập ở 3 cấp: tỉnh, huyện, xã. Lưu ý cập nhật: theo mô hình chính quyền địa phương 2 cấp áp dụng từ 01/07/2025 chỉ còn 2 cấp là tỉnh và xã.",
+    "explanation": "Theo Hiến pháp 1992 (và Hiến pháp 2013 trước 2025), HĐND được lập ở 3 cấp: tỉnh, huyện, xã. Cập nhật hiện hành: từ ngày 01/07/2025 theo Nghị quyết 203/2025/QH15 và Luật số 72/2025/QH15, Việt Nam vận hành mô hình chính quyền địa phương 2 cấp nên HĐND chỉ còn 2 cấp là cấp tỉnh và cấp xã.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 382",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -6904,13 +6904,13 @@
     "difficulty": "Trung bình",
     "question": "Giải quyết các tranh chấp dân sự có yếu tố nước ngoài thuộc thẩm quyền của:",
     "options": [
-      "Toà án nhân dân cấp huyện",
+      "Toà án nhân dân khu vực",
       "Toà án nhân dân cấp tỉnh",
-      "Cả toà án nhân dân cấp huyện và toà án nhân dân cấp tỉnh",
+      "Cả toà án nhân dân khu vực và toà án nhân dân cấp tỉnh",
       "Cả A, B và C đều sai"
     ],
-    "answerIndex": 1,
-    "explanation": "Theo Điều 35 và Điều 37 BLTTDS 2015, tranh chấp dân sự có yếu tố nước ngoài (có đương sự/tài sản ở nước ngoài hoặc cần ủy thác tư pháp) thuộc thẩm quyền sơ thẩm của TAND cấp tỉnh (trừ ngoại lệ nhỏ về hôn nhân, gia đình vùng biên giới).",
+    "answerIndex": 0,
+    "explanation": "Cập nhật theo Luật số 85/2025/QH15 (sửa đổi Điều 35 BLTTDS 2015, hiệu lực từ ngày 01/07/2025): thẩm quyền giải quyết sơ thẩm các vụ việc dân sự có yếu tố nước ngoài (có đương sự, tài sản ở nước ngoài hoặc cần tương trợ tư pháp) được giao cho Tòa án nhân dân khu vực (trước 01/07/2025 thuộc TAND cấp tỉnh).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 386",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -7588,13 +7588,13 @@
     "difficulty": "Dễ",
     "question": "Bản Hiến pháp đang có hiệu lực của Nhà nước CHXHCN Việt Nam:",
     "options": [
-      "Hiến pháp 1992",
+      "Hiến pháp 2013 (đã sửa đổi, bổ sung năm 2025)",
       "Hiến pháp 1992 và Hiến pháp 1980",
       "Hiến pháp 1992, Hiến pháp 1980 và Hiến pháp 1959",
       "Hiến pháp 1992, Hiến pháp 1980, Hiến pháp 1959 và Hiến pháp 1946"
     ],
     "answerIndex": 0,
-    "explanation": "Câu hỏi được biên soạn trước năm 2013 nên chọn Hiến pháp 1992; lưu ý hiện nay Hiến pháp đang có hiệu lực là Hiến pháp năm 2013 (hiệu lực từ 01/01/2014).",
+    "explanation": "Cập nhật hiện hành: Hiến pháp đang có hiệu lực là Hiến pháp năm 2013 (hiệu lực từ 01/01/2014), đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 203/2025/QH15 (hiệu lực từ 16/06/2025). (Đề gốc biên soạn trước năm 2013 chọn Hiến pháp 1992.)",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 428",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -7722,12 +7722,12 @@
     "question": "Cơ quan nào không phải là cơ quan ngang bộ của Nhà nước CHXHCN Việt Nam hiện nay:",
     "options": [
       "Đài truyền hình Việt Nam",
-      "Học viện chính trị - hành chính quốc gia HCM",
-      "Ủy ban dân tộc",
-      "Cả A và B đều đúng"
+      "Học viện chính trị quốc gia Hồ Chí Minh",
+      "Bộ Dân tộc và Tôn giáo (trước đây là Ủy ban Dân tộc)",
+      "Cả A, B và C đều đúng"
     ],
     "answerIndex": 3,
-    "explanation": "Đài Truyền hình VN là cơ quan thuộc Chính phủ, còn Học viện Chính trị - Hành chính QG HCM (nay là Học viện Chính trị QG HCM) thuộc TW Đảng; Ủy ban Dân tộc trước năm 2025 là cơ quan ngang bộ (từ 01/03/2025 nâng cấp thành Bộ Dân tộc và Tôn giáo).",
+    "explanation": "Cập nhật hiện hành: cả ba đều KHÔNG phải cơ quan ngang bộ: (A) VTV từ 01/04/2026 đã chuyển thành đơn vị sự nghiệp trực thuộc Ban Chấp hành TW Đảng (NQ 73/NQ-CP); (B) Học viện Chính trị QG Hồ Chí Minh trực thuộc TW Đảng; (C) Ủy ban Dân tộc từ 01/03/2025 đã được kiện toàn thành Bộ Dân tộc và Tôn giáo (NQ 176/2025/QH15). Hiện Chính phủ chỉ có 3 cơ quan ngang bộ: Ngân hàng Nhà nước VN, Thanh tra Chính phủ và Văn phòng Chính phủ.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 437",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -7917,7 +7917,7 @@
       "Luật ban hành VBQPPL"
     ],
     "answerIndex": 3,
-    "explanation": "Luật Ban hành văn bản quy phạm pháp luật (hiện hành là Luật 2015, sửa đổi 2020) là đạo luật điều chỉnh thẩm quyền, trình tự, thủ tục ban hành VBQPPL.",
+    "explanation": "Luật Ban hành văn bản quy phạm pháp luật (hiện hành là Luật số 64/2025/QH15, được sửa đổi, bổ sung bởi Luật số 87/2025/QH15, hiệu lực 01/07/2025) là đạo luật điều chỉnh hệ thống, thẩm quyền, trình tự, thủ tục ban hành VBQPPL.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 449",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -8069,7 +8069,7 @@
       "Cả A và B đều sai"
     ],
     "answerIndex": 0,
-    "explanation": "Theo Pháp lệnh XLVPHC 2002 (và tiếp tục được Luật XLVPHC 2012/2020 Điều 21 giữ nguyên), cảnh cáo và phạt tiền chỉ được áp dụng là hình thức xử phạt chính.",
+    "explanation": "Theo Điều 21 Luật Xử lý vi phạm hành chính (sửa đổi năm 2020 và Luật số 88/2025/QH15, hiệu lực 01/07/2025), cảnh cáo và phạt tiền là 2 hình thức chỉ được áp dụng là hình thức xử phạt chính.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 459",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -8462,13 +8462,13 @@
     "difficulty": "Trung bình",
     "question": "Toà án có thẩm quyền xét xử theo thủ tục phúc thẩm các bản án, quyết định sơ thẩm chưa có hiệu lực pháp luật:",
     "options": [
-      "Toà án nhân dân cấp huyện",
+      "Toà án nhân dân khu vực",
       "Toà án nhân dân cấp tỉnh xét xử phúc thẩm theo thẩm quyền do luật định",
-      "Toà phúc thẩm toà án nhân dân tối cao xét xử phúc thẩm theo thẩm quyền do luật định.",
+      "Toà phúc thẩm Toà án nhân dân tối cao xét xử phúc thẩm theo thẩm quyền do luật định",
       "Cả B và C đều đúng"
     ],
     "answerIndex": 3,
-    "explanation": "Theo tổ chức tòa án cũ (trước 2014), TAND cấp tỉnh và Tòa phúc thẩm TANDTC xét xử phúc thẩm; hiện nay theo Luật Tổ chức TAND 2014 là TAND cấp tỉnh và TAND cấp cao.",
+    "explanation": "Cập nhật theo Luật Tổ chức TAND sửa đổi 2025 (Luật 81/2025/QH15) và Luật 85/2025/QH15 (hiệu lực 01/07/2025): TAND cấp tỉnh phúc thẩm bản án, quyết định sơ thẩm chưa có hiệu lực của TAND khu vực; 3 Tòa Phúc thẩm TAND tối cao (tại Hà Nội, Đà Nẵng, TP.HCM) phúc thẩm bản án, quyết định sơ thẩm chưa có hiệu lực của TAND cấp tỉnh.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 484",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -8771,8 +8771,8 @@
       "Có 2 biện pháp xử phạt chính và 2 biện pháp xử phạt bổ sung",
       "Tất cả đều sai"
     ],
-    "answerIndex": 2,
-    "explanation": "Theo Pháp lệnh XLVPHC 2002 cũ (Điều 12), có 2 hình thức xử phạt chính (cảnh cáo, phạt tiền) và 2 bổ sung (tước giấy phép, tịch thu tang vật/phương tiện). Lưu ý: Luật XLVPHC 2012/2020 (Điều 21) quy định 5 hình thức xử phạt (thêm đình chỉ hoạt động có thời hạn và trục xuất).",
+    "answerIndex": 3,
+    "explanation": "Cập nhật theo Điều 21 Luật Xử lý vi phạm hành chính (từ Luật 2012, sửa đổi 2020 đến Luật số 88/2025/QH15): có 5 hình thức xử phạt vi phạm hành chính (2 hình thức chỉ là chính: cảnh cáo, phạt tiền; 3 hình thức có thể là chính hoặc bổ sung: tước quyền sử dụng giấy phép/đình chỉ hoạt động có thời hạn, tịch thu tang vật/phương tiện, trục xuất). Do đó cả A, B, C đều không còn đúng (đáp án cũ theo Pháp lệnh 2002 là C).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 503",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -8791,7 +8791,7 @@
       "Cảnh cáo, phạt tiền"
     ],
     "answerIndex": 3,
-    "explanation": "Cảnh cáo và phạt tiền là hai hình thức xử phạt chính điển hình trong xử phạt vi phạm hành chính (Luật XLVPHC 2012/2020 vẫn giữ nguyên hai hình thức này chỉ áp dụng là phạt chính).",
+    "explanation": "Theo Điều 21 Luật Xử lý vi phạm hành chính (sửa đổi năm 2020 và Luật số 88/2025/QH15), cảnh cáo và phạt tiền là hai hình thức chỉ được quy định và áp dụng là hình thức xử phạt chính.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 504",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -8886,7 +8886,7 @@
       "Có 7 hình phạt chính và 7 hình phạt bổ sung"
     ],
     "answerIndex": 3,
-    "explanation": "Cả Điều 28 BLHS 1999 và Điều 32 BLHS 2015 đều quy định 7 hình phạt chính và 7 hình phạt bổ sung đối với cá nhân phạm tội (BLHS 2015 bổ sung thêm hệ thống hình phạt riêng cho pháp nhân thương mại tại Điều 33).",
+    "explanation": "Điều 32 BLHS 2015 (kể cả sau sửa đổi bởi Luật 86/2025/QH15 bỏ án tử hình đối với 8 tội danh) vẫn giữ 7 hình phạt chính và 7 hình phạt bổ sung đối với cá nhân phạm tội (cùng hệ thống hình phạt riêng cho pháp nhân thương mại tại Điều 33).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 510",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -9263,10 +9263,10 @@
       "1 năm",
       "2 năm",
       "3 năm",
-      "4 năm"
+      "5 năm"
     ],
-    "answerIndex": 2,
-    "explanation": "Theo Pháp lệnh Thi hành án dân sự 2004 cũ, thời hạn yêu cầu là 3 năm. Lưu ý: Luật Thi hành án dân sự 2008 (sửa đổi 2014, Điều 30) hiện hành quy định thời hiệu yêu cầu là 5 năm.",
+    "answerIndex": 3,
+    "explanation": "Cập nhật theo Luật Thi hành án dân sự 2008 (Điều 30, sửa đổi 2014) và Luật Thi hành án dân sự 2025 (Luật số 106/2025/QH15, hiệu lực 01/07/2026): thời hiệu yêu cầu thi hành án là 05 năm kể từ ngày bản án, quyết định có hiệu lực pháp luật hoặc nghĩa vụ đến hạn. (Đề cũ theo Pháp lệnh 2004 là 3 năm.)",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 530",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -9303,8 +9303,8 @@
       "Không quá 30 ngày",
       "Không quá 40 ngày"
     ],
-    "answerIndex": 2,
-    "explanation": "Theo Pháp lệnh Thi hành án dân sự 2004 cũ (Điều 6), thời hạn tự nguyện là không quá 30 ngày. Lưu ý: Luật THADS 2008 rút còn 15 ngày và Luật sửa đổi 2014 (Điều 45) hiện hành quy định là 10 ngày.",
+    "answerIndex": 0,
+    "explanation": "Cập nhật theo Luật Thi hành án dân sự 2008 (sửa đổi 2014) và Luật Thi hành án dân sự 2025 (Luật số 106/2025/QH15, hiệu lực 01/07/2026): thời hạn tự nguyện thi hành án là 10 ngày kể từ ngày người phải thi hành án được thông báo hợp lệ quyết định thi hành án. (Đề cũ theo Pháp lệnh 2004 là 30 ngày.)",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 533",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -9361,7 +9361,7 @@
       "Cả A và B đều sai"
     ],
     "answerIndex": 0,
-    "explanation": "Theo Điều 285 BLTTDS 2004 (và Điều 331 BLTTDS 2015), thẩm quyền kháng nghị giám đốc thẩm ở trung ương thuộc Chánh án TANDTC và Viện trưởng VKSNDTC (cấp phó chỉ ký thay khi được phân công).",
+    "explanation": "Theo Điều 331 BLTTDS 2015 (đã được sửa đổi, bổ sung bởi Luật số 85/2025/QH15, hiệu lực 01/07/2025), Chánh án TAND tối cao và Viện trưởng VKSND tối cao có thẩm quyền kháng nghị giám đốc thẩm bản án, quyết định đã có hiệu lực của TAND cấp tỉnh (và Tòa án khác khi cần thiết, trừ quyết định giám đốc thẩm của Hội đồng Thẩm phán TANDTC).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 536",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -9375,12 +9375,12 @@
     "question": "Trong tố tụng dân sự, ai có thẩm quyền kháng nghị bản án, quyết định đã có hiệu lực pháp luật theo thủ tục giám đốc thẩm:",
     "options": [
       "Chánh án tòa án cấp tỉnh, Viện trưởng Viện kiểm sát cấp tỉnh",
-      "Chánh án tòa án cấp huyện, Viện trưởng Viện kiểm sát cấp huyện",
+      "Chánh án tòa án khu vực, Viện trưởng Viện kiểm sát khu vực",
       "Cả A và B đều đúng",
       "Cả A và B đều sai"
     ],
     "answerIndex": 0,
-    "explanation": "Theo Điều 285 BLTTDS 2004, Chánh án TAND cấp tỉnh và Viện trưởng VKSND cấp tỉnh có quyền kháng nghị giám đốc thẩm bản án cấp huyện. Lưu ý: BLTTDS 2015 chuyển thẩm quyền này lên TAND cấp cao và VKSND cấp cao.",
+    "explanation": "Cập nhật theo Điều 331 BLTTDS 2015 (được sửa đổi, bổ sung bởi Luật số 85/2025/QH15, hiệu lực 01/07/2025): Chánh án TAND cấp tỉnh và Viện trưởng VKSND cấp tỉnh có quyền kháng nghị theo thủ tục giám đốc thẩm đối với bản án, quyết định đã có hiệu lực pháp luật của TAND khu vực trong phạm vi thẩm quyền theo lãnh thổ (giai đoạn BLTTDS 2015 trước 01/07/2025 thuộc TAND cấp cao và VKSND cấp cao).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 537",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -9716,13 +9716,13 @@
     "difficulty": "Trung bình",
     "question": "Thẩm quyền của cấp tòa án giải quyết vụ án dân sự:",
     "options": [
-      "Tòa án cấp huyện",
-      "Tòa án cấp tỉnh",
+      "Tòa án nhân dân khu vực",
+      "Tòa án nhân dân cấp tỉnh",
       "Tòa án nhân dân tối cao",
       "Cả A, B và C đều đúng"
     ],
     "answerIndex": 3,
-    "explanation": "Theo BLTTDS 2004, TAND cấp huyện, cấp tỉnh và TANDTC đều có thẩm quyền giải quyết vụ án dân sự theo từng thủ tục (lưu ý hiện nay TANDTC không xét xử sơ/phúc thẩm mà chỉ giám đốc thẩm, tái thẩm).",
+    "explanation": "Cập nhật theo Luật Tổ chức TAND sửa đổi 2025 (Luật 81/2025/QH15) và Luật 85/2025/QH15 (hiệu lực 01/07/2025): cả 3 cấp Tòa án đều có thẩm quyền giải quyết vụ án dân sự theo từng thủ tục (TAND khu vực: sơ thẩm; TAND cấp tỉnh: phúc thẩm và giám đốc thẩm/tái thẩm bản án cấp khu vực; TAND tối cao: Tòa Phúc thẩm xét xử phúc thẩm án sơ thẩm của cấp tỉnh và Hội đồng Thẩm phán giám đốc thẩm/tái thẩm).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 563",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -9735,13 +9735,13 @@
     "difficulty": "Dễ",
     "question": "Thẩm quyền của cấp tòa án giải quyết các vụ án dân sự có yếu tố nước ngoài:",
     "options": [
-      "Tòa án cấp huyện",
+      "Tòa án khu vực",
       "Tòa án cấp tỉnh",
       "Tòa án nhân dân tối cao",
       "Cả B và C đều đúng"
     ],
-    "answerIndex": 1,
-    "explanation": "Theo khoản 3 Điều 35 và điểm c khoản 1 Điều 37 BLTTDS 2015, các vụ án dân sự có yếu tố nước ngoài thuộc thẩm quyền giải quyết sơ thẩm của Tòa án nhân dân cấp tỉnh.",
+    "answerIndex": 0,
+    "explanation": "Cập nhật theo Luật số 85/2025/QH15 (sửa đổi Điều 35 BLTTDS 2015, hiệu lực từ 01/07/2025): các vụ án dân sự có yếu tố nước ngoài (có đương sự hoặc tài sản ở nước ngoài hoặc cần tương trợ tư pháp) thuộc thẩm quyền giải quyết sơ thẩm của Tòa án nhân dân khu vực (trước 01/07/2025 thuộc TAND cấp tỉnh).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 564",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -9885,7 +9885,7 @@
     "section": "L6",
     "number": 576,
     "difficulty": "Trung bình",
-    "question": "Trong vụ án dân sự, nếu hòa giải thành, sau 15 ngày mà các bên đương sự không có phản đối thì tòa án ra quyết định công nhận, quyết định này:",
+    "question": "Trong vụ án dân sự, nếu hòa giải thành, sau 07 ngày mà các bên đương sự không có ý kiến thay đổi thì tòa án ra quyết định công nhận sự thỏa thuận, quyết định này:",
     "options": [
       "Có hiệu lực đối với các bên đương sự",
       "Không có hiệu lực đối với các bên đương sự",
@@ -9893,7 +9893,7 @@
       "Cả A, B và C đều sai"
     ],
     "answerIndex": 0,
-    "explanation": "Quyết định công nhận sự thỏa thuận của các đương sự có hiệu lực pháp luật ngay và ràng buộc các bên (lưu ý: theo Điều 212 BLTTDS 2015 hiện hành, thời hạn chờ để ra quyết định là 07 ngày kể từ ngày lập biên bản hòa giải thành).",
+    "explanation": "Theo Điều 212 BLTTDS 2015, hết thời hạn 07 ngày kể từ ngày lập biên bản hòa giải thành mà không có đương sự nào thay đổi ý kiến, Thẩm phán ra quyết định công nhận sự thỏa thuận của các đương sự; quyết định này có hiệu lực pháp luật ngay và ràng buộc các bên. (Đề gốc cũ ghi 15 ngày.)",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 576",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -10501,7 +10501,7 @@
       "Cả A, B và C đều sai"
     ],
     "answerIndex": 2,
-    "explanation": "Theo khoản 1 Điều 126 Luật Xử lý vi phạm hành chính, tang vật/phương tiện bị chiếm đoạt, sử dụng trái phép để VPHC được trả lại cho chủ sở hữu/người quản lý hợp pháp (trừ trường hợp họ có lỗi cố ý).",
+    "explanation": "Theo khoản 1 Điều 126 Luật Xử lý vi phạm hành chính (đã sửa đổi năm 2020 và Luật số 88/2025/QH15), tang vật/phương tiện bị chiếm đoạt, sử dụng trái phép để VPHC được trả lại cho chủ sở hữu/người quản lý hợp pháp (trừ trường hợp họ có lỗi cố ý).",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 614",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -11521,13 +11521,13 @@
     "difficulty": "Trung bình",
     "question": "Thẩm quyền xét xử sơ thẩm vụ án hình sự thuộc về:",
     "options": [
-      "Tòa án nhân dân huyện, tòa án quân sự khu vực đối với những vụ án mà Bộ luật hình sự quy định từ 7 năm tù trở xuống trừ các tội phạm thuộc thẩm quyền của tòa án cấp trên.",
-      "Tòa án nhân dân huyện, tòa án quân sự khu vực đối với những vụ án mà Bộ luật hình sự quy định từ 15 năm tù trở xuống trừ các tội phạm thuộc thẩm quyền của tòa án cấp trên.",
-      "Tòa án nhân dân huyện, tòa án quân sự khu vực đối với những vụ án mà Bộ luật hình sự quy định từ 20 năm tù trở xuống trừ các tội phạm thuộc thẩm quyền của tòa án cấp trên.",
+      "Tòa án nhân dân khu vực, tòa án quân sự khu vực đối với những vụ án mà Bộ luật hình sự quy định từ 7 năm tù trở xuống trừ các tội phạm thuộc thẩm quyền của tòa án cấp trên.",
+      "Tòa án nhân dân khu vực, tòa án quân sự khu vực đối với những vụ án mà Bộ luật hình sự quy định từ 15 năm tù trở xuống trừ các tội phạm thuộc thẩm quyền của tòa án cấp trên.",
+      "Tòa án nhân dân khu vực, tòa án quân sự khu vực đối với những vụ án mà Bộ luật hình sự quy định mức cao nhất của khung hình phạt đến 20 năm tù trừ các tội phạm thuộc thẩm quyền của tòa án cấp trên.",
       "Cả A, B và C đều sai"
     ],
-    "answerIndex": 1,
-    "explanation": "Theo khoản 1 Điều 268 BLTTHS 2015, TAND cấp huyện và TAQS khu vực xét xử sơ thẩm tội ít nghiêm trọng, nghiêm trọng và rất nghiêm trọng (đến 15 năm tù), trừ các tội thuộc thẩm quyền cấp trên.",
+    "answerIndex": 2,
+    "explanation": "Cập nhật theo Luật số 99/2025/QH15 (sửa đổi Điều 268 BLTTHS 2015, hiệu lực từ ngày 01/07/2025): Tòa án nhân dân khu vực xét xử sơ thẩm các vụ án hình sự về tội ít nghiêm trọng, nghiêm trọng, rất nghiêm trọng và tội đặc biệt nghiêm trọng có mức cao nhất của khung hình phạt đến 20 năm tù (trừ vụ án thuộc thẩm quyền TAND cấp tỉnh như án chung thân, tử hình hoặc phức tạp). Trước 01/07/2025, TAND cấp huyện chỉ xử đến 15 năm tù.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 671",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -11540,13 +11540,13 @@
     "difficulty": "Trung bình",
     "question": "Thẩm quyền xét xử phúc thẩm vụ án hình sự thuộc về:",
     "options": [
-      "Tòa án nhân dân cấp huyện",
+      "Tòa án nhân dân khu vực",
       "Tòa án nhân dân cấp tỉnh",
-      "Tòa án nhân dân tối cao",
+      "Tòa Phúc thẩm Tòa án nhân dân tối cao",
       "Cả B và C đều đúng"
     ],
     "answerIndex": 3,
-    "explanation": "Theo ngân hàng câu hỏi (BLTTHS 2003), thẩm quyền xét xử phúc thẩm vụ án hình sự thuộc về TAND cấp tỉnh và TAND tối cao (BLTTHS 2015 chuyển cấp phúc thẩm của cấp tỉnh sang TAND cấp cao).",
+    "explanation": "Cập nhật theo Luật số 99/2025/QH15 (sửa đổi Điều 344 BLTTHS 2015, hiệu lực 01/07/2025): TAND cấp tỉnh xét xử phúc thẩm bản án, quyết định sơ thẩm của TAND khu vực bị kháng cáo, kháng nghị; Tòa Phúc thẩm TAND tối cao xét xử phúc thẩm bản án, quyết định sơ thẩm của TAND cấp tỉnh bị kháng cáo, kháng nghị.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 672",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
@@ -11869,7 +11869,7 @@
       "Cả A, B và C đều đúng"
     ],
     "answerIndex": 1,
-    "explanation": "Tranh chấp hợp đồng tín dụng vì mục đích kinh doanh giữa doanh nghiệp và ngân hàng thương mại là vụ án kinh doanh, thương mại (vụ án kinh tế) theo khoản 1 Điều 30 BLTTDS 2015.",
+    "explanation": "Tranh chấp hợp đồng tín dụng vì mục đích kinh doanh giữa doanh nghiệp và ngân hàng thương mại là vụ án kinh doanh, thương mại (trước BLTTDS 2004 gọi là vụ án kinh tế) theo khoản 1 Điều 30 BLTTDS 2015.",
     "textbookRef": "Ngân hàng 700 câu PLĐC • Câu 689",
     "deckId": "bo_700_pldc",
     "deckLabel": "Ngân hàng 700 câu PLĐC"
