@@ -5,7 +5,6 @@ import {
   ArrowLeft,
   BarChart3,
   BookCheck,
-  Bookmark,
   BookOpen,
   ChevronLeft,
   ChevronRight,
@@ -16,17 +15,16 @@ import {
   MoreHorizontal,
   Pause,
   Play,
-  RotateCcw,
-  Scale,
   Search,
   Settings,
   ShieldAlert,
-  Sparkles,
+  StickyNote,
   Sun,
+  Sunrise,
+  Sunset,
   User,
   X,
 } from 'lucide-react';
-import sunsetLakeUrl from './assets/sunset-lake.jpg';
 import {
   ActiveTab,
   ChapterNumber,
@@ -43,29 +41,34 @@ import {
   SUBJECT_DATA_MAP,
 } from './lib/questionLoader';
 import {
+  ActiveScene,
+  SceneMode,
   createEmptyState,
   getActiveUser,
   getSavedDailyGoal,
   getSavedReduceMotion,
-  getSavedTheme,
+  getSavedScene,
   loadLocalState,
   mergeStudyStates,
   pullCloudState,
   pushCloudState,
+  resolveAutoScene,
   saveDailyGoal,
   saveLocalState,
   saveReduceMotion,
-  saveTheme,
+  saveScene,
   todayISO,
   updateStreak,
 } from './lib/storage';
 import { isSupabaseConfigured } from './lib/supabase';
-import { SubjectHubView } from './components/SubjectHubView';
+import { StudyLabScene } from './components/StudyLabScene';
+import { StudyLabTodayView } from './components/StudyLabTodayView';
 import { PracticeView } from './components/PracticeView';
 import { ExamView } from './components/ExamView';
 import { TheoryView } from './components/TheoryView';
 import { LectureView } from './components/LectureView';
-import { StatsView } from './components/StatsView';
+import { NotebookView } from './components/NotebookView';
+import { ProgressView } from './components/ProgressView';
 import { AuthModal } from './components/AuthModal';
 import { SearchModal } from './components/SearchModal';
 import { SettingsModal } from './components/SettingsModal';
@@ -79,19 +82,51 @@ const QUESTION_LOOKUP = new Map<string, Question>(
 );
 
 const MOBILE_BOTTOM_NAV: {
-  id: 'hub' | 'practice' | 'exam' | 'theory' | 'more';
+  id: 'hub' | 'practice' | 'exam' | 'notebook' | 'more';
   label: string;
   icon: React.ComponentType<{ className?: string }>;
 }[] = [
-  { id: 'hub', label: 'Trang chủ', icon: Home },
+  { id: 'hub', label: 'Hôm nay', icon: Home },
   { id: 'practice', label: 'Luyện tập', icon: BookCheck },
   { id: 'exam', label: 'Thi thử', icon: FileText },
-  { id: 'theory', label: 'Lý thuyết', icon: BookOpen },
+  { id: 'notebook', label: 'Sổ tay', icon: StickyNote },
   { id: 'more', label: 'Thêm', icon: MoreHorizontal },
 ];
 
+function MiniSubjectRing({ percent, color }: { percent: number; color: string }) {
+  const r = 18;
+  const circ = 2 * Math.PI * r;
+  const offset = circ - (Math.max(0, Math.min(100, percent)) / 100) * circ;
+  return (
+    <div className="relative w-12 h-12 shrink-0 flex items-center justify-center">
+      <svg width="48" height="48" className="-rotate-90">
+        <circle cx="24" cy="24" r={r} fill="none" stroke="var(--bg-mist)" strokeWidth="4" />
+        <circle
+          cx="24"
+          cy="24"
+          r={r}
+          fill="none"
+          stroke={color}
+          strokeWidth="4"
+          strokeLinecap="round"
+          strokeDasharray={circ}
+          strokeDashoffset={offset}
+          style={{ transition: 'stroke-dashoffset 0.65s ease' }}
+        />
+      </svg>
+      <span className="absolute text-[11px] font-bold text-primary tabular-nums">
+        {Math.round(percent)}%
+      </span>
+    </div>
+  );
+}
+
 export default function App() {
-  const [theme, setTheme] = useState<'dark' | 'light'>(() => getSavedTheme());
+  const [sceneMode, setSceneMode] = useState<SceneMode>(() => getSavedScene());
+  const [autoScene, setAutoScene] = useState<ActiveScene>(() => resolveAutoScene());
+  const activeScene: ActiveScene = sceneMode === 'auto' ? autoScene : sceneMode;
+  const isNight = activeScene === 'night';
+
   const [reduceMotion, setReduceMotion] = useState<boolean>(() => getSavedReduceMotion());
   const [dailyGoal, setDailyGoal] = useState<number>(() => getSavedDailyGoal());
   const [sidebarOpen, setSidebarOpen] = useState<boolean>(true);
@@ -121,13 +156,31 @@ export default function App() {
   const currentData = SUBJECT_DATA_MAP[subject];
   const currentState = states[subject];
 
-  // Sync theme, reduce-motion, dailyGoal & meta theme-color
+  // Auto-update scene if left on device-hour mode
   useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme);
-    saveTheme(theme);
+    const t = window.setInterval(() => setAutoScene(resolveAutoScene()), 60000);
+    return () => window.clearInterval(t);
+  }, []);
+
+  // Sync data-scene, data-theme, reduce-motion, dailyGoal & meta theme-color
+  useEffect(() => {
+    document.documentElement.setAttribute('data-scene', activeScene);
+    document.documentElement.setAttribute('data-theme', isNight ? 'dark' : 'light');
+    saveScene(sceneMode);
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', theme === 'dark' ? '#16100E' : '#B9705F');
-  }, [theme]);
+    if (meta) {
+      meta.setAttribute(
+        'content',
+        activeScene === 'night'
+          ? '#151C3E'
+          : activeScene === 'noon'
+          ? '#CBEBFC'
+          : activeScene === 'afternoon'
+          ? '#EEDAD8'
+          : '#F3E9E6'
+      );
+    }
+  }, [activeScene, isNight, sceneMode]);
 
   useEffect(() => {
     document.documentElement.setAttribute('data-reduce-motion', reduceMotion ? 'true' : 'false');
@@ -138,7 +191,7 @@ export default function App() {
     saveDailyGoal(dailyGoal);
   }, [dailyGoal]);
 
-  // Global Ctrl/Cmd + K shortcut for instant question search
+  // Global Ctrl/Cmd + K search
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
@@ -242,9 +295,9 @@ export default function App() {
     [persistState, subject]
   );
 
-  const handleToggleBookmark = useCallback(
-    (qid: string) => {
-      persistState(subject, (prev) => {
+  const handleToggleBookmarkFor = useCallback(
+    (targetSubject: SubjectId, qid: string) => {
+      persistState(targetSubject, (prev) => {
         const has = prev.bookmarks.includes(qid);
         return {
           ...prev,
@@ -252,7 +305,12 @@ export default function App() {
         };
       });
     },
-    [persistState, subject]
+    [persistState]
+  );
+
+  const handleToggleBookmark = useCallback(
+    (qid: string) => handleToggleBookmarkFor(subject, qid),
+    [handleToggleBookmarkFor, subject]
   );
 
   const handleUpdateFilter = useCallback(
@@ -311,30 +369,24 @@ export default function App() {
     persistState(subject, (prev) => mergeStudyStates(prev, imported));
   };
 
-  const handleResetAll = () => {
-    const empty = createEmptyState(subject);
+  const handleResetAllFor = (targetSub: SubjectId) => {
+    const empty = createEmptyState(targetSub);
     empty.seenWelcome = true;
-    saveLocalState(user?.id ?? null, empty, subject);
-    setStates((prev) => ({ ...prev, [subject]: empty }));
+    saveLocalState(user?.id ?? null, empty, targetSub);
+    setStates((prev) => ({ ...prev, [targetSub]: empty }));
     if (user?.isCloud && isSupabaseConfigured) {
-      pushCloudState(user.id, user.name, empty, subject);
+      pushCloudState(user.id, user.name, empty, targetSub);
     }
   };
 
-  const handleResetChapter = (ch: ChapterNumber) => {
-    const chIds = new Set(currentData.questions.filter((q) => q.chapter === ch).map((q) => q.id));
-    persistState(subject, (prev) => {
-      const nextAns = { ...prev.answers };
-      for (const id of chIds) delete nextAns[id];
-      return {
-        ...prev,
-        answers: nextAns,
-        bookmarks: prev.bookmarks.filter((id) => !chIds.has(id)),
-      };
-    });
-  };
-
   const goTab = (tab: ActiveTab) => {
+    if (
+      isTakingExam &&
+      tab !== 'exam' &&
+      !window.confirm('Bạn đang làm bài thi thử. Rời khỏi màn hình này sẽ hủy bài đang làm — tiếp tục?')
+    ) {
+      return;
+    }
     setActiveTab(tab);
     setMoreOpen(false);
     if (tab !== 'exam') setIsTakingExam(false);
@@ -352,7 +404,7 @@ export default function App() {
     goTab(tab);
   };
 
-  const openPracticeMode = (targetSubject: SubjectId, mode: 'review_wrong' | 'bookmarks') => {
+  const openWrongReview = (targetSubject: SubjectId) => {
     setSubject(targetSubject);
     persistState(targetSubject, (prev) => ({
       ...prev,
@@ -362,7 +414,7 @@ export default function App() {
         section: 'all',
         deck: 'all',
         difficulty: 'all',
-        mode,
+        mode: 'review_wrong',
         questionId: null,
       },
     }));
@@ -398,34 +450,24 @@ export default function App() {
     goTab('practice');
   };
 
+  // Compute today goal percent so the swan on the lake swims closer to the cabin!
+  const todayKey = todayISO();
+  const answeredToday =
+    (states.cnxh.dailyAnswered[todayKey] || 0) + (states.pldc.dailyAnswered[todayKey] || 0);
+  const goalPct = dailyGoal > 0 ? Math.min(100, Math.round((answeredToday / dailyGoal) * 100)) : 0;
+
   const wrongTotal =
     CNXH_DATA.questions.filter((q) => states.cnxh.answers[q.id] && !states.cnxh.answers[q.id].isCorrect).length +
     PLDC_DATA.questions.filter((q) => states.pldc.answers[q.id] && !states.pldc.answers[q.id].isCorrect).length;
-
   const savedTotal = states.cnxh.bookmarks.length + states.pldc.bookmarks.length;
+  const notebookBadge = wrongTotal + savedTotal;
 
-  // Hide mobile bottom navigation bar while actively practicing or taking an exam
+  // Determine landscape clarity mode
+  const isHome = activeTab === 'hub' || activeTab === 'home';
   const hideMobileBottomNav = activeTab === 'practice' || (activeTab === 'exam' && isTakingExam);
+  const sceneRenderMode = isHome ? 'hero' : hideMobileBottomNav ? 'static-blurred' : 'blurred';
 
-  // Determine which sidebar pill is active (white pill!)
-  const activeSidebarKey =
-    activeTab === 'hub' || activeTab === 'home'
-      ? 'hub'
-      : activeTab === 'practice' && currentState.lastVisited.mode === 'review_wrong'
-      ? 'wrong'
-      : activeTab === 'practice' && currentState.lastVisited.mode === 'bookmarks'
-      ? 'saved'
-      : activeTab === 'practice'
-      ? subject
-      : activeTab === 'exam'
-      ? 'exam'
-      : activeTab === 'theory'
-      ? 'theory'
-      : activeTab === 'lecture'
-      ? 'lecture'
-      : activeTab === 'stats'
-      ? 'stats'
-      : 'hub';
+  const activeSidebarKey = isHome ? 'hub' : activeTab;
 
   const sidebarNavItems: {
     key: string;
@@ -434,436 +476,511 @@ export default function App() {
     badge?: number;
     onClick: () => void;
   }[] = [
-    { key: 'hub', label: 'Trang chủ', icon: Home, onClick: () => goTab('hub') },
-    { key: 'cnxh', label: 'CNXHKH', icon: Sparkles, onClick: () => openSubject('cnxh', 'practice') },
-    { key: 'pldc', label: 'PLĐC', icon: Scale, onClick: () => openSubject('pldc', 'practice') },
+    { key: 'hub', label: 'Hôm nay', icon: Home, onClick: () => goTab('hub') },
+    { key: 'practice', label: 'Luyện tập', icon: BookCheck, onClick: () => goTab('practice') },
     { key: 'exam', label: 'Thi thử', icon: FileText, onClick: () => goTab('exam') },
     { key: 'theory', label: 'Lý thuyết', icon: BookOpen, onClick: () => goTab('theory') },
     { key: 'lecture', label: 'Bài giảng', icon: GraduationCap, onClick: () => openSubject('pldc', 'lecture') },
     {
-      key: 'wrong',
-      label: 'Câu sai',
-      icon: RotateCcw,
-      badge: wrongTotal > 0 ? wrongTotal : undefined,
-      onClick: () => openPracticeMode(subject, 'review_wrong'),
+      key: 'notebook',
+      label: 'Sổ tay',
+      icon: StickyNote,
+      badge: notebookBadge > 0 ? notebookBadge : undefined,
+      onClick: () => goTab('notebook'),
     },
-    {
-      key: 'saved',
-      label: 'Câu đã lưu',
-      icon: Bookmark,
-      badge: savedTotal > 0 ? savedTotal : undefined,
-      onClick: () => openPracticeMode(subject, 'bookmarks'),
-    },
-    {
-      key: 'settings',
-      label: 'Cài đặt',
-      icon: Settings,
-      onClick: () => setSettingsOpen(true),
-    },
+    { key: 'stats', label: 'Tiến bộ', icon: BarChart3, onClick: () => goTab('stats') },
+    { key: 'settings', label: 'Cài đặt', icon: Settings, onClick: () => setSettingsOpen(true) },
   ];
+
+  const toggleSceneQuick = () => {
+    setSceneMode(isNight ? 'morning' : 'night');
+  };
 
   return (
     <MotionConfig reducedMotion={reduceMotion ? 'always' : 'user'}>
-      {/* First-visit-per-session circular iris reveal (< 1.5s) */}
+      {/* Subtle circular iris reveal once per session */}
       <IntroReveal reduceMotion={reduceMotion} />
 
-      {/* Blurred sunset lake fixed backdrop */}
-      <div
-        aria-hidden="true"
-        className="sunset-backdrop"
-        style={{ backgroundImage: `url(${sunsetLakeUrl})` }}
+      {/* Paper-cut SVG lakeside landscape (4 scenes + swan swimming toward cabin!) */}
+      <StudyLabScene
+        scene={activeScene}
+        goalPercent={goalPct}
+        mode={sceneRenderMode}
+        reduceMotion={reduceMotion}
       />
-      <div aria-hidden="true" className="sunset-backdrop-scrim" />
 
-      {/* Full-viewport 28px Warm Glass shell on desktop (no cramped max-width gutters) */}
-      <div className="relative z-10 min-h-screen lg:p-2.5 flex flex-col">
-        <div className="warm-shell flex-1 flex w-full lg:p-3 lg:gap-4 min-h-screen lg:min-h-[calc(100vh-20px)]">
-          {/* ================= DESKTOP COLLAPSIBLE ROSEWOOD SIDEBAR (#B9705F) ================= */}
-          <aside
-            aria-label="Menu chính"
-            className={`hidden lg:flex flex-col justify-between sticky top-5 h-[calc(100vh-44px)] p-3.5 rosewood-sidebar shrink-0 transition-[width] duration-300 ease-out z-30 ${
-              sidebarOpen ? 'w-[244px]' : 'w-[80px]'
-            }`}
+      {/* Main full-viewport layout */}
+      <div className="relative z-10 min-h-screen flex lg:p-3.5 lg:gap-4 w-full">
+        {/* ================= DESKTOP FLOATING GLASS LEFT SIDEBAR ================= */}
+        <aside
+          aria-label="Menu chính"
+          className={`hidden lg:flex flex-col justify-between sticky top-3.5 h-[calc(100vh-28px)] p-3.5 lab-sidebar shrink-0 z-30 ${
+            sidebarOpen ? 'w-[228px]' : 'w-[78px]'
+          }`}
+        >
+          {/* Collapse chevron */}
+          <button
+            type="button"
+            onClick={() => setSidebarOpen((v) => !v)}
+            aria-label={sidebarOpen ? 'Thu gọn menu' : 'Mở rộng menu'}
+            className="absolute -right-3 top-7 w-7 h-7 rounded-full bg-[var(--bg-paper-solid)] text-primary border border-[var(--rule-strong)] flex items-center justify-center shadow-sm cursor-pointer hover:scale-105 transition"
           >
-            {/* Collapse toggle circle */}
+            {sidebarOpen ? <ChevronLeft className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
+          </button>
+
+          <div className="space-y-4 min-w-0">
+            {/* Brand: Swan logo + Study lab */}
             <button
               type="button"
-              onClick={() => setSidebarOpen((v) => !v)}
-              aria-label={sidebarOpen ? 'Thu gọn menu' : 'Mở rộng menu'}
-              className="absolute -right-3 top-7 w-7 h-7 rounded-full bg-white text-[#1C1514] border border-black/10 flex items-center justify-center shadow-md cursor-pointer hover:scale-105 transition"
+              onClick={() => goTab('hub')}
+              className={`flex items-center gap-2.5 w-full px-1 py-1 cursor-pointer ${
+                sidebarOpen ? '' : 'justify-center'
+              }`}
             >
-              {sidebarOpen ? <ChevronLeft className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
+              <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center shrink-0 shadow-sm border border-black/5">
+                <SwanMascot mood="logo" size={28} />
+              </div>
+              {sidebarOpen && (
+                <div className="text-left leading-tight min-w-0">
+                  <div className="font-display text-[21px] font-semibold text-primary truncate">
+                    Study lab
+                  </div>
+                  <div className="text-[11px] font-semibold tracking-[0.08em] text-muted uppercase truncate">
+                    CNXHKH · PLĐC
+                  </div>
+                </div>
+              )}
             </button>
 
-            <div className="space-y-4 min-w-0">
-              {/* Brand logo */}
+            {/* Compact Search trigger */}
+            <button
+              type="button"
+              onClick={() => setSearchOpen(true)}
+              aria-label="Tìm câu hỏi (Ctrl/Cmd K)"
+              className={`w-full min-h-[40px] rounded-full border text-[13px] flex items-center transition cursor-pointer ${
+                isNight
+                  ? 'bg-white/10 hover:bg-white/18 border-white/20 text-[#E4EBFF]'
+                  : 'bg-white/55 hover:bg-white/80 border-white/75 text-[#232A4D]/80'
+              } ${sidebarOpen ? 'px-3.5 justify-between gap-2' : 'justify-center px-0'}`}
+            >
+              <span className="inline-flex items-center gap-2 min-w-0">
+                <Search className="w-4 h-4 shrink-0" />
+                {sidebarOpen && <span className="truncate font-medium">Tìm câu hỏi...</span>}
+              </span>
+              {sidebarOpen && (
+                <kbd
+                  className={`text-[10.5px] font-bold px-1.5 py-0.5 rounded-md shrink-0 ${
+                    isNight ? 'bg-white/16 text-[#F4F7FF]' : 'bg-white/80 text-[#232A4D]'
+                  }`}
+                >
+                  ⌘K
+                </kbd>
+              )}
+            </button>
+
+            {/* Navigation with sliding WHITE PILL + DOT (layoutId!) */}
+            <nav className="space-y-1">
+              {sidebarNavItems.map(({ key, label, icon: Icon, badge, onClick }) => {
+                const active = activeSidebarKey === key;
+                return (
+                  <button
+                    key={key}
+                    type="button"
+                    onClick={onClick}
+                    title={sidebarOpen ? undefined : label}
+                    className={`relative w-full min-h-[44px] px-3.5 rounded-full flex items-center gap-3 text-[14.5px] cursor-pointer transition ${
+                      sidebarOpen ? 'justify-between' : 'justify-center px-0'
+                    } ${
+                      active
+                        ? 'text-[#232A4D] font-bold'
+                        : 'text-primary/85 hover:text-primary hover:bg-white/25 font-medium'
+                    }`}
+                  >
+                    {active && (
+                      <motion.span
+                        layoutId="studylab-nav-pill"
+                        transition={
+                          reduceMotion
+                            ? { duration: 0 }
+                            : { type: 'spring', stiffness: 420, damping: 34 }
+                        }
+                        className="absolute inset-0 rounded-full bg-white shadow-sm"
+                      />
+                    )}
+                    <span className="relative z-10 inline-flex items-center gap-3 min-w-0">
+                      <Icon className="w-[18px] h-[18px] shrink-0" />
+                      {sidebarOpen && <span className="truncate">{label}</span>}
+                    </span>
+                    {sidebarOpen && (
+                      <span className="relative z-10 inline-flex items-center gap-1.5 shrink-0">
+                        {badge !== undefined && (
+                          <span
+                            className={`text-[11px] font-bold px-2 py-0.5 rounded-full tabular-nums ${
+                              active
+                                ? 'bg-[#232A4D]/10 text-[#232A4D]'
+                                : isNight
+                                ? 'bg-white/18 text-[#F4F7FF]'
+                                : 'bg-white/55 text-[#232A4D]'
+                            }`}
+                          >
+                            {badge}
+                          </span>
+                        )}
+                        {active && (
+                          <span
+                            aria-hidden="true"
+                            className="w-1.5 h-1.5 rounded-full bg-[#232A4D]"
+                          />
+                        )}
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
+            </nav>
+          </div>
+
+          {/* Bottom motion toggle + account */}
+          <div className="pt-3 border-t border-[var(--rule)] space-y-1.5">
+            <button
+              type="button"
+              onClick={() => setReduceMotion((r) => !r)}
+              className={`w-full min-h-[40px] px-3 rounded-full flex items-center gap-2.5 text-[13px] font-medium text-secondary hover:text-primary hover:bg-white/25 cursor-pointer transition ${
+                sidebarOpen ? '' : 'justify-center px-0'
+              }`}
+            >
+              {reduceMotion ? <Play className="w-4 h-4 shrink-0" /> : <Pause className="w-4 h-4 shrink-0" />}
+              {sidebarOpen && (
+                <span className="truncate">
+                  {reduceMotion ? 'Bật chuyển động' : 'Tắt chuyển động'}
+                </span>
+              )}
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setAuthOpen(true)}
+              title={user ? user.name : 'Đăng nhập'}
+              className={`w-full min-h-[48px] px-3 rounded-full border flex items-center gap-2.5 text-[13.5px] font-semibold cursor-pointer transition ${
+                isNight
+                  ? 'bg-white/12 hover:bg-white/20 border-white/22 text-[#F4F7FF]'
+                  : 'bg-white/45 hover:bg-white/70 border-white/60 text-[#232A4D]'
+              } ${sidebarOpen ? '' : 'justify-center px-0'}`}
+            >
+              <div
+                className={`w-7 h-7 rounded-full flex items-center justify-center shrink-0 ${
+                  isNight ? 'bg-white text-[#1A2145]' : 'bg-[#232A4D] text-white'
+                }`}
+              >
+                <User className="w-3.5 h-3.5" />
+              </div>
+              {sidebarOpen && (
+                <div className="text-left min-w-0 leading-tight">
+                  <div className="truncate font-bold">{user ? user.name : 'Đăng nhập'}</div>
+                  <div className={`text-[11px] truncate font-medium ${isNight ? 'text-[#CBD4F0]' : 'text-[#485175]'}`}>
+                    {user?.isCloud ? 'Đồng bộ tự động' : 'Lưu trên máy'}
+                  </div>
+                </div>
+              )}
+            </button>
+          </div>
+        </aside>
+
+        {/* ================= MAIN CONTENT AREA ================= */}
+        <div className="flex-1 min-w-0 flex flex-col">
+          {/* Mobile Slim Top Header */}
+          <header className="lg:hidden sticky top-0 z-30 bg-[var(--glass-bg-strong)] backdrop-blur-md border-b border-[var(--rule)] px-3.5 h-14 flex items-center justify-between gap-2">
+            {hideMobileBottomNav ? (
               <button
                 type="button"
                 onClick={() => goTab('hub')}
-                className={`flex items-center gap-2.5 w-full px-1 py-0.5 cursor-pointer ${
-                  sidebarOpen ? '' : 'justify-center'
-                }`}
+                className="min-h-[48px] pr-2 inline-flex items-center gap-1.5 text-[16px] font-bold text-primary cursor-pointer"
               >
-                <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center shrink-0 shadow-sm">
-                  <SwanMascot mood="logo" size={28} />
-                </div>
-                {sidebarOpen && (
-                  <div className="text-left leading-tight min-w-0">
-                    <div className="text-[15px] font-bold text-white truncate">
-                      Tiểu Thiên Nga
-                    </div>
-                    <div className="text-[12px] text-white/80 truncate">
-                      Góc học tập
-                    </div>
-                  </div>
-                )}
+                <ArrowLeft className="w-5 h-5" />
+                <span>{currentData.shortName}</span>
               </button>
+            ) : (
+              <button
+                type="button"
+                onClick={() => goTab('hub')}
+                className="min-h-[48px] inline-flex items-center gap-2 cursor-pointer shrink-0"
+              >
+                <div className="w-8 h-8 rounded-full bg-white flex items-center justify-center shadow-sm">
+                  <SwanMascot mood="logo" size={22} />
+                </div>
+                <span className="font-display text-[19px] font-semibold text-primary whitespace-nowrap">
+                  Study lab
+                </span>
+              </button>
+            )}
 
-              {/* Search box (Ctrl/⌘ K) */}
+            <div className="flex items-center gap-1 shrink-0">
               <button
                 type="button"
                 onClick={() => setSearchOpen(true)}
-                aria-label="Tìm câu hỏi (Ctrl/Cmd K)"
-                className={`w-full min-h-[42px] rounded-full bg-white/18 hover:bg-white/25 border border-white/24 text-white/90 text-[13px] flex items-center transition cursor-pointer ${
-                  sidebarOpen ? 'px-3.5 justify-between gap-2' : 'justify-center px-0'
-                }`}
+                aria-label="Tìm câu hỏi"
+                className="w-11 h-11 rounded-full flex items-center justify-center text-primary cursor-pointer"
               >
-                <span className="inline-flex items-center gap-2 min-w-0">
-                  <Search className="w-4 h-4 shrink-0" />
-                  {sidebarOpen && <span className="truncate">Tìm câu hỏi...</span>}
-                </span>
-                {sidebarOpen && (
-                  <kbd className="text-[11px] font-medium px-1.5 py-0.5 rounded-md bg-white/20 text-white shrink-0">
-                    ⌘K
-                  </kbd>
-                )}
+                <Search className="w-5 h-5" />
               </button>
+              <button
+                type="button"
+                onClick={toggleSceneQuick}
+                aria-label="Đổi cảnh sáng tối"
+                className="w-11 h-11 rounded-full flex items-center justify-center text-primary cursor-pointer"
+              >
+                {isNight ? <Sun className="w-5 h-5 text-[var(--beak)]" /> : <Moon className="w-5 h-5" />}
+              </button>
+            </div>
+          </header>
 
-              {/* Navigation links — active item is a crisp WHITE PILL */}
-              <nav className="space-y-1">
-                {sidebarNavItems.map(({ key, label, icon: Icon, badge, onClick }) => {
-                  const active = activeSidebarKey === key;
+          {/* Data format validation banner (only shown if JSON has an error!) */}
+          {ALL_DATA_ERRORS.length > 0 && (
+            <div
+              role="alert"
+              className="mx-3.5 mt-3 p-4 rounded-[16px] bg-[var(--err-bg)] border border-[var(--err)] text-[var(--err-text)] text-sm space-y-1"
+            >
+              <div className="font-bold flex items-center gap-2">
+                <AlertTriangle className="w-4 h-4 shrink-0" />
+                Phát hiện {ALL_DATA_ERRORS.length} lỗi trong file đề JSON
+              </div>
+              <ul className="list-disc pl-5 text-xs space-y-0.5">
+                {ALL_DATA_ERRORS.slice(0, 5).map((e, i) => (
+                  <li key={i}>
+                    <strong>{e.file}:</strong> {e.message}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {/* Main Scroll Pane */}
+          <main
+            className={`flex-1 w-full px-3.5 sm:px-5 lg:px-2 xl:px-4 pt-3 lg:pt-1 ${
+              hideMobileBottomNav ? 'pb-6' : 'pb-24 lg:pb-6'
+            }`}
+          >
+            {/* Luyện tập 2-subject progress ring cards + chapter pill chooser */}
+            {activeTab === 'practice' && (
+              <div className="max-w-[720px] mx-auto grid grid-cols-2 gap-2.5 mb-3.5">
+                {(['cnxh', 'pldc'] as SubjectId[]).map((sid) => {
+                  const d = SUBJECT_DATA_MAP[sid];
+                  const done = d.questions.filter((q) => states[sid].answers[q.id]).length;
+                  const pct = d.questions.length > 0 ? (done / d.questions.length) * 100 : 0;
+                  const active = subject === sid;
                   return (
                     <button
-                      key={key}
+                      key={sid}
                       type="button"
-                      onClick={onClick}
-                      title={sidebarOpen ? undefined : label}
-                      className={`w-full min-h-[44px] px-3.5 rounded-full flex items-center gap-3 text-[15px] cursor-pointer transition ${
-                        sidebarOpen ? 'justify-between' : 'justify-center px-0'
-                      } ${
+                      onClick={() => setSubject(sid)}
+                      className={`min-h-[68px] p-3 rounded-[20px] flex items-center gap-3 text-left cursor-pointer transition ${
                         active
-                          ? 'bg-white text-[#1C1514] font-semibold shadow-sm'
-                          : 'text-white/92 hover:bg-white/14 font-medium'
+                          ? 'lab-card-opaque ring-2 ring-[var(--accent)]'
+                          : 'lab-card opacity-85 hover:opacity-100'
                       }`}
                     >
-                      <span className="inline-flex items-center gap-3 min-w-0">
-                        <Icon className="w-[18px] h-[18px] shrink-0" />
-                        {sidebarOpen && <span className="truncate">{label}</span>}
-                      </span>
-                      {sidebarOpen && badge !== undefined && (
-                        <span
-                          className={`text-[11px] font-semibold px-2 py-0.5 rounded-full tabular-nums ${
-                            active
-                              ? 'bg-[#D9493C]/14 text-[#B53529]'
-                              : 'bg-white/20 text-white'
-                          }`}
-                        >
-                          {badge}
-                        </span>
-                      )}
+                      <MiniSubjectRing
+                        percent={pct}
+                        color={sid === 'cnxh' ? '#E06B58' : '#25855A'}
+                      />
+                      <div className="min-w-0">
+                        <div className="font-display text-[17px] font-semibold text-primary leading-tight">
+                          {d.shortName}
+                        </div>
+                        <div className="text-[12.5px] text-secondary tabular-nums truncate">
+                          {done}/{d.questions.length} câu
+                        </div>
+                      </div>
                     </button>
                   );
                 })}
-              </nav>
-            </div>
-
-            {/* Account button at bottom */}
-            <div className="pt-3 border-t border-white/20 space-y-1.5">
-              <button
-                type="button"
-                onClick={() => setAuthOpen(true)}
-                title={user ? user.name : 'Tài khoản'}
-                className={`w-full min-h-[48px] px-3 rounded-full bg-black/18 hover:bg-black/26 flex items-center gap-2.5 text-[14px] font-medium text-white cursor-pointer transition ${
-                  sidebarOpen ? '' : 'justify-center px-0'
-                }`}
-              >
-                <div className="w-7 h-7 rounded-full bg-white/20 flex items-center justify-center shrink-0">
-                  <User className="w-4 h-4" />
-                </div>
-                {sidebarOpen && (
-                  <div className="text-left min-w-0 leading-tight">
-                    <div className="truncate font-semibold">{user ? user.name : 'Đăng nhập'}</div>
-                    <div className="text-[11px] text-white/75 truncate">
-                      {user?.isCloud ? 'Đồng bộ tự động' : 'Lưu trên máy'}
-                    </div>
-                  </div>
-                )}
-              </button>
-            </div>
-          </aside>
-
-          {/* ================= MAIN SCROLL AREA ================= */}
-          <div className="flex-1 min-w-0 flex flex-col">
-            {/* Mobile Slim Top Header */}
-            <header className="lg:hidden sticky top-0 z-30 bg-[var(--cream)]/92 backdrop-blur-md border-b border-[var(--rule)] px-3.5 h-14 flex items-center justify-between gap-2">
-              {hideMobileBottomNav ? (
-                <button
-                  type="button"
-                  onClick={() => goTab('hub')}
-                  className="min-h-[48px] pr-2 inline-flex items-center gap-1.5 text-[16px] font-semibold text-primary cursor-pointer"
-                >
-                  <ArrowLeft className="w-5 h-5" />
-                  <span>{currentData.shortName}</span>
-                </button>
-              ) : (
-                <button
-                  type="button"
-                  onClick={() => goTab('hub')}
-                  className="min-h-[48px] inline-flex items-center gap-2 cursor-pointer shrink-0"
-                >
-                  <div className="w-8 h-8 rounded-full bg-white flex items-center justify-center shadow-sm">
-                    <SwanMascot mood="logo" size={22} />
-                  </div>
-                  <span className="text-[16px] font-bold text-primary whitespace-nowrap">
-                    Tiểu Thiên Nga
-                  </span>
-                </button>
-              )}
-
-              <div className="flex items-center gap-1 shrink-0">
-                <button
-                  type="button"
-                  onClick={() => setSearchOpen(true)}
-                  aria-label="Tìm câu hỏi"
-                  className="w-11 h-11 rounded-full flex items-center justify-center text-primary cursor-pointer"
-                >
-                  <Search className="w-5 h-5" />
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
-                  aria-label="Đổi giao diện sáng tối"
-                  className="w-11 h-11 rounded-full flex items-center justify-center text-primary cursor-pointer"
-                >
-                  {theme === 'dark' ? (
-                    <Sun className="w-5 h-5 text-[var(--beak)]" />
-                  ) : (
-                    <Moon className="w-5 h-5" />
-                  )}
-                </button>
-              </div>
-            </header>
-
-            {/* Data validation alert (only shown if JSON has an error!) */}
-            {ALL_DATA_ERRORS.length > 0 && (
-              <div
-                role="alert"
-                className="mx-3.5 mt-3 p-4 rounded-[14px] bg-[var(--err-bg)] border border-[var(--err)] text-[var(--err-text)] text-sm space-y-1"
-              >
-                <div className="font-semibold flex items-center gap-2">
-                  <AlertTriangle className="w-4 h-4 shrink-0" />
-                  Phát hiện {ALL_DATA_ERRORS.length} lỗi trong file đề JSON (xem HUONG_DAN.md)
-                </div>
-                <ul className="list-disc pl-5 text-xs space-y-0.5">
-                  {ALL_DATA_ERRORS.slice(0, 5).map((e, i) => (
-                    <li key={i}>
-                      <strong>{e.file}:</strong> {e.message}
-                    </li>
-                  ))}
-                </ul>
               </div>
             )}
 
-            {/* Main View Container */}
-            <main
-              className={`flex-1 w-full px-3.5 sm:px-5 lg:px-3 xl:px-5 pt-4 lg:pt-3 ${
-                hideMobileBottomNav ? 'pb-6' : 'pb-24 lg:pb-6'
-              }`}
-            >
-              {/* Quick 2-subject switcher (always visible on Luyện tập, Thi thử chooser, Lý thuyết, Lịch sử; hidden during active exam) */}
-              {activeTab !== 'hub' &&
-                activeTab !== 'home' &&
-                !(activeTab === 'exam' && isTakingExam) && (
-                  <div
-                    role="tablist"
-                    aria-label="Chọn môn học"
-                    className={`mb-3.5 p-1 rounded-full warm-card-opaque grid grid-cols-2 gap-1 ${
-                      activeTab === 'practice' || activeTab === 'exam'
-                        ? 'max-w-[720px] mx-auto'
-                        : 'max-w-md'
-                    }`}
-                  >
-                    {(['cnxh', 'pldc'] as SubjectId[]).map((sid) => {
-                      const data = SUBJECT_DATA_MAP[sid];
-                      const active = subject === sid;
-                      return (
-                        <button
-                          key={sid}
-                          role="tab"
-                          aria-selected={active}
-                          type="button"
-                          onClick={() => setSubject(sid)}
-                          className={`min-h-[48px] px-3 rounded-full text-[16px] font-semibold cursor-pointer transition flex items-center justify-center gap-1.5 whitespace-nowrap ${
-                            active
-                              ? 'bg-[var(--coral)] text-white shadow-sm'
-                              : 'text-secondary hover:text-primary'
-                          }`}
-                        >
-                          <span>{data.shortName}</span>
-                          <span
-                            className={`text-[13px] font-medium tabular-nums ${
-                              active ? 'text-white/85' : 'text-muted'
-                            }`}
-                          >
-                            ({data.questions.length})
-                          </span>
-                        </button>
-                      );
-                    })}
-                  </div>
+            {/* Quick 2-subject switcher pill for Thi thử chooser, Lý thuyết, Bài giảng */}
+            {(activeTab === 'exam' && !isTakingExam) ||
+            activeTab === 'theory' ||
+            activeTab === 'lecture' ? (
+              <div
+                role="tablist"
+                aria-label="Chọn môn học"
+                className={`mb-3.5 p-1 rounded-full lab-card-opaque grid grid-cols-2 gap-1 ${
+                  activeTab === 'exam' ? 'max-w-[720px] mx-auto' : 'max-w-md'
+                }`}
+              >
+                {(['cnxh', 'pldc'] as SubjectId[]).map((sid) => {
+                  const data = SUBJECT_DATA_MAP[sid];
+                  const active = subject === sid;
+                  return (
+                    <button
+                      key={sid}
+                      role="tab"
+                      aria-selected={active}
+                      type="button"
+                      onClick={() => setSubject(sid)}
+                      className={`min-h-[48px] px-3 rounded-full text-[15px] font-bold cursor-pointer transition flex items-center justify-center gap-1.5 whitespace-nowrap ${
+                        active
+                          ? 'bg-[var(--navy)] text-[var(--navy-ink)] shadow-sm'
+                          : 'text-secondary hover:text-primary'
+                      }`}
+                    >
+                      <span>{data.shortName}</span>
+                      <span className={`text-[13px] font-medium tabular-nums ${active ? 'opacity-80' : 'text-muted'}`}>
+                        ({data.questions.length})
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            ) : null}
+
+            {/* Smooth cross-blur tab transitions (0.2s fade-blur out, staggered slide-up in!) */}
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={`${activeTab}-${subject === 'cnxh' || activeTab === 'practice' || activeTab === 'exam' || activeTab === 'theory' || activeTab === 'lecture' ? subject : 'all'}`}
+                initial={reduceMotion ? false : { opacity: 0, y: 10, filter: 'blur(4px)' }}
+                animate={{ opacity: 1, y: 0, filter: 'blur(0px)', transitionEnd: { filter: 'none', transform: 'none' } }}
+                exit={reduceMotion ? undefined : { opacity: 0, filter: 'blur(4px)' }}
+                transition={{ duration: reduceMotion ? 0 : 0.22, ease: [0.22, 1, 0.36, 1] }}
+              >
+                {isHome && (
+                  <StudyLabTodayView
+                    cnxhData={CNXH_DATA}
+                    pldcData={PLDC_DATA}
+                    states={states}
+                    scene={activeScene}
+                    sceneMode={sceneMode}
+                    reduceMotion={reduceMotion}
+                    userName={user?.name ?? null}
+                    dailyGoal={dailyGoal}
+                    onChangeScene={setSceneMode}
+                    onContinueLast={handleContinueLast}
+                    onSelectSubject={(sub, tab) => openSubject(sub, tab)}
+                    onOpenWrongReview={openWrongReview}
+                    onOpenExam={(sub) => {
+                      setSubject(sub);
+                      goTab('exam');
+                    }}
+                  />
                 )}
 
-              <AnimatePresence mode="wait">
-                <motion.div
-                  key={`${activeTab}-${subject}`}
-                  initial={reduceMotion ? false : { opacity: 0, y: 6 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={reduceMotion ? undefined : { opacity: 0 }}
-                  transition={{ duration: reduceMotion ? 0 : 0.18 }}
-                >
-                  {(activeTab === 'hub' || activeTab === 'home') && (
-                    <SubjectHubView
-                      cnxhData={CNXH_DATA}
-                      pldcData={PLDC_DATA}
-                      states={states}
-                      reduceMotion={reduceMotion}
-                      userName={user?.name ?? null}
-                      dailyGoal={dailyGoal}
-                      onContinueLast={handleContinueLast}
-                      onOpenWrongReview={(sub) => openPracticeMode(sub, 'review_wrong')}
-                      onOpenHistory={() => goTab('stats')}
-                      onQuickExam={(sub) => {
-                        setSubject(sub);
-                        goTab('exam');
-                      }}
-                      onSelectSubject={(sub, tab) => openSubject(sub, tab)}
-                    />
-                  )}
+                {activeTab === 'practice' && (
+                  <PracticeView
+                    subjectData={currentData}
+                    state={currentState}
+                    reduceMotion={reduceMotion}
+                    onSelectAnswer={handleSelectAnswer}
+                    onToggleBookmark={handleToggleBookmark}
+                    onUpdateFilter={handleUpdateFilter}
+                    onOpenTheory={(code) => setTheorySection(code)}
+                  />
+                )}
 
-                  {activeTab === 'practice' && (
-                    <PracticeView
-                      subjectData={currentData}
-                      state={currentState}
-                      reduceMotion={reduceMotion}
-                      onSelectAnswer={handleSelectAnswer}
-                      onToggleBookmark={handleToggleBookmark}
-                      onUpdateFilter={handleUpdateFilter}
-                      onOpenTheory={(code) => setTheorySection(code)}
-                    />
-                  )}
+                {activeTab === 'exam' && (
+                  <ExamView
+                    subjectData={currentData}
+                    reduceMotion={reduceMotion}
+                    autoStartCount={autoStartExam}
+                    onClearAutoStart={() => setAutoStartExam(null)}
+                    onFinishExam={handleFinishExam}
+                    onOpenTheory={(code) => setTheorySection(code)}
+                    onActiveChange={setIsTakingExam}
+                  />
+                )}
 
-                  {activeTab === 'exam' && (
-                    <ExamView
-                      subjectData={currentData}
-                      reduceMotion={reduceMotion}
-                      autoStartCount={autoStartExam}
-                      onClearAutoStart={() => setAutoStartExam(null)}
-                      onFinishExam={handleFinishExam}
-                      onOpenTheory={(code) => setTheorySection(code)}
-                      onActiveChange={setIsTakingExam}
-                    />
-                  )}
+                {activeTab === 'theory' && (
+                  <TheoryView
+                    subjectData={currentData}
+                    onOpenLecture={() => goTab('lecture')}
+                    onPracticeSection={(ch, sec) => {
+                      const first = currentData.questions.find(
+                        (q) => q.chapter === ch && (subject === 'pldc' ? true : q.section === sec)
+                      );
+                      handleUpdateFilter({
+                        chapter: ch,
+                        section: subject === 'pldc' ? 'all' : sec,
+                        deck: 'all',
+                        difficulty: 'all',
+                        mode: 'practice',
+                        questionId: first?.id ?? null,
+                      });
+                      goTab('practice');
+                    }}
+                  />
+                )}
 
-                  {activeTab === 'theory' && (
-                    <TheoryView
-                      subjectData={currentData}
-                      onOpenLecture={() => goTab('lecture')}
-                      onPracticeSection={(ch, sec) => {
-                        const first = currentData.questions.find(
-                          (q) => q.chapter === ch && (subject === 'pldc' ? true : q.section === sec)
-                        );
-                        handleUpdateFilter({
-                          chapter: ch,
-                          section: subject === 'pldc' ? 'all' : sec,
-                          deck: 'all',
-                          difficulty: 'all',
-                          mode: 'practice',
-                          questionId: first?.id ?? null,
-                        });
-                        goTab('practice');
-                      }}
-                    />
-                  )}
+                {activeTab === 'lecture' && (
+                  <LectureView
+                    subjectData={currentData}
+                    onOpenTheory={() => goTab('theory')}
+                    onSwitchSubject={(sub) => {
+                      setSubject(sub);
+                      goTab('lecture');
+                    }}
+                    onPracticeChapter={(ch) => {
+                      const mappedCh =
+                        subject === 'pldc' ? (ch === 1 ? 1 : ch === 2 ? 3 : 6) : ch;
+                      const first = currentData.questions.find((q) => q.chapter === mappedCh);
+                      handleUpdateFilter({
+                        chapter: mappedCh,
+                        section: 'all',
+                        deck: 'all',
+                        difficulty: 'all',
+                        mode: 'practice',
+                        questionId: first?.id ?? null,
+                      });
+                      goTab('practice');
+                    }}
+                  />
+                )}
 
-                  {activeTab === 'lecture' && (
-                    <LectureView
-                      subjectData={currentData}
-                      onOpenTheory={() => goTab('theory')}
-                      onSwitchSubject={(sub) => {
-                        setSubject(sub);
-                        goTab('lecture');
-                      }}
-                      onPracticeChapter={(ch) => {
-                        // Map UFM lecture chapters (1..6) to PLĐC question bank chapters
-                        const mappedCh =
-                          subject === 'pldc'
-                            ? ch === 1
-                              ? 1
-                              : ch === 2
-                              ? 3
-                              : 6
-                            : ch;
-                        const first = currentData.questions.find((q) => q.chapter === mappedCh);
-                        handleUpdateFilter({
-                          chapter: mappedCh,
-                          section: 'all',
-                          deck: 'all',
-                          difficulty: 'all',
-                          mode: 'practice',
-                          questionId: first?.id ?? null,
-                        });
-                        goTab('practice');
-                      }}
-                    />
-                  )}
+                {activeTab === 'notebook' && (
+                  <NotebookView
+                    cnxhData={CNXH_DATA}
+                    pldcData={PLDC_DATA}
+                    states={states}
+                    reduceMotion={reduceMotion}
+                    onToggleBookmark={handleToggleBookmarkFor}
+                    onPracticeQuestion={handleSearchPick}
+                  />
+                )}
 
-                  {activeTab === 'stats' && (
-                    <StatsView
-                      subjectData={currentData}
-                      state={currentState}
-                      reduceMotion={reduceMotion}
-                      onResetAll={handleResetAll}
-                      onResetChapter={handleResetChapter}
-                    />
-                  )}
-                </motion.div>
-              </AnimatePresence>
-            </main>
-          </div>
+                {activeTab === 'stats' && (
+                  <ProgressView
+                    cnxhData={CNXH_DATA}
+                    pldcData={PLDC_DATA}
+                    states={states}
+                    activeSubject={subject}
+                    reduceMotion={reduceMotion}
+                    onResetAll={handleResetAllFor}
+                  />
+                )}
+              </motion.div>
+            </AnimatePresence>
+          </main>
         </div>
       </div>
 
-      {/* ================= MOBILE BOTTOM NAV (5 tabs strictly, hidden in Practice/Exam!) ================= */}
+      {/* ================= MOBILE BOTTOM NAV (5 tabs strictly, HIDDEN while practicing/testing!) ================= */}
       {!hideMobileBottomNav && (
         <nav
           aria-label="Điều hướng chính"
-          className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-[var(--bg-paper-solid)]/96 backdrop-blur-md border-t border-[var(--rule-strong)] px-1.5 pt-1.5 pb-safe grid grid-cols-5 gap-0.5"
-          style={{ boxShadow: '0 -6px 20px rgba(48, 22, 16, 0.10)' }}
+          className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-[var(--glass-bg-strong)] backdrop-blur-md border-t border-[var(--rule-strong)] px-1.5 pt-1.5 pb-safe grid grid-cols-5 gap-0.5"
+          style={{ boxShadow: '0 -8px 24px rgba(35, 42, 77, 0.10)' }}
         >
           {MOBILE_BOTTOM_NAV.map(({ id, label, icon: Icon }) => {
             const active =
               id === 'more'
-                ? moreOpen || activeTab === 'stats'
-                : activeTab === id || (id === 'hub' && activeTab === 'home');
+                ? moreOpen || activeTab === 'theory' || activeTab === 'lecture' || activeTab === 'stats'
+                : activeTab === id || (id === 'hub' && isHome);
             return (
               <button
                 key={id}
                 type="button"
                 onClick={() => (id === 'more' ? setMoreOpen(true) : goTab(id))}
-                className={`min-h-[48px] rounded-[12px] flex flex-col items-center justify-center gap-0.5 cursor-pointer transition ${
+                className={`min-h-[48px] rounded-[14px] flex flex-col items-center justify-center gap-0.5 cursor-pointer transition ${
                   active
-                    ? 'chip-info font-semibold'
+                    ? 'bg-[var(--accent-soft)] text-[var(--accent)] font-bold'
                     : 'text-muted'
                 }`}
               >
@@ -885,12 +1002,9 @@ export default function App() {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.18 }}
           >
-            <div
-              className="absolute inset-0 bg-[#15100F]/45"
-              onClick={() => setMoreOpen(false)}
-            />
+            <div className="absolute inset-0 bg-[#151C3E]/45" onClick={() => setMoreOpen(false)} />
             <motion.div
-              className="relative z-10 w-full rounded-t-[24px] bg-[var(--bg-paper-solid)] border-t border-[var(--rule-strong)] px-4 pt-3 pb-safe max-h-[85vh] overflow-y-auto shadow-2xl"
+              className="relative z-10 w-full rounded-t-[26px] bg-[var(--bg-paper-solid)] border-t border-[var(--rule-strong)] px-4 pt-3 pb-safe max-h-[85vh] overflow-y-auto shadow-2xl"
               initial={{ y: '100%' }}
               animate={{ y: 0 }}
               exit={{ y: '100%' }}
@@ -898,7 +1012,7 @@ export default function App() {
             >
               <div className="w-10 h-1 rounded-full bg-black/15 mx-auto mb-3" />
               <div className="flex items-center justify-between pb-3 border-b border-[var(--rule)]">
-                <h2 className="text-[18px] font-bold text-primary">Tiện ích khác</h2>
+                <h2 className="font-display text-[20px] font-semibold text-primary">Menu thêm</h2>
                 <button
                   type="button"
                   onClick={() => setMoreOpen(false)}
@@ -912,46 +1026,11 @@ export default function App() {
               <div className="py-2 space-y-1">
                 <button
                   type="button"
-                  onClick={() => {
-                    setMoreOpen(false);
-                    setSearchOpen(true);
-                  }}
+                  onClick={() => goTab('theory')}
                   className="w-full min-h-[48px] px-3 rounded-[14px] flex items-center gap-3 text-[16px] text-primary hover:bg-black/5 cursor-pointer"
                 >
-                  <Search className="w-5 h-5 text-[var(--coral)]" />
-                  <span>Tìm câu hỏi</span>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => openPracticeMode(subject, 'review_wrong')}
-                  className="w-full min-h-[48px] px-3 rounded-[14px] flex items-center justify-between text-[16px] text-primary hover:bg-black/5 cursor-pointer"
-                >
-                  <span className="inline-flex items-center gap-3">
-                    <RotateCcw className="w-5 h-5 text-[var(--coral)]" />
-                    Câu sai cần ôn
-                  </span>
-                  {wrongTotal > 0 && (
-                    <span className="text-xs font-semibold px-2 py-0.5 rounded-full border chip-info">
-                      {wrongTotal}
-                    </span>
-                  )}
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => openPracticeMode(subject, 'bookmarks')}
-                  className="w-full min-h-[48px] px-3 rounded-[14px] flex items-center justify-between text-[16px] text-primary hover:bg-black/5 cursor-pointer"
-                >
-                  <span className="inline-flex items-center gap-3">
-                    <Bookmark className="w-5 h-5 text-[var(--beak-text)]" />
-                    Câu đã lưu
-                  </span>
-                  {savedTotal > 0 && (
-                    <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-[var(--beak-soft)] text-[var(--beak-text)]">
-                      {savedTotal}
-                    </span>
-                  )}
+                  <BookOpen className="w-5 h-5 text-[var(--accent)]" />
+                  <span>Lý thuyết</span>
                 </button>
 
                 <button
@@ -969,7 +1048,19 @@ export default function App() {
                   className="w-full min-h-[48px] px-3 rounded-[14px] flex items-center gap-3 text-[16px] text-primary hover:bg-black/5 cursor-pointer"
                 >
                   <BarChart3 className="w-5 h-5 text-[var(--ok)]" />
-                  <span>Lịch sử & Thành tích</span>
+                  <span>Tiến bộ & hũ điểm</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMoreOpen(false);
+                    setSearchOpen(true);
+                  }}
+                  className="w-full min-h-[48px] px-3 rounded-[14px] flex items-center gap-3 text-[16px] text-primary hover:bg-black/5 cursor-pointer"
+                >
+                  <Search className="w-5 h-5 text-secondary" />
+                  <span>Tìm câu hỏi</span>
                 </button>
 
                 <button
@@ -996,22 +1087,40 @@ export default function App() {
                   <span>{user ? `Tài khoản (${user.name})` : 'Đăng nhập / Tài khoản'}</span>
                 </button>
 
-                <div className="grid grid-cols-2 gap-2 pt-3 mt-2 border-t border-[var(--rule)]">
-                  <button
-                    type="button"
-                    onClick={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
-                    className="min-h-[48px] px-3 rounded-[14px] border border-[var(--rule-strong)] text-[15px] font-medium text-primary inline-flex items-center justify-center gap-2 cursor-pointer"
-                  >
-                    {theme === 'dark' ? <Sun className="w-4 h-4 text-[var(--beak)]" /> : <Moon className="w-4 h-4" />}
-                    <span>{theme === 'dark' ? 'Nền sáng' : 'Nền tối'}</span>
-                  </button>
+                {/* 4-Scene quick bar inside More sheet */}
+                <div className="pt-3 mt-2 border-t border-[var(--rule)] space-y-2">
+                  <div className="text-xs font-bold text-muted uppercase tracking-wide px-1">
+                    Cảnh ngày và đêm
+                  </div>
+                  <div className="grid grid-cols-4 gap-1.5">
+                    {[
+                      { id: 'morning' as const, label: 'Sáng', icon: Sunrise },
+                      { id: 'noon' as const, label: 'Trưa', icon: Sun },
+                      { id: 'afternoon' as const, label: 'Chiều', icon: Sunset },
+                      { id: 'night' as const, label: 'Đêm', icon: Moon },
+                    ].map(({ id, label, icon: Icon }) => (
+                      <button
+                        key={id}
+                        type="button"
+                        onClick={() => setSceneMode(id)}
+                        className={`min-h-[48px] rounded-[14px] border flex flex-col items-center justify-center gap-0.5 text-[12px] font-semibold cursor-pointer ${
+                          activeScene === id
+                            ? 'bg-[var(--navy)] border-[var(--navy)] text-[var(--navy-ink)]'
+                            : 'border-[var(--rule-strong)] text-secondary'
+                        }`}
+                      >
+                        <Icon className="w-4 h-4" />
+                        <span>{label}</span>
+                      </button>
+                    ))}
+                  </div>
                   <button
                     type="button"
                     onClick={() => setReduceMotion((r) => !r)}
-                    className="min-h-[48px] px-3 rounded-[14px] border border-[var(--rule-strong)] text-[15px] font-medium text-primary inline-flex items-center justify-center gap-2 cursor-pointer"
+                    className="w-full min-h-[48px] px-3 rounded-[14px] border border-[var(--rule-strong)] text-[15px] font-semibold text-primary inline-flex items-center justify-center gap-2 cursor-pointer"
                   >
                     {reduceMotion ? <Play className="w-4 h-4 text-[var(--ok)]" /> : <Pause className="w-4 h-4" />}
-                    <span>{reduceMotion ? 'Bật hiệu ứng' : 'Tắt hiệu ứng'}</span>
+                    <span>{reduceMotion ? 'Bật chuyển động' : 'Tắt chuyển động'}</span>
                   </button>
                 </div>
               </div>
@@ -1030,8 +1139,8 @@ export default function App() {
       <SettingsModal
         open={settingsOpen}
         onClose={() => setSettingsOpen(false)}
-        theme={theme}
-        onToggleTheme={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
+        theme={isNight ? 'dark' : 'light'}
+        onToggleTheme={toggleSceneQuick}
         reduceMotion={reduceMotion}
         onToggleReduceMotion={() => setReduceMotion((r) => !r)}
         dailyGoal={dailyGoal}
@@ -1049,30 +1158,26 @@ export default function App() {
       />
 
       {/* Accidental Back-Swipe Warning Card */}
-      <ModalShell
-        open={leaveWarnOpen}
-        onClose={() => setLeaveWarnOpen(false)}
-        maxWidth="max-w-sm"
-      >
+      <ModalShell open={leaveWarnOpen} onClose={() => setLeaveWarnOpen(false)} maxWidth="max-w-sm">
         <div className="flex flex-col items-center text-center">
           <div className="w-12 h-12 rounded-full bg-[var(--beak-soft)] border border-[var(--beak-border)] flex items-center justify-center mb-3">
             <ShieldAlert className="w-6 h-6 text-[var(--beak-text)]" />
           </div>
-          <h3 className="text-[22px] font-bold text-primary">
+          <h3 className="font-display text-[22px] font-semibold text-primary">
             Bạn muốn rời khỏi trang học?
           </h3>
-          <p className="text-[16px] text-secondary mt-2 leading-relaxed">
+          <p className="text-[15px] text-secondary mt-2 leading-relaxed">
             Nếu vừa vuốt nhầm quay lại, chọn <strong>Ở lại học tiếp</strong>. Các câu đã kiểm tra vẫn được lưu tự động.
           </p>
           <div className="grid grid-cols-1 gap-2.5 w-full mt-5">
             <button
               type="button"
               onClick={() => setLeaveWarnOpen(false)}
-              className="btn-coral w-full text-[16px] cursor-pointer"
+              className="btn-navy w-full text-[16px] cursor-pointer"
             >
               Ở lại học tiếp
             </button>
-            {activeTab !== 'hub' ? (
+            {!isHome ? (
               <button
                 type="button"
                 onClick={() => {
@@ -1082,7 +1187,7 @@ export default function App() {
                 className="btn-glass-white w-full text-[16px] inline-flex items-center justify-center gap-1.5 cursor-pointer"
               >
                 <ArrowLeft className="w-4 h-4" />
-                Về trang chủ
+                Về trang Hôm nay
               </button>
             ) : (
               <button

@@ -42,7 +42,7 @@ export function SettingsModal({
             <div>
               <div className="text-[16px] font-medium text-primary">Giao diện</div>
               <div className="text-sm text-muted">
-                {theme === 'dark' ? 'Hoàng hôn tối' : 'Hoàng hôn sáng'}
+                {theme === 'dark' ? 'Cảnh đêm cực quang' : 'Cảnh ngày hồ thiên nga'}
               </div>
             </div>
           </div>
@@ -97,7 +97,7 @@ export function SettingsModal({
                 className={`min-h-[48px] rounded-[12px] border text-[16px] font-semibold cursor-pointer transition ${
                   dailyGoal === g
                     ? 'bg-[var(--coral)] border-[var(--coral)] text-white'
-                    : 'bg-white/70 border-[var(--rule-strong)] text-primary'
+                    : 'bg-[var(--bg-subtle)] border-[var(--rule-strong)] text-primary'
                 }`}
               >
                 {g} câu

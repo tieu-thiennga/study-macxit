@@ -1,4 +1,5 @@
 import React from 'react';
+import { createPortal } from 'react-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X } from 'lucide-react';
 import { Difficulty } from '../types';
@@ -89,24 +90,26 @@ export function ModalShell({
   maxWidth?: string;
   showClose?: boolean;
 }) {
-  return (
+  if (typeof document === 'undefined') return null;
+
+  return createPortal(
     <AnimatePresence>
       {open && (
         <motion.div
-          className="fixed inset-0 z-50 flex items-center justify-center p-4"
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 overflow-y-auto"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.2 }}
         >
           <div
-            className="absolute inset-0 bg-[#2d2440]/28 backdrop-blur-md"
+            className="fixed inset-0 bg-[#1A2145]/45 backdrop-blur-md"
             onClick={onClose}
           />
           <motion.div
             role="dialog"
             aria-modal="true"
-            className={`relative z-10 w-full ${maxWidth} glass-card-strong glass-specular p-6 md:p-7 max-h-[90vh] overflow-y-auto`}
+            className={`relative z-10 w-full ${maxWidth} glass-card-strong glass-specular p-6 md:p-7 max-h-[calc(100vh-3rem)] my-auto overflow-y-auto`}
             initial={{ opacity: 0, scale: 0.93, y: 18 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.95, y: 12 }}
@@ -125,6 +128,7 @@ export function ModalShell({
           </motion.div>
         </motion.div>
       )}
-    </AnimatePresence>
+    </AnimatePresence>,
+    document.body
   );
 }

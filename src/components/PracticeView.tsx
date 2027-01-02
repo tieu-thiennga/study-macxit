@@ -39,6 +39,7 @@ export function PracticeView({
   const [showSheet, setShowSheet] = useState(false);
   const [pendingIndex, setPendingIndex] = useState<number | null>(null);
   const [retryMode, setRetryMode] = useState(false);
+  const [floatTick, setFloatTick] = useState(0);
 
   // Horizontal touch swipe tracking
   const touchStartRef = useRef<{ x: number; y: number } | null>(null);
@@ -92,6 +93,9 @@ export function PracticeView({
   const handleCheck = () => {
     if (!currentQ || isRevealed || pendingIndex === null) return;
     setRetryMode(false);
+    if (pendingIndex === currentQ.answerIndex) {
+      setFloatTick((t) => t + 1);
+    }
     onSelectAnswer(currentQ, pendingIndex);
   };
 
@@ -142,8 +146,7 @@ export function PracticeView({
         e.preventDefault();
         if (!isRevealed) {
           if (pendingIndex !== null) {
-            setRetryMode(false);
-            onSelectAnswer(currentQ, pendingIndex);
+            handleCheck();
           }
         } else if (currentIdx < filtered.length - 1) {
           goTo(currentIdx + 1);
@@ -174,62 +177,86 @@ export function PracticeView({
 
   return (
     <div className="max-w-[720px] mx-auto pt-1 pb-[136px] md:pb-12">
-      {/* Compact mobile-first filter bar */}
-      <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 pb-4">
-        <select
-          aria-label="Lọc theo chương"
-          value={chapter === 'all' ? 'all' : String(chapter)}
-          onChange={(e) => {
-            const v = e.target.value;
-            onUpdateFilter({ chapter: v === 'all' ? 'all' : Number(v), section: 'all' });
-          }}
-          className="studio-input min-h-[48px] px-3 py-2 cursor-pointer leading-normal"
+      {/* Compact mobile-first chapter pills + filters */}
+      <div className="space-y-2.5 pb-4">
+        <div
+          className="flex items-center sm:flex-wrap gap-2 overflow-x-auto sm:overflow-visible no-scrollbar pb-0.5"
+          role="tablist"
+          aria-label="Chọn chương"
         >
-          <option value="all">Tất cả chương</option>
-          {chapters.map((c) => (
-            <option key={c} value={String(c)}>
-              Chương {c}
-            </option>
-          ))}
-        </select>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={chapter === 'all'}
+            onClick={() => onUpdateFilter({ chapter: 'all', section: 'all' })}
+            className={`min-h-[40px] md:min-h-[38px] px-4 rounded-full text-[15px] font-semibold whitespace-nowrap shrink-0 border transition cursor-pointer ${
+              chapter === 'all'
+                ? 'bg-[var(--btn-navy-bg)] border-transparent text-[var(--btn-navy-text)] shadow-sm'
+                : 'bg-[var(--bg-paper-solid)] border-[var(--rule-strong)] text-secondary hover:border-[var(--accent)]'
+            }`}
+          >
+            Tất cả chương
+          </button>
+          {chapters.map((c) => {
+            const active = chapter === c;
+            return (
+              <button
+                key={c}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => onUpdateFilter({ chapter: c, section: 'all' })}
+                className={`min-h-[40px] md:min-h-[38px] px-4 rounded-full text-[15px] font-semibold whitespace-nowrap shrink-0 border transition cursor-pointer ${
+                  active
+                    ? 'bg-[var(--btn-navy-bg)] border-transparent text-[var(--btn-navy-text)] shadow-sm'
+                    : 'bg-[var(--bg-paper-solid)] border-[var(--rule-strong)] text-secondary hover:border-[var(--accent)]'
+                }`}
+              >
+                Chương {c}
+              </button>
+            );
+          })}
+        </div>
 
-        <select
-          aria-label="Lọc theo bộ đề"
-          value={selectedDeckId}
-          onChange={(e) => setSelectedDeckId(e.target.value)}
-          className="studio-input min-h-[48px] px-3 py-2 cursor-pointer leading-normal"
-        >
-          <option value="all">Tất cả bộ đề</option>
-          {decks.map((d) => (
-            <option key={d.id} value={d.id}>
-              {d.label} ({d.count})
-            </option>
-          ))}
-        </select>
+        <div className="flex flex-wrap items-center gap-2">
+          <select
+            aria-label="Lọc theo bộ đề"
+            value={selectedDeckId}
+            onChange={(e) => setSelectedDeckId(e.target.value)}
+            className="studio-input flex-1 min-w-[160px] min-h-[44px] px-3 py-2 cursor-pointer leading-normal rounded-full"
+          >
+            <option value="all">Tất cả bộ đề ({questions.length})</option>
+            {decks.map((d) => (
+              <option key={d.id} value={d.id}>
+                {d.label} ({d.count})
+              </option>
+            ))}
+          </select>
 
-        <button
-          type="button"
-          onClick={() => onUpdateFilter({ mode: mode === 'review_wrong' ? 'practice' : 'review_wrong' })}
-          className={`min-h-[48px] px-3.5 rounded-[12px] border text-[16px] font-medium cursor-pointer transition whitespace-nowrap ${
-            mode === 'review_wrong'
-              ? 'bg-[var(--err-bg)] border-[var(--err)] text-[var(--err-text)] font-semibold'
-              : 'bg-[var(--bg-paper-solid)] border-[var(--rule-strong)] text-secondary'
-          }`}
-        >
-          Ôn câu sai
-        </button>
+          <button
+            type="button"
+            onClick={() => onUpdateFilter({ mode: mode === 'review_wrong' ? 'practice' : 'review_wrong' })}
+            className={`min-h-[44px] px-4 rounded-full border text-[15px] font-medium cursor-pointer transition whitespace-nowrap ${
+              mode === 'review_wrong'
+                ? 'bg-[var(--err-bg)] border-[var(--err)] text-[var(--err-text)] font-semibold'
+                : 'bg-[var(--bg-paper-solid)] border-[var(--rule-strong)] text-secondary'
+            }`}
+          >
+            Ôn câu sai
+          </button>
 
-        <button
-          type="button"
-          onClick={() => onUpdateFilter({ mode: mode === 'bookmarks' ? 'practice' : 'bookmarks' })}
-          className={`min-h-[48px] px-3.5 rounded-[12px] border text-[16px] font-medium cursor-pointer transition whitespace-nowrap ${
-            mode === 'bookmarks'
-              ? 'bg-[var(--beak-soft)] border-[var(--beak)] text-[var(--beak-text)] font-semibold'
-              : 'bg-[var(--bg-paper-solid)] border-[var(--rule-strong)] text-secondary'
-          }`}
-        >
-          Đã lưu
-        </button>
+          <button
+            type="button"
+            onClick={() => onUpdateFilter({ mode: mode === 'bookmarks' ? 'practice' : 'bookmarks' })}
+            className={`min-h-[44px] px-4 rounded-full border text-[15px] font-medium cursor-pointer transition whitespace-nowrap ${
+              mode === 'bookmarks'
+                ? 'bg-[var(--beak-soft)] border-[var(--beak)] text-[var(--beak-text)] font-semibold'
+                : 'bg-[var(--bg-paper-solid)] border-[var(--rule-strong)] text-secondary'
+            }`}
+          >
+            Đã lưu
+          </button>
+        </div>
       </div>
 
       {/* Swimming Swan Progress + open bottom-sheet button */}
@@ -408,12 +435,24 @@ export function PracticeView({
           {isRevealed && attempt && (
             <div
               role="status"
-              className={`mt-5 p-4 sm:p-5 rounded-[14px] border flex items-start gap-3.5 ${
+              className={`relative mt-5 p-4 sm:p-5 rounded-[16px] border flex items-start gap-3.5 ${
                 attempt.isCorrect
                   ? 'bg-[var(--ok-bg)] border-[var(--ok-border)]'
                   : 'bg-[var(--err-bg)] border-[var(--err-border)]'
               }`}
             >
+              {/* Floating +10 điểm celebration particle on right answer! */}
+              {attempt.isCorrect && floatTick > 0 && !reduceMotion && (
+                <motion.span
+                  key={floatTick}
+                  initial={{ opacity: 0, y: 8, scale: 0.8 }}
+                  animate={{ opacity: [0, 1, 1, 0], y: -36, scale: [0.8, 1.12, 1] }}
+                  transition={{ duration: 1.05, ease: 'easeOut' }}
+                  className="pointer-events-none absolute -top-3 right-4 px-3 py-1 rounded-full bg-[var(--beak)] text-[#232A4D] font-bold text-[14px] shadow-md"
+                >
+                  +10 điểm
+                </motion.span>
+              )}
               <div className="shrink-0">
                 <SwanMascot
                   mood={attempt.isCorrect ? 'happy' : 'encourage'}

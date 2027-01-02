@@ -63,6 +63,7 @@ export function ExamView({
   const [flags, setFlags] = useState<string[]>([]);
   const [idx, setIdx] = useState(0);
   const [timeLeft, setTimeLeft] = useState(0);
+  const [totalTimeSec, setTotalTimeSec] = useState(1);
   const [startedAt, setStartedAt] = useState(0);
   const [lastRecord, setLastRecord] = useState<ExamRecord | null>(null);
 
@@ -91,6 +92,7 @@ export function ExamView({
     setFlags([]);
     setIdx(0);
     setTimeLeft(mins * 60);
+    setTotalTimeSec(Math.max(1, mins * 60));
     setStartedAt(Date.now());
     setShowSheet(false);
     setConfirmOpen(false);
@@ -375,20 +377,47 @@ export function ExamView({
     const unansweredCount = examQs.length - answeredCount;
     const isFlagged = flags.includes(q.id);
     const lowTime = timeLeft <= 120;
+    const arcPct = Math.max(0, Math.min(1, timeLeft / Math.max(1, totalTimeSec)));
+    const arcLen = Math.PI * 38; // semicircle radius 38 so 3-digit times like 105:00 sit cleanly inside
+    const arcOffset = arcLen * (1 - arcPct);
 
     return (
       <div className="max-w-[720px] mx-auto pt-1 pb-[136px] md:pb-12">
-        {/* Compact Timer + Sheet Trigger Header */}
-        <div className="studio-card px-4 py-3 flex items-center justify-between gap-2 mb-4">
-          <div
-            className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[16px] font-bold tabular-nums border ${
-              lowTime
-                ? 'bg-[var(--err-bg)] border-[var(--err)] text-[var(--err-text)]'
-                : 'bg-[var(--accent-soft)] border-transparent text-[var(--accent)]'
-            }`}
-          >
-            <Clock className="w-4 h-4" />
-            {formatTime(timeLeft)}
+        {/* Semicircle Arc Countdown Timer + Sheet Trigger Header */}
+        <div className="lab-card px-4 py-2.5 flex items-center justify-between gap-2 mb-4">
+          <div className="flex items-center gap-3">
+            <div className="relative w-[92px] h-[52px] flex items-end justify-center shrink-0">
+              <svg width="92" height="52" viewBox="0 0 92 52" className="overflow-visible">
+                <path
+                  d="M8,46 A38,38 0 0,1 84,46"
+                  fill="none"
+                  stroke="var(--bg-mist)"
+                  strokeWidth="6"
+                  strokeLinecap="round"
+                />
+                <path
+                  d="M8,46 A38,38 0 0,1 84,46"
+                  fill="none"
+                  stroke={lowTime ? 'var(--err)' : 'var(--accent)'}
+                  strokeWidth="6"
+                  strokeLinecap="round"
+                  strokeDasharray={arcLen}
+                  strokeDashoffset={arcOffset}
+                  style={{ transition: 'stroke-dashoffset 0.9s linear, stroke 0.3s ease' }}
+                />
+              </svg>
+              <span
+                className={`absolute bottom-1 font-dot text-[19px] leading-none tabular-nums ${
+                  lowTime ? 'text-[var(--err-text)]' : 'text-primary'
+                }`}
+              >
+                {formatTime(timeLeft)}
+              </span>
+            </div>
+            <span className="hidden sm:inline-flex items-center gap-1 text-[13px] font-semibold text-secondary">
+              <Clock className="w-3.5 h-3.5" />
+              Còn lại
+            </span>
           </div>
 
           <span className="text-[15px] text-secondary tabular-nums">
@@ -678,7 +707,7 @@ export function ExamView({
           </div>
         </div>
         <div className="text-center shrink-0">
-          <div className="text-[44px] font-bold leading-none text-white">
+          <div className="font-dot text-[56px] leading-none text-white">
             <RollingNumber value={Math.round(rec.score10 * 10) / 10} reduceMotion={reduceMotion} />
           </div>
           <div className="text-xs text-white/80 mt-1">điểm / 10</div>
@@ -712,38 +741,54 @@ export function ExamView({
         </button>
       </div>
 
-      {/* Weak chapters breakdown */}
-      <section className="studio-card p-5 sm:p-6">
-        <h2 className="font-display text-[22px] font-semibold text-primary mb-4">
-          Phân tích theo chương (ưu tiên ôn từ trên xuống)
+      {/* Weak chapters breakdown — liquid-column water tubes! */}
+      <section className="lab-card p-5 sm:p-6 space-y-5">
+        <h2 className="font-display text-[22px] font-medium text-primary">
+          Điểm từng chương (cột ống nước)
         </h2>
-        <div className="space-y-3.5">
+
+        <div className="flex items-end justify-around gap-3 h-[168px] pt-4 px-2">
+          {chapterBreakdown.map((item, i) => {
+            const pct = Math.max(8, Math.min(100, item.pct));
+            const liquid =
+              item.pct >= 80
+                ? 'linear-gradient(180deg, #6CE0B0, #25855A)'
+                : item.pct >= 50
+                ? 'linear-gradient(180deg, #8AC2FF, #3F59A8)'
+                : 'linear-gradient(180deg, #FFA794, #E06B58)';
+            return (
+              <div key={item.ch} className="flex flex-col items-center gap-1.5 flex-1 max-w-[54px] h-full justify-end">
+                <span className="text-[12px] font-bold text-primary tabular-nums">{item.pct}%</span>
+                <div className="w-7 flex-1 rounded-full bg-[var(--bg-mist)] border border-white/70 overflow-hidden flex items-end p-0.5">
+                  <motion.div
+                    className="w-full rounded-full"
+                    style={{ background: liquid }}
+                    initial={reduceMotion ? { height: `${pct}%` } : { height: 0 }}
+                    animate={{ height: `${pct}%` }}
+                    transition={{ duration: reduceMotion ? 0 : 0.75, delay: i * 0.06 }}
+                  />
+                </div>
+                <span className="text-[11px] font-semibold text-secondary tabular-nums">Ch.{item.ch}</span>
+              </div>
+            );
+          })}
+        </div>
+
+        <div className="space-y-2.5 pt-3 border-t border-[var(--rule)]">
           {chapterBreakdown.map((item) => (
-            <div key={item.ch}>
-              <div className="flex items-baseline justify-between gap-2 text-[15px] mb-1.5">
-                <span className="font-medium text-primary truncate">
-                  Chương {item.ch}
-                  {chapterTitles[item.ch] ? ` — ${chapterTitles[item.ch]}` : ''}
-                </span>
-                <span
-                  className="font-semibold shrink-0 tabular-nums"
-                  style={{
-                    color: item.pct >= 80 ? 'var(--ok)' : item.pct >= 50 ? 'var(--beak-text)' : 'var(--err)',
-                  }}
-                >
-                  {item.correct}/{item.total} ({item.pct}%)
-                </span>
-              </div>
-              <div className="h-2.5 rounded-full bg-[var(--bg-subtle)] overflow-hidden">
-                <div
-                  className="h-full rounded-full transition-all duration-500"
-                  style={{
-                    width: `${item.pct}%`,
-                    backgroundColor:
-                      item.pct >= 80 ? 'var(--ok)' : item.pct >= 50 ? 'var(--beak)' : 'var(--err)',
-                  }}
-                />
-              </div>
+            <div key={item.ch} className="flex items-baseline justify-between gap-2 text-[14.5px]">
+              <span className="font-medium text-primary truncate">
+                Chương {item.ch}
+                {chapterTitles[item.ch] ? ` — ${chapterTitles[item.ch]}` : ''}
+              </span>
+              <span
+                className="font-bold shrink-0 tabular-nums"
+                style={{
+                  color: item.pct >= 80 ? 'var(--ok-text)' : item.pct >= 50 ? 'var(--beak-text)' : 'var(--err-text)',
+                }}
+              >
+                {item.correct}/{item.total} ({item.pct}%)
+              </span>
             </div>
           ))}
         </div>
