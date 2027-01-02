@@ -13,8 +13,6 @@ import {
   Home,
   Moon,
   MoreHorizontal,
-  Pause,
-  Play,
   Search,
   Settings,
   ShieldAlert,
@@ -46,7 +44,6 @@ import {
   createEmptyState,
   getActiveUser,
   getSavedDailyGoal,
-  getSavedReduceMotion,
   getSavedScene,
   loadLocalState,
   mergeStudyStates,
@@ -55,7 +52,6 @@ import {
   resolveAutoScene,
   saveDailyGoal,
   saveLocalState,
-  saveReduceMotion,
   saveScene,
   todayISO,
   updateStreak,
@@ -72,7 +68,6 @@ import { ProgressView } from './components/ProgressView';
 import { AuthModal } from './components/AuthModal';
 import { SearchModal } from './components/SearchModal';
 import { SettingsModal } from './components/SettingsModal';
-import { IntroReveal } from './components/IntroReveal';
 import { TheoryDrawer } from './components/TheoryDrawer';
 import { ModalShell } from './components/GlassUI';
 import { SwanMascot } from './components/SwanMascot';
@@ -127,7 +122,8 @@ export default function App() {
   const activeScene: ActiveScene = sceneMode === 'auto' ? autoScene : sceneMode;
   const isNight = activeScene === 'night';
 
-  const [reduceMotion, setReduceMotion] = useState<boolean>(() => getSavedReduceMotion());
+  // Animations and heavy GPU effects are permanently disabled for lightweight, zero-lag performance
+  const reduceMotion = true;
   const [dailyGoal, setDailyGoal] = useState<number>(() => getSavedDailyGoal());
   const [sidebarOpen, setSidebarOpen] = useState<boolean>(true);
   const [user, setUser] = useState<LocalAccount | null>(() => getActiveUser());
@@ -183,9 +179,8 @@ export default function App() {
   }, [activeScene, isNight, sceneMode]);
 
   useEffect(() => {
-    document.documentElement.setAttribute('data-reduce-motion', reduceMotion ? 'true' : 'false');
-    saveReduceMotion(reduceMotion);
-  }, [reduceMotion]);
+    document.documentElement.setAttribute('data-reduce-motion', 'true');
+  }, []);
 
   useEffect(() => {
     saveDailyGoal(dailyGoal);
@@ -497,16 +492,13 @@ export default function App() {
   };
 
   return (
-    <MotionConfig reducedMotion={reduceMotion ? 'always' : 'user'}>
-      {/* Subtle circular iris reveal once per session */}
-      <IntroReveal reduceMotion={reduceMotion} />
-
-      {/* Paper-cut SVG lakeside landscape (4 scenes + swan swimming toward cabin!) */}
+    <MotionConfig reducedMotion="always">
+      {/* Static paper-cut SVG lakeside landscape (no animations, no blur, no parallax) */}
       <StudyLabScene
         scene={activeScene}
         goalPercent={goalPct}
         mode={sceneRenderMode}
-        reduceMotion={reduceMotion}
+        reduceMotion={true}
       />
 
       {/* Main full-viewport layout */}
@@ -640,23 +632,8 @@ export default function App() {
             </nav>
           </div>
 
-          {/* Bottom motion toggle + account */}
-          <div className="pt-3 border-t border-[var(--rule)] space-y-1.5">
-            <button
-              type="button"
-              onClick={() => setReduceMotion((r) => !r)}
-              className={`w-full min-h-[40px] px-3 rounded-full flex items-center gap-2.5 text-[13px] font-medium text-secondary hover:text-primary hover:bg-white/25 cursor-pointer transition ${
-                sidebarOpen ? '' : 'justify-center px-0'
-              }`}
-            >
-              {reduceMotion ? <Play className="w-4 h-4 shrink-0" /> : <Pause className="w-4 h-4 shrink-0" />}
-              {sidebarOpen && (
-                <span className="truncate">
-                  {reduceMotion ? 'Bật chuyển động' : 'Tắt chuyển động'}
-                </span>
-              )}
-            </button>
-
+          {/* Bottom account */}
+          <div className="pt-3 border-t border-[var(--rule)]">
             <button
               type="button"
               onClick={() => setAuthOpen(true)}
@@ -689,7 +666,7 @@ export default function App() {
         {/* ================= MAIN CONTENT AREA ================= */}
         <div className="flex-1 min-w-0 flex flex-col">
           {/* Mobile Slim Top Header */}
-          <header className="lg:hidden sticky top-0 z-30 bg-[var(--glass-bg-strong)] backdrop-blur-md border-b border-[var(--rule)] px-3.5 h-14 flex items-center justify-between gap-2">
+          <header className="lg:hidden sticky top-0 z-30 bg-[var(--glass-bg-strong)] border-b border-[var(--rule)] px-3.5 h-14 flex items-center justify-between gap-2">
             {hideMobileBottomNav ? (
               <button
                 type="button"
@@ -969,7 +946,7 @@ export default function App() {
       {!hideMobileBottomNav && (
         <nav
           aria-label="Điều hướng chính"
-          className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-[var(--glass-bg-strong)] backdrop-blur-md border-t border-[var(--rule-strong)] px-1.5 pt-1.5 pb-safe grid grid-cols-5 gap-0.5"
+          className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-[var(--glass-bg-strong)] border-t border-[var(--rule-strong)] px-1.5 pt-1.5 pb-safe grid grid-cols-5 gap-0.5"
           style={{ boxShadow: '0 -8px 24px rgba(35, 42, 77, 0.10)' }}
         >
           {MOBILE_BOTTOM_NAV.map(({ id, label, icon: Icon }) => {
@@ -1118,14 +1095,6 @@ export default function App() {
                       </button>
                     ))}
                   </div>
-                  <button
-                    type="button"
-                    onClick={() => setReduceMotion((r) => !r)}
-                    className="w-full min-h-[48px] px-3 rounded-[14px] border border-[var(--rule-strong)] text-[15px] font-semibold text-primary inline-flex items-center justify-center gap-2 cursor-pointer"
-                  >
-                    {reduceMotion ? <Play className="w-4 h-4 text-[var(--ok)]" /> : <Pause className="w-4 h-4" />}
-                    <span>{reduceMotion ? 'Bật chuyển động' : 'Tắt chuyển động'}</span>
-                  </button>
                 </div>
               </div>
             </motion.div>
@@ -1145,8 +1114,6 @@ export default function App() {
         onClose={() => setSettingsOpen(false)}
         theme={isNight ? 'dark' : 'light'}
         onToggleTheme={toggleSceneQuick}
-        reduceMotion={reduceMotion}
-        onToggleReduceMotion={() => setReduceMotion((r) => !r)}
         dailyGoal={dailyGoal}
         onChangeDailyGoal={setDailyGoal}
       />

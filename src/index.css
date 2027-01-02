@@ -217,30 +217,29 @@ button, a { touch-action: manipulation; -webkit-tap-highlight-color: transparent
   transition: background 1s ease, background-color 1s ease, border-color 1s ease, color 0.6s ease, box-shadow 1s ease;
 }
 
-/* ================= Study lab Frosted Glass Cards ================= */
+/* ================= Study lab Lightweight Frosted Cards (zero blur, zero lag) ================= */
 .lab-card,
 .warm-card,
 .studio-card,
 .glass-card {
-  background-color: var(--glass-bg);
+  background-color: rgba(255, 255, 255, 0.88);
   background-image: var(--glass-wash);
   border: 1px solid var(--glass-border);
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
   border-radius: 24px;
   box-shadow: var(--glass-shadow);
-  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), background-color 1s ease, border-color 1s ease, box-shadow 0.25s ease;
+}
+[data-scene="night"] .lab-card,
+[data-scene="night"] .warm-card,
+[data-scene="night"] .studio-card,
+[data-scene="night"] .glass-card {
+  background-color: rgba(24, 31, 68, 0.90);
 }
 
 .lab-card-interactive:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 16px 36px rgba(35, 42, 77, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  box-shadow: 0 12px 26px rgba(35, 42, 77, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.92);
 }
 [data-scene="night"] .lab-card-interactive:hover {
-  box-shadow: 0 18px 40px rgba(4, 8, 24, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.20);
-}
-.lab-card-interactive:active {
-  transform: translateY(1px) scale(0.99);
+  box-shadow: 0 14px 30px rgba(4, 8, 24, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.20);
 }
 
 .lab-card-opaque,
@@ -248,22 +247,19 @@ button, a { touch-action: manipulation; -webkit-tap-highlight-color: transparent
 .glass-card-strong {
   background-color: var(--glass-bg-strong);
   border: 1px solid var(--glass-border);
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
   border-radius: 24px;
   box-shadow: var(--glass-shadow);
-  transition: background-color 1s ease, border-color 1s ease;
 }
 
-/* Floating Left Glass Menu (peach -> mint -> sky wash) */
+/* Floating Left Menu (peach -> mint -> sky wash, solid crisp translucent) */
 .lab-sidebar {
-  background: var(--sidebar-bg);
+  background: linear-gradient(175deg, rgba(255, 229, 218, 0.94) 0%, rgba(232, 246, 241, 0.94) 52%, rgba(216, 236, 252, 0.94) 100%);
   border: 1px solid var(--glass-border);
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
   border-radius: 26px;
   box-shadow: var(--glass-shadow);
-  transition: background 1s ease, border-color 1s ease, width 0.28s ease;
+}
+[data-scene="night"] .lab-sidebar {
+  background: linear-gradient(175deg, rgba(34, 44, 92, 0.94) 0%, rgba(26, 34, 72, 0.94) 55%, rgba(24, 40, 78, 0.94) 100%);
 }
 
 /* Pastel tinted action cards (5 signature cards on Hôm nay) */
@@ -455,94 +451,28 @@ button, a { touch-action: manipulation; -webkit-tap-highlight-color: transparent
 .pb-safe { padding-bottom: max(12px, env(safe-area-inset-bottom)); }
 .divider-soft { border-color: var(--rule); }
 
-/* Gentle landscape & mascot animations */
-@keyframes cloudDriftA { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(24px); } }
-@keyframes cloudDriftB { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-18px); } }
-@keyframes rippleShimmer { 0%, 100% { opacity: 0.42; transform: translateX(0); } 50% { opacity: 0.85; transform: translateX(6px); } }
-@keyframes fireflyFloat {
-  0%, 100% { transform: translate(0, 0); opacity: 0.25; }
-  50% { transform: translate(6px, -14px); opacity: 0.92; }
-}
-@keyframes starTwinkle { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
-@keyframes swanBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2.6px); } }
-@keyframes swanWingFlap { 0%, 100% { transform: rotate(0deg); } 25% { transform: rotate(-16deg) translateY(-2px); } 50% { transform: rotate(4deg); } 75% { transform: rotate(-12deg) translateY(-1.5px); } }
-@keyframes swanHeadTilt { 0%, 100% { transform: rotate(0deg); } 35% { transform: rotate(9deg) translate(1px, 1px); } 70% { transform: rotate(5deg); } }
-@keyframes rippleDrift { 0%, 100% { opacity: 0.55; transform: scaleX(1); } 50% { opacity: 0.25; transform: scaleX(1.06); } }
-
-.anim-cloud-a { animation: cloudDriftA 28s ease-in-out infinite; }
-.anim-cloud-b { animation: cloudDriftB 36s ease-in-out infinite; }
-.anim-ripple { animation: rippleShimmer 5.2s ease-in-out infinite; }
-.anim-firefly { animation: fireflyFloat 6.5s ease-in-out infinite; }
-.anim-star { animation: starTwinkle 4.2s ease-in-out infinite; }
-.swan-bob { animation: swanBob 3.6s ease-in-out infinite; }
-.swan-wing-happy { transform-origin: 34px 36px; animation: swanWingFlap 0.9s ease-in-out 2; }
-.swan-head-encourage { transform-origin: 48px 30px; animation: swanHeadTilt 1.3s ease-in-out 1; }
-.swan-ripple { transform-origin: center; animation: rippleDrift 3.6s ease-in-out infinite; }
-
-[data-reduce-motion="true"] .anim-cloud-a,
-[data-reduce-motion="true"] .anim-cloud-b,
-[data-reduce-motion="true"] .anim-ripple,
-[data-reduce-motion="true"] .anim-firefly,
-[data-reduce-motion="true"] .anim-star,
-[data-reduce-motion="true"] .swan-bob,
-[data-reduce-motion="true"] .swan-wing-happy,
-[data-reduce-motion="true"] .swan-head-encourage,
-[data-reduce-motion="true"] .swan-ripple {
+/* Zero-motion mode permanently active: crisp static UI with zero GPU blur or continuous animations */
+.scene-transition,
+.anim-cloud-a,
+.anim-cloud-b,
+.anim-ripple,
+.anim-firefly,
+.anim-star,
+.swan-bob,
+.swan-wing-happy,
+.swan-head-encourage,
+.swan-ripple,
+svg * {
   animation: none !important;
+  transition: none !important;
 }
 
-/* Full zero-lag mode when motion is off: disable heavy backdrop-blur & continuous transitions */
-[data-reduce-motion="true"] .lab-card,
-[data-reduce-motion="true"] .warm-card,
-[data-reduce-motion="true"] .studio-card,
-[data-reduce-motion="true"] .glass-card,
-[data-reduce-motion="true"] .lab-card-opaque,
-[data-reduce-motion="true"] .warm-card-opaque,
-[data-reduce-motion="true"] .glass-card-strong,
-[data-reduce-motion="true"] .lab-sidebar,
-[data-reduce-motion="true"] .backdrop-blur-md,
-[data-reduce-motion="true"] .backdrop-blur-xl {
+.backdrop-blur-md,
+.backdrop-blur-xl {
   backdrop-filter: none !important;
   -webkit-backdrop-filter: none !important;
 }
 
-[data-reduce-motion="true"] .lab-card,
-[data-reduce-motion="true"] .warm-card,
-[data-reduce-motion="true"] .studio-card,
-[data-reduce-motion="true"] .glass-card {
-  background-color: rgba(255, 255, 255, 0.88);
-}
-
-[data-reduce-motion="true"][data-scene="night"] .lab-card,
-[data-reduce-motion="true"][data-scene="night"] .warm-card,
-[data-reduce-motion="true"][data-scene="night"] .studio-card,
-[data-reduce-motion="true"][data-scene="night"] .glass-card {
-  background-color: rgba(24, 31, 68, 0.90);
-}
-
-[data-reduce-motion="true"] .lab-sidebar {
-  background: linear-gradient(175deg, rgba(255, 229, 218, 0.94) 0%, rgba(232, 246, 241, 0.94) 52%, rgba(216, 236, 252, 0.94) 100%);
-}
-
-[data-reduce-motion="true"][data-scene="night"] .lab-sidebar {
-  background: linear-gradient(175deg, rgba(34, 44, 92, 0.94) 0%, rgba(26, 34, 72, 0.94) 55%, rgba(24, 40, 78, 0.94) 100%);
-}
-
-[data-reduce-motion="true"] .scene-transition,
-[data-reduce-motion="true"] .lab-card-interactive,
-[data-reduce-motion="true"] .polaroid-card,
-[data-reduce-motion="true"] svg *,
-[data-reduce-motion="true"] body,
-[data-reduce-motion="true"] html {
-  transition: none !important;
-}
-
-[data-reduce-motion="true"] .lab-card-interactive:hover,
-[data-reduce-motion="true"] .polaroid-card:hover {
-  transform: none !important;
-}
-
-/* Mobile performance: reduce blur & decorative animation so 360px phones scroll silky smooth */
 @media (max-width: 1023px) {
   .lab-card,
   .warm-card,
@@ -551,24 +481,8 @@ button, a { touch-action: manipulation; -webkit-tap-highlight-color: transparent
   .lab-card-opaque,
   .warm-card-opaque,
   .glass-card-strong {
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
     border-radius: 20px;
   }
-  .anim-cloud-a,
-  .anim-cloud-b,
-  .anim-firefly,
-  .swan-bob {
-    animation: none;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .anim-cloud-a, .anim-cloud-b, .anim-ripple, .anim-firefly, .anim-star,
-  .swan-bob, .swan-wing-happy, .swan-head-encourage, .swan-ripple {
-    animation: none !important;
-  }
-  * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
 
 ::-webkit-scrollbar { width: 7px; height: 7px; }

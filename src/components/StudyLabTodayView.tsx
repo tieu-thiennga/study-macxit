@@ -242,10 +242,10 @@ export function StudyLabTodayView({
 
           <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
             <div
-              className={`px-3 py-1.5 rounded-full border backdrop-blur-md text-[13px] font-bold inline-flex items-center gap-1.5 shadow-sm tabular-nums ${
+              className={`px-3 py-1.5 rounded-full border text-[13px] font-bold inline-flex items-center gap-1.5 shadow-sm tabular-nums ${
                 isNight
-                  ? 'bg-[#1D2654]/78 border-white/22 text-[#F4F7FF]'
-                  : 'bg-white/70 border-white/85 text-[#232A4D]'
+                  ? 'bg-[#1D2654]/92 border-white/22 text-[#F4F7FF]'
+                  : 'bg-white/92 border-white text-[#232A4D]'
               }`}
             >
               <Flame className={`w-3.5 h-3.5 ${isNight ? 'text-[#FF9E8A]' : 'text-[#E06B58]'}`} />
@@ -255,10 +255,10 @@ export function StudyLabTodayView({
             </div>
 
             <div
-              className={`px-3 py-1.5 rounded-full border backdrop-blur-md text-[13px] font-bold inline-flex items-center gap-1.5 shadow-sm tabular-nums ${
+              className={`px-3 py-1.5 rounded-full border text-[13px] font-bold inline-flex items-center gap-1.5 shadow-sm tabular-nums ${
                 isNight
-                  ? 'bg-[#1D2654]/78 border-white/22 text-[#F4F7FF]'
-                  : 'bg-white/70 border-white/85 text-[#232A4D]'
+                  ? 'bg-[#1D2654]/92 border-white/22 text-[#F4F7FF]'
+                  : 'bg-white/92 border-white text-[#232A4D]'
               }`}
             >
               <Award className={`w-3.5 h-3.5 ${isNight ? 'text-[#FCD174]' : 'text-[#E6A03A]'}`} />
@@ -296,10 +296,10 @@ export function StudyLabTodayView({
 
           {/* 4-Scene Switcher Pill + Mini Goal Ring (matching video!) */}
           <div
-            className={`flex items-center gap-2 p-1.5 rounded-full border backdrop-blur-xl shadow-sm self-start md:self-auto shrink-0 ${
+            className={`flex items-center gap-2 p-1.5 rounded-full border shadow-sm self-start md:self-auto shrink-0 ${
               isNight
-                ? 'bg-[#1B2450]/78 border-white/22 text-[#F4F7FF]'
-                : 'bg-white/62 border-white/85 text-[#232A4D]'
+                ? 'bg-[#1B2450]/92 border-white/22 text-[#F4F7FF]'
+                : 'bg-white/92 border-white text-[#232A4D]'
             }`}
           >
             {/* Mini circular goal ring */}

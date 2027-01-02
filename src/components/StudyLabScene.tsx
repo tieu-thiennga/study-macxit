@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import { ActiveScene } from '../lib/storage';
 
 interface ScenePalette {
@@ -208,7 +208,6 @@ export function StudyLabScene({
   scene,
   goalPercent,
   mode = 'hero',
-  reduceMotion = false,
 }: {
   scene: ActiveScene;
   /** 0..100 — the white swan swims closer to the cozy cabin as this increases! */
@@ -221,45 +220,8 @@ export function StudyLabScene({
   // Swan X position: 435 (clear of desktop sidebar & visible on mobile crop) -> 985 (right shore near wooden cabin!)
   const swanX = 435 + (clamped / 100) * 550;
 
-  const [parallax, setParallax] = useState({ mx: 0, my: 0, sy: 0 });
-  const isStatic = reduceMotion || mode === 'static-blurred';
-
-  useEffect(() => {
-    if (isStatic) {
-      setParallax({ mx: 0, my: 0, sy: 0 });
-      return;
-    }
-    // Skip mousemove parallax on small touch screens for silky scroll
-    const isDesktop = window.matchMedia('(min-width: 1024px)').matches;
-    let raf = 0;
-
-    const onMove = (e: MouseEvent) => {
-      if (!isDesktop) return;
-      const nx = e.clientX / window.innerWidth - 0.5;
-      const ny = e.clientY / window.innerHeight - 0.5;
-      cancelAnimationFrame(raf);
-      raf = requestAnimationFrame(() => setParallax((prev) => ({ ...prev, mx: nx, my: ny })));
-    };
-    const onScroll = () => {
-      const sy = Math.min(80, window.scrollY * 0.14);
-      cancelAnimationFrame(raf);
-      raf = requestAnimationFrame(() => setParallax((prev) => ({ ...prev, sy })));
-    };
-
-    window.addEventListener('mousemove', onMove, { passive: true });
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => {
-      cancelAnimationFrame(raf);
-      window.removeEventListener('mousemove', onMove);
-      window.removeEventListener('scroll', onScroll);
-    };
-  }, [isStatic]);
-
-  const tx = (depth: number) =>
-    isStatic
-      ? undefined
-      : `translate3d(${(parallax.mx * depth).toFixed(1)}px, ${(parallax.my * depth * 0.5 - parallax.sy * depth * 0.08).toFixed(1)}px, 0)`;
-
+  const isStatic = true;
+  const tx = (_depth: number) => undefined;
   const isBlurred = mode === 'blurred' || mode === 'static-blurred';
 
   return (
@@ -267,20 +229,11 @@ export function StudyLabScene({
       aria-hidden="true"
       className="fixed inset-0 z-0 pointer-events-none overflow-hidden select-none"
     >
-      {/* Full-viewport layered SVG landscape (zero blur/filter when reduceMotion is on) */}
+      {/* Crisp static paper-cut SVG lakeside landscape (no blur, no parallax, no animations) */}
       <svg
         viewBox="0 0 1440 760"
         preserveAspectRatio="xMidYMid slice"
-        className="w-full h-full scene-transition"
-        style={
-          isStatic
-            ? undefined
-            : {
-                filter: isBlurred ? 'blur(12px) saturate(1.04)' : 'none',
-                transform: isBlurred ? 'scale(1.05)' : 'scale(1.01)',
-                transition: 'filter 0.45s ease, transform 0.45s ease',
-              }
-        }
+        className="w-full h-full"
       >
         <defs>
           <linearGradient id="sl-sky" x1="0" y1="0" x2="0" y2="1">
@@ -474,13 +427,8 @@ export function StudyLabScene({
           <line x1="340" y1="496" x2="510" y2="496" stroke={p.ripple} strokeWidth="1.8" strokeLinecap="round" opacity="0.6" />
         </g>
 
-        {/* Layer 7: White swan swimming closer to the cabin according to today's goal! */}
-        <g
-          style={{
-            transform: `translate(${swanX.toFixed(1)}px, 434px)`,
-            transition: reduceMotion ? 'none' : 'transform 1.1s cubic-bezier(0.22, 1, 0.36, 1)',
-          }}
-        >
+        {/* Layer 7: White swan positioned closer to the cabin according to today's goal */}
+        <g style={{ transform: `translate(${swanX.toFixed(1)}px, 434px)` }}>
           {/* Wake trail on lake */}
           <path d="M-70,12 Q-42,10 -16,12" stroke={p.ripple} strokeWidth="2" strokeLinecap="round" opacity="0.65" />
           <path d="M-54,19 Q-32,17 -14,19" stroke={p.ripple} strokeWidth="1.5" strokeLinecap="round" opacity="0.4" />

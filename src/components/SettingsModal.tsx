@@ -1,5 +1,5 @@
 import React from 'react';
-import { Moon, Pause, Play, Sun, Target } from 'lucide-react';
+import { Moon, Sun, Target } from 'lucide-react';
 import { ModalShell } from './GlassUI';
 
 export function SettingsModal({
@@ -7,8 +7,6 @@ export function SettingsModal({
   onClose,
   theme,
   onToggleTheme,
-  reduceMotion,
-  onToggleReduceMotion,
   dailyGoal,
   onChangeDailyGoal,
 }: {
@@ -16,8 +14,6 @@ export function SettingsModal({
   onClose: () => void;
   theme: 'light' | 'dark';
   onToggleTheme: () => void;
-  reduceMotion: boolean;
-  onToggleReduceMotion: () => void;
   dailyGoal: number;
   onChangeDailyGoal: (val: number) => void;
 }) {
@@ -52,30 +48,6 @@ export function SettingsModal({
             className="btn-glass-white px-4 text-[15px] cursor-pointer"
           >
             Đổi sang {theme === 'dark' ? 'sáng' : 'tối'}
-          </button>
-        </div>
-
-        {/* Reduce motion */}
-        <div className="flex items-center justify-between gap-3 py-3 border-b border-[var(--rule)]">
-          <div className="flex items-center gap-3">
-            {reduceMotion ? (
-              <Pause className="w-5 h-5 text-[var(--coral)]" />
-            ) : (
-              <Play className="w-5 h-5 text-[var(--ok)]" />
-            )}
-            <div>
-              <div className="text-[16px] font-medium text-primary">Chuyển động</div>
-              <div className="text-sm text-muted">
-                {reduceMotion ? 'Đang tắt hiệu ứng' : 'Đang bật mượt mà'}
-              </div>
-            </div>
-          </div>
-          <button
-            type="button"
-            onClick={onToggleReduceMotion}
-            className="btn-glass-white px-4 text-[15px] cursor-pointer"
-          >
-            {reduceMotion ? 'Bật lại' : 'Tắt đi'}
           </button>
         </div>
 
