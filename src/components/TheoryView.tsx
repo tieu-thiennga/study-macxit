@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { ArrowRight, BookOpen, Quote, Search } from 'lucide-react';
+import { ArrowRight, BookOpen, GraduationCap, Quote, Search } from 'lucide-react';
 import { ChapterNumber } from '../types';
 import { LoadedSubjectData } from '../lib/questionLoader';
 import { SwanMascot } from './SwanMascot';
@@ -7,9 +7,11 @@ import { SwanMascot } from './SwanMascot';
 export function TheoryView({
   subjectData,
   onPracticeSection,
+  onOpenLecture,
 }: {
   subjectData: LoadedSubjectData;
   onPracticeSection: (chapter: ChapterNumber, section: string) => void;
+  onOpenLecture?: () => void;
 }) {
   const [chFilter, setChFilter] = useState<'all' | ChapterNumber>('all');
   const [kw, setKw] = useState('');
@@ -47,6 +49,16 @@ export function TheoryView({
             </h1>
             <p className="text-[15px] text-secondary mt-0.5">{subjectData.subtitle}</p>
           </div>
+          {subjectData.lectures.length > 0 && onOpenLecture && (
+            <button
+              type="button"
+              onClick={onOpenLecture}
+              className="btn-coral px-4 text-[15px] inline-flex items-center gap-2 cursor-pointer shrink-0"
+            >
+              <GraduationCap className="w-4 h-4" />
+              <span>Mở tập Bài giảng chi tiết</span>
+            </button>
+          )}
         </div>
 
         <div className="relative">

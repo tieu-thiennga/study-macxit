@@ -1,4 +1,4 @@
-import { Question, SubjectId, TheorySection } from '../types';
+import { LectureChapter, Question, SubjectId, TheorySection } from '../types';
 
 export interface DataValidationError {
   file: string;
@@ -28,6 +28,7 @@ export interface LoadedSubjectData {
   chapters: number[];
   decks: DiscoveredDeck[];
   theory: TheorySection[];
+  lectures: LectureChapter[];
   errors: DataValidationError[];
 }
 
@@ -63,6 +64,7 @@ function validateAndLoadSubject(
   const errors: DataValidationError[] = [];
   let meta: RawMeta = {};
   let theory: TheorySection[] = [];
+  let lectures: LectureChapter[] = [];
   const decks: DiscoveredDeck[] = [];
   const allQuestions: Question[] = [];
 
@@ -85,6 +87,15 @@ function validateAndLoadSubject(
         theory = raw as TheorySection[];
       } else {
         errors.push({ file, message: 'ly_thuyet.json phải là một mảng JSON chứa các mục lý thuyết.' });
+      }
+      continue;
+    }
+
+    if (file === 'bai_giang.json') {
+      if (Array.isArray(raw)) {
+        lectures = (raw as LectureChapter[]).sort((a, b) => a.chapter - b.chapter);
+      } else {
+        errors.push({ file, message: 'bai_giang.json phải là một mảng JSON chứa các chương bài giảng.' });
       }
       continue;
     }
@@ -222,7 +233,9 @@ function validateAndLoadSubject(
     de_mau_1: 1,
     de_mau_2: 2,
     bo_40_cau: 3,
-    ngan_hang_chon_loc: 4,
+    bo_200_pldc: 4,
+    bo_700_pldc: 5,
+    ngan_hang_chon_loc: 6,
   };
   decks.sort((a, b) => {
     if (subjectId === 'pldc') {
@@ -266,6 +279,7 @@ function validateAndLoadSubject(
     chapters,
     decks,
     theory,
+    lectures,
     errors,
   };
 }

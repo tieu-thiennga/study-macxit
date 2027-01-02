@@ -72,6 +72,32 @@ export function getSavedDailyGoal(): number {
   return 20;
 }
 
+export type SceneMode = 'auto' | 'morning' | 'noon' | 'afternoon' | 'night';
+export type ActiveScene = 'morning' | 'noon' | 'afternoon' | 'night';
+
+const SCENE_KEY = 'studylab_scene_v1';
+
+export function resolveAutoScene(hour = new Date().getHours()): ActiveScene {
+  if (hour >= 5 && hour < 11) return 'morning';
+  if (hour >= 11 && hour < 14) return 'noon';
+  if (hour >= 14 && hour < 18) return 'afternoon';
+  return 'night';
+}
+
+export function getSavedScene(): SceneMode {
+  try {
+    const s = localStorage.getItem(SCENE_KEY);
+    if (s === 'auto' || s === 'morning' || s === 'noon' || s === 'afternoon' || s === 'night') return s;
+  } catch { /* ignore */ }
+  return 'auto';
+}
+
+export function saveScene(mode: SceneMode): void {
+  try {
+    localStorage.setItem(SCENE_KEY, mode);
+  } catch { /* ignore */ }
+}
+
 export function saveDailyGoal(goal: number): void {
   try {
     localStorage.setItem(DAILY_GOAL_KEY, String(Math.max(5, Math.min(500, Math.round(goal)))));

@@ -39,10 +39,12 @@ for (const dir of SUBJECT_DIRS) {
       continue;
     }
 
-    if (file === 'ly_thuyet.json') {
+    if (file === 'ly_thuyet.json' || file === 'bai_giang.json') {
       if (!Array.isArray(parsed)) {
         console.error(`❌ ${rel}: phải là mảng JSON.`);
         hasError = true;
+      } else if (file === 'bai_giang.json') {
+        console.log(`  📘 ${rel}: ${parsed.length} chương bài giảng`);
       }
       continue;
     }

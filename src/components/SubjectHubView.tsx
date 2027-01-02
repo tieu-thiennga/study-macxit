@@ -8,6 +8,7 @@ import {
   CheckCircle2,
   FileText,
   Flame,
+  GraduationCap,
   History,
   PenLine,
   RotateCcw,
@@ -211,7 +212,7 @@ export function SubjectHubView({
   onOpenWrongReview: (subject: SubjectId) => void;
   onOpenHistory: () => void;
   onQuickExam: (subject: SubjectId) => void;
-  onSelectSubject: (subject: SubjectId, tab: 'practice' | 'exam' | 'theory') => void;
+  onSelectSubject: (subject: SubjectId, tab: 'practice' | 'exam' | 'theory' | 'lecture') => void;
 }) {
   const today = useMemo(() => getTodayInfo(), []);
   const todayKey = todayISO();
@@ -665,11 +666,11 @@ export function SubjectHubView({
             </div>
           </div>
 
-          <div className="grid grid-cols-1 min-[390px]:grid-cols-3 gap-2">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
             <button
               type="button"
               onClick={() => onSelectSubject('pldc', 'practice')}
-              className="btn-coral px-3 text-[16px] inline-flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap"
+              className="btn-coral px-2.5 text-[15px] inline-flex items-center justify-center gap-1 cursor-pointer whitespace-nowrap"
             >
               <PenLine className="w-4 h-4 shrink-0 hidden sm:inline" />
               Luyện tập
@@ -677,7 +678,7 @@ export function SubjectHubView({
             <button
               type="button"
               onClick={() => onSelectSubject('pldc', 'exam')}
-              className="btn-glass-white px-3 text-[16px] inline-flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap"
+              className="btn-glass-white px-2.5 text-[15px] inline-flex items-center justify-center gap-1 cursor-pointer whitespace-nowrap"
             >
               <FileText className="w-4 h-4 shrink-0 hidden sm:inline" />
               Thi thử
@@ -685,10 +686,18 @@ export function SubjectHubView({
             <button
               type="button"
               onClick={() => onSelectSubject('pldc', 'theory')}
-              className="btn-glass-white px-3 text-[16px] inline-flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap"
+              className="btn-glass-white px-2.5 text-[15px] inline-flex items-center justify-center gap-1 cursor-pointer whitespace-nowrap"
             >
               <BookOpen className="w-4 h-4 shrink-0 hidden sm:inline" />
               Lý thuyết
+            </button>
+            <button
+              type="button"
+              onClick={() => onSelectSubject('pldc', 'lecture')}
+              className="btn-glass-white px-2.5 text-[15px] inline-flex items-center justify-center gap-1 cursor-pointer whitespace-nowrap"
+            >
+              <GraduationCap className="w-4 h-4 shrink-0 hidden sm:inline" />
+              Bài giảng
             </button>
           </div>
         </motion.article>

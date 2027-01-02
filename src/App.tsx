@@ -10,6 +10,7 @@ import {
   ChevronLeft,
   ChevronRight,
   FileText,
+  GraduationCap,
   Home,
   Moon,
   MoreHorizontal,
@@ -63,6 +64,7 @@ import { SubjectHubView } from './components/SubjectHubView';
 import { PracticeView } from './components/PracticeView';
 import { ExamView } from './components/ExamView';
 import { TheoryView } from './components/TheoryView';
+import { LectureView } from './components/LectureView';
 import { StatsView } from './components/StatsView';
 import { AuthModal } from './components/AuthModal';
 import { SearchModal } from './components/SearchModal';
@@ -419,6 +421,8 @@ export default function App() {
       ? 'exam'
       : activeTab === 'theory'
       ? 'theory'
+      : activeTab === 'lecture'
+      ? 'lecture'
       : activeTab === 'stats'
       ? 'stats'
       : 'hub';
@@ -435,6 +439,7 @@ export default function App() {
     { key: 'pldc', label: 'PLĐC', icon: Scale, onClick: () => openSubject('pldc', 'practice') },
     { key: 'exam', label: 'Thi thử', icon: FileText, onClick: () => goTab('exam') },
     { key: 'theory', label: 'Lý thuyết', icon: BookOpen, onClick: () => goTab('theory') },
+    { key: 'lecture', label: 'Bài giảng', icon: GraduationCap, onClick: () => openSubject('pldc', 'lecture') },
     {
       key: 'wrong',
       label: 'Câu sai',
@@ -773,6 +778,7 @@ export default function App() {
                   {activeTab === 'theory' && (
                     <TheoryView
                       subjectData={currentData}
+                      onOpenLecture={() => goTab('lecture')}
                       onPracticeSection={(ch, sec) => {
                         const first = currentData.questions.find(
                           (q) => q.chapter === ch && (subject === 'pldc' ? true : q.section === sec)
@@ -780,6 +786,38 @@ export default function App() {
                         handleUpdateFilter({
                           chapter: ch,
                           section: subject === 'pldc' ? 'all' : sec,
+                          deck: 'all',
+                          difficulty: 'all',
+                          mode: 'practice',
+                          questionId: first?.id ?? null,
+                        });
+                        goTab('practice');
+                      }}
+                    />
+                  )}
+
+                  {activeTab === 'lecture' && (
+                    <LectureView
+                      subjectData={currentData}
+                      onOpenTheory={() => goTab('theory')}
+                      onSwitchSubject={(sub) => {
+                        setSubject(sub);
+                        goTab('lecture');
+                      }}
+                      onPracticeChapter={(ch) => {
+                        // Map UFM lecture chapters (1..6) to PLĐC question bank chapters
+                        const mappedCh =
+                          subject === 'pldc'
+                            ? ch === 1
+                              ? 1
+                              : ch === 2
+                              ? 3
+                              : 6
+                            : ch;
+                        const first = currentData.questions.find((q) => q.chapter === mappedCh);
+                        handleUpdateFilter({
+                          chapter: mappedCh,
+                          section: 'all',
                           deck: 'all',
                           difficulty: 'all',
                           mode: 'practice',
@@ -914,6 +952,15 @@ export default function App() {
                       {savedTotal}
                     </span>
                   )}
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => openSubject('pldc', 'lecture')}
+                  className="w-full min-h-[48px] px-3 rounded-[14px] flex items-center gap-3 text-[16px] text-primary hover:bg-black/5 cursor-pointer"
+                >
+                  <GraduationCap className="w-5 h-5 text-[var(--coral)]" />
+                  <span>Bài giảng PLĐC (chi tiết)</span>
                 </button>
 
                 <button

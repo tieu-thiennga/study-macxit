@@ -1,0 +1,3707 @@
+[
+  {
+    "id": "law-b200-1",
+    "chapter": 1,
+    "section": "L1",
+    "number": 1,
+    "difficulty": "Dễ",
+    "question": "Trong xã hội cộng sản nguyên thủy phân bố dân cư theo:",
+    "options": [
+      "Tôn giáo",
+      "Quan hệ huyết thống",
+      "Đơn vị hành chính lãnh thổ",
+      "Hội đồng thị tộc, hội đồng bộ lạc"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo Giáo trình Lý luận Nhà nước và Pháp luật (Bài giảng PLĐC, Chương 1), xã hội cộng sản nguyên thủy tổ chức theo thị tộc, bào tộc, bộ lạc dựa trên quan hệ huyết thống; việc phân chia theo lãnh thổ chỉ xuất hiện khi có Nhà nước.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 1",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-2",
+    "chapter": 1,
+    "section": "L1",
+    "number": 2,
+    "difficulty": "Dễ",
+    "question": "Những quy phạm xã hội tồn tại trong chế độ cộng sản nguyên thủy là:",
+    "options": [
+      "Đạo đức",
+      "Tập quán",
+      "Tín điều tôn giáo",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Trong xã hội cộng sản nguyên thủy chưa có pháp luật; quan hệ xã hội được điều chỉnh bằng các quy phạm xã hội gồm đạo đức, tập quán và tín điều tôn giáo (Bài giảng PLĐC, Chương 2, mục 2.1.1).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 2",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-3",
+    "chapter": 1,
+    "section": "L1",
+    "number": 3,
+    "difficulty": "Dễ",
+    "question": "Nguyên nhân chủ yếu làm xuất hiện Nhà nước là:",
+    "options": [
+      "Do có sự phân công lao động trong xã hội",
+      "Do có sự phân hóa giai cấp và đấu tranh giai cấp trong xã hội",
+      "Do con người trong xã hội phải hợp sức lại để đắp đê chống bão lụt, đào kênh làm thủy lợi hay chống giặc ngoại xâm",
+      "Do ý chí của con người trong xã hội"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo quan điểm Mác – Lênin, Nhà nước ra đời do xuất hiện chế độ tư hữu (kinh tế) và sự phân hóa giai cấp, mâu thuẫn giai cấp gay gắt không thể điều hòa được (xã hội).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 3",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-4",
+    "chapter": 1,
+    "section": "L1",
+    "number": 4,
+    "difficulty": "Dễ",
+    "question": "Hình thái kinh tế - xã hội nào là chưa có Nhà nước?",
+    "options": [
+      "Hình thái KT – XH cộng sản chủ nghĩa",
+      "Hình thái KT – XH cộng sản nguyên thủy",
+      "Hình thái KT – XH tư bản chủ nghĩa",
+      "Hình thái KT – XH chiếm hữu nô lệ"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hình thái KT–XH cộng sản nguyên thủy là hình thái đầu tiên của loài người, chưa có tư hữu, chưa có giai cấp và chưa có Nhà nước.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 4",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-5",
+    "chapter": 1,
+    "section": "L1",
+    "number": 5,
+    "difficulty": "Dễ",
+    "question": "Theo quan điểm của chủ nghĩa Mác – Lênin thì:",
+    "options": [
+      "Nhà nước là hiện tượng tự nhiên",
+      "Nhà nước là hiện tượng xã hội mang tính lịch sử",
+      "Nhà nước là hiện tượng vĩnh cửu, bất biến",
+      "Nhà nước là hiện tượng xuất hiện và tồn tại cùng với sự xuất hiện, tồn tại của lịch sử xã hội loài người"
+    ],
+    "answerIndex": 1,
+    "explanation": "Chủ nghĩa Mác – Lênin khẳng định Nhà nước là một phạm trù lịch sử, là hiện tượng xã hội có quá trình phát sinh, phát triển và tiêu vong khi không còn giai cấp.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 5",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-6",
+    "chapter": 1,
+    "section": "L1",
+    "number": 6,
+    "difficulty": "Trung bình",
+    "question": "Trong các quan điểm phi Mác-xít về nguồn gốc Nhà nước thì quan điểm nào được coi là tiến bộ nhất:",
+    "options": [
+      "Quan điểm của những nhà nghiên cứu theo thuyết thần học",
+      "Quan điểm của những nhà nghiên cứu theo thuyết gia trưởng",
+      "Quan điểm của những nhà nghiên cứu theo thuyết khế ước xã hội",
+      "Quan điểm của những nhà nghiên cứu theo thuyết bạo lực"
+    ],
+    "answerIndex": 2,
+    "explanation": "Thuyết khế ước xã hội tiến bộ nhất trong các thuyết phi Mác-xít vì phủ nhận nguồn gốc thần quyền, khẳng định Nhà nước ra đời do sự thỏa thuận của nhân dân và quyền lực nhà nước thuộc về nhân dân.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 6",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-7",
+    "chapter": 1,
+    "section": "L1",
+    "number": 7,
+    "difficulty": "Dễ",
+    "question": "Bản chất Nhà nước được thể hiện:",
+    "options": [
+      "Bất cứ nhà nước nào cũng thể hiện bản chất giai cấp rõ nét hơn bản chất xã hội",
+      "Bất cứ nhà nước nào cũng chỉ là bộ máy dùng để duy trì sự thống trị của giai cấp này đối với giai cấp khác",
+      "Bất cứ nhà nước nào cũng thể hiện bản chất xã hội rõ nét hơn bản chất giai cấp",
+      "Bất cứ nhà nước nào cũng đều mang bản chất giai cấp và bản chất xã hội"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo Giáo trình Lý luận Nhà nước và Pháp luật, bản chất của mọi nhà nước đều gồm hai thuộc tính cơ bản là tính giai cấp và tính xã hội.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 7",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-8",
+    "chapter": 1,
+    "section": "L1",
+    "number": 8,
+    "difficulty": "Trung bình",
+    "question": "Bản chất giai cấp của nhà nước được thể hiện:",
+    "options": [
+      "Nhà nước là công cụ sắc bén nhất để quản lý mọi mặt đời sống xã hội",
+      "Nhà nước là một bộ máy trấn áp đặc biệt của giai cấp này đối với giai cấp khác",
+      "Nhà nước là công cụ để bảo vệ an ninh chính trị, trật tự an toàn xã hội",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Tính giai cấp của Nhà nước thể hiện ở việc Nhà nước là bộ máy trấn áp đặc biệt do giai cấp thống trị tổ chức ra để bảo vệ lợi ích của mình; các phương án A và C nghiêng về vai trò/bản chất xã hội.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 8",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-9",
+    "chapter": 1,
+    "section": "L1",
+    "number": 9,
+    "difficulty": "Dễ",
+    "question": "Bản chất xã hội của nhà nước được thể hiện:",
+    "options": [
+      "Nhà nước là công cụ sắc bén để duy trì sự thống trị giai cấp",
+      "Nhà nước là công cụ của đa số nhân dân lao động sử dụng để trấn áp lại thiểu số giai cấp bóc lột đã bị lật đổ cùng với bọn tội phạm phản động",
+      "Nhà nước là bộ máy nhằm bảo đảm trật tự an toàn xã hội và đảm đương các công việc chung của xã hội",
+      "Nhà nước là một bộ máy cưỡng chế đặc biệt nằm trong tay giai cấp cầm quyền"
+    ],
+    "answerIndex": 2,
+    "explanation": "Tính xã hội thể hiện ở việc Nhà nước đại diện cho lợi ích chung, quản lý đời sống cộng đồng, bảo đảm trật tự an toàn xã hội và giải quyết các công việc chung.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 9",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-10",
+    "chapter": 1,
+    "section": "L1",
+    "number": 10,
+    "difficulty": "Trung bình",
+    "question": "Nhà nước có mấy thuộc tính:",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giáo trình PLĐC (Chương 1, mục 1.2) xác định Nhà nước có 5 đặc trưng (thuộc tính) cơ bản: quyền lực công cộng đặc biệt, phân chia dân cư theo lãnh thổ, chủ quyền quốc gia, ban hành pháp luật và quy định thu thuế.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 10",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-11",
+    "chapter": 1,
+    "section": "L1",
+    "number": 11,
+    "difficulty": "Trung bình",
+    "question": "Thuộc tính của Nhà nước được thể hiện:",
+    "options": [
+      "Nhà nước thiết lập một quyền lực xã hội",
+      "Nhà nước có quyền ban hành những nội quy, điều lệ",
+      "Nhà nước có lãnh thổ và thực hiện sự phân chia dân cư thành các đơn vị hành chính lãnh thổ",
+      "Nhà nước có quyền quản lý mọi mặt đời sống xã hội"
+    ],
+    "answerIndex": 2,
+    "explanation": "Phân chia dân cư theo các đơn vị hành chính – lãnh thổ là một trong 5 đặc trưng (thuộc tính) cơ bản của Nhà nước; A thiếu tính 'công cộng đặc biệt', B sai vì phải là 'pháp luật' chứ không phải nội quy/điều lệ.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 11",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-12",
+    "chapter": 1,
+    "section": "L1",
+    "number": 12,
+    "difficulty": "Dễ",
+    "question": "Nhà nước nào cũng có chức năng:",
+    "options": [
+      "Bảo đảm trật tự an toàn xã hội",
+      "Tổ chức và quản lý nền kinh tế",
+      "Đối nội và đối ngoại",
+      "Thiết lập mối quan hệ ngoại giao"
+    ],
+    "answerIndex": 2,
+    "explanation": "Căn cứ vào phạm vi hoạt động, chức năng của mọi nhà nước được chia thành hai nhóm cơ bản là chức năng đối nội và chức năng đối ngoại (Bài giảng PLĐC, Chương 1, mục 1.3.2).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 12",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-13",
+    "chapter": 1,
+    "section": "L1",
+    "number": 13,
+    "difficulty": "Trung bình",
+    "question": "Khi nghiên cứu về chức năng của nhà nước, thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Chức năng đối nội và chức năng đối ngoại là quan trọng như nhau",
+      "Chức năng đối nội của nhà nước là cơ sở cho việc thực hiện chức năng đối ngoại",
+      "Kết quả của việc thực hiện chức năng đối ngoại có tác động đến việc thực hiện chức năng đối nội",
+      "Chức năng đối nội có vai trò quan trọng hơn chức năng đối ngoại"
+    ],
+    "answerIndex": 0,
+    "explanation": "Trong lý luận Nhà nước và Pháp luật, chức năng đối nội giữ vai trò quyết định, quan trọng hơn và là cơ sở cho việc thực hiện chức năng đối ngoại nên không phải 'quan trọng như nhau'.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 13",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-14",
+    "chapter": 1,
+    "section": "L1",
+    "number": 14,
+    "difficulty": "Trung bình",
+    "question": "Nguyên nhân dẫn đến sự thay thế các kiểu Nhà nước trong lịch sử là:",
+    "options": [
+      "Do ý chí của giai cấp thống trị xã hội",
+      "Do sự phát triển tự nhiên của xã hội",
+      "Do mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất trong xã hội",
+      "Do sự vận động, phát triển, thay thế các hình thái kinh tế - xã hội mà nhân tố làm nên sự thay thế đó là các cuộc cách mạng xã hội"
+    ],
+    "answerIndex": 3,
+    "explanation": "Sự thay thế các kiểu nhà nước bắt nguồn từ quy luật vận động, thay thế lẫn nhau giữa các hình thái KT–XH thông qua các cuộc cách mạng xã hội.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 14",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-15",
+    "chapter": 1,
+    "section": "L1",
+    "number": 15,
+    "difficulty": "Trung bình",
+    "question": "Khi nghiên cứu về các kiểu Nhà nước trong lịch sử, thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Tương ứng với mỗi hình thái kinh tế - xã hội trong lịch sử",
+      "Cơ sở để xác định kiểu Nhà nước là các yếu tố kinh tế - xã hội tồn tại trong một giai đoạn lịch sử nhất định",
+      "Nguyên nhân dẫn đến sự thay thế các kiểu nhà nước trong lịch sử là do sự vận động, thay thế các hình thái kinh tế - xã hội",
+      "Kiểu nhà nước sau bao giờ cũng tiến bộ hơn kiểu nhà nước trước"
+    ],
+    "answerIndex": 0,
+    "explanation": "Khẳng định A sai vì không phải mỗi hình thái KT–XH nào cũng có một kiểu nhà nước (hình thái cộng sản nguyên thủy không có nhà nước); chỉ có 4 kiểu nhà nước tương ứng 4 hình thái KT–XH có giai cấp.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 15",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-17",
+    "chapter": 1,
+    "section": "L1",
+    "number": 17,
+    "difficulty": "Dễ",
+    "question": "Hình thức chính thể của nhà nước bao gồm các loại:",
+    "options": [
+      "Chính thể quân chủ và cộng hòa dân chủ",
+      "Chính thể quân chủ và cộng hòa",
+      "Chính thể cộng hòa tổng thống và cộng hòa đại nghị",
+      "Chính thể quân chủ tuyệt đối và quân chủ tương đối"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hình thức chính thể có hai dạng cơ bản là chính thể quân chủ và chính thể cộng hòa (Bài giảng PLĐC, Chương 1, mục 1.4.2).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 17",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-18",
+    "chapter": 1,
+    "section": "L1",
+    "number": 18,
+    "difficulty": "Dễ",
+    "question": "Chính thể quân chủ tuyệt đối thường xuất hiện ở chế độ xã hội nào?",
+    "options": [
+      "Cộng sản nguyên thủy",
+      "Phong kiến",
+      "Chiếm hữu nô lệ",
+      "Tư bản chủ nghĩa"
+    ],
+    "answerIndex": 1,
+    "explanation": "Chính thể quân chủ tuyệt đối (quyền lực tối cao tập trung toàn bộ vào nhà vua) phổ biến điển hình ở chế độ phong kiến.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 18",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-19",
+    "chapter": 1,
+    "section": "L1",
+    "number": 19,
+    "difficulty": "Dễ",
+    "question": "Hình thức chính thể nào là phổ biến trên thế giới?",
+    "options": [
+      "Cộng hòa tổng thống",
+      "Quân chủ lập hiến",
+      "Cộng hòa đại nghị",
+      "Cộng hòa dân chủ"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo Bài giảng PLĐC (Chương 1, mục 1.4.2a), chính thể cộng hòa dân chủ là hình thức phổ biến nhất trên thế giới hiện nay (với các biến dạng như cộng hòa đại nghị, tổng thống, lưỡng tính...).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 19",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-20",
+    "chapter": 1,
+    "section": "L1",
+    "number": 20,
+    "difficulty": "Dễ",
+    "question": "Hình thức nhà nước được tạo thành từ các yếu tố:",
+    "options": [
+      "Hình thức kinh tế, chế độ kinh tế - chính trị, cấu trúc lãnh thổ",
+      "Chế độ chính trị, chế độ kinh tế, chế độ văn hóa",
+      "Hình thức chính thể, cấu trúc lãnh thổ, chế độ chính trị",
+      "Hình thức cấu trúc, hình thức chính thể, chế độ kinh tế - chính trị"
+    ],
+    "answerIndex": 2,
+    "explanation": "Hình thức nhà nước gồm 3 yếu tố hợp thành: hình thức chính thể, hình thức cấu trúc nhà nước (lãnh thổ) và chế độ chính trị.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 20",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-21",
+    "chapter": 2,
+    "section": "L2",
+    "number": 21,
+    "difficulty": "Dễ",
+    "question": "Khi nghiên cứu về bộ máy nhà nước Việt Nam thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Chính phủ có quyền giám sát toàn bộ hoạt động của Nhà nước",
+      "Quốc hội là cơ quan nắm giữ và thực hiện cả ba quyền lập pháp, hành pháp, tư pháp",
+      "Hội đồng nhân dân do nhân dân trực tiếp bầu ra",
+      "Ủy ban nhân dân do nhân dân trực tiếp bầu ra"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo Điều 113 Hiến pháp 2013, Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương do nhân dân địa phương trực tiếp bầu ra; UBND do HĐND cùng cấp bầu.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 21",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-22",
+    "chapter": 2,
+    "section": "L2",
+    "number": 22,
+    "difficulty": "Dễ",
+    "question": "Trong bộ máy nhà nước Việt Nam thì:",
+    "options": [
+      "Quốc hội có quyền ban hành tất cả các văn bản quy phạm pháp luật",
+      "Chính phủ là cơ quan quyền lực nhà nước cao nhất",
+      "Chính phủ là cơ quan chấp hành và điều hành",
+      "Hội đồng nhân dân là cơ quan hành chính nhà nước ở địa phương, đại diện cho nhân dân ở địa phương"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo Điều 94 Hiến pháp 2013, Chính phủ là cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp và là cơ quan chấp hành của Quốc hội (HP 1992 ghi rõ 'cơ quan chấp hành và hành chính nhà nước cao nhất').",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 22",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-23",
+    "chapter": 2,
+    "section": "L2",
+    "number": 23,
+    "difficulty": "Trung bình",
+    "question": "Việc thực hiện quyền lực trong nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam có sự:",
+    "options": [
+      "Phân chia quyền lực",
+      "Phân công, phân nhiệm và phối hợp trong việc thực hiện quyền lực nhà nước",
+      "Ba quyền lập pháp, hành pháp và tư pháp được giao tách bạch cho 3 cơ quan Quốc hội, Chính phủ và Tòa án",
+      "Tập trung quyền lực vào Quốc hội và Chính phủ"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo Khoản 3 Điều 2 Hiến pháp 2013 (kế thừa HP 1992 sửa đổi 2001), quyền lực nhà nước là thống nhất, có sự phân công, phối hợp và kiểm soát giữa các cơ quan trong thực hiện quyền lập pháp, hành pháp, tư pháp.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 23",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-24",
+    "chapter": 2,
+    "section": "L2",
+    "number": 24,
+    "difficulty": "Dễ",
+    "question": "Cơ quan thường trực của Quốc hội nước ta là:",
+    "options": [
+      "Ủy ban Quốc hội",
+      "Ủy ban Thường vụ Quốc hội",
+      "Ủy ban kinh tế và ngân sách",
+      "Ủy ban đối nội và đối ngoại"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo Điều 73 Hiến pháp 2013, Ủy ban Thường vụ Quốc hội là cơ quan thường trực của Quốc hội.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 24",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-25",
+    "chapter": 2,
+    "section": "L2",
+    "number": 25,
+    "difficulty": "Trung bình",
+    "question": "Việc tổ chức, thực hiện quyền lực nhà nước ở nước ta được thể hiện:",
+    "options": [
+      "Quyền lực Nhà nước thuộc về cơ quan cấp cao, do nhân dân bầu ra theo nhiệm kỳ",
+      "Quyền lực nhà nước thuộc về người đứng đầu nhà nước",
+      "Quyền lực nhà nước tập trung toàn bộ hay một phần nào trong tay người đứng đầu nhà nước",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Việt Nam theo chính thể cộng hòa dân chủ nên quyền lực nhà nước tối cao thuộc về cơ quan đại diện do nhân dân bầu ra theo nhiệm kỳ (Quốc hội), không tập trung vào cá nhân nguyên thủ như chế độ quân chủ.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 25",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-26",
+    "chapter": 1,
+    "section": "L1",
+    "number": 26,
+    "difficulty": "Trung bình",
+    "question": "Bộ máy Nhà nước nói chung thường có mấy hệ thống cơ quan:",
+    "options": [
+      "Một",
+      "Hai",
+      "Ba",
+      "Bốn"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo Bài giảng PLĐC (Chương 1, mục 1.5.1), thông thường bộ máy nhà nước của các quốc gia gồm 3 loại/hệ thống cơ quan: lập pháp, hành pháp và tư pháp (riêng VN có 4 hệ thống gồm cả Viện kiểm sát).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 26",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-27",
+    "chapter": 2,
+    "section": "L2",
+    "number": 27,
+    "difficulty": "Dễ",
+    "question": "Nhà nước Việt Nam dân chủ cộng hòa có chủ quyền quốc gia khi nào?",
+    "options": [
+      "Năm 1930",
+      "Năm 1945",
+      "Năm 1954",
+      "Năm 1975"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ngày 02/9/1945, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập khai sinh nước Việt Nam Dân chủ Cộng hòa, xác lập chủ quyền quốc gia của Việt Nam.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 27",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-28",
+    "chapter": 2,
+    "section": "L2",
+    "number": 28,
+    "difficulty": "Trung bình",
+    "question": "Việc tổ chức, thực hiện quyền lực nhà nước Cộng hòa XHCN Việt Nam theo nguyên tắc nào?",
+    "options": [
+      "Phân quyền",
+      "Tập quyền XHCN",
+      "Tam quyền phân lập",
+      "Quyền lực Nhà nước tập trung thống nhất vào Quốc hội và Chính phủ"
+    ],
+    "answerIndex": 1,
+    "explanation": "Nhà nước CHXHCN Việt Nam tổ chức quyền lực theo nguyên tắc tập quyền XHCN (quyền lực nhà nước thống nhất thuộc về nhân dân, tập trung tại Quốc hội, có sự phân công, phối hợp và kiểm soát theo Điều 2 HP 2013).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 28",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-29",
+    "chapter": 2,
+    "section": "L2",
+    "number": 29,
+    "difficulty": "Dễ",
+    "question": "Bản chất Nhà nước Cộng hòa XHCN Việt Nam được thể hiện:",
+    "options": [
+      "Tất cả quyền lực Nhà nước thuộc về nhân dân",
+      "Là Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "Nhân dân được kiểm tra, giám sát hoạt động của các cơ quan Nhà nước",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo Điều 2 và Điều 8 Hiến pháp 2013, Nhà nước CHXHCN Việt Nam là Nhà nước pháp quyền XHCN của nhân dân, do nhân dân, vì nhân dân; tất cả quyền lực nhà nước thuộc về nhân dân.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 29",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-30",
+    "chapter": 2,
+    "section": "L2",
+    "number": 30,
+    "difficulty": "Dễ",
+    "question": "Chức năng đối nội của Nhà nước Việt Nam được thể hiện:",
+    "options": [
+      "Gia nhập các tổ chức quốc tế và khu vực",
+      "Tổ chức và quản lý nền kinh tế, thiết lập quan hệ đối ngoại",
+      "Tổ chức và quản lý các mặt kinh tế, văn hóa, giáo dục, khoa học – công nghệ, bảo đảm trật tự an toàn xã hội và các quyền, lợi ích hợp pháp của công dân",
+      "Bao gồm cả A, B, C"
+    ],
+    "answerIndex": 2,
+    "explanation": "Chức năng đối nội là hoạt động cơ bản của Nhà nước diễn ra trong phạm vi nội bộ đất nước (kinh tế, văn hóa, giáo dục, KH–CN, an ninh trật tự, quyền công dân); A và 'quan hệ đối ngoại' ở B thuộc chức năng đối ngoại.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 30",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-31",
+    "chapter": 2,
+    "section": "L2",
+    "number": 31,
+    "difficulty": "Dễ",
+    "question": "Bộ máy Nhà nước Cộng hòa XHCN Việt Nam gồm có mấy loại cơ quan?",
+    "options": [
+      "Cơ quan lập pháp, cơ quan hành pháp, cơ quan tư pháp",
+      "Cơ quan Quốc hội, cơ quan Chính phủ, cơ quan xét xử",
+      "Cơ quan quyền lực, cơ quan quản lý Nhà nước, cơ quan xét xử, cơ quan kiểm sát",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo Hiến pháp 2013 (Bài giảng PLĐC, Chương 1, mục 1.5.3), bộ máy Nhà nước CHXHCN Việt Nam gồm 4 hệ thống cơ quan: quyền lực nhà nước, hành chính/quản lý nhà nước, xét xử (Tòa án) và kiểm sát (VKS).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 31",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-32",
+    "chapter": 2,
+    "section": "L2",
+    "number": 32,
+    "difficulty": "Dễ",
+    "question": "Trong bộ máy Nhà nước Cộng hòa XHCN Việt Nam thì Quốc hội là:",
+    "options": [
+      "Cơ quan quyền lực Nhà nước cao nhất",
+      "Cơ quan đại biểu cao nhất của nhân dân",
+      "Cơ quan có quyền lập hiến, lập pháp",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo Điều 69 Hiến pháp 2013, Quốc hội là cơ quan đại biểu cao nhất của nhân dân, cơ quan quyền lực nhà nước cao nhất và thực hiện quyền lập hiến, lập pháp.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 32",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-33",
+    "chapter": 2,
+    "section": "L2",
+    "number": 33,
+    "difficulty": "Dễ",
+    "question": "Hình thức cấu trúc lãnh thổ của Nhà nước Cộng hòa XHCN Việt Nam là:",
+    "options": [
+      "Nhà nước đơn nhất",
+      "Nhà nước liên bang",
+      "Nhà nước liên minh",
+      "Nhà nước tự trị"
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo Điều 1 Hiến pháp 2013, Việt Nam là nhà nước đơn nhất có lãnh thổ thống nhất, một hệ thống pháp luật và một hệ thống cơ quan nhà nước từ trung ương đến địa phương.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 33",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-34",
+    "chapter": 2,
+    "section": "L2",
+    "number": 34,
+    "difficulty": "Dễ",
+    "question": "Hình thức chính thể của Nhà nước Cộng hòa XHCN Việt Nam là:",
+    "options": [
+      "Quân chủ",
+      "Cộng hòa",
+      "Cộng hòa dân chủ",
+      "Quân chủ đại nghị"
+    ],
+    "answerIndex": 2,
+    "explanation": "Hình thức chính thể của Nhà nước CHXHCN Việt Nam là chính thể cộng hòa dân chủ (dạng cộng hòa xã hội chủ nghĩa).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 34",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-35",
+    "chapter": 2,
+    "section": "L2",
+    "number": 35,
+    "difficulty": "Dễ",
+    "question": "Chủ tịch nước ta có quyền:",
+    "options": [
+      "Quyết định mọi vấn đề quan trọng của đất nước",
+      "Lập hiến và lập pháp",
+      "Thay mặt Nhà nước để quyết định mọi vấn đề đối nội và đối ngoại",
+      "Công bố Hiến pháp, luật và pháp lệnh"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo khoản 1 Điều 88 Hiến pháp 2013, Chủ tịch nước có thẩm quyền công bố Hiến pháp, luật, pháp lệnh; A và B thuộc thẩm quyền Quốc hội.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 35",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-36",
+    "chapter": 2,
+    "section": "L2",
+    "number": 36,
+    "difficulty": "Dễ",
+    "question": "Hội đồng nhân dân các cấp là:",
+    "options": [
+      "Do Quốc hội bầu ra",
+      "Cơ quan hành chính Nhà nước ở địa phương",
+      "Cơ quan quyền lực Nhà nước ở địa phương",
+      "Cơ quan chấp hành Hiến pháp, luật, các văn bản của các cơ quan Nhà nước cấp trên"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo Điều 113 Hiến pháp 2013, Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, đại diện cho ý chí, nguyện vọng và quyền làm chủ của nhân dân.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 36",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-37",
+    "chapter": 2,
+    "section": "L2",
+    "number": 37,
+    "difficulty": "Trung bình",
+    "question": "Khi nghiên cứu về chức năng, nhiệm vụ của các cơ quan trong bộ máy Nhà nước Việt Nam, thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Quốc hội là cơ quan duy nhất có quyền lập pháp",
+      "Chính phủ là cơ quan hành pháp",
+      "Viện kiểm sát là cơ quan duy nhất có quyền truy tố người phạm tội",
+      "Tòa án là cơ quan duy nhất có quyền xét xử và thi hành án"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo Điều 102 Hiến pháp 2013, Tòa án chỉ là cơ quan xét xử, thực hiện quyền tư pháp; hoạt động thi hành án do hệ thống cơ quan thi hành án (thuộc hành pháp) thực hiện.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 37",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-38",
+    "chapter": 3,
+    "section": "L3",
+    "number": 38,
+    "difficulty": "Dễ",
+    "question": "Khi nghiên cứu về nguồn gốc của Nhà nước và Pháp luật, thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Nhà nước và pháp luật cùng phát sinh, tồn tại trong xã hội có giai cấp",
+      "Nhà nước và pháp luật ra đời và tồn tại cùng với sự xuất hiện, tồn tại của lịch sử xã hội loài người",
+      "Nhà nước và Pháp luật có cùng lịch sử ra đời, tồn tại, phát triển và tiêu vong",
+      "Nhà nước và Pháp luật là hiện tượng xã hội mang tính lịch sử"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pháp luật và Nhà nước không ra đời cùng với loài người (xã hội cộng sản nguyên thủy chưa có Nhà nước và pháp luật); chúng chỉ xuất hiện khi có tư hữu và phân hóa giai cấp.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 38",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-39",
+    "chapter": 3,
+    "section": "L3",
+    "number": 39,
+    "difficulty": "Dễ",
+    "question": "Nguyên nhân ra đời của Nhà nước và Pháp luật là:",
+    "options": [
+      "Hoàn toàn giống nhau",
+      "Hoàn toàn khác nhau",
+      "Do nhu cầu chủ quan của xã hội",
+      "Do nhu cầu khách quan của xã hội"
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo Bài giảng PLĐC (Chương 2, mục 2.1.1), những nguyên nhân làm phát sinh Nhà nước (chế độ tư hữu và mâu thuẫn giai cấp không thể điều hòa) cũng chính là nguyên nhân dẫn đến sự ra đời của pháp luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 39",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-40",
+    "chapter": 3,
+    "section": "L3",
+    "number": 40,
+    "difficulty": "Dễ",
+    "question": "Pháp luật không tồn tại trong xã hội nào?",
+    "options": [
+      "Xã hội không có tư hữu",
+      "Xã hội không có giai cấp",
+      "Xã hội không có Nhà nước",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pháp luật chỉ tồn tại trong xã hội có chế độ tư hữu, có giai cấp và có Nhà nước; vì vậy không tồn tại trong xã hội đáp ứng cả ba đặc điểm trên.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 40",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-41",
+    "chapter": 3,
+    "section": "L3",
+    "number": 41,
+    "difficulty": "Dễ",
+    "question": "Theo quan điểm của chủ nghĩa Mác – Lênin về Pháp luật thì:",
+    "options": [
+      "Pháp luật là một hiện tượng xã hội mang tính lịch sử",
+      "Pháp luật là một hiện tượng xã hội",
+      "Pháp luật là một hiện tượng tự nhiên",
+      "Pháp luật là một hiện tượng tồn tại mãi mãi cùng với sự tồn tại của lịch sử xã hội loài người"
+    ],
+    "answerIndex": 0,
+    "explanation": "Phương án A đầy đủ và chính xác nhất: theo chủ nghĩa Mác – Lênin, pháp luật là hiện tượng xã hội mang tính lịch sử (có phát sinh, phát triển và tiêu vong).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 41",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-42",
+    "chapter": 3,
+    "section": "L3",
+    "number": 42,
+    "difficulty": "Dễ",
+    "question": "Con đường hình thành pháp luật là do:",
+    "options": [
+      "Giai cấp thống trị lập ra",
+      "Có sự vận động, thay đổi, phát triển của xã hội chuyển từ nền kinh tế tự nhiên sang nền kinh tế sản xuất",
+      "Nhà nước đặt ra hoặc thừa nhận",
+      "Xuất phát từ những phong tục, tập quán, tín điều tôn giáo trong xã hội"
+    ],
+    "answerIndex": 2,
+    "explanation": "Pháp luật được hình thành bằng hai con đường thông qua Nhà nước: Nhà nước thừa nhận các quy tắc xã hội sẵn có (tập quán, tiền lệ) hoặc trực tiếp đặt ra các quy phạm pháp luật mới.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 42",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-43",
+    "chapter": 3,
+    "section": "L3",
+    "number": 43,
+    "difficulty": "Dễ",
+    "question": "Pháp luật là:",
+    "options": [
+      "Những quy định mang tính chất bắt buộc chung cho mọi người trong xã hội",
+      "Những quy định mang tính cưỡng chế đối với các cơ quan, tổ chức trong xã hội",
+      "Những quy định do cơ quan Nhà nước ban hành theo trình tự, thủ tục nhất định",
+      "Những quy tắc xử sự mang tính chất bắt buộc chung do Nhà nước đặt ra hoặc thừa nhận, được Nhà nước bảo đảm thực hiện"
+    ],
+    "answerIndex": 3,
+    "explanation": "Đây là định nghĩa đầy đủ nhất về pháp luật trong Giáo trình Lý luận Nhà nước và Pháp luật (Bài giảng PLĐC, Chương 2, mục 2.1.1).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 43",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-44",
+    "chapter": 3,
+    "section": "L3",
+    "number": 44,
+    "difficulty": "Trung bình",
+    "question": "Khi nghiên cứu về bản chất của Pháp luật, thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Pháp luật là ý chí giai cấp thống trị được đề lên thành luật",
+      "Pháp luật bao giờ cũng thể hiện bản chất giai cấp rõ nét hơn bản chất xã hội",
+      "Pháp luật là hiện tượng vừa mang tính giai cấp, vừa mang tính xã hội",
+      "Pháp luật vừa mang tính chủ quan lại vừa mang tính khách quan"
+    ],
+    "answerIndex": 1,
+    "explanation": "Mức độ thể hiện tính giai cấp và tính xã hội của pháp luật thay đổi tùy theo từng kiểu pháp luật và từng giai đoạn lịch sử, không phải bao giờ tính giai cấp cũng rõ nét hơn tính xã hội.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 44",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-45",
+    "chapter": 3,
+    "section": "L3",
+    "number": 45,
+    "difficulty": "Dễ",
+    "question": "Bản chất giai cấp của Pháp luật được thể hiện:",
+    "options": [
+      "Pháp luật là ý chí của giai cấp thống trị được đề lên thành pháp luật",
+      "Pháp luật chính là sự phản chiếu thực tại khách quan",
+      "Pháp luật là công cụ hữu hiệu để tổ chức quản lý xã hội",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tính giai cấp của pháp luật thể hiện rõ nhất ở việc pháp luật phản ánh ý chí của giai cấp thống trị được Nhà nước thể chế hóa thành quy tắc xử sự bắt buộc chung.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 45",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-46",
+    "chapter": 3,
+    "section": "L3",
+    "number": 46,
+    "difficulty": "Dễ",
+    "question": "Pháp luật có mấy thuộc tính?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pháp luật có 3 thuộc tính cơ bản: tính quy phạm phổ biến; tính xác định chặt chẽ về mặt hình thức; tính cưỡng chế và được bảo đảm thực hiện bằng Nhà nước (Bài giảng PLĐC, Chương 2, mục 2.1.2.2).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 46",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-47",
+    "chapter": 3,
+    "section": "L3",
+    "number": 47,
+    "difficulty": "Trung bình",
+    "question": "Chọn phương án đúng nhất điền vào chỗ trống: Xuất phát từ …………, cho nên bất cứ Nhà nước nào cũng dùng pháp luật làm phương tiện chủ yếu để quản lý mọi mặt đời sống xã hội.",
+    "options": [
+      "Tính cưỡng chế của pháp luật",
+      "Tính quy phạm và phổ biến của pháp luật",
+      "Tính xác định chặt chẽ về mặt hình thức của pháp luật",
+      "Những thuộc tính cơ bản của pháp luật"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pháp luật là phương tiện quản lý xã hội chủ yếu và hiệu quả nhất do tổng hợp cả 3 thuộc tính cơ bản tạo nên ưu thế vượt trội so với các quy phạm xã hội khác.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 47",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-48",
+    "chapter": 3,
+    "section": "L3",
+    "number": 48,
+    "difficulty": "Dễ",
+    "question": "Việc thực hiện pháp luật được đảm bảo bằng:",
+    "options": [
+      "Đường lối, chính sách của Nhà nước",
+      "Hệ thống các cơ quan bảo vệ Pháp luật của Nhà nước",
+      "Cưỡng chế Nhà nước",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Nhà nước bảo đảm pháp luật được thực hiện thông qua nhiều biện pháp đồng bộ gồm đường lối/chính sách, tổ chức bộ máy cơ quan bảo vệ pháp luật và biện pháp cưỡng chế nhà nước.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 48",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-49",
+    "chapter": 3,
+    "section": "L3",
+    "number": 49,
+    "difficulty": "Trung bình",
+    "question": "Khi nghiên cứu về chức năng của Pháp luật, thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Pháp luật điều chỉnh tất cả các mối quan hệ nảy sinh trong xã hội",
+      "Pháp luật là công cụ hữu hiệu để bảo vệ lợi ích của mọi giai cấp, tầng lớp và mọi cá nhân trong xã hội",
+      "Pháp luật sinh ra là nhằm cưỡng chế đối với con người",
+      "Pháp luật điều chỉnh những mối quan hệ xã hội mang tính chất phổ biến, điển hình và ổn định"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pháp luật không điều chỉnh mọi quan hệ xã hội (như tình bạn, tình yêu) mà chỉ điều chỉnh các quan hệ xã hội cơ bản, phổ biến, điển hình và ổn định.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 49",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-50",
+    "chapter": 3,
+    "section": "L3",
+    "number": 50,
+    "difficulty": "Dễ",
+    "question": "Pháp luật có chức năng:",
+    "options": [
+      "Là phương tiện chủ yếu để quản lý mọi mặt đời sống xã hội",
+      "Điều chỉnh và bảo vệ các quan hệ xã hội chủ yếu",
+      "Là cơ sở để hoàn thiện bộ máy nhà nước",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Đáp án đề thi chuẩn chọn D (bao quát cả điều chỉnh, bảo vệ và vai trò quản lý, xây dựng bộ máy nhà nước); lưu ý về lý luận thuần túy, 3 chức năng chính là điều chỉnh, bảo vệ và giáo dục.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 50",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-51",
+    "chapter": 3,
+    "section": "L3",
+    "number": 51,
+    "difficulty": "Dễ",
+    "question": "Vai trò của pháp luật được thể hiện:",
+    "options": [
+      "Là công cụ để nhà nước thực hiện sự cưỡng chế đối với những cơ quan, tổ chức, đơn vị, cá nhân trong xã hội.",
+      "Là phương tiện chủ yếu để nhà nước quản lý xã hội.",
+      "Là phương tiện chủ yếu để nhà nước quản lý mọi mặt đời sống xã hội và bảo vệ các quyền, lợi ích hợp pháp của công dân.",
+      "Là công cụ để nhà nước thực hiện sự cưỡng chế đối với những hành vi vi phạm pháp luật và tội phạm."
+    ],
+    "answerIndex": 2,
+    "explanation": "Phương án C đầy đủ nhất: pháp luật vừa là phương tiện chủ yếu để Nhà nước quản lý mọi mặt đời sống xã hội, vừa là phương tiện bảo vệ quyền và lợi ích hợp pháp của công dân.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 51",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-52",
+    "chapter": 3,
+    "section": "L3",
+    "number": 52,
+    "difficulty": "Dễ",
+    "question": "Pháp luật là phương tiện để:",
+    "options": [
+      "Bảo vệ các quyền, lợi ích hợp pháp của công dân",
+      "Nhà nước sử dụng làm công cụ chủ yếu quản lý mọi mặt đời sống xã hội",
+      "Hoàn thiện bộ máy nhà nước và tạo lập mối quan hệ ngoại giao",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cả A, B, C đều phản ánh đúng vai trò của pháp luật trong quản lý nhà nước, bảo vệ quyền công dân và tổ chức bộ máy nhà nước, đối ngoại.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 52",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-54",
+    "chapter": 3,
+    "section": "L3",
+    "number": 54,
+    "difficulty": "Dễ",
+    "question": "Đáp án nào sau đây thể hiện thuộc tính của pháp luật?",
+    "options": [
+      "Tính chính xác",
+      "Tính quy phạm và phổ biến",
+      "Tính minh bạch",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Trong 3 thuộc tính cơ bản của pháp luật (quy phạm phổ biến; xác định chặt chẽ về hình thức; bảo đảm thực hiện bằng Nhà nước), đáp án B là thuộc tính chính xác.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 54",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-55",
+    "chapter": 3,
+    "section": "L3",
+    "number": 55,
+    "difficulty": "Dễ",
+    "question": "Khi nghiên cứu về các thuộc tính của pháp luật, thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Bất kỳ cá nhân, tổ chức nào khi vi phạm pháp luật đều có thể bị áp dụng biện pháp chế tài",
+      "Việc tuân theo pháp luật thường phụ thuộc vào ý muốn chủ quan của con người",
+      "Pháp luật là thước đo cho hành vi xử sự của con người",
+      "Pháp luật và đạo đức đều mang tính quy phạm"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pháp luật có tính bắt buộc chung và được bảo đảm bằng cưỡng chế nhà nước, do đó việc tuân theo pháp luật không phụ thuộc vào ý muốn chủ quan của cá nhân.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 55",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-56",
+    "chapter": 3,
+    "section": "L3",
+    "number": 56,
+    "difficulty": "Dễ",
+    "question": "Quy phạm pháp luật và quy phạm xã hội:",
+    "options": [
+      "Hoàn toàn giống nhau",
+      "Hoàn toàn khác nhau",
+      "Có điểm giống nhau và khác nhau",
+      "Chỉ có điểm khác nhau, không có điểm giống nhau"
+    ],
+    "answerIndex": 2,
+    "explanation": "QPPL là một loại quy phạm xã hội đặc biệt nên vừa có điểm giống (là quy tắc xử sự chung, khuôn mẫu hành vi) vừa có điểm khác (do Nhà nước ban hành và bảo đảm bằng cưỡng chế).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 56",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-57",
+    "chapter": 3,
+    "section": "L3",
+    "number": 57,
+    "difficulty": "Trung bình",
+    "question": "Khi nghiên cứu về chức năng của pháp luật thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Pháp luật là công cụ bảo vệ tất cả các mối quan hệ nảy sinh trong đời sống xã hội",
+      "Pháp luật điều chỉnh tất cả các mối quan hệ nảy sinh trong đời sống xã hội",
+      "Pháp luật nghiêm cấm những hành vi xâm hại, làm ảnh hưởng đến các quan hệ xã hội mà nó điều chỉnh",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 2,
+    "explanation": "A và B sai vì pháp luật không điều chỉnh/bảo vệ 'tất cả' các quan hệ xã hội; C thể hiện đúng chức năng bảo vệ của pháp luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 57",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-58",
+    "chapter": 3,
+    "section": "L3",
+    "number": 58,
+    "difficulty": "Dễ",
+    "question": "Khi nghiên cứu về kiểu pháp luật thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Tương ứng với 5 hình thái KT – XH, thì có 5 kiểu pháp luật",
+      "Tương ứng với mỗi chế độ xã hội thì có một kiểu pháp luật",
+      "Tương ứng với mỗi kiểu nhà nước thì có một kiểu pháp luật",
+      "Tương ứng với mỗi hình thái KT – XH, thì có một kiểu pháp luật"
+    ],
+    "answerIndex": 2,
+    "explanation": "Trong lịch sử có 4 kiểu nhà nước (chủ nô, phong kiến, tư sản, XHCN) và tương ứng có 4 kiểu pháp luật; hình thái cộng sản nguyên thủy không có nhà nước và pháp luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 58",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-59",
+    "chapter": 3,
+    "section": "L3",
+    "number": 59,
+    "difficulty": "Dễ",
+    "question": "Điểm giống nhau của các kiểu pháp luật trong lịch sử là:",
+    "options": [
+      "Đều mang tính đồng bộ",
+      "Đều mang tính khách quan",
+      "Đều thể hiện ý chí của giai cấp thống trị",
+      "Đều thể hiện ý chí của nhân dân trong xã hội"
+    ],
+    "answerIndex": 2,
+    "explanation": "Bản chất giai cấp tồn tại trong mọi kiểu pháp luật: kiểu pháp luật nào cũng thể hiện ý chí của giai cấp thống trị (đối với pháp luật XHCN là ý chí của giai cấp công nhân và nhân dân lao động).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 59",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-60",
+    "chapter": 4,
+    "section": "L4",
+    "number": 60,
+    "difficulty": "Dễ",
+    "question": "Các hình thức pháp luật bao gồm:",
+    "options": [
+      "Tập quán pháp, tiền lệ pháp, văn bản pháp luật",
+      "Tập quán pháp, tiền lệ pháp, văn bản quy phạm pháp luật",
+      "Tập quán pháp, án lệ pháp, văn bản pháp luật",
+      "Tập quán pháp, điều lệ pháp, văn bản quy phạm pháp luật"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo lý luận Nhà nước và Pháp luật (Bài giảng PLĐC, Chương 2, mục 2.1.2.2), có 3 hình thức (nguồn) cơ bản của pháp luật: tập quán pháp, tiền lệ pháp và văn bản quy phạm pháp luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 60",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-62",
+    "chapter": 3,
+    "section": "L3",
+    "number": 62,
+    "difficulty": "Dễ",
+    "question": "Khi nghiên cứu mối quan hệ giữa Nhà nước và Pháp luật thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Nhà nước và Pháp luật có cùng lịch sử ra đời, tồn tại, phát triển, tiêu vong",
+      "Nhà nước và Pháp luật là hai hiện tượng tồn tại mãi cùng với lịch sử xã hội loài người",
+      "Nhà nước và pháp luật đều là phương tiện của quyền lực chính trị",
+      "Nhà nước và Pháp luật đều thể hiện bản chất về mặt giai cấp và xã hội"
+    ],
+    "answerIndex": 1,
+    "explanation": "Nhà nước và pháp luật là hai hiện tượng lịch sử, không tồn tại vĩnh viễn cùng với lịch sử loài người (chưa có trong CSNT và sẽ tiêu vong khi không còn giai cấp).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 62",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-63",
+    "chapter": 3,
+    "section": "L3",
+    "number": 63,
+    "difficulty": "Khó",
+    "question": "Khi nghiên cứu về mối quan hệ giữa pháp luật với kinh tế thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Kinh tế giữ vai trò quyết định đối với pháp luật",
+      "Pháp luật không bao giờ cao hơn kinh tế",
+      "Pháp luật luôn có sự tác động tích cực đến sự phát triển của nền kinh tế",
+      "Khi kinh tế có sự thay đổi sẽ kéo theo sự thay đổi của pháp luật"
+    ],
+    "answerIndex": 2,
+    "explanation": "Pháp luật có thể tác động tích cực (thúc đẩy) khi phù hợp quy luật khách quan hoặc tác động tiêu cực (kìm hãm) khi lạc hậu, trái quy luật; còn B là luận điểm đúng của C. Mác. (Đã sửa đáp án so với bản VnDoc đánh dấu nhầm B).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 63",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-64",
+    "chapter": 3,
+    "section": "L3",
+    "number": 64,
+    "difficulty": "Dễ",
+    "question": "Pháp luật và chính trị là hai hiện tượng do:",
+    "options": [
+      "Kiến trúc thượng tầng quyết định",
+      "Cơ sở hạ tầng quyết định",
+      "Nhà nước quyết định",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo triết học Mác – Lênin, pháp luật và chính trị đều thuộc kiến trúc thượng tầng nên do cơ sở hạ tầng (quan hệ kinh tế) quyết định.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 64",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-65",
+    "chapter": 3,
+    "section": "L3",
+    "number": 65,
+    "difficulty": "Dễ",
+    "question": "Khi nghiên cứu mối quan hệ giữa pháp luật với đạo đức thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Pháp luật và đạo đức đều là hiện tượng thuộc kiến trúc thượng tầng",
+      "Pháp luật và đạo đức đều được hình thành từ thực tiễn đời sống xã hội",
+      "Pháp luật và đạo đức đều là quy phạm có tác dụng điều chỉnh đến hành vi xử sự của con người trong xã hội",
+      "Pháp luật và đạo đức đều được nhà nước sử dụng để điều chỉnh tất cả các quan hệ nảy sinh trong đời sống xã hội"
+    ],
+    "answerIndex": 3,
+    "explanation": "Nhà nước chỉ sử dụng pháp luật để điều chỉnh các quan hệ xã hội cơ bản, quan trọng; không thể dùng pháp luật và đạo đức để điều chỉnh 'tất cả' các quan hệ xã hội.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 65",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-66",
+    "chapter": 3,
+    "section": "L3",
+    "number": 66,
+    "difficulty": "Trung bình",
+    "question": "Chọn phương án đúng nhất điền vào chỗ trống: Kiểu pháp luật là tổng thể các dấu hiệu đặc trưng cơ bản của pháp luật, thể hiện bản chất giai cấp và những điều kiện tồn tại, phát triển của pháp luật trong …………………",
+    "options": [
+      "Một nhà nước nhất định",
+      "Một giai đoạn lịch sử nhất định",
+      "Một chế độ xã hội nhất định",
+      "Một hình thái kinh tế - xã hội nhất định"
+    ],
+    "answerIndex": 3,
+    "explanation": "Khái niệm kiểu pháp luật (và kiểu nhà nước) trong lý luận Mác – Lênin gắn với một hình thái kinh tế – xã hội nhất định.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 66",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-67",
+    "chapter": 4,
+    "section": "L4",
+    "number": 67,
+    "difficulty": "Dễ",
+    "question": "Chọn phương án đúng nhất điền vào chỗ trống: Hình thức …………. do cơ quan nhà nước có thẩm quyền ban hành theo trình tự thủ tục nhất định, trong đó có những quy tắc xử sự chung được áp dụng nhiều lần trong đời sống xã hội.",
+    "options": [
+      "Văn bản quy phạm pháp luật",
+      "Tập quán pháp",
+      "Tiền lệ pháp",
+      "Án lệ pháp"
+    ],
+    "answerIndex": 0,
+    "explanation": "Đây là khái niệm văn bản quy phạm pháp luật (Điều 2 Luật Ban hành VBQPPL 2015, kế thừa trong Luật BHVBQPPL 2025 số 64/2025/QH15).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 67",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-68",
+    "chapter": 4,
+    "section": "L4",
+    "number": 68,
+    "difficulty": "Trung bình",
+    "question": "Văn bản quy phạm pháp luật là hình thức pháp luật tiến bộ nhất là vì:",
+    "options": [
+      "Được nhà nước thừa nhận từ một số tập quán đã lưu truyền trong xã hội",
+      "Luôn có tính rõ ràng, cụ thể, điều chỉnh được nhiều quan hệ xã hội trên các lĩnh vực khác nhau",
+      "Ngày càng được sử dụng rộng rãi ở nhiều quốc gia trên thế giới",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 1,
+    "explanation": "VBQPPL tiến bộ nhất nhờ tính rõ ràng, chính xác, thống nhất cao và khả năng điều chỉnh kịp thời nhiều lĩnh vực quan hệ xã hội; A là đặc điểm của tập quán pháp.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 68",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-69",
+    "chapter": 3,
+    "section": "L3",
+    "number": 69,
+    "difficulty": "Dễ",
+    "question": "Để bảo đảm cho pháp luật được tôn trọng và thực hiện, nhà nước có những biện pháp nào?",
+    "options": [
+      "Biện pháp về mặt kinh tế",
+      "Biện pháp về mặt tổ chức",
+      "Biện pháp cưỡng chế nhà nước",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Nhà nước bảo đảm thực hiện pháp luật bằng cả biện pháp kinh tế, tư tưởng – giáo dục, tổ chức và cưỡng chế nhà nước (Bài giảng PLĐC, Chương 2, mục 2.1.2.2).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 69",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-70",
+    "chapter": 3,
+    "section": "L3",
+    "number": 70,
+    "difficulty": "Dễ",
+    "question": "Nhà nước và Pháp luật là hai hiện tượng:",
+    "options": [
+      "Cùng phát sinh, tồn tại và tiêu vong",
+      "Có nhiều nét tương đồng với nhau và có sự tác động qua lại với nhau",
+      "Cùng thuộc kiến trúc thượng tầng",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Nhà nước và pháp luật đều thuộc kiến trúc thượng tầng, có cùng nguồn gốc, tương đồng về bản chất và tác động qua lại mật thiết với nhau.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 70",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-71",
+    "chapter": 3,
+    "section": "L3",
+    "number": 71,
+    "difficulty": "Dễ",
+    "question": "Trong mối quan hệ giữa pháp luật với kinh tế, chúng ta thấy rằng:",
+    "options": [
+      "Pháp luật và kinh tế đều là hiện tượng thuộc kiến trúc thượng tầng",
+      "Pháp luật giữ vai trò chủ đạo, quyết định đối với kinh tế",
+      "Pháp luật vừa chịu sự tác động, chi phối của nền kinh tế, đồng thời lại vừa có sự tác động đến kinh tế rất mạnh mẽ",
+      "Pháp luật và kinh tế có nhiều nét tương đồng với nhau"
+    ],
+    "answerIndex": 2,
+    "explanation": "Kinh tế (cơ sở hạ tầng) quyết định pháp luật (kiến trúc thượng tầng), đồng thời pháp luật có tính độc lập tương đối và tác động trở lại mạnh mẽ đối với kinh tế.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 71",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-72",
+    "chapter": 3,
+    "section": "L3",
+    "number": 72,
+    "difficulty": "Khó",
+    "question": "Mối quan hệ giữa pháp luật và chính trị được thể hiện:",
+    "options": [
+      "Pháp luật là linh hồn của đường lối chính trị",
+      "Việc thực hiện pháp luật là thực tiễn để kiểm nghiệm về tính đúng đắn và hiệu quả của đường lối chính trị",
+      "Việc thực hiện đường lối, chủ trương, chính sách của Đảng luôn phải dựa trên ý thức pháp luật của nhân dân",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Đường lối chính trị được thể chế hóa thành pháp luật và thực tiễn thực hiện pháp luật giúp kiểm nghiệm tính đúng đắn của đường lối. (Đã sửa từ đáp án D của VnDoc vì A đảo ngược luận điểm chuẩn: 'chính trị là linh hồn của pháp luật').",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 72",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-73",
+    "chapter": 3,
+    "section": "L3",
+    "number": 73,
+    "difficulty": "Dễ",
+    "question": "Pháp luật và đạo đức là hai hiện tượng:",
+    "options": [
+      "Đều mang tính quy phạm",
+      "Đều mang tính bắt buộc chung",
+      "Đều là quy phạm tồn tại ở dạng thành văn",
+      "Đều do nhà nước đặt ra hoặc thừa nhận"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pháp luật và đạo đức đều là quy phạm xã hội nên đều mang tính quy phạm (khuôn mẫu điều chỉnh hành vi); B, C, D chỉ là đặc điểm riêng của pháp luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 73",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-74",
+    "chapter": 5,
+    "section": "L5",
+    "number": 74,
+    "difficulty": "Dễ",
+    "question": "Chọn phương án đúng nhất điền vào chỗ trống: …………… là tổng thể các quy phạm pháp luật có mối liên hệ nội tại thống nhất với nhau, được phân thành các chế định pháp luật, các ngành luật và được thể hiện trong các văn bản quy phạm pháp luật do nhà nước ban hành.",
+    "options": [
+      "Quan hệ pháp luật",
+      "Hệ thống pháp luật",
+      "Quy phạm pháp luật",
+      "Ngành luật"
+    ],
+    "answerIndex": 1,
+    "explanation": "Đây là định nghĩa hệ thống pháp luật trong Giáo trình Lý luận Nhà nước và Pháp luật (Bài giảng PLĐC, Chương 2, mục 2.2.1).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 74",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-75",
+    "chapter": 5,
+    "section": "L5",
+    "number": 75,
+    "difficulty": "Trung bình",
+    "question": "Cấu trúc của hệ thống pháp luật được thể hiện:",
+    "options": [
+      "Cấu trúc bên trong gồm: quy phạm pháp luật, chế định pháp luật và ngành luật",
+      "Cấu trúc bên trong và hình thức biểu hiện bên ngoài",
+      "Hệ thống các văn bản do cơ quan nhà nước có thẩm quyền ban hành",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Hệ thống pháp luật là chỉnh thể gồm cấu trúc bên trong (QPPL, chế định pháp luật, ngành luật) và hình thức biểu hiện bên ngoài (hệ thống VBQPPL).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 75",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-76",
+    "chapter": 5,
+    "section": "L5",
+    "number": 76,
+    "difficulty": "Dễ",
+    "question": "Cấu trúc bên trong của hệ thống pháp luật được hợp thành từ những yếu tố nào?",
+    "options": [
+      "Quy phạm pháp luật",
+      "Chế định pháp luật",
+      "Ngành luật",
+      "Bao gồm A, B, C"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cấu trúc bên trong của hệ thống pháp luật gồm 3 thành tố từ nhỏ đến lớn: quy phạm pháp luật, chế định pháp luật và ngành luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 76",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-77",
+    "chapter": 5,
+    "section": "L5",
+    "number": 77,
+    "difficulty": "Dễ",
+    "question": "Hình thức biểu hiện bên ngoài của hệ thống pháp luật là:",
+    "options": [
+      "Các quy phạm pháp luật",
+      "Các loại văn bản luật",
+      "Các văn bản quy phạm pháp luật",
+      "Các ngành luật"
+    ],
+    "answerIndex": 2,
+    "explanation": "Hình thức biểu hiện bên ngoài (nguồn pháp luật thành văn) của hệ thống pháp luật Việt Nam là hệ thống các văn bản quy phạm pháp luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 77",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-78",
+    "chapter": 5,
+    "section": "L5",
+    "number": 78,
+    "difficulty": "Dễ",
+    "question": "Chọn phương án đúng nhất điền vào chỗ trống: ……… là đơn vị nhỏ nhất cấu thành nên hệ thống pháp luật.",
+    "options": [
+      "Ngành luật",
+      "Văn bản pháp luật",
+      "Chế định pháp luật",
+      "Quy phạm pháp luật"
+    ],
+    "answerIndex": 3,
+    "explanation": "Quy phạm pháp luật là tế bào/đơn vị nhỏ nhất trong cấu trúc bên trong của hệ thống pháp luật (Bài giảng PLĐC, Chương 2, mục 2.2.2).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 78",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-79",
+    "chapter": 5,
+    "section": "L5",
+    "number": 79,
+    "difficulty": "Dễ",
+    "question": "Chọn phương án đúng nhất điền vào chỗ trống: …………….. là một nhóm các quy phạm pháp luật có đặc điểm chung cùng điều chỉnh một nhóm quan hệ xã hội có cùng tính chất.",
+    "options": [
+      "Ngành luật",
+      "Chế định pháp luật",
+      "Quan hệ pháp luật",
+      "Quy phạm pháp luật"
+    ],
+    "answerIndex": 1,
+    "explanation": "Chế định pháp luật là tập hợp một nhóm quy phạm pháp luật có đặc điểm giống nhau cùng điều chỉnh một nhóm quan hệ xã hội tương ứng.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 79",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-80",
+    "chapter": 5,
+    "section": "L5",
+    "number": 80,
+    "difficulty": "Dễ",
+    "question": "Chọn phương án đúng nhất điền vào chỗ trống: …………… là hệ thống các quy phạm pháp luật điều chỉnh các quan hệ cùng loại trong một lĩnh vực nhất định của đời sống xã hội.",
+    "options": [
+      "Hệ thống pháp luật",
+      "Quan hệ pháp luật",
+      "Pháp luật",
+      "Ngành luật"
+    ],
+    "answerIndex": 3,
+    "explanation": "Ngành luật là hệ thống quy phạm pháp luật có đặc tính chung điều chỉnh các quan hệ xã hội cùng loại trong một lĩnh vực nhất định của đời sống xã hội.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 80",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-81",
+    "chapter": 4,
+    "section": "L4",
+    "number": 81,
+    "difficulty": "Dễ",
+    "question": "Văn bản quy phạm pháp luật là văn bản do:",
+    "options": [
+      "Quốc hội ban hành",
+      "Chủ tịch nước ban hành",
+      "Chính phủ ban hành",
+      "Cơ quan nhà nước có thẩm quyền ban hành"
+    ],
+    "answerIndex": 3,
+    "explanation": "Nhiều cơ quan nhà nước (hoặc người có thẩm quyền) được quyền ban hành VBQPPL theo đúng thẩm quyền, hình thức, trình tự, thủ tục quy định trong Luật BHVBQPPL.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 81",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-82",
+    "chapter": 4,
+    "section": "L4",
+    "number": 82,
+    "difficulty": "Dễ",
+    "question": "Văn bản quy phạm pháp luật có giá trị pháp lý cao nhất là:",
+    "options": [
+      "Luật hình sự",
+      "Luật dân sự",
+      "Hiến pháp",
+      "Luật lao động"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo Điều 119 Hiến pháp 2013, Hiến pháp là luật cơ bản của nước CHXHCN Việt Nam, có hiệu lực pháp lý cao nhất; mọi văn bản pháp luật khác phải phù hợp với Hiến pháp.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 82",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-83",
+    "chapter": 4,
+    "section": "L4",
+    "number": 83,
+    "difficulty": "Dễ",
+    "question": "Tính thứ bậc của các loại văn bản pháp luật được xác định theo thứ tự:",
+    "options": [
+      "Hiến pháp – Pháp lệnh – Các bộ luật, đạo luật – Các văn bản dưới luật",
+      "Hiến pháp – Các bộ luật, đạo luật – Pháp lệnh – Các văn bản dưới luật",
+      "Các bộ luật, đạo luật – Hiến pháp – Pháp lệnh – Các văn bản dưới luật",
+      "Pháp lệnh – Hiến pháp – Các bộ luật, đạo luật – Các văn bản dưới luật"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo thứ bậc hiệu lực pháp lý trong Luật Ban hành VBQPPL: Hiến pháp cao nhất, tiếp đến bộ luật/luật (và NQ của Quốc hội), rồi pháp lệnh của UBTVQH và các văn bản dưới luật khác.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 83",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-84",
+    "chapter": 5,
+    "section": "L5",
+    "number": 84,
+    "difficulty": "Trung bình",
+    "question": "Tiêu chuẩn xác định một hệ thống pháp luật hoàn thiện là:",
+    "options": [
+      "Tính toàn diện, tính đồng bộ",
+      "Tính phù hợp",
+      "Trình độ kỹ thuật pháp lý cao",
+      "Bao gồm cả A, B, C"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo Giáo trình Lý luận Nhà nước và Pháp luật, 4 tiêu chuẩn đánh giá mức độ hoàn thiện của hệ thống pháp luật gồm: tính toàn diện, tính đồng bộ, tính phù hợp và trình độ kỹ thuật pháp lý cao.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 84",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-85",
+    "chapter": 3,
+    "section": "L3",
+    "number": 85,
+    "difficulty": "Dễ",
+    "question": "Quy phạm xã hội có từ:",
+    "options": [
+      "Khi nhà nước xuất hiện",
+      "Khi giai cấp xuất hiện",
+      "Khi xã hội chiếm hữu nô lệ ra đời",
+      "Trong chế độ xã hội công xã nguyên thủy"
+    ],
+    "answerIndex": 3,
+    "explanation": "Quy phạm xã hội (tập quán, đạo đức, tín điều tôn giáo) đã tồn tại từ trong xã hội công xã nguyên thủy để điều chỉnh các quan hệ cộng đồng.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 85",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-86",
+    "chapter": 3,
+    "section": "L3",
+    "number": 86,
+    "difficulty": "Dễ",
+    "question": "Trong xã hội có giai cấp, quy phạm nào sau đây có vai trò quan trọng nhất đối với việc duy trì trật tự xã hội?",
+    "options": [
+      "Quy phạm tập quán",
+      "Quy phạm tôn giáo",
+      "Quy phạm pháp luật",
+      "Quy phạm đạo đức"
+    ],
+    "answerIndex": 2,
+    "explanation": "Trong xã hội có giai cấp, quy phạm pháp luật giữ vai trò quan trọng nhất vì có tính bắt buộc chung và được Nhà nước bảo đảm thực hiện bằng quyền lực công.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 86",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-87",
+    "chapter": 3,
+    "section": "L3",
+    "number": 87,
+    "difficulty": "Dễ",
+    "question": "Đặc điểm khác biệt nhất của quy phạm pháp luật so với các quy phạm xã hội khác là:",
+    "options": [
+      "Quy phạm pháp luật là quy tắc xử sự chung",
+      "Quy phạm pháp luật có tính hệ thống",
+      "Quy phạm pháp luật do các cơ quan nhà nước có thẩm quyền ban hành và bảo đảm thực hiện",
+      "Nội dung của quy phạm pháp luật quy định quyền và nghĩa vụ pháp lý của các bên tham gia quan hệ xã hội mà nó điều chỉnh"
+    ],
+    "answerIndex": 2,
+    "explanation": "Điểm khác biệt căn bản nhất của QPPL so với đạo đức, tập quán, tôn giáo là do cơ quan nhà nước có thẩm quyền ban hành/thừa nhận và bảo đảm thực hiện bằng cưỡng chế nhà nước.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 87",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-88",
+    "chapter": 3,
+    "section": "L3",
+    "number": 88,
+    "difficulty": "Dễ",
+    "question": "Cấu trúc pháp lý của một quy phạm pháp luật thông thường gồm các bộ phận:",
+    "options": [
+      "Giả định",
+      "Quy định",
+      "Chế tài",
+      "Bao gồm cả A, B, C"
+    ],
+    "answerIndex": 3,
+    "explanation": "Về mặt lý thuyết, cơ cấu đầy đủ của một quy phạm pháp luật gồm 3 bộ phận: Giả định, Quy định và Chế tài (Bài giảng PLĐC, Chương 2, mục 2.2.2).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 88",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-89",
+    "chapter": 3,
+    "section": "L3",
+    "number": 89,
+    "difficulty": "Khó",
+    "question": "Chọn phương án đúng nhất điền vào chỗ trống: ……….. của quy phạm pháp luật chứa đựng mệnh lệnh của nhà nước.",
+    "options": [
+      "Bộ phận giả định",
+      "Bộ phận quy định",
+      "Bộ phận chế tài",
+      "Bộ phận quy định và bộ phận chế tài"
+    ],
+    "answerIndex": 1,
+    "explanation": "Bộ phận Quy định nêu lên quy tắc xử sự (quyền, nghĩa vụ, điều được làm/phải làm/cấm làm), tức chứa đựng mệnh lệnh cốt lõi của Nhà nước. (Đã sửa từ đáp án C 'chế tài' bị nhầm trong bản VnDoc).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 89",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-90",
+    "chapter": 3,
+    "section": "L3",
+    "number": 90,
+    "difficulty": "Trung bình",
+    "question": "Bộ phận nào sau đây không thể thiếu trong một quy phạm pháp luật?",
+    "options": [
+      "Bộ phận giả định và bộ phận chế tài",
+      "Bộ phận giả định",
+      "Bộ phận quy định",
+      "Bộ phận chế tài"
+    ],
+    "answerIndex": 2,
+    "explanation": "Trong hệ thống đề PLĐC truyền thống, bộ phận Quy định được coi là phần cốt lõi không thể thiếu (có thể hiện rõ hoặc ẩn trong quy phạm hình sự) vì chứa quy tắc xử sự của QPPL.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 90",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-91",
+    "chapter": 3,
+    "section": "L3",
+    "number": 91,
+    "difficulty": "Trung bình",
+    "question": "Bộ phận quan trọng nhất trong một quy phạm pháp luật là:",
+    "options": [
+      "Bộ phận quy định và bộ phận chế tài",
+      "Bộ phận giả định",
+      "Bộ phận quy định",
+      "Bộ phận chế tài"
+    ],
+    "answerIndex": 2,
+    "explanation": "Bộ phận Quy định giữ vai trò trung tâm, quan trọng nhất của QPPL vì xác định trực tiếp cách thức xử sự (quyền và nghĩa vụ pháp lý) của các chủ thể.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 91",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-92",
+    "chapter": 3,
+    "section": "L3",
+    "number": 92,
+    "difficulty": "Dễ",
+    "question": "Trình tự trình bày các bộ phận giả định, quy định, chế tài của các quy phạm pháp luật là:",
+    "options": [
+      "Giả định – Quy định – Chế tài",
+      "Quy định – Chế tài – Giả định",
+      "Giả định – Chế tài – Quy định",
+      "Không nhất thiết phải như A, B, C"
+    ],
+    "answerIndex": 3,
+    "explanation": "Trong thực tế lập pháp, trật tự trình bày 3 bộ phận của QPPL rất linh hoạt, có thể đảo thứ tự, đan xen hoặc ẩn một bộ phận để điều luật ngắn gọn, dễ hiểu.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 92",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-93",
+    "chapter": 4,
+    "section": "L4",
+    "number": 93,
+    "difficulty": "Trung bình",
+    "question": "Trong các văn bản quy phạm pháp luật sau, văn bản luật là:",
+    "options": [
+      "Nghị quyết của Quốc hội có chứa đựng quy tắc xử sự chung",
+      "Pháp lệnh của Ủy ban Thường vụ Quốc hội",
+      "Lệnh của Chủ tịch nước",
+      "Nghị định của Chính phủ"
+    ],
+    "answerIndex": 0,
+    "explanation": "Trong 4 phương án, chỉ Nghị quyết có chứa QPPL của Quốc hội là văn bản do Quốc hội ban hành (phân loại kinh điển xếp chung nhóm văn bản luật; các văn bản B, C, D đều là văn bản dưới luật).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 93",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-94",
+    "chapter": 4,
+    "section": "L4",
+    "number": 94,
+    "difficulty": "Dễ",
+    "question": "Luật Giáo dục do cơ quan nào sau đây ban hành?",
+    "options": [
+      "Bộ Giáo dục và Đào tạo",
+      "Ủy ban Thường vụ Quốc hội",
+      "Chính phủ",
+      "Quốc hội"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo Điều 70 Hiến pháp 2013, Quốc hội là cơ quan duy nhất có quyền ban hành luật (như Luật Giáo dục 2019).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 94",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-95",
+    "chapter": 4,
+    "section": "L4",
+    "number": 95,
+    "difficulty": "Dễ",
+    "question": "Chọn phương án đúng điền vào chỗ trống: …………….. là văn bản quy phạm pháp luật do Quốc hội – cơ quan quyền lực Nhà nước cao nhất ban hành.",
+    "options": [
+      "Pháp lệnh",
+      "Quyết định",
+      "Văn bản dưới luật",
+      "Văn bản luật"
+    ],
+    "answerIndex": 3,
+    "explanation": "Văn bản luật (gồm Hiến pháp, bộ luật, luật) là nhóm văn bản quy phạm pháp luật do Quốc hội ban hành, có giá trị pháp lý cao nhất trong hệ thống VBQPPL.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 95",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-96",
+    "chapter": 4,
+    "section": "L4",
+    "number": 96,
+    "difficulty": "Dễ",
+    "question": "Chính phủ ban hành văn bản quy phạm pháp luật nào sau đây:",
+    "options": [
+      "Chỉ thị",
+      "Thông tư",
+      "Nghị định",
+      "Quyết định"
+    ],
+    "answerIndex": 2,
+    "explanation": "Chính phủ ban hành Nghị định (và theo Luật BHVBQPPL 2025 số 64/2025/QH15, Chính phủ còn ban hành Nghị quyết quy phạm pháp luật; theo Luật 2015 có thêm Nghị quyết liên tịch với UBTWMTTQVN).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 96",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-97",
+    "chapter": 4,
+    "section": "L4",
+    "number": 97,
+    "difficulty": "Dễ",
+    "question": "Hiệu lực của văn bản quy phạm pháp luật được xác định dựa trên mấy phương diện:",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hiệu lực của VBQPPL được xác định trên 3 phương diện: hiệu lực theo thời gian, hiệu lực theo không gian và hiệu lực theo đối tượng áp dụng.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 97",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-98",
+    "chapter": 4,
+    "section": "L4",
+    "number": 98,
+    "difficulty": "Dễ",
+    "question": "Văn bản quy phạm pháp luật có mấy loại:",
+    "options": [
+      "3 loại là: Hiến pháp; Đạo luật, bộ luật; Văn bản dưới luật",
+      "2 loại là: Văn bản luật; Văn bản dưới luật",
+      "2 loại là: Văn bản luật; Văn bản áp dụng pháp luật",
+      "1 loại là: Bao gồm tất cả các văn bản do cơ quan Nhà nước có thẩm quyền ban hành"
+    ],
+    "answerIndex": 1,
+    "explanation": "Trong giáo trình Lý luận Nhà nước và Pháp luật, hệ thống VBQPPL được phân làm 2 nhóm lớn: văn bản luật và văn bản dưới luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 98",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-99",
+    "chapter": 3,
+    "section": "L3",
+    "number": 99,
+    "difficulty": "Dễ",
+    "question": "Bộ phận nào của quy phạm pháp luật nhằm bảo đảm cho pháp luật được thực hiện nghiêm chỉnh:",
+    "options": [
+      "Giả định",
+      "Quy định",
+      "Chế tài",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Bộ phận Chế tài nêu ra các biện pháp tác động bất lợi (hình phạt, xử phạt, bồi thường, kỷ luật) dự kiến áp dụng đối với chủ thể vi phạm, bảo đảm pháp luật được thi hành nghiêm chỉnh.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 99",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-100",
+    "chapter": 4,
+    "section": "L4",
+    "number": 100,
+    "difficulty": "Dễ",
+    "question": "Quốc hội có quyền ban hành văn bản quy phạm pháp luật:",
+    "options": [
+      "Bộ luật; Đạo luật; Nghị quyết",
+      "Hiến pháp; Lệnh; Chỉ thị",
+      "Hiến pháp; Nghị quyết; Nghị định",
+      "Hiến pháp; Đạo luật; Lệnh"
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo Điều 4 Luật Ban hành VBQPPL, Quốc hội ban hành Hiến pháp, bộ luật, luật và nghị quyết (Lệnh do Chủ tịch nước ban hành; Nghị định do Chính phủ ban hành).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 100",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-101",
+    "chapter": 4,
+    "section": "L4",
+    "number": 101,
+    "difficulty": "Trung bình",
+    "question": "Các cơ quan được phép ban hành nghị quyết:",
+    "options": [
+      "Quốc hội; Ủy ban Thường vụ Quốc hội",
+      "Chính phủ; Quốc hội",
+      "Quốc hội; Hội đồng nhân dân",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Quốc hội, UBTVQH, HĐND các cấp và Chính phủ đều ban hành Nghị quyết (lưu ý: theo Luật BHVBQPPL 2015, Chính phủ chỉ ban hành NQ liên tịch với MTTQ; Luật BHVBQPPL 2025 đã khôi phục Nghị quyết của Chính phủ là VBQPPL).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 101",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-102",
+    "chapter": 4,
+    "section": "L4",
+    "number": 102,
+    "difficulty": "Dễ",
+    "question": "Chủ tịch nước được quyền ban hành:",
+    "options": [
+      "Lệnh, Quyết định",
+      "Lệnh, Nghị quyết",
+      "Nghị quyết; Nghị định",
+      "Quyết định; Chỉ thị; Thông tư"
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo Điều 91 Hiến pháp 2013 và Điều 4 Luật Ban hành VBQPPL, Chủ tịch nước ban hành Lệnh và Quyết định.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 102",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-103",
+    "chapter": 4,
+    "section": "L4",
+    "number": 103,
+    "difficulty": "Trung bình",
+    "question": "Thủ tướng Chính phủ ký quyết định với tư cách là:",
+    "options": [
+      "Thủ tướng Chính phủ",
+      "Đại diện cho Chính phủ",
+      "Người lãnh đạo Chính phủ",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Quyết định là VBQPPL thuộc thẩm quyền ban hành cá nhân của Thủ tướng Chính phủ (khác với Nghị định là văn bản ban hành nhân danh tập thể Chính phủ).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 103",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-104",
+    "chapter": 4,
+    "section": "L4",
+    "number": 104,
+    "difficulty": "Trung bình",
+    "question": "Bộ trưởng có quyền ban hành:",
+    "options": [
+      "Quyết định; Nghị quyết; Chỉ thị",
+      "Quyết định; Chỉ thị; Lệnh",
+      "Quyết định; Chỉ thị; Thông tư",
+      "Quyết định; Nghị quyết; Thông tư"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo Luật BHVBQPPL 1996 (đề gốc), Bộ trưởng ban hành Quyết định, Chỉ thị, Thông tư. Cập nhật hiện hành: từ Luật BHVBQPPL 2008, 2015 đến Luật 64/2025/QH15, Bộ trưởng chỉ ban hành Thông tư với tư cách VBQPPL.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 104",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-105",
+    "chapter": 4,
+    "section": "L4",
+    "number": 105,
+    "difficulty": "Dễ",
+    "question": "Văn bản quy phạm pháp luật do Hội đồng nhân dân các cấp ban hành:",
+    "options": [
+      "Quyết định; Nghị quyết",
+      "Quyết định; Chỉ thị",
+      "Nghị quyết",
+      "Quyết định; Thông tư"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo Luật Ban hành VBQPPL (2015 và 2025), Hội đồng nhân dân các cấp ban hành VBQPPL dưới hình thức Nghị quyết (Quyết định là hình thức VBQPPL của UBND).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 105",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-106",
+    "chapter": 3,
+    "section": "L3",
+    "number": 106,
+    "difficulty": "Dễ",
+    "question": "Quan hệ xã hội và quan hệ pháp luật có điểm giống nhau là:",
+    "options": [
+      "Đều là những quan hệ được pháp luật điều chỉnh",
+      "Đều là những quan hệ nảy sinh trong đời sống xã hội",
+      "Đều là những quan hệ nảy sinh trong lĩnh vực kinh tế, văn hóa",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Quan hệ pháp luật là một bộ phận của quan hệ xã hội; cả hai đều phát sinh trong đời sống xã hội (nhưng không phải QHXH nào cũng được pháp luật điều chỉnh).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 106",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-107",
+    "chapter": 3,
+    "section": "L3",
+    "number": 107,
+    "difficulty": "Trung bình",
+    "question": "Để quan hệ xã hội trở thành quan hệ pháp luật cần phải có:",
+    "options": [
+      "Quy phạm pháp luật và sự kiện pháp lý",
+      "Quyền và nghĩa vụ quy định trong quy phạm pháp luật",
+      "Chủ thể và khách thể quan hệ pháp luật",
+      "Sự điều chỉnh của pháp luật"
+    ],
+    "answerIndex": 0,
+    "explanation": "Quan hệ xã hội chỉ trở thành quan hệ pháp luật cụ thể khi được quy phạm pháp luật điều chỉnh và xuất hiện sự kiện pháp lý tương ứng (đối với chủ thể có đủ năng lực).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 107",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-108",
+    "chapter": 3,
+    "section": "L3",
+    "number": 108,
+    "difficulty": "Dễ",
+    "question": "Quan hệ nào sau đây là quan hệ pháp luật?",
+    "options": [
+      "Quan hệ tình yêu nam nữ",
+      "Quan hệ vợ chồng",
+      "Quan hệ bạn bè",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Quan hệ vợ chồng (khi đã đăng ký kết hôn) được Luật Hôn nhân và gia đình điều chỉnh nên là quan hệ pháp luật; tình yêu và tình bạn là quan hệ tình cảm xã hội.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 108",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-109",
+    "chapter": 3,
+    "section": "L3",
+    "number": 109,
+    "difficulty": "Trung bình",
+    "question": "Đặc điểm của quan hệ pháp luật là:",
+    "options": [
+      "Các quan hệ trong cuộc sống",
+      "Quan hệ mang tính ý chí",
+      "Các quan hệ trong sản xuất và kinh doanh",
+      "Quan hệ do nhà nước quy định"
+    ],
+    "answerIndex": 1,
+    "explanation": "Quan hệ pháp luật mang tính ý chí (phản ánh ý chí của Nhà nước qua QPPL và ý chí của các bên tham gia), là đặc điểm nhận diện cốt lõi trong giáo trình.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 109",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-110",
+    "chapter": 3,
+    "section": "L3",
+    "number": 110,
+    "difficulty": "Trung bình",
+    "question": "Quan hệ pháp luật phát sinh, thay đổi, chấm dứt dưới tác động:",
+    "options": [
+      "Quy phạm pháp luật",
+      "Năng lực chủ thể",
+      "Sự kiện pháp lý",
+      "Bao gồm cả A, B, C"
+    ],
+    "answerIndex": 2,
+    "explanation": "QPPL và năng lực chủ thể là tiền đề chung, còn sự kiện pháp lý là nhân tố trực tiếp làm phát sinh, thay đổi hoặc chấm dứt một quan hệ pháp luật cụ thể.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 110",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-111",
+    "chapter": 3,
+    "section": "L3",
+    "number": 111,
+    "difficulty": "Dễ",
+    "question": "Nội dung của quan hệ pháp luật được thể hiện:",
+    "options": [
+      "Chủ thể tham gia có đầy đủ điều kiện theo quy định của pháp luật",
+      "Chủ thể tham gia là các cá nhân hoặc tổ chức có đủ tư cách pháp lý",
+      "Chủ thể tham gia có những quyền và nghĩa vụ do pháp luật quy định",
+      "Chủ thể tham gia phải tuân theo quy định của pháp luật"
+    ],
+    "answerIndex": 2,
+    "explanation": "Nội dung của quan hệ pháp luật bao gồm tổng thể quyền chủ thể và nghĩa vụ pháp lý của các bên tham gia quan hệ đó.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 111",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-112",
+    "chapter": 3,
+    "section": "L3",
+    "number": 112,
+    "difficulty": "Dễ",
+    "question": "Điều kiện cần và đủ để một cá nhân trở thành chủ thể của quan hệ pháp luật là:",
+    "options": [
+      "Phải đạt độ tuổi nhất định",
+      "Không mắc bệnh tâm thần",
+      "Có năng lực pháp luật và năng lực hành vi",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Năng lực chủ thể của cá nhân gồm hai yếu tố: năng lực pháp luật (điều kiện cần) và năng lực hành vi (điều kiện đủ) theo quy định pháp luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 112",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-113",
+    "chapter": 3,
+    "section": "L3",
+    "number": 113,
+    "difficulty": "Dễ",
+    "question": "Cấu trúc pháp lý của một quan hệ pháp luật gồm các yếu tố cơ bản như sau:",
+    "options": [
+      "Quyền và nghĩa vụ của các bên",
+      "Chủ thể, khách thể và nội dung",
+      "Năng lực pháp luật và năng lực hành vi",
+      "Bao gồm cả A, B, C"
+    ],
+    "answerIndex": 1,
+    "explanation": "Cấu trúc của một quan hệ pháp luật gồm 3 yếu tố cơ bản: chủ thể, khách thể và nội dung (quyền và nghĩa vụ pháp lý của các bên).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 113",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-114",
+    "chapter": 3,
+    "section": "L3",
+    "number": 114,
+    "difficulty": "Dễ",
+    "question": "Chủ thể của quan hệ pháp luật là:",
+    "options": [
+      "Tất cả mọi cá nhân và tổ chức trong xã hội",
+      "Là những cá nhân không mắc bệnh nguy hiểm cho xã hội",
+      "Cá nhân hay tổ chức có năng lực cụ thể tham gia vào quan hệ pháp luật",
+      "Những cá nhân từ 18 tuổi trở lên và có trí óc bình thường"
+    ],
+    "answerIndex": 2,
+    "explanation": "Chủ thể quan hệ pháp luật là cá nhân, tổ chức có năng lực chủ thể (năng lực pháp luật và năng lực hành vi) phù hợp với quan hệ pháp luật mà họ tham gia.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 114",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-115",
+    "chapter": 3,
+    "section": "L3",
+    "number": 115,
+    "difficulty": "Dễ",
+    "question": "Năng lực pháp luật của cá nhân xuất hiện từ khi:",
+    "options": [
+      "Cá nhân đủ 18 tuổi",
+      "Cá nhân sinh ra",
+      "Cá nhân tham gia vào quan hệ pháp luật",
+      "Cá nhân có khả năng nhận thức và điều khiển hành vi của mình"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo Điều 16 Bộ luật Dân sự 2015, năng lực pháp luật dân sự của cá nhân có từ khi người đó sinh ra và chấm dứt khi người đó chết.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 115",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-116",
+    "chapter": 3,
+    "section": "L3",
+    "number": 116,
+    "difficulty": "Trung bình",
+    "question": "Khi nghiên cứu về năng lực chủ thể quan hệ pháp luật thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Năng lực pháp luật là tiền đề cho năng lực hành vi",
+      "Năng lực pháp luật là khả năng có quyền và nghĩa vụ pháp lý mà nhà nước quy định cho các tổ chức, cá nhân nhất định",
+      "Năng lực pháp luật của người thành niên thì rộng hơn của người chưa thành niên",
+      "Năng lực pháp luật của cá nhân chỉ được quy định trong các văn bản pháp luật"
+    ],
+    "answerIndex": 2,
+    "explanation": "Mọi cá nhân đều có năng lực pháp luật dân sự như nhau (Điều 16 BLDS 2015); người thành niên chỉ khác người chưa thành niên ở năng lực hành vi, không phải năng lực pháp luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 116",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-117",
+    "chapter": 3,
+    "section": "L3",
+    "number": 117,
+    "difficulty": "Trung bình",
+    "question": "Khi nghiên cứu về năng lực chủ thể của quan hệ pháp luật thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Cá nhân có năng lực pháp luật thì cũng có năng lực hành vi",
+      "Cá nhân có năng lực hành vi thì cũng có năng lực pháp luật",
+      "Cá nhân không có năng lực hành vi thì cũng không có năng lực pháp luật",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Năng lực pháp luật là tiền đề của năng lực hành vi: người có năng lực hành vi tất yếu có năng lực pháp luật, nhưng có năng lực pháp luật (như trẻ sơ sinh) chưa chắc đã có năng lực hành vi.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 117",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-118",
+    "chapter": 3,
+    "section": "L3",
+    "number": 118,
+    "difficulty": "Dễ",
+    "question": "Năng lực hành vi của cá nhân chỉ xuất hiện khi:",
+    "options": [
+      "Cá nhân đủ 18 tuổi, không mắc bệnh tâm thần",
+      "Cá nhân đủ 16 tuổi, có trí óc bình thường",
+      "Cá nhân đã đến độ tuổi nhất định và có những điều kiện nhất định",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Tùy từng ngành luật, năng lực hành vi xuất hiện ở độ tuổi và điều kiện khác nhau (ví dụ dân sự từ đủ 6 tuổi có NLHV một phần, từ đủ 18 tuổi đầy đủ; hình sự từ đủ 14/16 tuổi).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 118",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-119",
+    "chapter": 3,
+    "section": "L3",
+    "number": 119,
+    "difficulty": "Dễ",
+    "question": "Một tổ chức có tư cách pháp nhân khi có điều kiện:",
+    "options": [
+      "Được thành lập hợp pháp, có cơ cấu tổ chức chặt chẽ",
+      "Có tài sản độc lập với cá nhân, tổ chức khác",
+      "Nhân danh mình tham gia các quan hệ pháp luật một cách độc lập",
+      "Bao gồm cả A, B, C"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo Điều 74 Bộ luật Dân sự 2015, tổ chức có tư cách pháp nhân khi đáp ứng đủ 4 điều kiện: thành lập hợp pháp; cơ cấu chặt chẽ; tài sản độc lập tự chịu trách nhiệm; nhân danh mình tham gia QHPL độc lập.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 119",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-120",
+    "chapter": 3,
+    "section": "L3",
+    "number": 120,
+    "difficulty": "Dễ",
+    "question": "Khi nghiên cứu về chủ thể quan hệ pháp luật thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Tất cả mọi cá nhân đều có thể trở thành chủ thể của quan hệ pháp luật",
+      "Tất cả mọi tổ chức đều có thể trở thành chủ thể của quan hệ pháp luật",
+      "Tất cả mọi cá nhân và tổ chức có đủ những điều kiện do pháp luật quy định đều có thể trở thành chủ thể của quan hệ pháp luật",
+      "Tất cả các cơ quan, đơn vị, tổ chức và cá nhân trong xã hội đều có thể của quan hệ pháp luật"
+    ],
+    "answerIndex": 2,
+    "explanation": "Chỉ những cá nhân và tổ chức đáp ứng đủ điều kiện do pháp luật quy định (năng lực pháp luật, năng lực hành vi) mới có thể trở thành chủ thể của một QHPL cụ thể.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 120",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-121",
+    "chapter": 3,
+    "section": "L3",
+    "number": 121,
+    "difficulty": "Dễ",
+    "question": "Khi nghiên cứu về quyền chủ thể trong quan hệ pháp luật, khẳng định nào sau đây là đúng?",
+    "options": [
+      "Khả năng được lựa chọn những xử sự theo ý muốn chủ quan của mình",
+      "Khả năng yêu cầu các chủ thể khác thực hiện nghĩa vụ để bảo đảm việc thực hiện quyền của mình",
+      "Khả năng yêu cầu cơ quan nhà nước có thẩm quyền bảo vệ quyền của mình khi bị phía chủ thể bên kia vi phạm",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Quyền chủ thể trong QHPL gồm 3 khả năng: tự mình xử sự theo khuôn khổ luật cho phép; yêu cầu bên kia thực hiện nghĩa vụ; yêu cầu cơ quan nhà nước bảo vệ khi bị xâm phạm.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 121",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-122",
+    "chapter": 3,
+    "section": "L3",
+    "number": 122,
+    "difficulty": "Dễ",
+    "question": "Nghĩa vụ pháp lý của chủ thể gồm có:",
+    "options": [
+      "Chủ thể phải tiến hành một số hành vi nhất định do pháp luật quy định",
+      "Chủ thể phải tự kiềm chế, không được thực hiện một số hành vi nhất định",
+      "Chủ thể phải chịu trách nhiệm pháp lý khi không thực hiện theo cách xử sự bắt buộc mà pháp luật quy định",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Nghĩa vụ pháp lý đòi hỏi chủ thể phải thực hiện hành vi bắt buộc, kiềm chế không làm điều bị cấm và gánh chịu trách nhiệm pháp lý nếu vi phạm.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 122",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-123",
+    "chapter": 3,
+    "section": "L3",
+    "number": 123,
+    "difficulty": "Trung bình",
+    "question": "Khách thể của quan hệ pháp luật là:",
+    "options": [
+      "Các lợi ích vật chất hoặc tinh thần",
+      "Các quy định của cơ quan nhà nước",
+      "Lợi ích vật chất mà các chủ thể của quan hệ đó hướng tới khi tham gia quan hệ",
+      "Yếu tố thúc đẩy chủ thể tham gia xác lập và thực hiện quan hệ pháp luật"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo giáo trình Lý luận Nhà nước và Pháp luật, khách thể QHPL là những lợi ích (vật chất, tinh thần, xã hội...) đóng vai trò yếu tố thúc đẩy các chủ thể tham gia và thực hiện QHPL.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 123",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-124",
+    "chapter": 3,
+    "section": "L3",
+    "number": 124,
+    "difficulty": "Dễ",
+    "question": "Sự kiện pháp lý là những sự kiện xảy ra:",
+    "options": [
+      "Từ hành vi xử sự của con người",
+      "Từ thực tiễn đời sống xã hội",
+      "Trong thực tiễn đời sống mà sự xuất hiện hay mất đi của nó được pháp luật gắn với việc hình thành, thay đổi hay chấm dứt quan hệ pháp luật",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Sự kiện pháp lý là sự kiện thực tế (hành vi hoặc sự biến) được pháp luật dự liệu gắn với việc làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 124",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-125",
+    "chapter": 3,
+    "section": "L3",
+    "number": 125,
+    "difficulty": "Trung bình",
+    "question": "Khi nghiên cứu về chủ thể quan hệ pháp luật thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Mọi cá nhân đều có năng lực pháp luật như nhau",
+      "Mọi cá nhân từ 18 tuổi trở lên đều được tham gia vào tất cả các quan hệ pháp luật",
+      "Mọi cá nhân đều được tham gia vào tất cả các quan hệ pháp luật",
+      "Mọi chủ thể tham gia vào quan hệ pháp luật đều có quyền và nghĩa vụ nhất định"
+    ],
+    "answerIndex": 3,
+    "explanation": "Đáp án D luôn đúng với mọi QHPL; A chỉ đúng tuyệt đối trong phạm vi Luật Dân sự (Điều 16 BLDS 2015), còn trong luật công (bầu cử, quốc tịch...) NLPL giữa công dân và người nước ngoài khác nhau.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 125",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-126",
+    "chapter": 3,
+    "section": "L3",
+    "number": 126,
+    "difficulty": "Khó",
+    "question": "Khi nghiên cứu về đặc điểm của quan hệ pháp luật thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Quan hệ pháp luật là loại quan hệ có ý chí",
+      "Quan hệ pháp luật xuất hiện dựa trên cơ sở quy phạm pháp luật",
+      "Quan hệ pháp luật do nhà nước quy định",
+      "Quan hệ pháp luật luôn gắn liền với sự kiện pháp lý"
+    ],
+    "answerIndex": 2,
+    "explanation": "Nhà nước không trực tiếp quy định từng quan hệ pháp luật cụ thể mà chỉ ban hành QPPL làm cơ sở để các chủ thể xác lập, thay đổi hoặc chấm dứt QHPL khi có sự kiện pháp lý.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 126",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-127",
+    "chapter": 3,
+    "section": "L3",
+    "number": 127,
+    "difficulty": "Dễ",
+    "question": "Chủ thể phải chịu trách nhiệm pháp lý về hành vi vi phạm pháp luật của mình khi:",
+    "options": [
+      "Chủ thể đó đủ 18 tuổi và không mắc bệnh tâm thần",
+      "Chủ thể đó đủ 16 tuổi và có trí óc bình thường",
+      "Chủ thể đó đã đạt đến độ tuổi nhất định và có khả năng nhận thức và điều khiển hành vi của mình",
+      "Thông thường là 18 tuổi và không mắc bệnh tâm thần"
+    ],
+    "answerIndex": 2,
+    "explanation": "Để có năng lực trách nhiệm pháp lý, cá nhân phải đạt độ tuổi theo quy định của từng ngành luật và có khả năng nhận thức, điều khiển hành vi của mình.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 127",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-128",
+    "chapter": 3,
+    "section": "L3",
+    "number": 128,
+    "difficulty": "Trung bình",
+    "question": "Anh Nguyễn Văn A có hành vi cướp xe máy của chị Lê Thị B, vậy khách thể của hành vi vi phạm pháp luật trên là:",
+    "options": [
+      "Chiếc xe gắn máy",
+      "Quyền sử dụng xe gắn máy của B",
+      "Cả A và B",
+      "Quyền sở hữu về tài sản của B"
+    ],
+    "answerIndex": 3,
+    "explanation": "Chiếc xe máy là đối tượng tác động; còn khách thể của VPPL là quan hệ xã hội được pháp luật bảo vệ bị xâm hại — ở đây là quyền sở hữu tài sản (và an toàn thân thể) của chị B.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 128",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-129",
+    "chapter": 3,
+    "section": "L3",
+    "number": 129,
+    "difficulty": "Khó",
+    "question": "Khi nghiên cứu về đặc điểm của trách nhiệm pháp lý thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Cơ sở của trách nhiệm pháp lý là vi phạm pháp luật",
+      "Trong mọi trường hợp trách nhiệm pháp lý luôn gắn liền với những biện pháp cưỡng chế Nhà nước đối với chủ thể đã vi phạm pháp luật",
+      "Việc truy cứu trách nhiệm pháp lý chỉ do các cơ quan nhà nước hay nhà chức trách có thẩm quyền tiến hành đối với chủ thể vi phạm pháp luật",
+      "Truy cứu trách nhiệm pháp lý là một quá trình hoạt động phức tạp của các cơ quan nhà nước, nhà chức trách có thẩm quyền"
+    ],
+    "answerIndex": 1,
+    "explanation": "Khẳng định B sai vì trong một số trường hợp (như trách nhiệm dân sự), bên vi phạm có thể tự nguyện bồi thường, khắc phục hậu quả mà không cần áp dụng biện pháp cưỡng chế nhà nước.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 129",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-130",
+    "chapter": 3,
+    "section": "L3",
+    "number": 130,
+    "difficulty": "Dễ",
+    "question": "Thực hiện pháp luật là:",
+    "options": [
+      "Hành vi hợp pháp của các chủ thể pháp luật nhằm làm cho những quy định của pháp luật đi vào cuộc sống",
+      "Hành vi hợp pháp của các chủ thể pháp luật luôn có sự tham gia của nhà nước",
+      "Một quá trình hoạt động có mục đích làm cho những quy định của pháp luật đi vào cuộc sống, trở thành những hành vi thực tế hợp pháp của các chủ thể pháp luật",
+      "Quá trình Nhà nước tổ chức cho các chủ thể thực hiện các quy định của pháp luật"
+    ],
+    "answerIndex": 2,
+    "explanation": "Đây là định nghĩa đầy đủ và chuẩn xác về thực hiện pháp luật trong Giáo trình Lý luận Nhà nước và Pháp luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 130",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-131",
+    "chapter": 3,
+    "section": "L3",
+    "number": 131,
+    "difficulty": "Dễ",
+    "question": "Tuân thủ pháp luật là một hình thức thực hiện pháp luật trong đó:",
+    "options": [
+      "Các chủ thể pháp luật tiến hành những hoạt động mà pháp luật không cấm",
+      "Các chủ thể pháp luật kiềm chế không tiến hành những hành vi mà pháp luật ngăn cấm",
+      "Các chủ thể pháp luật thực hiện nghĩa vụ pháp lý của mình bằng hành động tích cực",
+      "Các chủ thể pháp luật thực hiện quyền chủ thể của mình do pháp luật quy định"
+    ],
+    "answerIndex": 1,
+    "explanation": "Tuân thủ pháp luật là việc chủ thể kiềm chế, không thực hiện những hành vi mà pháp luật cấm (C là thi hành pháp luật; D là sử dụng pháp luật).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 131",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-133",
+    "chapter": 3,
+    "section": "L3",
+    "number": 133,
+    "difficulty": "Dễ",
+    "question": "Sử dụng pháp luật là một hình thức thực hiện pháp luật, trong đó:",
+    "options": [
+      "Các chủ thể pháp luật thực hiện quyền chủ thể của mình do pháp luật quy định",
+      "Các chủ thể pháp luật thực hiện nghĩa vụ pháp lý của mình bằng hành động tích cực",
+      "Các chủ thể pháp luật tiến hành những hoạt động mà pháp luật không cấm",
+      "Các chủ thể pháp luật kiềm chế không tiến hành những hành vi mà pháp luật ngăn cấm"
+    ],
+    "answerIndex": 0,
+    "explanation": "Sử dụng pháp luật là hình thức chủ thể thực hiện quyền chủ thể của mình (được làm những gì pháp luật cho phép).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 133",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-134",
+    "chapter": 3,
+    "section": "L3",
+    "number": 134,
+    "difficulty": "Dễ",
+    "question": "Áp dụng pháp luật là một hình thức thực hiện pháp luật, trong đó:",
+    "options": [
+      "Luôn luôn có sự tham gia của các cơ quan nhà nước có thẩm quyền",
+      "Nhà nước tổ chức cho các chủ thể pháp luật thực hiện những quy định của pháp luật",
+      "Nhà nước bắt buộc các chủ thể pháp luật phải thực hiện những quy định của pháp luật",
+      "Các chủ thể pháp luật tự mình thực hiện những quy định của pháp luật"
+    ],
+    "answerIndex": 0,
+    "explanation": "Đặc điểm khác biệt cơ bản của áp dụng pháp luật so với tuân thủ, thi hành, sử dụng pháp luật là luôn có sự tham gia của cơ quan nhà nước hoặc người có thẩm quyền.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 134",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-135",
+    "chapter": 3,
+    "section": "L3",
+    "number": 135,
+    "difficulty": "Dễ",
+    "question": "Hoạt động áp dụng pháp luật được tiến hành trong các trường hợp:",
+    "options": [
+      "Khi cần áp dụng các biện pháp cưỡng chế nhà nước đối với những chủ thể có hành vi vi phạm pháp luật",
+      "Khi cần có sự tham gia nhà nước để làm phát sinh quyền và nghĩa vụ pháp lý của các chủ thể pháp luật",
+      "Khi xảy ra tranh chấp về quyền và nghĩa vụ pháp lý giữa các bên tham gia quan hệ pháp luật mà các bên không tự giải quyết được",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Ngoài A, B, C, áp dụng pháp luật còn diễn ra khi Nhà nước cần kiểm tra, giám sát hoặc xác nhận sự tồn tại/không tồn tại của một số sự kiện pháp lý.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 135",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-136",
+    "chapter": 3,
+    "section": "L3",
+    "number": 136,
+    "difficulty": "Dễ",
+    "question": "Dấu hiệu của vi phạm pháp luật là:",
+    "options": [
+      "Hành vi xác định của con người",
+      "Hành vi trái pháp luật, có lỗi của chủ thể thực hiện hành vi đó",
+      "Chủ thể thực hiện hành vi trái pháp luật có năng lực trách nhiệm pháp lý",
+      "Bao gồm cả A, B, C"
+    ],
+    "answerIndex": 3,
+    "explanation": "Vi phạm pháp luật gồm 4 dấu hiệu: là hành vi xác định của con người, trái pháp luật, có lỗi và do chủ thể có năng lực trách nhiệm pháp lý thực hiện. (Lưu ý: đề gốc VnDoc in nhầm thành 'quy phạm pháp luật').",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 136",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-137",
+    "chapter": 3,
+    "section": "L3",
+    "number": 137,
+    "difficulty": "Dễ",
+    "question": "Các yếu tố cấu thành vi phạm pháp luật bao gồm:",
+    "options": [
+      "Chủ thể, mặt khách thể, mặt khách quan, chủ quan",
+      "Chủ thể, khách thể, mặt khách quan, mặt chủ quan",
+      "Chủ thể, chủ quan, khách thể, khách quan",
+      "Chủ thể, mặt chủ quan, khách thể, khách quan"
+    ],
+    "answerIndex": 1,
+    "explanation": "Cấu thành vi phạm pháp luật gồm 4 yếu tố: chủ thể, khách thể, mặt khách quan và mặt chủ quan (Bài giảng PLĐC, Chương 2, mục 2.4.2.2).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 137",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-138",
+    "chapter": 3,
+    "section": "L3",
+    "number": 138,
+    "difficulty": "Dễ",
+    "question": "Mặt chủ quan của vi phạm pháp luật gồm:",
+    "options": [
+      "Lỗi cố ý và lỗi vô ý",
+      "Cố ý trực tiếp và cố ý gián tiếp; Vô ý do quá tự tin và vô ý do cẩu thả",
+      "Lỗi; động cơ, mục đích",
+      "Hành vi trái pháp luật và hậu quả nguy hiểm cho xã hội"
+    ],
+    "answerIndex": 2,
+    "explanation": "Mặt chủ quan là toàn bộ dấu hiệu tâm lý bên trong của người vi phạm gồm lỗi (bắt buộc), động cơ và mục đích.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 138",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-139",
+    "chapter": 3,
+    "section": "L3",
+    "number": 139,
+    "difficulty": "Trung bình",
+    "question": "Chủ thể thực hiện hành vi trái pháp luật bị coi là có lỗi khi:",
+    "options": [
+      "(Bản gốc bị trống)",
+      "Có khả năng nhận thức về hành vi mình thực hiện là trái pháp luật và có thể gây ra hậu quả nguy hiểm cho xã hội",
+      "Do vô ý nên không có khả năng nhận thức về hành vi mình đã thực hiện là trái pháp luật và có thể gây ra hậu quả nguy hiểm cho xã hội",
+      "Cố ý thực hiện hành vi trái pháp luật"
+    ],
+    "answerIndex": 1,
+    "explanation": "Chủ thể bị coi là có lỗi (cố ý hoặc vô ý) khi có đủ khả năng nhận thức tính trái pháp luật và hậu quả của hành vi nhưng vẫn thực hiện hành vi đó.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 139",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-140",
+    "chapter": 3,
+    "section": "L3",
+    "number": 140,
+    "difficulty": "Dễ",
+    "question": "Chủ thể phổ biến nhất tham gia vào quan hệ pháp luật là:",
+    "options": [
+      "Cá nhân",
+      "Pháp nhân",
+      "Tổ chức",
+      "Hộ gia đình"
+    ],
+    "answerIndex": 0,
+    "explanation": "Cá nhân (công dân Việt Nam, người nước ngoài, người không quốc tịch) là loại chủ thể phổ biến và đông đảo nhất tham gia vào các quan hệ pháp luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 140",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-141",
+    "chapter": 3,
+    "section": "L3",
+    "number": 141,
+    "difficulty": "Trung bình",
+    "question": "Khi nghiên cứu về vi phạm pháp luật thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Mọi hành vi trái pháp luật đều xâm hại tới các quan hệ xã hội được pháp luật hình sự bảo vệ",
+      "Mọi hành vi xâm hại tới các quan hệ xã hội được pháp luật bảo vệ đều là hành vi vi phạm pháp luật",
+      "Mọi hành vi vi phạm pháp luật đều trái pháp luật",
+      "Mọi hành vi trái pháp luật đều là hành vi vi phạm pháp luật"
+    ],
+    "answerIndex": 2,
+    "explanation": "Vi phạm pháp luật luôn phải mang dấu hiệu trái pháp luật; ngược lại, hành vi trái pháp luật nhưng không có lỗi hoặc do người mất năng lực TNPL thực hiện thì không phải là vi phạm pháp luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 141",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-142",
+    "chapter": 3,
+    "section": "L3",
+    "number": 142,
+    "difficulty": "Trung bình",
+    "question": "Khi nghiên cứu về vi phạm pháp luật thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Một hành vi vi phạm pháp luật có thể vừa là vi phạm hành chính, vừa là tội phạm hình sự",
+      "Một hành vi vi phạm pháp luật có thể vừa là vi phạm dân sự, vừa là vi phạm hành chính",
+      "Một hành vi vi phạm pháp luật có thể vừa là vi phạm dân sự, vừa là vi phạm kỷ luật nhà nước",
+      "Một hành vi vi phạm pháp luật có thể vừa là vi phạm dân sự, vừa là vi phạm đạo đức xã hội"
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo định nghĩa tại Luật Xử lý vi phạm hành chính, vi phạm hành chính là hành vi 'không phải là tội phạm', nên một hành vi không thể đồng thời vừa là VPHC vừa là tội phạm hình sự.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 142",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-143",
+    "chapter": 3,
+    "section": "L3",
+    "number": 143,
+    "difficulty": "Dễ",
+    "question": "Thông thường vi phạm pháp luật được phân thành các loại:",
+    "options": [
+      "Tội phạm và vi phạm pháp luật khác",
+      "Vi phạm pháp luật hình sự; vi phạm pháp luật dân sự; vi phạm pháp luật hành chính và vi phạm kỷ luật",
+      "Tùy theo mức độ nguy hiểm của hành vi",
+      "Vi phạm luật tài chính, vi phạm luật đất đai, vi phạm lao động, vi phạm hôn nhân"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo ngành luật/tính chất quan hệ bị xâm hại, vi phạm pháp luật thường được chia thành 4 loại: hình sự (tội phạm), hành chính, dân sự và kỷ luật (Bài giảng PLĐC, Chương 2, mục 2.4.2.3).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 143",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-144",
+    "chapter": 3,
+    "section": "L3",
+    "number": 144,
+    "difficulty": "Khó",
+    "question": "Hành vi nào sau đây là vi phạm pháp luật?",
+    "options": [
+      "Vi phạm nội quy – quy chế trường học",
+      "Vi phạm điều lệ Đảng",
+      "Vi phạm điều lệ Đoàn thanh niên cộng sản",
+      "Vi phạm tín điều tôn giáo"
+    ],
+    "answerIndex": 0,
+    "explanation": "Trong 4 lựa chọn, đề gốc VnDoc có thể thiếu chữ 'không' hoặc nhầm với 'vi phạm kỷ luật'; xét tương đối, A gắn với quy chế cơ sở giáo dục do Luật Giáo dục điều chỉnh, còn B, C là điều lệ tổ chức CT–XH và D là tín điều tôn giáo.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 144",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-145",
+    "chapter": 8,
+    "section": "L8",
+    "number": 145,
+    "difficulty": "Dễ",
+    "question": "Hành vi nào sau đây là vi phạm pháp luật hành chính?",
+    "options": [
+      "Vượt đèn đỏ gây tai nạn nghiêm trọng",
+      "Lừa đảo chiếm đoạt tài sản",
+      "Đi vào đường cấm, đường ngược chiều",
+      "Sử dụng tài liệu khi làm bài thi"
+    ],
+    "answerIndex": 2,
+    "explanation": "Đi vào đường cấm, đường ngược chiều xâm phạm trật tự quản lý giao thông đường bộ nên là VPHC; A và B là tội phạm hình sự, D là vi phạm kỷ luật/quy chế thi.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 145",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-146",
+    "chapter": 7,
+    "section": "L7",
+    "number": 146,
+    "difficulty": "Dễ",
+    "question": "Hành vi nào sau đây là vi phạm pháp luật hình sự?",
+    "options": [
+      "Gây mất trật tự nơi công cộng",
+      "Bán hàng lấn chiếm lòng, lề đường",
+      "Chống người thi hành công vụ",
+      "Không đội mũ bảo hiểm khi điều khiển xe gắn máy ở tuyến đường bắt buộc"
+    ],
+    "answerIndex": 2,
+    "explanation": "Chống người thi hành công vụ là tội phạm quy định tại Điều 330 Bộ luật Hình sự 2015 (Điều 257 BLHS 1999); các hành vi còn lại thông thường bị xử phạt hành chính.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 146",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-147",
+    "chapter": 6,
+    "section": "L6",
+    "number": 147,
+    "difficulty": "Dễ",
+    "question": "Hành vi nào sau đây là vi phạm pháp luật dân sự?",
+    "options": [
+      "Xây dựng nhà trái phép",
+      "Cướp giật tài sản",
+      "Lạm dụng tín nhiệm chiếm đoạt tài sản",
+      "Sử dụng tác phẩm âm nhạc không xin phép tác giả"
+    ],
+    "answerIndex": 3,
+    "explanation": "Sử dụng tác phẩm âm nhạc không xin phép tác giả xâm phạm quyền sở hữu trí tuệ (quyền tác giả) thuộc lĩnh vực dân sự; A là VPHC, B và C là tội phạm hình sự.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 147",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-148",
+    "chapter": 8,
+    "section": "L8",
+    "number": 148,
+    "difficulty": "Dễ",
+    "question": "Hành vi nào sau đây là vi phạm kỷ luật?",
+    "options": [
+      "Vi phạm điều lệ Đoàn thanh niên cộng sản",
+      "Sử dụng trái phép chất ma túy",
+      "Gây mất trật tự trong phòng thi",
+      "Gây thiệt hại nghiêm trọng về tài sản của nhà trường"
+    ],
+    "answerIndex": 2,
+    "explanation": "Gây mất trật tự trong phòng thi vi phạm nội quy, quy chế thi của nhà trường nên là vi phạm kỷ luật; A là vi phạm điều lệ đoàn thể, B là VPHC, D có thể là trách nhiệm dân sự hoặc hình sự.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 148",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-149",
+    "chapter": 3,
+    "section": "L3",
+    "number": 149,
+    "difficulty": "Dễ",
+    "question": "Trách nhiệm pháp lý là:",
+    "options": [
+      "Trách nhiệm của các chủ thể vi phạm pháp luật đối với nhà nước",
+      "Trách nhiệm của các chủ thể vi phạm pháp luật đối với chủ thể bị hành vi vi phạm pháp luật xâm hại",
+      "Việc nhà nước áp dụng biện pháp cưỡng chế đối với chủ thể vi phạm pháp luật",
+      "Những hậu quả pháp lý bất lợi mà nhà nước áp dụng đối với chủ thể có hành vi vi phạm pháp luật"
+    ],
+    "answerIndex": 3,
+    "explanation": "Trách nhiệm pháp lý là những hậu quả pháp lý bất lợi được quy định trong phần chế tài mà Nhà nước áp dụng đối với chủ thể vi phạm pháp luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 149",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-150",
+    "chapter": 3,
+    "section": "L3",
+    "number": 150,
+    "difficulty": "Dễ",
+    "question": "Việc truy cứu trách nhiệm pháp lý:",
+    "options": [
+      "Chỉ được áp dụng khi có hành vi vi phạm pháp luật xảy ra trong xã hội",
+      "Về hình thức là quá trình nhà nước tổ chức cho các chủ thể vi phạm pháp luật thực hiện bộ phận chế tài của quy phạm pháp luật",
+      "Là quá trình nhà nước xử lý hành vi vi phạm pháp luật",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cả A, B, C đều mô tả đúng cơ sở, hình thức và bản chất của hoạt động truy cứu trách nhiệm pháp lý do cơ quan nhà nước có thẩm quyền tiến hành.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 150",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-151",
+    "chapter": 3,
+    "section": "L3",
+    "number": 151,
+    "difficulty": "Dễ",
+    "question": "Mục đích của việc truy cứu trách nhiệm pháp lý là nhằm:",
+    "options": [
+      "Trừng phạt chủ thể đã có hành vi vi phạm pháp luật",
+      "Cải tạo, giáo dục chủ thể đã có hành vi vi phạm pháp luật",
+      "Phòng ngừa, nâng cao ý thức về pháp luật đối với mọi người",
+      "Trừng phạt, cải tạo, giáo dục chủ thể vi phạm pháp luật và phòng ngừa nâng cao ý thức pháp luật cho mọi người"
+    ],
+    "answerIndex": 3,
+    "explanation": "Phương án D tổng hợp đầy đủ cả hai nhóm mục đích: răn đe/trừng trị, cải tạo giáo dục người vi phạm và phòng ngừa chung trong toàn xã hội.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 151",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-152",
+    "chapter": 3,
+    "section": "L3",
+    "number": 152,
+    "difficulty": "Trung bình",
+    "question": "Để truy cứu trách nhiệm pháp lý cần xác định:",
+    "options": [
+      "Có hành vi vi phạm pháp luật xảy ra, có thời hiệu truy cứu trách nhiệm pháp lý",
+      "Lỗi của chủ thể vi phạm pháp luật",
+      "Hành vi trái pháp luật của chủ thể",
+      "Hậu quả gây thiệt hại cho xã hội"
+    ],
+    "answerIndex": 0,
+    "explanation": "Để truy cứu TNPL phải hội đủ cơ sở là có hành vi VPPL xảy ra (đã gồm lỗi, trái PL...) và còn trong thời hiệu truy cứu trách nhiệm pháp lý (Bài giảng PLĐC, Chương 2, mục 2.4.3.1).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 152",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-153",
+    "chapter": 3,
+    "section": "L3",
+    "number": 153,
+    "difficulty": "Dễ",
+    "question": "Nguyên tắc truy cứu trách nhiệm pháp lý là:",
+    "options": [
+      "Việc truy cứu trách nhiệm pháp lý luôn luôn cần phải áp dụng biện pháp cưỡng chế nhà nước",
+      "Việc truy cứu trách nhiệm pháp lý phải được tiến hành trên cơ sở quy định của pháp luật",
+      "Việc truy cứu trách nhiệm pháp lý chỉ được áp dụng đối với cá nhân vi phạm pháp luật",
+      "Việc truy cứu trách nhiệm pháp lý chỉ được áp dụng đối với tổ chức vi phạm pháp luật"
+    ],
+    "answerIndex": 1,
+    "explanation": "Nguyên tắc pháp chế trong truy cứu TNPL đòi hỏi mọi việc truy cứu phải căn cứ đúng quy định của pháp luật (đúng hành vi, thẩm quyền, trình tự, thủ tục).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 153",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-154",
+    "chapter": 3,
+    "section": "L3",
+    "number": 154,
+    "difficulty": "Trung bình",
+    "question": "Khi nghiên cứu về các nguyên tắc truy cứu trách nhiệm pháp lý thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Một hành vi vi phạm pháp luật cụ thể có thể áp dụng đồng thời trách nhiệm hành chính và trách nhiệm hình sự",
+      "Một hành vi vi phạm pháp luật phải áp dụng nhiều loại trách nhiệm pháp lý",
+      "Một hành vi vi phạm kỷ luật có thể áp dụng đồng thời trách nhiệm hành chính và trách nhiệm vật chất",
+      "Một hành vi vi phạm pháp luật chỉ có thể bị truy cứu trách nhiệm pháp lý một lần"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo nguyên tắc công bằng trong truy cứu TNPL, một hành vi VPPL chỉ bị xử lý một lần đối với cùng một loại trách nhiệm pháp lý chính (nhưng vẫn có thể kèm trách nhiệm dân sự bồi thường thiệt hại).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 154",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-155",
+    "chapter": 3,
+    "section": "L3",
+    "number": 155,
+    "difficulty": "Dễ",
+    "question": "Thông thường, trách nhiệm pháp lý được phân thành các loại nào?",
+    "options": [
+      "Trách nhiệm pháp lý hình sự và trách nhiệm pháp lý dân sự",
+      "Trách nhiệm pháp lý hình sự, trách nhiệm pháp lý hành chính, trách nhiệm pháp lý dân sự và trách nhiệm kỷ luật",
+      "Trách nhiệm pháp lý hình sự và trách nhiệm pháp lý hành chính",
+      "Không thể xác định chính xác"
+    ],
+    "answerIndex": 1,
+    "explanation": "Tương ứng với 4 loại vi phạm pháp luật là 4 loại trách nhiệm pháp lý cơ bản: hình sự, hành chính, dân sự và kỷ luật (Bài giảng PLĐC, Chương 2, mục 2.4.3.2).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 155",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-156",
+    "chapter": 3,
+    "section": "L3",
+    "number": 156,
+    "difficulty": "Dễ",
+    "question": "Pháp chế là:",
+    "options": [
+      "Việc thể chế hóa pháp luật thành các quy định cụ thể",
+      "Chế độ đặc biệt của đời sống chính trị, xã hội trong đó tất cả các cơ quan nhà nước, tổ chức kinh tế, tổ chức xã hội và mọi cá nhân đều phải tôn trọng và thực hiện pháp luật một cách nghiêm chỉnh, triệt để và chính xác",
+      "Việc tổ chức thực hiện pháp luật",
+      "Việc xử lý nghiêm minh các hành vi vi phạm pháp luật"
+    ],
+    "answerIndex": 1,
+    "explanation": "Đây là định nghĩa đầy đủ về pháp chế (chế độ tuân thủ và thực thi pháp luật nghiêm chỉnh, thống nhất của mọi chủ thể) trong Giáo trình Lý luận Nhà nước và Pháp luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 156",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-157",
+    "chapter": 3,
+    "section": "L3",
+    "number": 157,
+    "difficulty": "Dễ",
+    "question": "Các biện pháp cơ bản để tăng cường pháp chế XHCN ở nước ta trong giai đoạn hiện nay là:",
+    "options": [
+      "Tăng cường sự lãnh đạo của Đảng đối với công tác pháp chế",
+      "Xây dựng và hoàn thiện hệ thống pháp luật Việt Nam XHCN",
+      "Tăng cường việc tổ chức thực hiện pháp luật và xử lý nghiêm minh các hành vi vi phạm pháp luật",
+      "Bao gồm cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tăng cường pháp chế XHCN đòi hỏi đồng bộ cả sự lãnh đạo của Đảng, hoàn thiện hệ thống pháp luật, đẩy mạnh tổ chức thực hiện, kiểm tra giám sát và xử lý nghiêm vi phạm.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 157",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-158",
+    "chapter": 3,
+    "section": "L3",
+    "number": 158,
+    "difficulty": "Trung bình",
+    "question": "Yêu cầu cơ bản của pháp chế XHCN là:",
+    "options": [
+      "Tôn trọng tính tối cao của Hiến pháp và Luật",
+      "Thực hiện nghiêm chỉnh pháp luật",
+      "Tăng cường xử lý vi phạm pháp luật",
+      "Giáo dục ý thức pháp luật"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tôn trọng tính tối cao của Hiến pháp và luật là yêu cầu cơ bản hàng đầu của pháp chế XHCN; các phương án C, D nghiêng về biện pháp tăng cường pháp chế.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 158",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-159",
+    "chapter": 3,
+    "section": "L3",
+    "number": 159,
+    "difficulty": "Trung bình",
+    "question": "Theo nguyên tắc pháp chế XHCN thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Mọi công dân đều có quyền được làm tất cả những gì mà pháp luật không cấm",
+      "Cán bộ viên chức nhà nước được quyền làm tất cả những gì mà pháp luật không cấm",
+      "Các tổ chức kinh tế, tổ chức xã hội và tổ chức nhà nước chỉ có quyền làm những gì pháp luật quy định",
+      "Mọi công dân đều có quyền được làm tất cả những gì mà pháp luật quy định"
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo nguyên tắc pháp chế XHCN, công dân (và doanh nghiệp/tổ chức KT) được làm những gì pháp luật không cấm; còn cơ quan và cán bộ, công chức nhà nước chỉ được làm những gì pháp luật cho phép.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 159",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-160",
+    "chapter": 3,
+    "section": "L3",
+    "number": 160,
+    "difficulty": "Dễ",
+    "question": "Khi nghiên cứu về pháp chế XHCN thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Pháp chế XHCN vừa là nguyên tắc tổ chức hoạt động của bộ máy nhà nước XHCN; vừa là nguyên tắc hoạt động của các tổ chức kinh tế, tổ chức xã hội; vừa là nguyên tắc xử sự của mọi công dân",
+      "Để xây dựng được nền pháp chế XHCN cần phải gắn công tác pháp chế với việc xây dựng văn hóa nói chung và cả văn hóa pháp lý nói riêng",
+      "Trong nhà nước pháp quyền XHCN vừa phải bảo đảm pháp luật giữ vị trí chủ đạo trong toàn xã hội, vừa phải tôn trọng các giá trị của quyền con người",
+      "Muốn xây dựng được nền pháp chế XHCN thì phải pháp luật hóa tất cả các quan hệ trong đời sống xã hội"
+    ],
+    "answerIndex": 3,
+    "explanation": "Không thể và không cần pháp luật hóa 'tất cả' các quan hệ xã hội (nhiều quan hệ thuộc phạm vi đạo đức, tập quán, tình cảm cá nhân).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 160",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-161",
+    "chapter": 2,
+    "section": "L2",
+    "number": 161,
+    "difficulty": "Dễ",
+    "question": "Nhà nước ta đã có những bản Hiến pháp nào?",
+    "options": [
+      "Hiến pháp 1946 – Hiến pháp 1954 – Hiến pháp 1980 – Hiến pháp 1992",
+      "Hiến pháp 1945 – Hiến pháp 1959 – Hiến pháp 1980 – Hiến pháp 1992",
+      "Hiến pháp 1946 – Hiến pháp 1959 – Hiến pháp 1980 – Hiến pháp 1992",
+      "Hiến pháp 1946 – Hiến pháp 1954 – Hiến pháp 1980 – Hiến pháp 2001"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo câu hỏi gốc (trước năm 2013), 4 bản Hiến pháp là 1946, 1959, 1980, 1992 (sửa đổi 2001). Cập nhật: hiện nay Việt Nam đã có 5 bản Hiến pháp, mới nhất là Hiến pháp năm 2013.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 161",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-162",
+    "chapter": 2,
+    "section": "L2",
+    "number": 162,
+    "difficulty": "Dễ",
+    "question": "Hiến pháp đang có hiệu lực thi hành ở Việt Nam hiện nay được ban hành vào năm nào?",
+    "options": [
+      "Năm 1980",
+      "Năm 1959",
+      "Năm 1992",
+      "Năm 2001"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo thời điểm ra đề cũ (trước 2013), đáp án là Hiến pháp năm 1992 (sửa đổi, bổ sung năm 2001). Cập nhật hiện hành: Hiến pháp năm 2013 (thông qua ngày 28/11/2013, hiệu lực 01/01/2014).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 162",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-163",
+    "chapter": 4,
+    "section": "L4",
+    "number": 163,
+    "difficulty": "Dễ",
+    "question": "Hiến pháp là một đạo luật cơ bản trong hệ thống pháp luật Việt Nam vì:",
+    "options": [
+      "Do Quốc hội – cơ quan quyền lực nhà nước cao nhất ban hành",
+      "Quy định về những vấn đề cơ bản nhất, quan trọng nhất của nhà nước",
+      "Có giá trị pháp lý cao nhất",
+      "Bao gồm cả A, B, C"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo Điều 119 và 120 Hiến pháp 2013, Hiến pháp do Quốc hội ban hành theo thủ tục đặc biệt, quy định các vấn đề cơ bản nhất của đất nước và có hiệu lực pháp lý cao nhất.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 163",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-164",
+    "chapter": 5,
+    "section": "L5",
+    "number": 164,
+    "difficulty": "Dễ",
+    "question": "Luật Hiến pháp điều chỉnh các quan hệ xã hội cơ bản nhất là:",
+    "options": [
+      "Chế độ chính trị",
+      "Chế độ kinh tế, văn hóa, giáo dục, khoa học, công nghệ…",
+      "Quyền và nghĩa vụ cơ bản của công dân",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Ngành Luật Hiến pháp điều chỉnh những quan hệ nền tảng về chế độ chính trị, kinh tế, văn hóa – xã hội, quyền con người/công dân và tổ chức bộ máy nhà nước.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 164",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-165",
+    "chapter": 2,
+    "section": "L2",
+    "number": 165,
+    "difficulty": "Dễ",
+    "question": "Hiến pháp được thông qua khi ít nhất có:",
+    "options": [
+      "Một phần hai tổng số đại biểu Quốc hội biểu quyết tán thành",
+      "Hai phần ba tổng số đại biểu Quốc hội biểu quyết tán thành",
+      "Ba phần tư tổng số đại biểu Quốc hội biểu quyết tán thành",
+      "Một trăm phần trăm tổng số đại biểu Quốc hội biểu quyết tán thành"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo Điều 120 Hiến pháp 2013 (Điều 147 HP 1992), việc sửa đổi/thông qua Hiến pháp phải được ít nhất 2/3 tổng số đại biểu Quốc hội biểu quyết tán thành.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 165",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-166",
+    "chapter": 2,
+    "section": "L2",
+    "number": 166,
+    "difficulty": "Trung bình",
+    "question": "Những chức danh nào sau đây bắt buộc phải là đại biểu Quốc hội:",
+    "options": [
+      "Phó Thủ tướng Chính phủ",
+      "Thủ tướng Chính phủ",
+      "Bộ trưởng",
+      "Chủ tịch UBND tỉnh, thành phố trực thuộc Trung ương"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo Điều 98 Hiến pháp 2013 (Điều 114 HP 1992), Thủ tướng Chính phủ do Quốc hội bầu trong số đại biểu Quốc hội; Phó Thủ tướng và Bộ trưởng không bắt buộc là đại biểu QH.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 166",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-167",
+    "chapter": 2,
+    "section": "L2",
+    "number": 167,
+    "difficulty": "Dễ",
+    "question": "Pháp luật Việt Nam quy định độ tuổi tối thiểu để ứng cử đại biểu Quốc hội là:",
+    "options": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo Điều 27 Hiến pháp 2013, công dân đủ 18 tuổi trở lên có quyền bầu cử và đủ 21 tuổi trở lên có quyền ứng cử vào Quốc hội, Hội đồng nhân dân.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 167",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-168",
+    "chapter": 7,
+    "section": "L7",
+    "number": 168,
+    "difficulty": "Dễ",
+    "question": "Luật Hình sự điều chỉnh:",
+    "options": [
+      "Quan hệ xã hội phát sinh giữa Nhà nước với người vi phạm pháp luật",
+      "Quan hệ xã hội phát sinh giữa Nhà nước với người thực hiện hành vi nguy hiểm cho xã hội",
+      "Quan hệ xã hội phát sinh giữa Nhà nước với người thực hiện hành vi phạm tội được quy định trong Bộ luật Hình sự",
+      "Quan hệ xã hội phát sinh giữa Nhà nước với tổ chức phạm tội"
+    ],
+    "answerIndex": 2,
+    "explanation": "Đối tượng điều chỉnh của Luật Hình sự là quan hệ xã hội phát sinh giữa Nhà nước và người phạm tội (cập nhật: theo BLHS 2015 còn gồm cả pháp nhân thương mại phạm tội).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 168",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-169",
+    "chapter": 7,
+    "section": "L7",
+    "number": 169,
+    "difficulty": "Dễ",
+    "question": "Dấu hiệu khác biệt nhất để phân biệt tội phạm với các vi phạm pháp luật khác là:",
+    "options": [
+      "Tính nguy hiểm đáng kể cho xã hội của hành vi",
+      "Tính có lỗi của người thực hiện hành vi",
+      "Tính phải chịu trách nhiệm pháp lý",
+      "Xâm hại quan hệ xã hội được pháp luật bảo vệ"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tính nguy hiểm đáng kể cho xã hội là dấu hiệu vật chất cơ bản nhất để phân biệt tội phạm với vi phạm hành chính, dân sự hay kỷ luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 169",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-170",
+    "chapter": 7,
+    "section": "L7",
+    "number": 170,
+    "difficulty": "Trung bình",
+    "question": "Chủ thể của tội phạm là:",
+    "options": [
+      "Chỉ có thể là tổ chức",
+      "Chỉ có thể là cá nhân",
+      "Có thể là tổ chức và cũng có thể là cá nhân",
+      "Chỉ có thể là công dân Việt Nam"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo Bộ luật Hình sự 1999 (bối cảnh đề gốc), chủ thể tội phạm chỉ là cá nhân. Cập nhật: BLHS 2015 (sửa đổi 2017) bổ sung pháp nhân thương mại chịu TNHS đối với các tội tại Điều 76.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 170",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-171",
+    "chapter": 7,
+    "section": "L7",
+    "number": 171,
+    "difficulty": "Trung bình",
+    "question": "Theo Bộ luật Hình sự Việt Nam 1999, tội phạm được chia thành các loại:",
+    "options": [
+      "Tội ít nghiêm trọng; tội nghiêm trọng; tội rất nghiêm trọng",
+      "Tội ít nghiêm trọng và tội nghiêm trọng",
+      "Tội ít nghiêm trọng và tội rất nghiêm trọng",
+      "Tội không nghiêm trọng và tội đặc biệt nghiêm trọng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo Điều 8 BLHS 1999 (và Điều 9 BLHS 2015), tội phạm chia thành 4 loại: ít nghiêm trọng, nghiêm trọng, rất nghiêm trọng và đặc biệt nghiêm trọng (phương án A của đề gốc bị thiếu loại thứ 4).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 171",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-172",
+    "chapter": 7,
+    "section": "L7",
+    "number": 172,
+    "difficulty": "Dễ",
+    "question": "Theo quy định của Bộ luật Hình sự Việt Nam thì hệ thống hình phạt gồm:",
+    "options": [
+      "Hình phạt tù giam và các hình phạt khác",
+      "Hình phạt cơ bản và hình phạt không cơ bản",
+      "Hình phạt chủ yếu và hình phạt không chủ yếu",
+      "Các hình phạt chính và các hình phạt bổ sung"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo Điều 32 Bộ luật Hình sự 2015 (Điều 28 BLHS 1999), hệ thống hình phạt đối với người phạm tội gồm hình phạt chính và hình phạt bổ sung.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 172",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-173",
+    "chapter": 7,
+    "section": "L7",
+    "number": 173,
+    "difficulty": "Dễ",
+    "question": "Mục đích các hình phạt trong Luật Hình sự Việt Nam hiện nay là:",
+    "options": [
+      "Trừng trị người phạm tội và đấu tranh phòng chống tội phạm",
+      "Bắt người phạm tội bồi thường thiệt hại đã gây ra",
+      "Trừng trị người phạm tội",
+      "Giáo dục phòng ngừa chung"
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo Điều 31 Bộ luật Hình sự 2015 (Điều 27 BLHS 1999), hình phạt không chỉ nhằm trừng trị người/pháp nhân thương mại phạm tội mà còn giáo dục, ngăn ngừa họ phạm tội mới và phòng ngừa chung.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 173",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-174",
+    "chapter": 7,
+    "section": "L7",
+    "number": 174,
+    "difficulty": "Dễ",
+    "question": "Một người chỉ bị coi là có tội khi:",
+    "options": [
+      "Bị cơ quan công an bắt theo lệnh bắt của Viện kiểm sát",
+      "Bị cơ quan công an khởi tố, điều tra về hành vi vi phạm pháp luật",
+      "Bị Tòa án đưa ra xét xử công khai",
+      "Bị Tòa án ra bản án kết tội có hiệu lực pháp luật"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo nguyên tắc suy đoán vô tội (Điều 31 Hiến pháp 2013, Điều 13 BLTTHS 2015), người bị buộc tội được coi là không có tội cho đến khi có bản án kết tội của Tòa án đã có hiệu lực pháp luật.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 174",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-175",
+    "chapter": 7,
+    "section": "L7",
+    "number": 175,
+    "difficulty": "Dễ",
+    "question": "Khi nghiên cứu về tội phạm thì:",
+    "options": [
+      "Tội phạm là một hiện tượng mang tính tự nhiên",
+      "Tội phạm là một hiện tượng xã hội mang tính lịch sử",
+      "Tội phạm là một hiện tượng tồn tại vĩnh viễn",
+      "Tội phạm là một hiện tượng mang tính bẩm sinh"
+    ],
+    "answerIndex": 1,
+    "explanation": "Tội phạm là hiện tượng xã hội – pháp lý mang tính lịch sử, gắn với sự xuất hiện của Nhà nước và pháp luật hình sự, không phải hiện tượng tự nhiên hay bẩm sinh.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 175",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-176",
+    "chapter": 7,
+    "section": "L7",
+    "number": 176,
+    "difficulty": "Dễ",
+    "question": "Độ tuổi phải chịu trách nhiệm hình sự là:",
+    "options": [
+      "Từ đủ 14 tuổi trở lên",
+      "Từ đủ 15 tuổi trở lên",
+      "Từ đủ 16 tuổi trở lên",
+      "Từ đủ 18 tuổi trở lên"
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo Điều 12 BLHS 2015 (sửa đổi 2017), người từ đủ 14 tuổi trở lên phải chịu TNHS về một số tội phạm rất nghiêm trọng/đặc biệt nghiêm trọng; từ đủ 16 tuổi chịu về mọi tội phạm.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 176",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-177",
+    "chapter": 7,
+    "section": "L7",
+    "number": 177,
+    "difficulty": "Dễ",
+    "question": "Người từ bao nhiêu tuổi phải chịu trách nhiệm hình sự về mọi loại tội phạm:",
+    "options": [
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo Khoản 1 Điều 12 Bộ luật Hình sự 2015 (kế thừa BLHS 1999), người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm (trừ tội phạm có quy định khác).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 177",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-178",
+    "chapter": 7,
+    "section": "L7",
+    "number": 178,
+    "difficulty": "Dễ",
+    "question": "Cơ quan tiến hành tố tụng hình sự là:",
+    "options": [
+      "Cơ quan điều tra – Tòa án – Cơ quan thi hành án",
+      "Viện kiểm sát – Tòa án – Cơ quan thi hành án",
+      "Tòa án – Viện kiểm sát – Cơ quan điều tra",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo Điều 34 Bộ luật Tố tụng hình sự 2015, cơ quan tiến hành tố tụng hình sự gồm 3 cơ quan: Cơ quan điều tra, Viện kiểm sát và Tòa án.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 178",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-179",
+    "chapter": 7,
+    "section": "L7",
+    "number": 179,
+    "difficulty": "Dễ",
+    "question": "Thủ tục tố tụng giải quyết một vụ án hình sự là:",
+    "options": [
+      "Khởi tố – điều tra – truy tố – xét xử – thi hành án hình sự",
+      "Điều tra – xét xử sơ thẩm – xét xử phúc thẩm",
+      "Thụ lý vụ án – điều tra – xét xử – thi hành án",
+      "Điều tra – truy tố – xét xử sơ thẩm – xét xử phúc thẩm – xét xử theo thủ tục giám đốc thẩm, tái thẩm"
+    ],
+    "answerIndex": 0,
+    "explanation": "Trình tự cơ bản của một vụ án hình sự gồm các giai đoạn: khởi tố, điều tra, truy tố, xét xử và thi hành án hình sự (ngoài ra có thể có giám đốc thẩm, tái thẩm).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 179",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-180",
+    "chapter": 7,
+    "section": "L7",
+    "number": 180,
+    "difficulty": "Dễ",
+    "question": "Căn cứ nào sau đây là để đánh giá mức độ nguy hiểm đáng kể của hành vi phạm tội:",
+    "options": [
+      "Hậu quả thiệt hại gây ra cho xã hội của hành vi",
+      "Tính chất, mức độ của hành vi",
+      "Thời gian, địa điểm, công cụ, phương tiện phạm tội",
+      "Bao gồm cả A, B, C"
+    ],
+    "answerIndex": 3,
+    "explanation": "Đánh giá mức độ nguy hiểm cho xã hội của hành vi phạm tội dựa trên tổng thể khách thể bị xâm hại, hậu quả thiệt hại, tính chất hành vi và các yếu tố mặt khách quan (thời gian, địa điểm, công cụ...).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 180",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-181",
+    "chapter": 6,
+    "section": "L6",
+    "number": 181,
+    "difficulty": "Dễ",
+    "question": "Đối tượng được hưởng thừa kế theo di chúc bao gồm:",
+    "options": [
+      "Vợ (chồng), con, bố, mẹ của người chết",
+      "Những người có cùng dòng máu với người chết",
+      "Cá nhân hoặc tổ chức được chỉ định trong di chúc",
+      "Bao gồm cả A, B, C"
+    ],
+    "answerIndex": 2,
+    "explanation": "Người thừa kế theo di chúc là cá nhân (còn sống khi mở thừa kế) hoặc tổ chức (còn tồn tại khi mở thừa kế) được người lập di chúc chỉ định (Điều 613 BLDS 2015).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 181",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-182",
+    "chapter": 6,
+    "section": "L6",
+    "number": 182,
+    "difficulty": "Dễ",
+    "question": "Bộ luật Dân sự hiện hành của Việt Nam được ban hành vào năm nào?",
+    "options": [
+      "Năm 1995, có hiệu lực từ 1/7/1996",
+      "Năm 2005, có hiệu lực từ 1/7/2006",
+      "Năm 2005, có hiệu lực từ 1/1/2006",
+      "Năm 1995, được sửa đổi bổ sung năm 2005"
+    ],
+    "answerIndex": 2,
+    "explanation": "Tại thời điểm đề gốc, Bộ luật Dân sự 2005 có hiệu lực từ 01/01/2006. Cập nhật hiện hành: Bộ luật Dân sự 2015 (ban hành 24/11/2015, hiệu lực từ 01/01/2017).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 182",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-183",
+    "chapter": 6,
+    "section": "L6",
+    "number": 183,
+    "difficulty": "Dễ",
+    "question": "Luật Dân sự điều chỉnh những quan hệ nào?",
+    "options": [
+      "Quan hệ nhân thân và quan hệ kinh tế",
+      "Quan hệ nhân thân và quan hệ tài sản",
+      "Quan hệ tài sản và quan hệ gia đình",
+      "Tất cả các quan hệ xã hội có liên quan đến tài sản"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo Điều 1 Bộ luật Dân sự 2015, Luật Dân sự điều chỉnh các quan hệ tài sản và quan hệ nhân thân trên cơ sở bình đẳng, tự do ý chí, độc lập tài sản.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 183",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-184",
+    "chapter": 6,
+    "section": "L6",
+    "number": 184,
+    "difficulty": "Dễ",
+    "question": "Nội dung của quyền sở hữu bao gồm:",
+    "options": [
+      "Quyền chiếm hữu",
+      "Quyền sử dụng",
+      "Quyền định đoạt",
+      "Bao gồm cả A, B, C"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo Điều 158 Bộ luật Dân sự 2015, quyền sở hữu bao gồm 3 quyền năng: quyền chiếm hữu, quyền sử dụng và quyền định đoạt tài sản.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 184",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-185",
+    "chapter": 6,
+    "section": "L6",
+    "number": 185,
+    "difficulty": "Dễ",
+    "question": "Khách thể của quyền sở hữu bao gồm:",
+    "options": [
+      "Tài sản là vật có thực",
+      "Tiền và giấy tờ trị giá được bằng tiền",
+      "Các quyền về tài sản",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo Điều 105 Bộ luật Dân sự 2015, tài sản gồm vật, tiền, giấy tờ có giá và quyền tài sản — đều là khách thể của quyền sở hữu.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 185",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-186",
+    "chapter": 6,
+    "section": "L6",
+    "number": 186,
+    "difficulty": "Trung bình",
+    "question": "Nguyên tắc giao kết hợp đồng dân sự là:",
+    "options": [
+      "Tự do giao kết hợp đồng",
+      "Tự nguyện, bình đẳng",
+      "Không được vi phạm phong tục tập quán tốt đẹp của dân tộc",
+      "Không vi phạm đạo đức xã hội"
+    ],
+    "answerIndex": 1,
+    "explanation": "Theo Điều 389 BLDS 2005 (kế thừa tại Điều 3 BLDS 2015), nguyên tắc giao kết gồm tự nguyện, bình đẳng, thiện chí, hợp tác, trung thực; còn tự do giao kết phải gắn với điều kiện 'không trái luật, đạo đức xã hội' nên A chưa đầy đủ.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 186",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-187",
+    "chapter": 6,
+    "section": "L6",
+    "number": 187,
+    "difficulty": "Dễ",
+    "question": "Có mấy hình thức thừa kế theo pháp luật dân sự Việt Nam:",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answerIndex": 0,
+    "explanation": "Bộ luật Dân sự quy định 2 hình thức thừa kế là: thừa kế theo di chúc và thừa kế theo pháp luật (Điều 609–651 BLDS 2015).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 187",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-188",
+    "chapter": 6,
+    "section": "L6",
+    "number": 188,
+    "difficulty": "Dễ",
+    "question": "Diện những người thừa kế theo pháp luật bao gồm:",
+    "options": [
+      "Những người có tên trong nội dung của di chúc",
+      "Những người theo thứ tự hàng thừa kế được quy định tại Điều 676 Bộ luật Dân sự",
+      "Vợ, chồng, cha, mẹ, các con, người giám hộ của người để lại di sản",
+      "Những người có quan hệ huyết thống trong phạm vi ba đời với người để lại di sản"
+    ],
+    "answerIndex": 1,
+    "explanation": "Diện thừa kế theo pháp luật gồm 3 hàng thừa kế theo thứ tự tại Điều 676 BLDS 2005 (cập nhật hiện hành: tương ứng Điều 651 Bộ luật Dân sự 2015).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 188",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-190",
+    "chapter": 6,
+    "section": "L6",
+    "number": 190,
+    "difficulty": "Dễ",
+    "question": "Độ tuổi kết hôn theo quy định của Luật Hôn nhân và gia đình là:",
+    "options": [
+      "Nữ từ 18 tuổi trở lên, nam từ 20 tuổi trở lên",
+      "Công dân từ 18 tuổi trở lên",
+      "Nam, nữ từ 20 tuổi trở lên",
+      "Nam từ đủ 20 tuổi, nữ từ đủ 18 tuổi"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo Điểm a Khoản 1 Điều 8 Luật Hôn nhân và gia đình 2014, điều kiện độ tuổi kết hôn là nam từ đủ 20 tuổi trở lên, nữ từ đủ 18 tuổi trở lên (khác Luật HNGĐ 2000 ghi 'từ 20/18 tuổi trở lên').",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 190",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-191",
+    "chapter": 6,
+    "section": "L6",
+    "number": 191,
+    "difficulty": "Trung bình",
+    "question": "Theo quy định của Luật Hôn nhân và gia đình thì những trường hợp nào sau đây không bị cấm kết hôn:",
+    "options": [
+      "Có quan hệ trong phạm vi ba đời, có cùng dòng máu về trực hệ",
+      "Kết hôn với người bị nhiễm HIV/AIDS",
+      "Người mất năng lực hành vi dân sự",
+      "Những người cùng giới tính"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pháp luật không cấm kết hôn với người nhiễm HIV/AIDS. (Cập nhật: Luật HNGĐ 2014 đã bỏ quy định 'cấm' kết hôn giữa những người cùng giới nhưng quy định Nhà nước 'không thừa nhận' hôn nhân cùng giới).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 191",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-192",
+    "chapter": 6,
+    "section": "L6",
+    "number": 192,
+    "difficulty": "Dễ",
+    "question": "Thủ tục kết hôn theo quy định của Luật Hôn nhân và gia đình Việt Nam là:",
+    "options": [
+      "Chỉ cần tổ chức tiệc cưới",
+      "Phải đăng ký kết hôn ở Ủy ban nhân dân bên nam thường trú",
+      "Phải đăng ký kết hôn tại Tòa án",
+      "Phải đăng ký tại Ủy ban nhân dân nơi bên nam hoặc bên nữ thường trú"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo Điều 9 Luật HNGĐ 2014 và Điều 17 Luật Hộ tịch 2014, việc kết hôn phải đăng ký tại UBND cấp xã nơi cư trú của một trong hai bên nam, nữ.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 192",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-193",
+    "chapter": 6,
+    "section": "L6",
+    "number": 193,
+    "difficulty": "Trung bình",
+    "question": "Khi nghiên cứu về quyền và nghĩa vụ tài sản của vợ chồng thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Trong thời kỳ hôn nhân vợ, chồng không có quyền yêu cầu chia tài sản",
+      "Mọi tài sản có trong thời kỳ hôn nhân đều là tài sản chung của vợ, chồng",
+      "Trong thời kỳ hôn nhân vợ chồng có quyền yêu cầu chia tài sản chung để tự kinh doanh riêng; thực hiện nghĩa vụ dân sự riêng hoặc khi có lý do chính đáng khác",
+      "Mọi tài sản có trước thời kỳ hôn nhân đều là tài sản riêng của vợ hoặc chồng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo Điều 38 Luật HNGĐ 2014 (Điều 29 Luật HNGĐ 2000), trong thời kỳ hôn nhân vợ chồng có quyền thỏa thuận chia một phần hoặc toàn bộ tài sản chung (hoặc yêu cầu Tòa án chia nếu không thỏa thuận được).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 193",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-194",
+    "chapter": 6,
+    "section": "L6",
+    "number": 194,
+    "difficulty": "Dễ",
+    "question": "Khi tìm hiểu về quyền và nghĩa vụ tài sản của vợ chồng thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Vợ, chồng có trách nhiệm ngang nhau đối với tài sản chung và tài sản riêng của vợ, chồng",
+      "Vợ chồng có quyền ủy quyền cho nhau trong mọi vấn đề",
+      "Vợ, chồng có quyền có tài sản riêng",
+      "Khi ly hôn thì toàn bộ tài sản của vợ, chồng phải chia đôi"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo Điều 43 Luật HNGĐ 2014, vợ chồng có quyền có tài sản riêng (tài sản trước khi kết hôn, được thừa kế riêng, tặng cho riêng...).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 194",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-195",
+    "chapter": 6,
+    "section": "L6",
+    "number": 195,
+    "difficulty": "Dễ",
+    "question": "Năng lực hành vi đầy đủ của công dân khi tham gia quan hệ tố tụng dân sự là:",
+    "options": [
+      "Người không mắc bệnh tâm thần, chưa thành niên",
+      "Người không mắc bệnh tâm thần, đủ 16 tuổi trở lên",
+      "Người không mắc bệnh tâm thần, đủ 18 tuổi trở lên",
+      "Người không mắc bệnh tâm thần, đủ 21 tuổi trở lên"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo Khoản 3 Điều 69 BLTTDS 2015, người từ đủ 18 tuổi trở lên có năng lực hành vi tố tụng dân sự đầy đủ (trừ trường hợp mất/hạn chế NLHVDS hoặc khó khăn nhận thức, làm chủ hành vi).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 195",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-196",
+    "chapter": 6,
+    "section": "L6",
+    "number": 196,
+    "difficulty": "Dễ",
+    "question": "Trình tự, thủ tục giải quyết một vụ án dân sự nói chung là:",
+    "options": [
+      "Thụ lý vụ án – hòa giải – xét xử – thi hành án dân sự",
+      "Xét xử sơ thẩm – xét xử phúc thẩm – xét lại bản án theo thủ tục giám đốc thẩm, tái thẩm",
+      "Hòa giải – xét xử sơ thẩm – xét xử phúc thẩm",
+      "Xét xử sơ thẩm – xét xử phúc thẩm"
+    ],
+    "answerIndex": 0,
+    "explanation": "Quy trình cơ bản giải quyết một vụ án dân sự tại Tòa án gồm khởi kiện/thụ lý vụ án, hòa giải (bắt buộc trước xét xử sơ thẩm trừ ngoại lệ), xét xử và thi hành án dân sự.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 196",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-197",
+    "chapter": 6,
+    "section": "L6",
+    "number": 197,
+    "difficulty": "Dễ",
+    "question": "Luật Lao động điều chỉnh mối quan hệ giữa:",
+    "options": [
+      "Người sử dụng lao động với cơ quan nhà nước",
+      "Người làm công ăn lương với người sử dụng lao động",
+      "Người lao động, người sử dụng lao động và tổ chức Công đoàn",
+      "Cả A, B, C đều đúng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Đối tượng điều chỉnh trung tâm của Luật Lao động là quan hệ lao động giữa người lao động (làm công ăn lương) và người sử dụng lao động (cập nhật: Điều 1 BLLĐ 2019 còn gồm quan hệ liên quan trực tiếp đến quan hệ lao động).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 197",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-198",
+    "chapter": 6,
+    "section": "L6",
+    "number": 198,
+    "difficulty": "Trung bình",
+    "question": "Khi nghiên cứu về hợp đồng lao động, thì khẳng định nào sau đây là đúng:",
+    "options": [
+      "Hợp đồng lao động là căn cứ duy nhất điều chỉnh quan hệ giữa người lao động và người sử dụng lao động",
+      "Hợp đồng lao động chỉ có hiệu lực khi lập thành văn bản giữa người lao động và người sử dụng lao động",
+      "Hợp đồng lao động có thời hạn là nhằm bảo vệ người lao động",
+      "Hợp đồng lao động không có thời hạn có lợi cho người lao động nhất"
+    ],
+    "answerIndex": 3,
+    "explanation": "Hợp đồng không xác định thời hạn bảo đảm sự ổn định việc làm tốt nhất cho NLĐ (A sai vì còn có luật, thỏa ước tập thể, nội quy; B sai vì HĐ dưới 1 tháng có thể giao kết bằng lời nói theo Điều 14 BLLĐ 2019).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 198",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-199",
+    "chapter": 6,
+    "section": "L6",
+    "number": 199,
+    "difficulty": "Dễ",
+    "question": "Luật Lao động quy định độ tuổi tối thiểu để tham gia quan hệ lao động là:",
+    "options": [
+      "Cá nhân từ 16 tuổi trở lên",
+      "Cá nhân từ 15 tuổi trở lên",
+      "Cá nhân từ 18 tuổi trở lên",
+      "Cá nhân từ đủ 15 tuổi trở lên"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo Khoản 1 Điều 3 Bộ luật Lao động 2019, độ tuổi lao động tối thiểu của người lao động là đủ 15 tuổi (trừ một số trường hợp đặc biệt dưới 15 tuổi theo Điều 145).",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 199",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  },
+  {
+    "id": "law-b200-200",
+    "chapter": 6,
+    "section": "L6",
+    "number": 200,
+    "difficulty": "Dễ",
+    "question": "Trong quan hệ lao động, tiền lương là dựa trên:",
+    "options": [
+      "Sự thỏa thuận giữa người lao động và người sử dụng lao động phù hợp với quy định của pháp luật",
+      "Sự đề nghị của người lao động",
+      "Sự quyết định của người sử dụng lao động",
+      "Căn cứ của pháp luật về mức lương căn bản và tối thiểu của xã hội"
+    ],
+    "answerIndex": 0,
+    "explanation": "Theo Điều 90 Bộ luật Lao động 2019, tiền lương do hai bên thỏa thuận nhưng mức lương theo công việc hoặc chức danh không được thấp hơn mức lương tối thiểu do Chính phủ quy định.",
+    "textbookRef": "Bộ đề 200 câu PLĐC • Câu 200",
+    "deckId": "bo_200_pldc",
+    "deckLabel": "Bộ đề 200 câu PLĐC"
+  }
+]

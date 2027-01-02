@@ -80,7 +80,29 @@ export interface LocalAccount {
   isCloud?: boolean;
 }
 
-export type ActiveTab = 'hub' | 'home' | 'practice' | 'exam' | 'theory' | 'stats';
+export type ActiveTab = 'hub' | 'home' | 'practice' | 'exam' | 'theory' | 'lecture' | 'notebook' | 'stats';
+
+export type LectureBlock =
+  | { type: 'heading'; text: string }
+  | { type: 'paragraph'; text: string }
+  | { type: 'list'; items: string[] }
+  | { type: 'callout'; label: string; text: string }
+  | { type: 'table'; headers: string[]; rows: string[][] };
+
+export interface LectureSection {
+  code: string;
+  title: string;
+  blocks: LectureBlock[];
+}
+
+export interface LectureChapter {
+  chapter: number;
+  title: string;
+  pages: string;
+  overview: string;
+  sections: LectureSection[];
+  reviewQuestions?: string[];
+}
 
 export interface TheorySection {
   code: string;
